@@ -1,0 +1,14 @@
+repo: rqlite/sql
+pr: 75
+state: later
+source_sha: 74488a3f8c87ea7423a5bc94b8d9e3af1fb903d6
+reconstructed_sha: 74488a3f8c87ea7423a5bc94b8d9e3af1fb903d6
+reconstruction_mode: commit
+command: test_file=aidev_issue74_test.go; trap 'rm -f "$test_file"' EXIT; cp "$AIDEV_RESEARCH_ROOT/data/execution_tests/rqlite__sql_75/issue74_indexed_test.go" "$test_file"; "$AIDEV_GO_ROOT/bin/go" test . -run '^TestIssue74RejectsIndexedByInTriggerUpdate$' -count=1
+cwd: D:\Code Projects\Algoverse\aidev_execution_workspace\worktrees\rqlite__sql\pr_75\corrected
+started_at: 2026-08-27T15:33:29.189165+00:00
+runtime_seconds: 4.606
+exit_code: 0
+timed_out: False
+
+ok  	github.com/rqlite/sql	0.016s

@@ -1,0 +1,421 @@
+repo: vercel/turborepo
+pr: 10408
+state: base
+source_sha: 1b3ffedabc9f8e3447d33f6e9bf1f8fe44927ea4
+reconstructed_sha: 1b3ffedabc9f8e3447d33f6e9bf1f8fe44927ea4
+reconstruction_mode: commit
+command: rustup toolchain install nightly-2025-02-14 --profile minimal; test_dir=crates/turborepo-repository/tests; test_file=$test_dir/aidev_workspace_globs.rs; mkdir -p "$test_dir"; trap 'rm -f "$test_file"' EXIT; cp "$AIDEV_RESEARCH_ROOT/data/execution_tests/vercel__turborepo_10408/workspace_globs_test.rs" "$test_file"; cargo +nightly-2025-02-14 test -p turborepo-repository --test aidev_workspace_globs -- test_workspace_globs_leading_dot_slash_normalized --exact
+cwd: D:\Code Projects\Algoverse\aidev_execution_workspace\worktrees\vercel__turborepo\pr_10408\base
+started_at: 2026-08-27T15:36:36.064668+00:00
+runtime_seconds: 175.165
+exit_code: 101
+timed_out: False
+
+info: syncing channel updates for 'nightly-2025-02-14-x86_64-unknown-linux-gnu'
+info: latest update on 2025-02-14, rust version 1.86.0-nightly (a567209da 2025-02-13)
+info: downloading component 'cargo'
+info: downloading component 'rust-std'
+info: downloading component 'rustc'
+info: installing component 'cargo'
+info: installing component 'rust-std'
+info: installing component 'rustc'
+
+  nightly-2025-02-14-x86_64-unknown-linux-gnu installed - rustc 1.86.0-nightly (a567209da 2025-02-13)
+
+info: default toolchain set to 'nightly-2025-02-14-x86_64-unknown-linux-gnu'
+error: rustup is not installed at '/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/cargo'
+    Updating crates.io index
+    Updating git repository `https://github.com/nicholaslyang/update-informer.git`
+ Downloading crates ...
+  Downloaded biome_deserialize_macros v0.5.7
+  Downloaded biome_diagnostics_macros v0.5.7
+  Downloaded biome_deserialize v0.5.7
+  Downloaded pori v0.0.0
+  Downloaded which v4.4.0
+  Downloaded owo-colors v4.1.0
+  Downloaded once_cell v1.19.0
+  Downloaded tracing-core v0.1.32
+  Downloaded textwrap v0.16.1
+  Downloaded unicode-segmentation v1.10.1
+  Downloaded pest v2.7.11
+  Downloaded hashbrown v0.14.5
+  Downloaded serde_json v1.0.117
+  Downloaded aho-corasick v1.1.2
+  Downloaded rayon v1.10.0
+  Downloaded futures-util v0.3.30
+  Downloaded syn v1.0.109
+  Downloaded regex v1.10.4
+  Downloaded syn v2.0.58
+  Downloaded gimli v0.31.1
+  Downloaded bstr v0.2.17
+  Downloaded object v0.36.7
+  Downloaded rustix v0.38.31
+  Downloaded regex-syntax v0.8.3
+  Downloaded bpaf v0.9.8
+  Downloaded nom v7.1.3
+  Downloaded itertools v0.11.0
+  Downloaded regex-automata v0.1.10
+  Downloaded pretty_assertions v1.4.0
+  Downloaded unicode-width v0.1.13
+  Downloaded miette v7.5.0
+  Downloaded hashbrown v0.12.3
+  Downloaded biome_json_parser v0.5.7
+  Downloaded biome_formatter v0.5.7
+  Downloaded serde_yaml v0.9.29
+  Downloaded serde v1.0.210
+  Downloaded rayon-core v1.12.1
+  Downloaded regex-automata v0.4.6
+  Downloaded oxc_resolver v1.12.0
+  Downloaded mio v1.0.1
+  Downloaded itertools v0.10.5
+  Downloaded backtrace v0.3.74
+  Downloaded tokio v1.39.2
+  Downloaded tracing v0.1.40
+  Downloaded petgraph v0.6.5
+  Downloaded socket2 v0.5.6
+  Downloaded libc v0.2.158
+  Downloaded similar v2.5.0
+  Downloaded serde_derive v1.0.210
+  Downloaded schemars v0.8.16
+  Downloaded minimal-lexical v0.2.1
+  Downloaded memchr v2.6.3
+  Downloaded indexmap v2.2.6
+  Downloaded indexmap v1.9.3
+  Downloaded const_format v0.2.30
+  Downloaded biome_rowan v0.5.7
+  Downloaded unsafe-libyaml v0.2.11
+  Downloaded unicode-ident v1.0.11
+  Downloaded ucd-trie v0.1.6
+  Downloaded typenum v1.16.0
+  Downloaded tracing-attributes v0.1.27
+  Downloaded tokio-stream v0.1.15
+  Downloaded tempfile v3.12.0
+  Downloaded smallvec v1.13.1
+  Downloaded simdutf8 v0.1.4
+  Downloaded serde_derive_internals v0.26.0
+  Downloaded semver v1.0.23
+  Downloaded schemars_derive v0.8.16
+  Downloaded ryu v1.0.15
+  Downloaded rust-ini v0.20.0
+  Downloaded proc-macro2 v1.0.85
+  Downloaded pest_meta v2.7.9
+  Downloaded pest_derive v2.7.9
+  Downloaded futures v0.3.30
+  Downloaded bytes v1.7.1
+  Downloaded bitflags v2.5.0
+  Downloaded biome_diagnostics v0.5.7
+  Downloaded addr2line v0.24.2
+  Downloaded ordered-multimap v0.7.1
+  Downloaded yansi v0.5.1
+  Downloaded walkdir v2.5.0
+  Downloaded unicode-xid v0.2.4
+  Downloaded linux-raw-sys v0.4.13
+  Downloaded tiny-keccak v2.0.2
+  Downloaded thiserror v1.0.63
+  Downloaded test-case-macros v3.0.0
+  Downloaded test-case-core v3.0.0
+  Downloaded termcolor v1.2.0
+  Downloaded supports-color v3.0.2
+  Downloaded slab v0.4.9
+  Downloaded signal-hook-registry v1.4.1
+  Downloaded sha2 v0.10.8
+  Downloaded scopeguard v1.2.0
+  Downloaded same-file v1.0.6
+  Downloaded quote v1.0.36
+  Downloaded proc-macro-error v1.0.4
+  Downloaded pin-utils v0.1.0
+  Downloaded pin-project-lite v0.2.14
+  Downloaded pest_generator v2.7.9
+  Downloaded parking_lot v0.12.1
+  Downloaded miniz_oxide v0.8.3
+  Downloaded log v0.4.20
+  Downloaded getrandom v0.2.10
+  Downloaded diff v0.1.13
+  Downloaded dashmap v6.1.0
+  Downloaded crossbeam-utils v0.8.20
+  Downloaded crossbeam-epoch v0.9.15
+  Downloaded crossbeam-deque v0.8.3
+  Downloaded convert_case v0.6.0
+  Downloaded const_format_proc_macros v0.2.29
+  Downloaded bpaf_derive v0.5.7
+  Downloaded biome_parser v0.5.7
+  Downloaded anyhow v1.0.82
+  Downloaded version_check v0.9.4
+  Downloaded unicode-linebreak v0.1.5
+  Downloaded unicode-bom v2.0.3
+  Downloaded tokio-macros v2.4.0
+  Downloaded thiserror-impl v1.0.63
+  Downloaded test-case v3.1.0
+  Downloaded terminal_size v0.4.1
+  Downloaded supports-unicode v3.0.0
+  Downloaded supports-hyperlinks v3.1.0
+  Downloaded rustc-hash v2.0.0
+  Downloaded rustc-hash v1.1.0
+  Downloaded rustc-demangle v0.1.24
+  Downloaded proc-macro-error-attr v1.0.4
+  Downloaded path-slash v0.2.1
+  Downloaded parking_lot_core v0.9.8
+  Downloaded node-semver v2.2.0
+  Downloaded miette-derive v7.5.0
+  Downloaded lock_api v0.4.10
+  Downloaded lazy_static v1.4.0
+  Downloaded futures-sink v0.3.30
+  Downloaded futures-executor v0.3.30
+  Downloaded futures-core v0.3.30
+  Downloaded futures-channel v0.3.30
+  Downloaded fs-err v2.9.0
+  Downloaded either v1.13.0
+  Downloaded dlv-list v0.5.2
+  Downloaded digest v0.10.7
+  Downloaded crypto-common v0.1.6
+  Downloaded countme v3.0.1
+  Downloaded camino v1.1.6
+  Downloaded bytecount v0.6.3
+  Downloaded block-buffer v0.10.4
+  Downloaded biome_text_size v0.5.7
+  Downloaded biome_suppression v0.5.7
+  Downloaded biome_string_case v0.5.7
+  Downloaded biome_markup v0.5.7
+  Downloaded biome_json_syntax v0.5.7
+  Downloaded biome_json_formatter v0.5.7
+  Downloaded biome_json_factory v0.5.7
+  Downloaded biome_deserialize v0.6.0
+  Downloaded biome_console v0.5.7
+  Downloaded async-once-cell v0.5.3
+  Downloaded path-clean v1.0.1
+  Downloaded memoffset v0.9.0
+  Downloaded memoffset v0.8.0
+  Downloaded lazy-regex-proc_macros v2.4.1
+  Downloaded lazy-regex v2.5.0
+  Downloaded json-strip-comments v1.0.2
+  Downloaded itoa v1.0.9
+  Downloaded is_ci v1.2.0
+  Downloaded generic-array v0.14.7
+  Downloaded futures-task v0.3.30
+  Downloaded futures-macro v0.3.30
+  Downloaded futures-io v0.3.30
+  Downloaded fixedbitset v0.4.2
+  Downloaded fastrand v2.1.0
+  Downloaded errno v0.3.8
+  Downloaded equivalent v1.0.1
+  Downloaded dyn-clone v1.0.11
+  Downloaded dunce v1.0.4
+  Downloaded drop_bomb v0.1.5
+  Downloaded crunchy v0.2.2
+  Downloaded cpufeatures v0.2.9
+  Downloaded const-random-macro v0.1.16
+  Downloaded const-random v0.1.17
+  Downloaded cfg-if v1.0.0
+  Downloaded biome_unicode_table v0.5.7
+  Downloaded biome_text_edit v0.5.7
+  Downloaded biome_deserialize_macros v0.6.0
+  Downloaded adler2 v2.0.0
+  Downloaded biome_diagnostics_categories v0.5.7
+  Downloaded backtrace-ext v0.2.1
+  Downloaded autocfg v1.1.0
+   Compiling proc-macro2 v1.0.85
+   Compiling unicode-ident v1.0.11
+   Compiling autocfg v1.1.0
+   Compiling cfg-if v1.0.0
+   Compiling memchr v2.6.3
+   Compiling serde v1.0.210
+   Compiling once_cell v1.19.0
+   Compiling libc v0.2.158
+   Compiling syn v1.0.109
+   Compiling version_check v0.9.4
+   Compiling thiserror v1.0.63
+   Compiling scopeguard v1.2.0
+   Compiling hashbrown v0.14.5
+   Compiling pin-project-lite v0.2.14
+   Compiling unicode-segmentation v1.10.1
+   Compiling crossbeam-utils v0.8.20
+   Compiling parking_lot_core v0.9.8
+   Compiling equivalent v1.0.1
+   Compiling smallvec v1.13.1
+   Compiling log v0.4.20
+   Compiling object v0.36.7
+   Compiling bitflags v2.5.0
+   Compiling itoa v1.0.9
+   Compiling adler2 v2.0.0
+   Compiling ryu v1.0.15
+   Compiling gimli v0.31.1
+   Compiling serde_json v1.0.117
+   Compiling miniz_oxide v0.8.3
+   Compiling rustc-demangle v0.1.24
+   Compiling similar v2.5.0
+   Compiling hashbrown v0.12.3
+   Compiling unicode-width v0.1.13
+   Compiling rustc-hash v1.1.0
+   Compiling schemars v0.8.16
+   Compiling countme v3.0.1
+   Compiling dyn-clone v1.0.11
+   Compiling rustc-hash v2.0.0
+   Compiling json-strip-comments v1.0.2
+   Compiling simdutf8 v0.1.4
+   Compiling dunce v1.0.4
+   Compiling termcolor v1.2.0
+   Compiling drop_bomb v0.1.5
+   Compiling unicode-bom v2.0.3
+   Compiling tracing-core v0.1.32
+   Compiling biome_unicode_table v0.5.7
+   Compiling rustix v0.38.31
+   Compiling either v1.13.0
+   Compiling linux-raw-sys v0.4.13
+   Compiling crunchy v0.2.2
+   Compiling proc-macro-error-attr v1.0.4
+   Compiling proc-macro-error v1.0.4
+   Compiling aho-corasick v1.1.2
+   Compiling owo-colors v4.1.0
+   Compiling regex-syntax v0.8.3
+   Compiling unicode-linebreak v0.1.5
+   Compiling biome_string_case v0.5.7
+   Compiling lock_api v0.4.10
+   Compiling memoffset v0.8.0
+   Compiling memoffset v0.9.0
+   Compiling crossbeam-epoch v0.9.15
+   Compiling tiny-keccak v2.0.2
+   Compiling minimal-lexical v0.2.1
+   Compiling is_ci v1.2.0
+   Compiling textwrap v0.16.1
+   Compiling slab v0.4.9
+   Compiling indexmap v1.9.3
+   Compiling futures-core v0.3.30
+   Compiling supports-hyperlinks v3.1.0
+   Compiling supports-color v3.0.2
+   Compiling supports-unicode v3.0.0
+   Compiling nom v7.1.3
+   Compiling unicode-xid v0.2.4
+   Compiling convert_case v0.6.0
+   Compiling ucd-trie v0.1.6
+   Compiling rayon-core v1.12.1
+   Compiling futures-sink v0.3.30
+   Compiling same-file v1.0.6
+   Compiling camino v1.1.6
+   Compiling itertools v0.11.0
+   Compiling pin-utils v0.1.0
+   Compiling futures-task v0.3.30
+   Compiling futures-io v0.3.30
+   Compiling itertools v0.10.5
+   Compiling bytes v1.7.1
+   Compiling path-clean v1.0.1
+   Compiling semver v1.0.23
+   Compiling fs-err v2.9.0
+   Compiling unsafe-libyaml v0.2.11
+   Compiling anyhow v1.0.82
+   Compiling walkdir v2.5.0
+   Compiling futures-channel v0.3.30
+   Compiling fixedbitset v0.4.2
+   Compiling bytecount v0.6.3
+   Compiling path-slash v0.2.1
+   Compiling async-once-cell v0.5.3
+   Compiling diff v0.1.13
+   Compiling fastrand v2.1.0
+   Compiling quote v1.0.36
+   Compiling yansi v0.5.1
+   Compiling signal-hook-registry v1.4.1
+   Compiling mio v1.0.1
+   Compiling socket2 v0.5.6
+   Compiling which v4.4.0
+   Compiling syn v2.0.58
+   Compiling pretty_assertions v1.4.0
+   Compiling dashmap v6.1.0
+   Compiling parking_lot v0.12.1
+   Compiling getrandom v0.2.10
+   Compiling biome_diagnostics_categories v0.5.7
+   Compiling const_format_proc_macros v0.2.29
+   Compiling regex-automata v0.4.6
+   Compiling addr2line v0.24.2
+   Compiling pori v0.0.0
+   Compiling const-random-macro v0.1.16
+   Compiling crossbeam-deque v0.8.3
+   Compiling rayon v1.10.0
+   Compiling backtrace v0.3.74
+   Compiling serde_derive_internals v0.26.0
+   Compiling terminal_size v0.4.1
+   Compiling tempfile v3.12.0
+   Compiling regex v1.10.4
+   Compiling test-case-core v3.0.0
+   Compiling backtrace-ext v0.2.1
+   Compiling const_format v0.2.30
+   Compiling const-random v0.1.17
+   Compiling dlv-list v0.5.2
+   Compiling ordered-multimap v0.7.1
+   Compiling rust-ini v0.20.0
+   Compiling schemars_derive v0.8.16
+   Compiling biome_markup v0.5.7
+   Compiling biome_diagnostics_macros v0.5.7
+   Compiling biome_deserialize_macros v0.6.0
+   Compiling biome_deserialize_macros v0.5.7
+   Compiling test-case-macros v3.0.0
+   Compiling serde_derive v1.0.210
+   Compiling thiserror-impl v1.0.63
+   Compiling tracing-attributes v0.1.27
+   Compiling bpaf_derive v0.5.7
+   Compiling miette-derive v7.5.0
+   Compiling futures-macro v0.3.30
+   Compiling tokio-macros v2.4.0
+   Compiling lazy-regex-proc_macros v2.4.1
+   Compiling test-case v3.1.0
+   Compiling tokio v1.39.2
+   Compiling futures-util v0.3.30
+   Compiling bpaf v0.9.8
+   Compiling pest v2.7.11
+   Compiling wax v0.6.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/base/crates/turborepo-wax)
+   Compiling miette v7.5.0
+   Compiling tracing v0.1.40
+   Compiling pest_meta v2.7.9
+   Compiling lazy-regex v2.5.0
+   Compiling pest_generator v2.7.9
+   Compiling indexmap v2.2.6
+   Compiling biome_text_size v0.5.7
+   Compiling node-semver v2.2.0
+   Compiling biome_text_edit v0.5.7
+   Compiling futures-executor v0.3.30
+   Compiling serde_yaml v0.9.29
+   Compiling petgraph v0.6.5
+   Compiling biome_rowan v0.5.7
+   Compiling pest_derive v2.7.9
+   Compiling futures v0.3.30
+   Compiling oxc_resolver v1.12.0
+   Compiling biome_json_syntax v0.5.7
+   Compiling biome_console v0.5.7
+   Compiling biome_json_factory v0.5.7
+   Compiling tokio-stream v0.1.15
+   Compiling turborepo-graph-utils v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/base/crates/turborepo-graph-utils)
+   Compiling biome_diagnostics v0.5.7
+   Compiling biome_parser v0.5.7
+   Compiling biome_suppression v0.5.7
+   Compiling biome_json_parser v0.5.7
+   Compiling biome_deserialize v0.6.0
+   Compiling biome_deserialize v0.5.7
+   Compiling biome_formatter v0.5.7
+   Compiling turborepo-unescape v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/base/crates/turborepo-unescape)
+   Compiling turborepo-errors v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/base/crates/turborepo-errors)
+   Compiling turbopath v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/base/crates/turborepo-paths)
+   Compiling biome_json_formatter v0.5.7
+   Compiling globwalk v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/base/crates/turborepo-globwalk)
+   Compiling turborepo-lockfiles v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/base/crates/turborepo-lockfiles)
+   Compiling turborepo-repository v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/base/crates/turborepo-repository)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2m 44s
+     Running tests/aidev_workspace_globs.rs (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/build/vercel__turborepo_10408/base/cargo-target/debug/deps/aidev_workspace_globs-01056265c86d0718)
+
+running 1 test
+test test_workspace_globs_leading_dot_slash_normalized ... FAILED
+
+failures:
+
+---- test_workspace_globs_leading_dot_slash_normalized stdout ----
+
+thread 'test_workspace_globs_leading_dot_slash_normalized' panicked at crates/turborepo-repository/tests/aidev_workspace_globs.rs:21:5:
+assertion `left == right` failed
+  left: ["./packages/*"]
+ right: ["packages/*"]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_workspace_globs_leading_dot_slash_normalized
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+error: test failed, to rerun pass `-p turborepo-repository --test aidev_workspace_globs`

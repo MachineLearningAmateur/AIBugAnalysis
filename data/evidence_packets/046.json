@@ -1,0 +1,1097 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "046",
+  "ci": [],
+  "comments": [
+    {
+      "body": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [x] Disable automatic comment and CI monitoring\n",
+      "created_at": "2025-04-04T05:45:40Z",
+      "evidence_id": "COMMENT_01",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "## [Codecov](https://app.codecov.io/gh/shopware/shopware/pull/8269?dropdown=coverage&src=pr&el=h1&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) Report\nAll modified and coverable lines are covered by tests :white_check_mark:\n> Project coverage is 53.17%. Comparing base [(`1f89960`)](https://app.codecov.io/gh/shopware/shopware/commit/1f89960231ebf57d594028fb6bc0e2d1d8a461d2?dropdown=coverage&el=desc&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) to head [(`e77405f`)](https://app.codecov.io/gh/shopware/shopware/commit/e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa?dropdown=coverage&el=desc&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware).\n> Report is 226 commits behind head on trunk.\n\n:white_check_mark: All tests successful. No failed tests found.\n\n<details><summary>Additional details and impacted files</summary>\n\n\n```diff\n@@            Coverage Diff             @@\n##            trunk    #8269      +/-   ##\n==========================================\n+ Coverage   53.14%   53.17%   +0.02%     \n==========================================\n  Files        4706     4711       +5     \n  Lines      158757   160266    +1509     \n  Branches     8723     8873     +150     \n==========================================\n+ Hits        84376    85217     +841     \n- Misses      71861    72517     +656     \n- Partials     2520     2532      +12     \n```\n\n| [Flag](https://app.codecov.io/gh/shopware/shopware/pull/8269/flags?src=pr&el=flags&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) | Coverage Δ | |\n|---|---|---|\n| [jest-admin](https://app.codecov.io/gh/shopware/shopware/pull/8269/flags?src=pr&el=flag&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) | `60.39% <ø> (-0.02%)` | :arrow_down: |\n| [jest-storefront](https://app.codecov.io/gh/shopware/shopware/pull/8269/flags?src=pr&el=flag&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) | `71.24% <100.00%> (+0.58%)` | :arrow_up: |\n| [phpunit-migration](https://app.codecov.io/gh/shopware/shopware/pull/8269/flags?src=pr&el=flag&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) | `43.47% <ø> (+0.92%)` | :arrow_up: |\n| [phpunit-unit](https://app.codecov.io/gh/shopware/shopware/pull/8269/flags?src=pr&el=flag&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) | `45.45% <100.00%> (-0.05%)` | :arrow_down: |\n\nFlags with carried forward coverage won't be shown. [Click here](https://docs.codecov.io/docs/carryforward-flags?utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware#carryforward-flags-in-the-pull-request-comment) to find out more.\n\n</details>\n\n[:umbrella: View full report in Codecov by Sentry](https://app.codecov.io/gh/shopware/shopware/pull/8269?dropdown=coverage&src=pr&el=continue&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware).   \n:loudspeaker: Have feedback on the report? [Share it here](https://about.codecov.io/codecov-pr-comment-feedback/?utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware).\n\n<details><summary> :rocket: New features to boost your workflow: </summary>\n\n- :package: [JS Bundle Analysis](https://docs.codecov.com/docs/javascript-bundle-analysis): Save yourself from yourself by tracking and limiting bundle sizes in JS merges.\n</details>",
+      "created_at": "2025-04-04T05:46:54Z",
+      "evidence_id": "COMMENT_02",
+      "user": "codecov[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "Closing due to inactivity for more than 7 days.",
+      "created_at": "2025-04-12T14:25:53Z",
+      "evidence_id": "COMMENT_03",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "@mitelg  you need an integration in the cookie consent tool to make sure its gdpr ready, when you use cookies instead session.",
+      "created_at": "2025-04-23T08:30:10Z",
+      "evidence_id": "COMMENT_04",
+      "user": "rrdd",
+      "user_type": "User"
+    },
+    {
+      "body": "@shyim instead using only cookies or only sessions it would be best to use session always and backup with cookie. \r\nif cookie {use cookie id} elseif session {use session as backup}\r\nso you can also use the tracking when consent for cookies is not given.",
+      "created_at": "2025-04-23T09:19:21Z",
+      "evidence_id": "COMMENT_05",
+      "user": "rrdd",
+      "user_type": "User"
+    },
+    {
+      "body": "session requires code execution at backend and requires cache misses. I don't see any benefit doing this at the backend",
+      "created_at": "2025-04-23T09:25:42Z",
+      "evidence_id": "COMMENT_06",
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": "@shyim session is working also when cookie consent is not given. thats the current implementation i think. its important to get as many data as possible to evaluate the affiliate or campaign channels.",
+      "created_at": "2025-04-23T09:38:38Z",
+      "evidence_id": "COMMENT_07",
+      "user": "rrdd",
+      "user_type": "User"
+    },
+    {
+      "body": "@shyim what is the status here? :slightly_smiling_face: ",
+      "created_at": "2025-05-12T11:02:48Z",
+      "evidence_id": "COMMENT_08",
+      "user": "mitelg",
+      "user_type": "User"
+    },
+    {
+      "body": "the cookie hint is valid, I would not follow the approach here anymore",
+      "created_at": "2025-05-12T11:33:18Z",
+      "evidence_id": "COMMENT_09",
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": "why did you close the issue instead of solving it with a consent integration and add value to the tracking for your customer. @mitelg ",
+      "created_at": "2025-05-12T11:50:21Z",
+      "evidence_id": "COMMENT_10",
+      "user": "rrdd",
+      "user_type": "User"
+    },
+    {
+      "body": "@rrdd the author of this PR closed it :man_shrugging: ",
+      "created_at": "2025-05-12T11:53:38Z",
+      "evidence_id": "COMMENT_11",
+      "user": "mitelg",
+      "user_type": "User"
+    },
+    {
+      "body": "@mitelg @shyim means the issue stays but no one wants to solve it?",
+      "created_at": "2025-05-12T12:04:20Z",
+      "evidence_id": "COMMENT_12",
+      "user": "rrdd",
+      "user_type": "User"
+    }
+  ],
+  "commits": [
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_01",
+      "message": "fix: store affiliate and campaign codes in cookies (#5790)\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "32ab3afea43a5500b4ec6612a8bc4919abf65d83"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_02",
+      "message": "chore: add changelog for affiliate tracking changes\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "df3a07a8f08cde9162016d61f0156090c3bc26cb"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_03",
+      "message": "fix: prefer cookie values over session in CheckoutController\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "bbc63e0baa01ab96c802cca20ce2620a76cb8d4a"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_04",
+      "message": "fix: prefer cookie values over session in RegisterController\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "ebd99f461d4c2d6fc307bc861ec6fca906c15601"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_05",
+      "message": "fix: address PR feedback\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "a8c51409450862a2d2dcb5b97d0fa0cbe1db3e12"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_06",
+      "message": "fix: address phpstan errors\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "e73fd01d1622cd590681f19982a84ce3ea8bfebc"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_07",
+      "message": "fix: update deprecation tag and remove Feature::triggerDeprecationOrThrow calls\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "343aecf64d1931f1c3f147912d11fe36f254c723"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_08",
+      "message": "test: add unit tests for controller affiliate tracking methods\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "1f47dd64b0ff9ecf4b0ec85584209de63673ccef"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_09",
+      "message": "test: add unit tests for controller affiliate tracking without reflection\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "f289964012d7d11c7e702f7e3d062028340a1cd6"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_10",
+      "message": "test: remove separate test file and use existing controller tests\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "0417e3ac81b15483d2ea3d08308e984e2dd53b1a"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_11",
+      "message": "fix: update controllers to prefer cookie values over session values\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "c331864f747355a0e208f4f8e0552dbf23215317"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_12",
+      "message": "fix: add missing MockArraySessionStorage import\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "3c050f2b0e3951013485ee77339434be6b7daee6"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_13",
+      "message": "fix: fix AffiliateTrackingListener import in CheckoutControllerTest\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "4376fea979610745db4cb87c721e57880b8ff80f"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_14",
+      "message": "fix: correct import ordering in CheckoutControllerTest\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "f4a89b1cdd7213e823168f02718a0c8046b58d8b"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_15",
+      "message": "fix: make Request parameter required in RegisterController::prepareAffiliateTracking\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>",
+      "observed_at": null,
+      "sha": "e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_02"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_03"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_04"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_05"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_06"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_07"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_08"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_09"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_10"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_11"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_12"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_13"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_14"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_15"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_16"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_03"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_04"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_05"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_06"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_07"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_08"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_09"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_10"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_11"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_12"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_05"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_06"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_07"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_08"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_09"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_10"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_11"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_12"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_13"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_14"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_19"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_20"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_21"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_22"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_23"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_24"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_25"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_26"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_27"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_28"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_29"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_30"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "*PHP Version:* 8.2 and 8.3   | *Shopware Version:* 6.6.6.1 and 6.6.9.0  | *Affected area / extension:* Platform(Default) \n\n ----\n\n*_Actual behaviour:_*\n\n\n\n**Important: In Production Mode!**\n\nIf you visit a shop with affiliateCode and campaignCode parameter like `https://shopdomain/?affiliateCode=TestAffiliate&campaignCode=CampaignTest` and complete an order, the information about the affiliate and campaign code is only stored on a few visits with that specific code (Mostly it's the first visit). If you use the same code again with an other browser or within a private session, this code is not applied to the order.\n\nIn my tests this behavior was was on the 2nd order with a given Affiliate and campaign combination. But maybe this also could happen on the 3rd or 4th request.\n\n\nReference: https://docs.shopware.com/en/shopware-6-en/tutorials-and-faq/affiliateprogram\n\n*_Expected behaviour:_*\n\n\n\nIf yo visit a shop with affiliateCode and campaignCode the Affiliate and Campaign parameters are always taken into account and are applied to all Orders / Customer registration.\n\n*_How to reproduce:_*\n\n\n\n1. Run an Shop in **ProductionMode**\n2. First Testrun:\n\n- Open browser / open private Tab (and not the shop)\n- Add additional Parameter like `?affiliateCode=TestAffiliate&campaignCode=CampaignTest` the any shop url and open the Shop in Browser\n- Place Order\n- Close browser / private Tab\n\n3. Second Testrun:\n- Open browser / open private Tab (and not the shop)\n- Add additional Parameter like `?affiliateCode=TestAffiliate&campaignCode=CampaignTest` the any shop url and open the Shop in Browser\n- Place Order\n- Close browser / private Tab\n5. Third Testrun\n- Open browser / open private Tab (and not the shop)\n- Add additional Parameter like `?affiliateCode=TestAffiliate&campaignCode=CampaignTest` the any shop url and open the Shop in Browser\n- Place Order\n- Close browser / private Tab\n7. Fourth Testrun\n- Open browser / open private Tab (and not the shop)\n- Add additional Parameter like `?affiliateCode=TestAffiliate&campaignCode=CampaignTest` the any shop url and open the Shop in Browser\n- Place Order\n- Close browser / private Tab\n9. Open Shop Backend\n10. Check if all Orders have affiliate and campaignCode Parameters\n\nYou can use different browsers / private Tabs during the test (as I did)",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 5790,
+      "state": "open",
+      "title": "affiliateCode and campaignCode not stored on every request in production mode",
+      "url": "https://github.com/shopware/shopware/issues/5790"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "trunk",
+    "base_sha": "7b76e99dc235ee8a5ce3caa1a75bf69a46ae1eeb",
+    "body": "Fixes #5790 - affiliateCode and campaignCode not stored on every request in production mode\n\nThis PR adds a JavaScript plugin that stores affiliate and campaign codes in cookies when they are present in URL parameters. The cookies ensure that the codes persist across different browser sessions and visits.\n\nChanges:\n- Created a new AffiliateTrackingPlugin that stores codes in cookies\n- Registered the plugin to the body element\n- Deprecated AffiliateTrackingListener class (to be removed in v6.8.0)\n- Updated CheckoutController and RegisterController to prefer cookie values over session values\n- Added unit tests for the new plugin\n\nThe solution keeps the existing session-based behavior intact while adding the cookie-based approach, ensuring backward compatibility.\n\nLink to Devin run: https://app.devin.ai/sessions/0709cf1a4cc7431090b7a6d30fb084fc\nRequested by: s.sayakci@shopware.com",
+    "closed_at": "2025-05-12T11:33:18Z",
+    "created_at": "2025-04-04T05:45:33Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "devin/1743745484-fix-affiliate-campaign-tracking",
+    "head_sha": "e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa",
+    "merged_at": null,
+    "state": "closed",
+    "title": "fix: affiliate and campaign code storage (#5790)"
+  },
+  "pr_diff": {
+    "content": "diff --git a/changelog/_unreleased/2025-04-04-fix-affiliate-campaign-code-storage.md b/changelog/_unreleased/2025-04-04-fix-affiliate-campaign-code-storage.md\nnew file mode 100644\nindex 00000000000..17475efebcf\n--- /dev/null\n+++ b/changelog/_unreleased/2025-04-04-fix-affiliate-campaign-code-storage.md\n@@ -0,0 +1,18 @@\n+---\n+title: Fix affiliate and campaign code storage\n+issue: NEXT-5790\n+author: Devin AI\n+author_email: devin-ai-integration[bot]@users.noreply.github.com\n+author_github: @devin-ai-integration\n+---\n+# Storefront\n+* Added new plugin class `affiliate-tracking.plugin.js` to store affiliate and campaign codes in cookies\n+* Deprecated `AffiliateTrackingListener` class (to be removed in v6.8.0)\n+___\n+# Upgrade Information\n+## Affiliate and Campaign Tracking\n+The affiliate and campaign codes are now stored in cookies in addition to the session. This ensures that the codes persist across different browser sessions and visits.\n+___\n+# Next Major Version Changes\n+## Affiliate and Campaign Tracking\n+The `AffiliateTrackingListener` class will be removed in v6.8.0. Use the cookie-based approach instead.\ndiff --git a/src/Storefront/Controller/CheckoutController.php b/src/Storefront/Controller/CheckoutController.php\nindex 8cd3bd69676..7480e8eeabc 100644\n--- a/src/Storefront/Controller/CheckoutController.php\n+++ b/src/Storefront/Controller/CheckoutController.php\n@@ -214,7 +214,7 @@ public function order(RequestDataBag $data, SalesChannelContext $context, Reques\n         }\n \n         try {\n-            $this->addAffiliateTracking($data, $request->getSession());\n+            $this->addAffiliateTracking($data, $request->getSession(), $request);\n \n             $orderId = Profiler::trace('checkout-order', fn () => $this->orderService->createOrder($data, $context));\n         } catch (ConstraintViolationException $formViolations) {\n@@ -291,10 +291,14 @@ public function offcanvas(Request $request, SalesChannelContext $context): Respo\n         return $this->renderStorefront('@Storefront/storefront/component/checkout/offcanvas-cart.html.twig', ['page' => $page]);\n     }\n \n-    private function addAffiliateTracking(RequestDataBag $dataBag, SessionInterface $session): void\n+    private function addAffiliateTracking(RequestDataBag $dataBag, SessionInterface $session, Request $request): void\n     {\n-        $affiliateCode = $session->get(AffiliateTrackingListener::AFFILIATE_CODE_KEY);\n-        $campaignCode = $session->get(AffiliateTrackingListener::CAMPAIGN_CODE_KEY);\n+        $affiliateCode = $request->cookies->get('affiliate-code');\n+        $affiliateCode = $affiliateCode ?: $session->get(AffiliateTrackingListener::AFFILIATE_CODE_KEY);\n+\n+        $campaignCode = $request->cookies->get('campaign-code');\n+        $campaignCode = $campaignCode ?: $session->get(AffiliateTrackingListener::CAMPAIGN_CODE_KEY);\n+\n         if ($affiliateCode) {\n             $dataBag->set(AffiliateTrackingListener::AFFILIATE_CODE_KEY, $affiliateCode);\n         }\ndiff --git a/src/Storefront/Controller/RegisterController.php b/src/Storefront/Controller/RegisterController.php\nindex 01eb05d72ba..92a51d68de0 100644\n--- a/src/Storefront/Controller/RegisterController.php\n+++ b/src/Storefront/Controller/RegisterController.php\n@@ -175,7 +175,7 @@ public function register(Request $request, RequestDataBag $data, SalesChannelCon\n             }\n \n             $data->set('storefrontUrl', $this->getConfirmUrl($context, $request));\n-            $data = $this->prepareAffiliateTracking($data, $request->getSession());\n+            $data = $this->prepareAffiliateTracking($data, $request->getSession(), $request);\n             $data->set('guest', !$data->getBoolean('createCustomerAccount'));\n \n             $this->registerRoute->register(\n@@ -290,10 +290,13 @@ private function getAdditionalRegisterValidationDefinitions(DataBag $data, Sales\n         return $definition;\n     }\n \n-    private function prepareAffiliateTracking(RequestDataBag $data, SessionInterface $session): RequestDataBag\n+    private function prepareAffiliateTracking(RequestDataBag $data, SessionInterface $session, Request $request): RequestDataBag\n     {\n-        $affiliateCode = $session->get(AffiliateTrackingListener::AFFILIATE_CODE_KEY);\n-        $campaignCode = $session->get(AffiliateTrackingListener::CAMPAIGN_CODE_KEY);\n+        $affiliateCode = $request->cookies->get('affiliate-code');\n+        $campaignCode = $request->cookies->get('campaign-code');\n+\n+        $affiliateCode = $affiliateCode ?: $session->get(AffiliateTrackingListener::AFFILIATE_CODE_KEY);\n+        $campaignCode = $campaignCode ?: $session->get(AffiliateTrackingListener::CAMPAIGN_CODE_KEY);\n \n         if ($affiliateCode !== null) {\n             $data->set(AffiliateTrackingListener::AFFILIATE_CODE_KEY, $affiliateCode);\ndiff --git a/src/Storefront/Framework/AffiliateTracking/AffiliateTrackingListener.php b/src/Storefront/Framework/AffiliateTracking/AffiliateTrackingListener.php\nindex 1644a337706..66f8c965aee 100644\n--- a/src/Storefront/Framework/AffiliateTracking/AffiliateTrackingListener.php\n+++ b/src/Storefront/Framework/AffiliateTracking/AffiliateTrackingListener.php\n@@ -13,6 +13,8 @@\n \n /**\n  * @internal\n+ *\n+ * @deprecated tag:v6.8.0 - Will be removed in v6.8.0. Use cookies for affiliate and campaign tracking instead. - reason:remove-subscriber\n  */\n #[Package('framework')]\n class AffiliateTrackingListener implements EventSubscriberInterface\ndiff --git a/src/Storefront/Resources/app/storefront/src/main.js b/src/Storefront/Resources/app/storefront/src/main.js\nindex f9b703dbfbd..bcc98429e4b 100644\n--- a/src/Storefront/Resources/app/storefront/src/main.js\n+++ b/src/Storefront/Resources/app/storefront/src/main.js\n@@ -121,6 +121,11 @@ PluginManager.register('SpatialArViewer', () => import('src/plugin/spatial/spati\n  */\n PluginManager.register('PageQrcodeGenerator', () => import('src/plugin/qrcode/page-qrcode-generator'), '[data-page-qrcode-generator]');\n \n+/**\n+ * Store affiliate and campaign codes in cookies\n+ */\n+PluginManager.register('AffiliateTracking', () => import('src/plugin/affiliate-tracking/affiliate-tracking.plugin'), 'body');\n+\n if (window.useDefaultCookieConsent) {\n     PluginManager.register('CookiePermission', () => import('src/plugin/cookie/cookie-permission.plugin'), '[data-cookie-permission]');\n     PluginManager.register('CookieConfiguration', () => import('src/plugin/cookie/cookie-configuration.plugin'), '[data-cookie-permission]');\ndiff --git a/src/Storefront/Resources/app/storefront/src/plugin/affiliate-tracking/affiliate-tracking.plugin.js b/src/Storefront/Resources/app/storefront/src/plugin/affiliate-tracking/affiliate-tracking.plugin.js\nnew file mode 100644\nindex 00000000000..3862acd10e8\n--- /dev/null\n+++ b/src/Storefront/Resources/app/storefront/src/plugin/affiliate-tracking/affiliate-tracking.plugin.js\n@@ -0,0 +1,72 @@\n+/**\n+ * @sw-package framework\n+ */\n+import Plugin from 'src/plugin-system/plugin.class';\n+import CookieStorage from 'src/helper/storage/cookie-storage.helper';\n+\n+/**\n+ * This plugin stores affiliate and campaign codes from URL parameters in cookies.\n+ * This ensures the codes persist across different browser sessions and visits.\n+ */\n+export default class AffiliateTrackingPlugin extends Plugin {\n+    static options = {\n+        /**\n+         * URL parameter name for affiliate code\n+         */\n+        affiliateCodeParam: 'affiliateCode',\n+        \n+        /**\n+         * URL parameter name for campaign code\n+         */\n+        campaignCodeParam: 'campaignCode',\n+        \n+        /**\n+         * Cookie name for affiliate code\n+         */\n+        affiliateCodeCookie: 'affiliate-code',\n+        \n+        /**\n+         * Cookie name for campaign code\n+         */\n+        campaignCodeCookie: 'campaign-code',\n+        \n+        /**\n+         * Cookie expiration time in days\n+         */\n+        cookieExpiration: 30,\n+    };\n+\n+    init() {\n+        const urlParams = new URLSearchParams(window.location.search);\n+        \n+        const affiliateCode = urlParams.get(this.options.affiliateCodeParam);\n+        if (affiliateCode) {\n+            this._setAffiliateCookie(affiliateCode);\n+        }\n+        \n+        const campaignCode = urlParams.get(this.options.campaignCodeParam);\n+        if (campaignCode) {\n+            this._setCampaignCookie(campaignCode);\n+        }\n+    }\n+\n+    /**\n+     * Set affiliate code cookie\n+     * \n+     * @param {string} code\n+     * @private\n+     */\n+    _setAffiliateCookie(code) {\n+        CookieStorage.setItem(this.options.affiliateCodeCookie, code, this.options.cookieExpiration);\n+    }\n+\n+    /**\n+     * Set campaign code cookie\n+     * \n+     * @param {string} code\n+     * @private\n+     */\n+    _setCampaignCookie(code) {\n+        CookieStorage.setItem(this.options.campaignCodeCookie, code, this.options.cookieExpiration);\n+    }\n+}\ndiff --git a/src/Storefront/Resources/app/storefront/test/plugin/affiliate-tracking/affiliate-tracking.plugin.test.js b/src/Storefront/Resources/app/storefront/test/plugin/affiliate-tracking/affiliate-tracking.plugin.test.js\nnew file mode 100644\nindex 00000000000..aaac77ccd12\n--- /dev/null\n+++ b/src/Storefront/Resources/app/storefront/test/plugin/affiliate-tracking/affiliate-tracking.plugin.test.js\n@@ -0,0 +1,76 @@\n+/* eslint-disable */\n+import AffiliateTrackingPlugin from 'src/plugin/affiliate-tracking/affiliate-tracking.plugin';\n+import CookieStorage from 'src/helper/storage/cookie-storage.helper';\n+\n+/**\n+ * @sw-package framework\n+ */\n+describe('AffiliateTrackingPlugin', () => {\n+    let plugin;\n+    let element;\n+    \n+    beforeEach(() => {\n+        delete window.location;\n+        window.location = { search: '' };\n+        \n+        jest.spyOn(CookieStorage, 'setItem').mockImplementation(() => {});\n+        \n+        element = document.createElement('div');\n+        plugin = new AffiliateTrackingPlugin(element);\n+    });\n+    \n+    afterEach(() => {\n+        jest.restoreAllMocks();\n+    });\n+    \n+    test('plugin initializes correctly', () => {\n+        expect(plugin).toBeTruthy();\n+        expect(plugin.options).toBeDefined();\n+    });\n+    \n+    test('sets affiliate code cookie when URL parameter exists', () => {\n+        window.location.search = '?affiliateCode=test-affiliate';\n+        plugin.init();\n+        \n+        expect(CookieStorage.setItem).toHaveBeenCalledWith(\n+            plugin.options.affiliateCodeCookie,\n+            'test-affiliate',\n+            plugin.options.cookieExpiration\n+        );\n+    });\n+    \n+    test('sets campaign code cookie when URL parameter exists', () => {\n+        window.location.search = '?campaignCode=test-campaign';\n+        plugin.init();\n+        \n+        expect(CookieStorage.setItem).toHaveBeenCalledWith(\n+            plugin.options.campaignCodeCookie,\n+            'test-campaign',\n+            plugin.options.cookieExpiration\n+        );\n+    });\n+    \n+    test('sets both cookies when both URL parameters exist', () => {\n+        window.location.search = '?affiliateCode=test-affiliate&campaignCode=test-campaign';\n+        plugin.init();\n+        \n+        expect(CookieStorage.setItem).toHaveBeenCalledTimes(2);\n+        expect(CookieStorage.setItem).toHaveBeenCalledWith(\n+            plugin.options.affiliateCodeCookie,\n+            'test-affiliate',\n+            plugin.options.cookieExpiration\n+        );\n+        expect(CookieStorage.setItem).toHaveBeenCalledWith(\n+            plugin.options.campaignCodeCookie,\n+            'test-campaign',\n+            plugin.options.cookieExpiration\n+        );\n+    });\n+    \n+    test('does not set cookies when URL parameters do not exist', () => {\n+        window.location.search = '?otherParam=value';\n+        plugin.init();\n+        \n+        expect(CookieStorage.setItem).not.toHaveBeenCalled();\n+    });\n+});\ndiff --git a/tests/unit/Storefront/Controller/CheckoutControllerTest.php b/tests/unit/Storefront/Controller/CheckoutControllerTest.php\nindex 6d9ff3b98cd..9bfdd2f12df 100644\n--- a/tests/unit/Storefront/Controller/CheckoutControllerTest.php\n+++ b/tests/unit/Storefront/Controller/CheckoutControllerTest.php\n@@ -28,6 +28,7 @@\n use Shopware\\Core\\System\\SystemConfig\\SystemConfigService;\n use Shopware\\Storefront\\Checkout\\Cart\\Error\\ShippingMethodChangedError;\n use Shopware\\Storefront\\Controller\\CheckoutController;\n+use Shopware\\Storefront\\Framework\\AffiliateTracking\\AffiliateTrackingListener;\n use Shopware\\Storefront\\Page\\Checkout\\Cart\\CheckoutCartPage;\n use Shopware\\Storefront\\Page\\Checkout\\Cart\\CheckoutCartPageLoader;\n use Shopware\\Storefront\\Page\\Checkout\\Confirm\\CheckoutConfirmPage;\n@@ -42,6 +43,7 @@\n use Symfony\\Component\\HttpFoundation\\Request;\n use Symfony\\Component\\HttpFoundation\\Response;\n use Symfony\\Component\\HttpFoundation\\Session\\Session;\n+use Symfony\\Component\\HttpFoundation\\Session\\Storage\\MockArraySessionStorage;\n use Symfony\\Component\\Validator\\ConstraintViolationList;\n \n /**\n@@ -575,6 +577,48 @@ public function testInfo(): void\n         static::assertInstanceOf(OffcanvasCartPage::class, $this->controller->renderStorefrontParameters['page']);\n     }\n \n+    public function testOrderWithAffiliateTrackingFromSession(): void\n+    {\n+        $request = new Request();\n+        $session = new Session(new MockArraySessionStorage());\n+        $session->set(AffiliateTrackingListener::AFFILIATE_CODE_KEY, 'session-affiliate-code');\n+        $session->set(AffiliateTrackingListener::CAMPAIGN_CODE_KEY, 'session-campaign-code');\n+        $request->setSession($session);\n+\n+        $context = $this->createMock(SalesChannelContext::class);\n+        $context->method('getCustomer')->willReturn(new CustomerEntity());\n+\n+        $this->orderServiceMock->expects($this->once())->method('createOrder');\n+\n+        $dataBag = new RequestDataBag();\n+        $this->controller->order($dataBag, $context, $request);\n+\n+        static::assertSame('session-affiliate-code', $dataBag->get(AffiliateTrackingListener::AFFILIATE_CODE_KEY));\n+        static::assertSame('session-campaign-code', $dataBag->get(AffiliateTrackingListener::CAMPAIGN_CODE_KEY));\n+    }\n+\n+    public function testOrderWithAffiliateTrackingFromCookies(): void\n+    {\n+        $request = new Request();\n+        $session = new Session(new MockArraySessionStorage());\n+        $session->set(AffiliateTrackingListener::AFFILIATE_CODE_KEY, 'session-affiliate-code');\n+        $session->set(AffiliateTrackingListener::CAMPAIGN_CODE_KEY, 'session-campaign-code');\n+        $request->setSession($session);\n+        $request->cookies->set('affiliate-code', 'cookie-affiliate-code');\n+        $request->cookies->set('campaign-code', 'cookie-campaign-code');\n+\n+        $context = $this->createMock(SalesChannelContext::class);\n+        $context->method('getCustomer')->willReturn(new CustomerEntity());\n+\n+        $this->orderServiceMock->expects($this->once())->method('createOrder');\n+\n+        $dataBag = new RequestDataBag();\n+        $this->controller->order($dataBag, $context, $request);\n+\n+        static::assertSame('cookie-affiliate-code', $dataBag->get(AffiliateTrackingListener::AFFILIATE_CODE_KEY));\n+        static::assertSame('cookie-campaign-code', $dataBag->get(AffiliateTrackingListener::CAMPAIGN_CODE_KEY));\n+    }\n+\n     public function testInfoEmptyCart(): void\n     {\n         $cart = new Cart(Uuid::randomHex());\ndiff --git a/tests/unit/Storefront/Controller/RegisterControllerTest.php b/tests/unit/Storefront/Controller/RegisterControllerTest.php\nindex 61bf3f48b2e..f0266c6b912 100644\n--- a/tests/unit/Storefront/Controller/RegisterControllerTest.php\n+++ b/tests/unit/Storefront/Controller/RegisterControllerTest.php\n@@ -336,6 +336,28 @@ public function testRegisterWithAffiliateTracking(): void\n         static::assertSame('affiliate-campaign', $dataBag->get('campaignCode'));\n     }\n \n+    public function testRegisterWithAffiliateTrackingFromCookies(): void\n+    {\n+        $context = Generator::generateSalesChannelContext();\n+        $context->assign(['customer' => null]);\n+\n+        $request = new Request();\n+        $request->attributes->set(RequestTransformer::STOREFRONT_URL, $_SERVER['APP_URL']);\n+        $session = new Session(new MockArraySessionStorage());\n+        $session->set(AffiliateTrackingListener::AFFILIATE_CODE_KEY, 'session-affiliate-code');\n+        $session->set(AffiliateTrackingListener::CAMPAIGN_CODE_KEY, 'session-campaign-code');\n+        $request->setSession($session);\n+        $request->cookies->set('affiliate-code', 'cookie-affiliate-code');\n+        $request->cookies->set('campaign-code', 'cookie-campaign-code');\n+\n+        $dataBag = new RequestDataBag();\n+\n+        $this->controller->register($request, $dataBag, $context);\n+\n+        static::assertSame('cookie-affiliate-code', $dataBag->get('affiliateCode'));\n+        static::assertSame('cookie-campaign-code', $dataBag->get('campaignCode'));\n+    }\n+\n     private function createRegisterRequest(): Request\n     {\n         $request = new Request();\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 8269,
+  "pr_url": "https://github.com/shopware/shopware/pull/8269",
+  "repo": "shopware/shopware",
+  "reviews": [
+    {
+      "body": "delete the empty areas in changelog",
+      "commit_id": "e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa",
+      "created_at": "2025-04-04T05:51:58Z",
+      "diff_hunk": "@@ -0,0 +1,27 @@\n+---\n+title: Fix affiliate and campaign code storage\n+issue: NEXT-5790\n+author: Devin AI\n+author_email: devin-ai-integration[bot]@users.noreply.github.com\n+author_github: @devin-ai-integration\n+---\n+# Core\n+*  \n+___\n+# API\n+*  \n+___\n+# Administration\n+*  \n+___",
+      "evidence_id": "REVIEW_01",
+      "kind": "inline_review_comment",
+      "path": "changelog/_unreleased/2025-04-04-fix-affiliate-campaign-code-storage.md",
+      "state": null,
+      "submitted_at": null,
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_02",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-04-04T05:51:58Z",
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": "try to get the Request object passed instead of using the request_stack",
+      "commit_id": "e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa",
+      "created_at": "2025-04-04T05:52:17Z",
+      "diff_hunk": "@@ -293,8 +293,14 @@ public function offcanvas(Request $request, SalesChannelContext $context): Respo\n \n     private function addAffiliateTracking(RequestDataBag $dataBag, SessionInterface $session): void\n     {\n-        $affiliateCode = $session->get(AffiliateTrackingListener::AFFILIATE_CODE_KEY);\n-        $campaignCode = $session->get(AffiliateTrackingListener::CAMPAIGN_CODE_KEY);\n+        $request = $this->container->get('request_stack')->getCurrentRequest();",
+      "evidence_id": "REVIEW_03",
+      "kind": "inline_review_comment",
+      "path": "src/Storefront/Controller/CheckoutController.php",
+      "state": null,
+      "submitted_at": null,
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_04",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-04-04T05:52:17Z",
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": "```suggestion\r\n * @deprecated tag:v6.8.0 - Will be removed in v6.8.0. Use cookies for affiliate and campaign tracking instead. - reason:remove-subscriber\r\n```\r\n\r\nand remove the `Feature::triggerDeprecationOrThrow` calls again",
+      "commit_id": "e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa",
+      "created_at": "2025-04-04T06:01:47Z",
+      "diff_hunk": "@@ -13,6 +14,7 @@\n \n /**\n  * @internal\n+ * @deprecated tag:v6.8.0 - Will be removed in v6.8.0. Use cookies for affiliate and campaign tracking instead.",
+      "evidence_id": "REVIEW_05",
+      "kind": "inline_review_comment",
+      "path": "src/Storefront/Framework/AffiliateTracking/AffiliateTrackingListener.php",
+      "state": null,
+      "submitted_at": null,
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_06",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-04-04T06:01:47Z",
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": "Request cannot be null here, it's always provided",
+      "commit_id": "e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa",
+      "created_at": "2025-04-04T06:03:16Z",
+      "diff_hunk": "@@ -290,10 +290,22 @@ private function getAdditionalRegisterValidationDefinitions(DataBag $data, Sales\n         return $definition;\n     }\n \n-    private function prepareAffiliateTracking(RequestDataBag $data, SessionInterface $session): RequestDataBag\n+    private function prepareAffiliateTracking(RequestDataBag $data, SessionInterface $session, Request $request = null): RequestDataBag\n     {\n-        $affiliateCode = $session->get(AffiliateTrackingListener::AFFILIATE_CODE_KEY);\n-        $campaignCode = $session->get(AffiliateTrackingListener::CAMPAIGN_CODE_KEY);\n+        if ($request === null) {",
+      "evidence_id": "REVIEW_07",
+      "kind": "inline_review_comment",
+      "path": "src/Storefront/Controller/RegisterController.php",
+      "state": null,
+      "submitted_at": null,
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_08",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-04-04T06:03:17Z",
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": "can you add unit tests for this change",
+      "commit_id": "e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa",
+      "created_at": "2025-04-04T06:03:39Z",
+      "diff_hunk": "@@ -214,7 +214,7 @@ public function order(RequestDataBag $data, SalesChannelContext $context, Reques\n         }\n \n         try {\n-            $this->addAffiliateTracking($data, $request->getSession());\n+            $this->addAffiliateTracking($data, $request->getSession(), $request);",
+      "evidence_id": "REVIEW_09",
+      "kind": "inline_review_comment",
+      "path": "src/Storefront/Controller/CheckoutController.php",
+      "state": null,
+      "submitted_at": null,
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_10",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-04-04T06:03:39Z",
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": "can you add unit tests for this change",
+      "commit_id": "e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa",
+      "created_at": "2025-04-04T06:03:46Z",
+      "diff_hunk": "@@ -175,7 +175,7 @@ public function register(Request $request, RequestDataBag $data, SalesChannelCon\n             }\n \n             $data->set('storefrontUrl', $this->getConfirmUrl($context, $request));\n-            $data = $this->prepareAffiliateTracking($data, $request->getSession());\n+            $data = $this->prepareAffiliateTracking($data, $request->getSession(), $request);",
+      "evidence_id": "REVIEW_11",
+      "kind": "inline_review_comment",
+      "path": "src/Storefront/Controller/RegisterController.php",
+      "state": null,
+      "submitted_at": null,
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_12",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-04-04T06:03:46Z",
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": "this is still nullable, change it to required and remove the if",
+      "commit_id": "e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa",
+      "created_at": "2025-04-04T06:31:44Z",
+      "diff_hunk": "@@ -290,10 +290,22 @@ private function getAdditionalRegisterValidationDefinitions(DataBag $data, Sales\n         return $definition;\n     }\n \n-    private function prepareAffiliateTracking(RequestDataBag $data, SessionInterface $session): RequestDataBag\n+    private function prepareAffiliateTracking(RequestDataBag $data, SessionInterface $session, Request $request = null): RequestDataBag\n     {\n-        $affiliateCode = $session->get(AffiliateTrackingListener::AFFILIATE_CODE_KEY);\n-        $campaignCode = $session->get(AffiliateTrackingListener::CAMPAIGN_CODE_KEY);\n+        if ($request === null) {",
+      "evidence_id": "REVIEW_13",
+      "kind": "inline_review_comment",
+      "path": "src/Storefront/Controller/RegisterController.php",
+      "state": null,
+      "submitted_at": null,
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_14",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-04-04T06:31:44Z",
+      "user": "shyim",
+      "user_type": "User"
+    },
+    {
+      "body": "so with 6.8 the code are no longer stored in the session? if so, we should add a feature flag condition, where the old and new handling a separated",
+      "commit_id": "e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa",
+      "created_at": "2025-04-14T14:23:00Z",
+      "diff_hunk": "@@ -291,10 +291,14 @@ public function offcanvas(Request $request, SalesChannelContext $context): Respo\n         return $this->renderStorefront('@Storefront/storefront/component/checkout/offcanvas-cart.html.twig', ['page' => $page]);\n     }\n \n-    private function addAffiliateTracking(RequestDataBag $dataBag, SessionInterface $session): void\n+    private function addAffiliateTracking(RequestDataBag $dataBag, SessionInterface $session, Request $request): void\n     {\n-        $affiliateCode = $session->get(AffiliateTrackingListener::AFFILIATE_CODE_KEY);\n-        $campaignCode = $session->get(AffiliateTrackingListener::CAMPAIGN_CODE_KEY);\n+        $affiliateCode = $request->cookies->get('affiliate-code');\n+        $affiliateCode = $affiliateCode ?: $session->get(AffiliateTrackingListener::AFFILIATE_CODE_KEY);",
+      "evidence_id": "REVIEW_15",
+      "kind": "inline_review_comment",
+      "path": "src/Storefront/Controller/CheckoutController.php",
+      "state": null,
+      "submitted_at": null,
+      "user": "mitelg",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_16",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-04-14T14:23:00Z",
+      "user": "mitelg",
+      "user_type": "User"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-04-04T05:45:40Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_01",
+      "message": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [x] Disable automatic comment and CI monitoring\n"
+    },
+    {
+      "actor": "github-actions[bot]",
+      "commit_id": null,
+      "created_at": "2025-04-04T05:45:48Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "codecov[bot]",
+      "commit_id": null,
+      "created_at": "2025-04-04T05:46:54Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_03",
+      "message": "## [Codecov](https://app.codecov.io/gh/shopware/shopware/pull/8269?dropdown=coverage&src=pr&el=h1&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) Report\nAll modified and coverable lines are covered by tests :white_check_mark:\n> Project coverage is 53.17%. Comparing base [(`1f89960`)](https://app.codecov.io/gh/shopware/shopware/commit/1f89960231ebf57d594028fb6bc0e2d1d8a461d2?dropdown=coverage&el=desc&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) to head [(`e77405f`)](https://app.codecov.io/gh/shopware/shopware/commit/e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa?dropdown=coverage&el=desc&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware).\n> Report is 226 commits behind head on trunk.\n\n:white_check_mark: All tests successful. No failed tests found.\n\n<details><summary>Additional details and impacted files</summary>\n\n\n```diff\n@@            Coverage Diff             @@\n##            trunk    #8269      +/-   ##\n==========================================\n+ Coverage   53.14%   53.17%   +0.02%     \n==========================================\n  Files        4706     4711       +5     \n  Lines      158757   160266    +1509     \n  Branches     8723     8873     +150     \n==========================================\n+ Hits        84376    85217     +841     \n- Misses      71861    72517     +656     \n- Partials     2520     2532      +12     \n```\n\n| [Flag](https://app.codecov.io/gh/shopware/shopware/pull/8269/flags?src=pr&el=flags&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) | Coverage Δ | |\n|---|---|---|\n| [jest-admin](https://app.codecov.io/gh/shopware/shopware/pull/8269/flags?src=pr&el=flag&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) | `60.39% <ø> (-0.02%)` | :arrow_down: |\n| [jest-storefront](https://app.codecov.io/gh/shopware/shopware/pull/8269/flags?src=pr&el=flag&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) | `71.24% <100.00%> (+0.58%)` | :arrow_up: |\n| [phpunit-migration](https://app.codecov.io/gh/shopware/shopware/pull/8269/flags?src=pr&el=flag&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) | `43.47% <ø> (+0.92%)` | :arrow_up: |\n| [phpunit-unit](https://app.codecov.io/gh/shopware/shopware/pull/8269/flags?src=pr&el=flag&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware) | `45.45% <100.00%> (-0.05%)` | :arrow_down: |\n\nFlags with carried forward coverage won't be shown. [Click here](https://docs.codecov.io/docs/carryforward-flags?utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware#carryforward-flags-in-the-pull-request-comment) to find out more.\n\n</details>\n\n[:umbrella: View full report in Codecov by Sentry](https://app.codecov.io/gh/shopware/shopware/pull/8269?dropdown=coverage&src=pr&el=continue&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware).   \n:loudspeaker: Have feedback on the report? [Share it here](https://about.codecov.io/codecov-pr-comment-feedback/?utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=shopware).\n\n<details><summary> :rocket: New features to boost your workflow: </summary>\n\n- :package: [JS Bundle Analysis](https://docs.codecov.com/docs/javascript-bundle-analysis): Save yourself from yourself by tracking and limiting bundle sizes in JS merges.\n</details>"
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-04-04T05:48:20Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "nfortier-shopware",
+      "commit_id": null,
+      "created_at": "2025-04-07T06:53:36Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "nfortier-shopware",
+      "commit_id": null,
+      "created_at": "2025-04-07T06:53:36Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "nfortier-shopware",
+      "commit_id": null,
+      "created_at": "2025-04-07T06:53:36Z",
+      "event": "unlabeled",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "shyim",
+      "commit_id": null,
+      "created_at": "2025-04-07T07:27:54Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "shyim",
+      "commit_id": null,
+      "created_at": "2025-04-07T07:27:58Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "32ab3afea43a5500b4ec6612a8bc4919abf65d83",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_10",
+      "message": "fix: store affiliate and campaign codes in cookies (#5790)\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "df3a07a8f08cde9162016d61f0156090c3bc26cb",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_11",
+      "message": "chore: add changelog for affiliate tracking changes\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "bbc63e0baa01ab96c802cca20ce2620a76cb8d4a",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_12",
+      "message": "fix: prefer cookie values over session in CheckoutController\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "ebd99f461d4c2d6fc307bc861ec6fca906c15601",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_13",
+      "message": "fix: prefer cookie values over session in RegisterController\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "a8c51409450862a2d2dcb5b97d0fa0cbe1db3e12",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_14",
+      "message": "fix: address PR feedback\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "e73fd01d1622cd590681f19982a84ce3ea8bfebc",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_15",
+      "message": "fix: address phpstan errors\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "343aecf64d1931f1c3f147912d11fe36f254c723",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_16",
+      "message": "fix: update deprecation tag and remove Feature::triggerDeprecationOrThrow calls\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "1f47dd64b0ff9ecf4b0ec85584209de63673ccef",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_17",
+      "message": "test: add unit tests for controller affiliate tracking methods\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "f289964012d7d11c7e702f7e3d062028340a1cd6",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_18",
+      "message": "test: add unit tests for controller affiliate tracking without reflection\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "0417e3ac81b15483d2ea3d08308e984e2dd53b1a",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_19",
+      "message": "test: remove separate test file and use existing controller tests\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "c331864f747355a0e208f4f8e0552dbf23215317",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_20",
+      "message": "fix: update controllers to prefer cookie values over session values\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "3c050f2b0e3951013485ee77339434be6b7daee6",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_21",
+      "message": "fix: add missing MockArraySessionStorage import\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "4376fea979610745db4cb87c721e57880b8ff80f",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_22",
+      "message": "fix: fix AffiliateTrackingListener import in CheckoutControllerTest\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "f4a89b1cdd7213e823168f02718a0c8046b58d8b",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_23",
+      "message": "fix: correct import ordering in CheckoutControllerTest\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "e77405fe607e031ac3c2e42b0ff77d8e41c2e9aa",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_24",
+      "message": "fix: make Request parameter required in RegisterController::prepareAffiliateTracking\n\nCo-Authored-By: s.sayakci@shopware.com <s.sayakci@shopware.com>"
+    },
+    {
+      "actor": null,
+      "commit_id": "ebd99f461d4c2d6fc307bc861ec6fca906c15601",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_25",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "ebd99f461d4c2d6fc307bc861ec6fca906c15601",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_26",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "e73fd01d1622cd590681f19982a84ce3ea8bfebc",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_27",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "343aecf64d1931f1c3f147912d11fe36f254c723",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_28",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "343aecf64d1931f1c3f147912d11fe36f254c723",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_29",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "343aecf64d1931f1c3f147912d11fe36f254c723",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_30",
+      "message": null
+    }
+  ]
+}

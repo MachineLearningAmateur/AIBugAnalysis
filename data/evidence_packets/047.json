@@ -1,0 +1,683 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "047",
+  "ci": [],
+  "comments": [
+    {
+      "body": "[vc]: #6wZWXwwwsmvDcQBcbzq6Khx4vb+Zb3sPBckoa58K9mk=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJzdGFjay1iYWNrZW5kIiwicm9vdERpcmVjdG9yeSI6ImFwcHMvYmFja2VuZCIsImluc3BlY3RvclVybCI6Imh0dHBzOi8vdmVyY2VsLmNvbS9teS10ZWFtLTIwYTc5NTFmL3N0YWNrLWJhY2tlbmQvNU1jeUcxbk5SbkpvVVhEZEN2YXRIaHFucGJ0eSIsInByZXZpZXdVcmwiOiJzdGFjay1iYWNrZW5kLWdpdC1pbXByb3ZlLXByaW1hcnktZW1haWwtZDFlMWU1LW15LXRlYW0tMjBhNzk1MWYudmVyY2VsLmFwcCIsIm5leHRDb21taXRTdGF0dXMiOiJERVBMT1lFRCIsImxpdmVGZWVkYmFjayI6eyJyZXNvbHZlZCI6MCwidW5yZXNvbHZlZCI6MCwidG90YWwiOjAsImxpbmsiOiJzdGFjay1iYWNrZW5kLWdpdC1pbXByb3ZlLXByaW1hcnktZW1haWwtZDFlMWU1LW15LXRlYW0tMjBhNzk1MWYudmVyY2VsLmFwcCJ9fSx7Im5hbWUiOiJzdGFjay1kZW1vIiwicm9vdERpcmVjdG9yeSI6ImV4YW1wbGVzL2RlbW8iLCJpbnNwZWN0b3JVcmwiOiJodHRwczovL3ZlcmNlbC5jb20vbXktdGVhbS0yMGE3OTUxZi9zdGFjay1kZW1vL0JQd1lOSFQ5NVlka1Q4MnVXNEhTcFg0VnRmQW0iLCJwcmV2aWV3VXJsIjoic3RhY2stZGVtby1naXQtaW1wcm92ZS1wcmltYXJ5LWVtYWlsLWF1LWU1ZDU2Mi1teS10ZWFtLTIwYTc5NTFmLnZlcmNlbC5hcHAiLCJuZXh0Q29tbWl0U3RhdHVzIjoiREVQTE9ZRUQiLCJsaXZlRmVlZGJhY2siOnsicmVzb2x2ZWQiOjAsInVucmVzb2x2ZWQiOjAsInRvdGFsIjowLCJsaW5rIjoic3RhY2stZGVtby1naXQtaW1wcm92ZS1wcmltYXJ5LWVtYWlsLWF1LWU1ZDU2Mi1teS10ZWFtLTIwYTc5NTFmLnZlcmNlbC5hcHAifX0seyJuYW1lIjoic3RhY2stZGFzaGJvYXJkIiwicm9vdERpcmVjdG9yeSI6ImFwcHMvZGFzaGJvYXJkIiwiaW5zcGVjdG9yVXJsIjoiaHR0cHM6Ly92ZXJjZWwuY29tL215LXRlYW0tMjBhNzk1MWYvc3RhY2stZGFzaGJvYXJkL0Q0YkFaZ05UdzU0NmM0MWd6Q3I0TDh2ZmNoVmQiLCJwcmV2aWV3VXJsIjoic3RhY2stZGFzaGJvYXJkLWdpdC1pbXByb3ZlLXByaW1hcnktZW1hLWM4NGNiMi1teS10ZWFtLTIwYTc5NTFmLnZlcmNlbC5hcHAiLCJuZXh0Q29tbWl0U3RhdHVzIjoiREVQTE9ZRUQiLCJsaXZlRmVlZGJhY2siOnsicmVzb2x2ZWQiOjAsInVucmVzb2x2ZWQiOjAsInRvdGFsIjowLCJsaW5rIjoic3RhY2stZGFzaGJvYXJkLWdpdC1pbXByb3ZlLXByaW1hcnktZW1hLWM4NGNiMi1teS10ZWFtLTIwYTc5NTFmLnZlcmNlbC5hcHAifX1dfQ==\n**The latest updates on your projects**. Learn more about [Vercel for Git ↗︎](https://vercel.link/github-learn-more)\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **stack-backend** | ✅ Ready ([Inspect](https://vercel.com/my-team-20a7951f/stack-backend/5McyG1nNRnJoUXDdCvatHhqnpbty)) | [Visit Preview](https://stack-backend-git-improve-primary-email-d1e1e5-my-team-20a7951f.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/stack-backend-git-improve-primary-email-d1e1e5-my-team-20a7951f.vercel.app?via=pr-comment-feedback-link) | Mar 6, 2025 2:21am |\n| **stack-dashboard** | ✅ Ready ([Inspect](https://vercel.com/my-team-20a7951f/stack-dashboard/D4bAZgNTw546c41gzCr4L8vfchVd)) | [Visit Preview](https://stack-dashboard-git-improve-primary-ema-c84cb2-my-team-20a7951f.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/stack-dashboard-git-improve-primary-ema-c84cb2-my-team-20a7951f.vercel.app?via=pr-comment-feedback-link) | Mar 6, 2025 2:21am |\n| **stack-demo** | ✅ Ready ([Inspect](https://vercel.com/my-team-20a7951f/stack-demo/BPwYNHT95YdkT82uW4HSpX4VtfAm)) | [Visit Preview](https://stack-demo-git-improve-primary-email-au-e5d562-my-team-20a7951f.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/stack-demo-git-improve-primary-email-au-e5d562-my-team-20a7951f.vercel.app?via=pr-comment-feedback-link) | Mar 6, 2025 2:21am |\n\n\n\n",
+      "created_at": "2025-02-26T03:06:01Z",
+      "evidence_id": "COMMENT_01",
+      "user": "vercel[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n",
+      "created_at": "2025-02-26T03:06:01Z",
+      "evidence_id": "COMMENT_02",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "✨ No issues found! Your code is sparkling clean! ✨",
+      "created_at": "2025-02-26T03:10:11Z",
+      "evidence_id": "COMMENT_03",
+      "user": "recurseml[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "@fomalhautb this is not what you expected, right?",
+      "created_at": "2025-02-28T02:27:51Z",
+      "evidence_id": "COMMENT_04",
+      "user": "N2D4",
+      "user_type": "User"
+    },
+    {
+      "body": "[![CLA assistant check](https://cla-assistant.io/pull/badge/signed)](https://cla-assistant.io/stack-auth/stack-auth?pullRequest=477) <br/>All committers have signed the CLA.",
+      "created_at": "2025-03-05T08:02:18Z",
+      "evidence_id": "COMMENT_05",
+      "user": "CLAassistant",
+      "user_type": "User"
+    }
+  ],
+  "commits": [
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_01",
+      "message": "Improve error message for primaryEmailAuthEnabled in create user endpoint\n\nCo-Authored-By: ryan@stack-auth.com <ryan@stack-auth.com>",
+      "observed_at": null,
+      "sha": "ced16ef3304c18efba1095497f9074df1f8ff10b"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_02",
+      "message": "Update error message for primaryEmailAuthEnabled to be more concise\n\nCo-Authored-By: ryan@stack-auth.com <ryan@stack-auth.com>",
+      "observed_at": null,
+      "sha": "6bc45fb585176548e8047459f5b334b86bc1ecb0"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_03",
+      "message": "Update snapshot test for new error message\n\nCo-Authored-By: ryan@stack-auth.com <ryan@stack-auth.com>",
+      "observed_at": "2025-02-28T02:53:09Z",
+      "sha": "9534edaa62e84f9a5cbb4426e41892a7c80696a3"
+    },
+    {
+      "author": "github-actions[bot]",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_04",
+      "message": "Merge dev into improve-primary-email-auth-error-message",
+      "observed_at": null,
+      "sha": "c791f33103dcc362b5bce9208115f52be8338cbf"
+    },
+    {
+      "author": "github-actions[bot]",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_05",
+      "message": "Merge dev into improve-primary-email-auth-error-message",
+      "observed_at": null,
+      "sha": "f3ed72c31d7db7b091d7f4f31c969afe7843ac39"
+    },
+    {
+      "author": "github-actions[bot]",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_06",
+      "message": "Merge dev into improve-primary-email-auth-error-message",
+      "observed_at": null,
+      "sha": "4252669d23688ce84c1a169d8e9c86833f05cf6c"
+    },
+    {
+      "author": "github-actions[bot]",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_07",
+      "message": "Merge dev into improve-primary-email-auth-error-message",
+      "observed_at": null,
+      "sha": "af939a301491b6838e4058886494ad763ac95246"
+    },
+    {
+      "author": "github-actions[bot]",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_08",
+      "message": "Merge dev into improve-primary-email-auth-error-message",
+      "observed_at": null,
+      "sha": "436822e19f85d6ba78a086d6b7dd333c38ec2a8f"
+    },
+    {
+      "author": "github-actions[bot]",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_09",
+      "message": "Merge dev into improve-primary-email-auth-error-message",
+      "observed_at": null,
+      "sha": "7590d4214d6de9685288c9aa7cdc3331e355f22b"
+    },
+    {
+      "author": "github-actions[bot]",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_10",
+      "message": "Merge dev into improve-primary-email-auth-error-message",
+      "observed_at": null,
+      "sha": "bfbc7d56318ea7a56e5d5a8191961c05792c57c6"
+    },
+    {
+      "author": "github-actions[bot]",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_11",
+      "message": "Merge dev into improve-primary-email-auth-error-message",
+      "observed_at": null,
+      "sha": "dbb05fbf0b2360fb5cacc4d507cef930d3fc6ce3"
+    },
+    {
+      "author": "github-actions[bot]",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_12",
+      "message": "Merge dev into improve-primary-email-auth-error-message",
+      "observed_at": null,
+      "sha": "92a3bf50c3143c317b280fddc07cc9007a7871e8"
+    },
+    {
+      "author": "github-actions[bot]",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_13",
+      "message": "Merge dev into improve-primary-email-auth-error-message",
+      "observed_at": null,
+      "sha": "a55022a4980f0fded7a93ad4fee2681410a77a5a"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_03"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_04"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_05"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_05"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_06"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_07"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_08"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_09"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_10"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_11"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_12"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_19"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_20"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_21"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_22"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_23"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_24"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_25"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_26"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_27"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_28"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_29"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_30"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "dev",
+    "base_sha": "6a8fd6a265d7e5e3532d4e64d587c8342b25ecae",
+    "body": "This PR improves the error message for the create user endpoint to make it clearer when primaryEmailAuthEnabled needs to be set to true. This addresses the confusion users have when trying to create users with password authentication.\n\nLink to Devin run: https://app.devin.ai/sessions/fac1ab16eb7748ff82d7c59f235fe154\nUser: ryan@stack-auth.com\n",
+    "closed_at": "2025-03-06T22:06:59Z",
+    "created_at": "2025-02-26T03:05:57Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "improve-primary-email-auth-error-message",
+    "head_sha": "a55022a4980f0fded7a93ad4fee2681410a77a5a",
+    "merged_at": null,
+    "state": "closed",
+    "title": "[DEVIN: ryan] Improve error message for primaryEmailAuthEnabled in create user endpoint"
+  },
+  "pr_diff": {
+    "content": "diff --git a/apps/backend/src/app/api/latest/users/crud.tsx b/apps/backend/src/app/api/latest/users/crud.tsx\nindex 3b63509d4c..c2b8839258 100644\n--- a/apps/backend/src/app/api/latest/users/crud.tsx\n+++ b/apps/backend/src/app/api/latest/users/crud.tsx\n@@ -142,7 +142,7 @@ async function checkAuthData(\n   }\n ) {\n   if (!data.primaryEmail && data.primaryEmailAuthEnabled) {\n-    throw new StatusError(400, \"primary_email_auth_enabled cannot be true without primary_email\");\n+    throw new StatusError(400, \"primary_email_auth_enabled requires primary_email to be set\");\n   }\n   if (!data.primaryEmail && data.primaryEmailVerified) {\n     throw new StatusError(400, \"primary_email_verified cannot be true without primary_email\");\ndiff --git a/apps/e2e/tests/backend/endpoints/api/v1/users.test.ts b/apps/e2e/tests/backend/endpoints/api/v1/users.test.ts\nindex 393b17d151..eed5c95c34 100644\n--- a/apps/e2e/tests/backend/endpoints/api/v1/users.test.ts\n+++ b/apps/e2e/tests/backend/endpoints/api/v1/users.test.ts\n@@ -1263,7 +1263,7 @@ describe(\"with server access\", () => {\n     expect(response).toMatchInlineSnapshot(`\n       NiceResponse {\n         \"status\": 400,\n-        \"body\": \"primary_email_auth_enabled cannot be true without primary_email\",\n+        \"body\": \"primary_email_auth_enabled requires primary_email to be set\",\n         \"headers\": Headers { <some fields may have been hidden> },\n       }\n     `);\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 477,
+  "pr_url": "https://github.com/stack-auth/stack-auth/pull/477",
+  "repo": "stack-auth/stack-auth",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-26T03:06:01Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_01",
+      "message": "[vc]: #6wZWXwwwsmvDcQBcbzq6Khx4vb+Zb3sPBckoa58K9mk=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJzdGFjay1iYWNrZW5kIiwicm9vdERpcmVjdG9yeSI6ImFwcHMvYmFja2VuZCIsImluc3BlY3RvclVybCI6Imh0dHBzOi8vdmVyY2VsLmNvbS9teS10ZWFtLTIwYTc5NTFmL3N0YWNrLWJhY2tlbmQvNU1jeUcxbk5SbkpvVVhEZEN2YXRIaHFucGJ0eSIsInByZXZpZXdVcmwiOiJzdGFjay1iYWNrZW5kLWdpdC1pbXByb3ZlLXByaW1hcnktZW1haWwtZDFlMWU1LW15LXRlYW0tMjBhNzk1MWYudmVyY2VsLmFwcCIsIm5leHRDb21taXRTdGF0dXMiOiJERVBMT1lFRCIsImxpdmVGZWVkYmFjayI6eyJyZXNvbHZlZCI6MCwidW5yZXNvbHZlZCI6MCwidG90YWwiOjAsImxpbmsiOiJzdGFjay1iYWNrZW5kLWdpdC1pbXByb3ZlLXByaW1hcnktZW1haWwtZDFlMWU1LW15LXRlYW0tMjBhNzk1MWYudmVyY2VsLmFwcCJ9fSx7Im5hbWUiOiJzdGFjay1kZW1vIiwicm9vdERpcmVjdG9yeSI6ImV4YW1wbGVzL2RlbW8iLCJpbnNwZWN0b3JVcmwiOiJodHRwczovL3ZlcmNlbC5jb20vbXktdGVhbS0yMGE3OTUxZi9zdGFjay1kZW1vL0JQd1lOSFQ5NVlka1Q4MnVXNEhTcFg0VnRmQW0iLCJwcmV2aWV3VXJsIjoic3RhY2stZGVtby1naXQtaW1wcm92ZS1wcmltYXJ5LWVtYWlsLWF1LWU1ZDU2Mi1teS10ZWFtLTIwYTc5NTFmLnZlcmNlbC5hcHAiLCJuZXh0Q29tbWl0U3RhdHVzIjoiREVQTE9ZRUQiLCJsaXZlRmVlZGJhY2siOnsicmVzb2x2ZWQiOjAsInVucmVzb2x2ZWQiOjAsInRvdGFsIjowLCJsaW5rIjoic3RhY2stZGVtby1naXQtaW1wcm92ZS1wcmltYXJ5LWVtYWlsLWF1LWU1ZDU2Mi1teS10ZWFtLTIwYTc5NTFmLnZlcmNlbC5hcHAifX0seyJuYW1lIjoic3RhY2stZGFzaGJvYXJkIiwicm9vdERpcmVjdG9yeSI6ImFwcHMvZGFzaGJvYXJkIiwiaW5zcGVjdG9yVXJsIjoiaHR0cHM6Ly92ZXJjZWwuY29tL215LXRlYW0tMjBhNzk1MWYvc3RhY2stZGFzaGJvYXJkL0Q0YkFaZ05UdzU0NmM0MWd6Q3I0TDh2ZmNoVmQiLCJwcmV2aWV3VXJsIjoic3RhY2stZGFzaGJvYXJkLWdpdC1pbXByb3ZlLXByaW1hcnktZW1hLWM4NGNiMi1teS10ZWFtLTIwYTc5NTFmLnZlcmNlbC5hcHAiLCJuZXh0Q29tbWl0U3RhdHVzIjoiREVQTE9ZRUQiLCJsaXZlRmVlZGJhY2siOnsicmVzb2x2ZWQiOjAsInVucmVzb2x2ZWQiOjAsInRvdGFsIjowLCJsaW5rIjoic3RhY2stZGFzaGJvYXJkLWdpdC1pbXByb3ZlLXByaW1hcnktZW1hLWM4NGNiMi1teS10ZWFtLTIwYTc5NTFmLnZlcmNlbC5hcHAifX1dfQ==\n**The latest updates on your projects**. Learn more about [Vercel for Git ↗︎](https://vercel.link/github-learn-more)\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **stack-backend** | ✅ Ready ([Inspect](https://vercel.com/my-team-20a7951f/stack-backend/5McyG1nNRnJoUXDdCvatHhqnpbty)) | [Visit Preview](https://stack-backend-git-improve-primary-email-d1e1e5-my-team-20a7951f.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/stack-backend-git-improve-primary-email-d1e1e5-my-team-20a7951f.vercel.app?via=pr-comment-feedback-link) | Mar 6, 2025 2:21am |\n| **stack-dashboard** | ✅ Ready ([Inspect](https://vercel.com/my-team-20a7951f/stack-dashboard/D4bAZgNTw546c41gzCr4L8vfchVd)) | [Visit Preview](https://stack-dashboard-git-improve-primary-ema-c84cb2-my-team-20a7951f.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/stack-dashboard-git-improve-primary-ema-c84cb2-my-team-20a7951f.vercel.app?via=pr-comment-feedback-link) | Mar 6, 2025 2:21am |\n| **stack-demo** | ✅ Ready ([Inspect](https://vercel.com/my-team-20a7951f/stack-demo/BPwYNHT95YdkT82uW4HSpX4VtfAm)) | [Visit Preview](https://stack-demo-git-improve-primary-email-au-e5d562-my-team-20a7951f.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/stack-demo-git-improve-primary-email-au-e5d562-my-team-20a7951f.vercel.app?via=pr-comment-feedback-link) | Mar 6, 2025 2:21am |\n\n\n\n"
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-26T03:06:01Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_02",
+      "message": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n"
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-26T03:10:08Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "recurseml[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-26T03:10:11Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_04",
+      "message": "✨ No issues found! Your code is sparkling clean! ✨"
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-26T03:11:56Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-26T03:12:20Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "N2D4",
+      "commit_id": null,
+      "created_at": "2025-02-28T02:27:43Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "N2D4",
+      "commit_id": null,
+      "created_at": "2025-02-28T02:27:51Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_08",
+      "message": "@fomalhautb this is not what you expected, right?"
+    },
+    {
+      "actor": "fomalhautb",
+      "commit_id": null,
+      "created_at": "2025-02-28T02:27:53Z",
+      "event": "mentioned",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "fomalhautb",
+      "commit_id": null,
+      "created_at": "2025-02-28T02:27:53Z",
+      "event": "subscribed",
+      "evidence_id": "TIMELINE_10",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-28T02:34:25Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_11",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-28T02:34:33Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_12",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-28T02:37:04Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_13",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-28T02:38:50Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_14",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-28T02:39:09Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_15",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": "9534edaa62e84f9a5cbb4426e41892a7c80696a3",
+      "created_at": "2025-02-28T02:53:09Z",
+      "event": "head_ref_force_pushed",
+      "evidence_id": "TIMELINE_16",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-28T02:56:08Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_17",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-28T02:57:48Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_18",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-28T02:58:37Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_19",
+      "message": null
+    },
+    {
+      "actor": "CLAassistant",
+      "commit_id": null,
+      "created_at": "2025-03-05T08:02:18Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_20",
+      "message": "[![CLA assistant check](https://cla-assistant.io/pull/badge/signed)](https://cla-assistant.io/stack-auth/stack-auth?pullRequest=477) <br/>All committers have signed the CLA."
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-03-05T08:24:08Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_21",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-03-05T08:24:54Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_22",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-03-05T08:27:32Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_23",
+      "message": null
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "ced16ef3304c18efba1095497f9074df1f8ff10b",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_24",
+      "message": "Improve error message for primaryEmailAuthEnabled in create user endpoint\n\nCo-Authored-By: ryan@stack-auth.com <ryan@stack-auth.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "6bc45fb585176548e8047459f5b334b86bc1ecb0",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_25",
+      "message": "Update error message for primaryEmailAuthEnabled to be more concise\n\nCo-Authored-By: ryan@stack-auth.com <ryan@stack-auth.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "9534edaa62e84f9a5cbb4426e41892a7c80696a3",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_26",
+      "message": "Update snapshot test for new error message\n\nCo-Authored-By: ryan@stack-auth.com <ryan@stack-auth.com>"
+    },
+    {
+      "actor": "github-actions[bot]",
+      "commit_id": "c791f33103dcc362b5bce9208115f52be8338cbf",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_27",
+      "message": "Merge dev into improve-primary-email-auth-error-message"
+    },
+    {
+      "actor": "github-actions[bot]",
+      "commit_id": "f3ed72c31d7db7b091d7f4f31c969afe7843ac39",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_28",
+      "message": "Merge dev into improve-primary-email-auth-error-message"
+    },
+    {
+      "actor": "github-actions[bot]",
+      "commit_id": "4252669d23688ce84c1a169d8e9c86833f05cf6c",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_29",
+      "message": "Merge dev into improve-primary-email-auth-error-message"
+    },
+    {
+      "actor": "github-actions[bot]",
+      "commit_id": "af939a301491b6838e4058886494ad763ac95246",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_30",
+      "message": "Merge dev into improve-primary-email-auth-error-message"
+    }
+  ]
+}

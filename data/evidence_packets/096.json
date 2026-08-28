@@ -1,0 +1,265 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "096",
+  "ci": [],
+  "comments": [
+    {
+      "body": "Crazy me - please can you add integration / unit tests to validate that this was broken and is now fixed so we're certain this time.",
+      "created_at": "2025-06-16T14:56:23Z",
+      "evidence_id": "COMMENT_01",
+      "user": "guidedways",
+      "user_type": "User"
+    },
+    {
+      "body": "It's important we get this in since previous was WIP so I'll merge, would appreciate if you could open a new one for the tests",
+      "created_at": "2025-06-16T15:08:56Z",
+      "evidence_id": "COMMENT_02",
+      "user": "guidedways",
+      "user_type": "User"
+    }
+  ],
+  "commits": [
+    {
+      "author": "Ming",
+      "committer": "Ming",
+      "evidence_id": "COMMIT_01",
+      "message": "Fix Google model restriction parameter order regression\n\n- Fixed swapped parameters in restriction_service.is_allowed() calls\n- Parameter order should be (provider_type, model_name, original_name)\n- Regression introduced in merge commit 39c50a1, breaking Gemini model access\n- Added comments to prevent future parameter order confusion\n- Resolves Gemini model is not allowed by restriction policy errors\n\n🤖 Generated with Claude Code\n\nCo-Authored-By: Claude <noreply@anthropic.com>",
+      "observed_at": null,
+      "sha": "9ab04db603665d262a4866da7ea508b2d7ea1b50"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_02"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_03"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_04"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "c3d44525b6cf8dcc4755b89d9b2fed63e6a72bc5",
+    "body": "## Summary\nFixes the parameter order regression introduced in PR #60 that was merged while still marked as WIP.\n\n## Problem\nPR #60 was merged prematurely while marked as WIP, and it swapped the `restriction_service.is_allowed()` parameters in the wrong direction, breaking Gemini model access with errors like:\n```\nGemini model 'gemini-2.5-pro-preview-06-05' is not allowed by restriction policy\n```\n\n## Root Cause\nThe `is_allowed()` method signature is:\n```python\ndef is_allowed(self, provider_type: ProviderType, model_name: str, original_name: Optional[str] = None) -> bool:\n```\n\n- **model_name**: Should be the canonical/resolved model name\n- **original_name**: Should be the user's original input\n\nPR #60 used `(provider_type, model_name, resolved_name)` but it should be `(provider_type, resolved_name, model_name)`.\n\n## Solution\n- Fixed parameter order in all `restriction_service.is_allowed()` calls\n- Added clear comments explaining the parameter mapping to prevent future confusion\n- Tested with both Gemini Flash and Pro models - now working correctly\n\n## Test Results\n✅ `mcp__zen__chat` with Gemini Flash: Working\n✅ `mcp__zen__chat` with Gemini Pro: Working\n\n## Changes\n- `providers/gemini.py`: Fixed parameter order in 2 locations and added explanatory comments\n\nThis addresses the regression that occurred when PR #60 was merged while still WIP.\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>",
+    "closed_at": "2025-06-16T15:12:16Z",
+    "created_at": "2025-06-16T14:26:02Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "fix/google-allowed-models-restriction",
+    "head_sha": "9ab04db603665d262a4866da7ea508b2d7ea1b50",
+    "merged_at": "2025-06-16T15:12:16Z",
+    "state": "closed",
+    "title": "Fix Google model restriction parameter order (follow-up to #60)"
+  },
+  "pr_diff": {
+    "content": "diff --git a/providers/gemini.py b/providers/gemini.py\nindex cb573b50c..425a6bf66 100644\n--- a/providers/gemini.py\n+++ b/providers/gemini.py\n@@ -73,7 +73,9 @@ def get_capabilities(self, model_name: str) -> ModelCapabilities:\n         from utils.model_restrictions import get_restriction_service\n \n         restriction_service = get_restriction_service()\n-        if not restriction_service.is_allowed(ProviderType.GOOGLE, model_name, resolved_name):\n+        # IMPORTANT: Parameter order is (provider_type, model_name, original_name)\n+        # resolved_name is the canonical model name, model_name is the user input\n+        if not restriction_service.is_allowed(ProviderType.GOOGLE, resolved_name, model_name):\n             raise ValueError(f\"Gemini model '{resolved_name}' is not allowed by restriction policy.\")\n \n         config = self.SUPPORTED_MODELS[resolved_name]\n@@ -253,7 +255,9 @@ def validate_model_name(self, model_name: str) -> bool:\n         from utils.model_restrictions import get_restriction_service\n \n         restriction_service = get_restriction_service()\n-        if not restriction_service.is_allowed(ProviderType.GOOGLE, model_name, resolved_name):\n+        # IMPORTANT: Parameter order is (provider_type, model_name, original_name)\n+        # resolved_name is the canonical model name, model_name is the user input\n+        if not restriction_service.is_allowed(ProviderType.GOOGLE, resolved_name, model_name):\n             logger.debug(f\"Gemini model '{model_name}' -> '{resolved_name}' blocked by restrictions\")\n             return False\n \n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 62,
+  "pr_url": "https://github.com/BeehiveInnovations/zen-mcp-server/pull/62",
+  "repo": "BeehiveInnovations/zen-mcp-server",
+  "reviews": [
+    {
+      "body": "## Summary of Changes\n\nHello @ming86, I'm Gemini Code Assist[^1]! I'm currently reviewing this pull request and will post my feedback shortly. In the meantime, here's a summary to help you and other reviewers quickly get up to speed!\n\nThis pull request fixes a regression caused by PR #60, which was merged while still a work-in-progress. The bug involved passing parameters in the wrong order to the model restriction service for Google's Gemini models, leading to incorrect restriction checks and errors. This PR corrects the parameter order and adds comments for clarity.\n\n### Highlights\n\n* **Regression Fix**: Addresses a bug introduced in PR #60 where the parameters for the `restriction_service.is_allowed()` method were incorrectly ordered when checking Google (Gemini) models.\n* **Parameter Correction**: Swaps the `model_name` and `resolved_name` arguments in the `is_allowed()` calls within the Gemini provider to match the expected `(provider_type, canonical_model_name, original_user_input)` signature.\n* **Code Clarity**: Adds comments to the relevant lines in `providers/gemini.py` to explicitly state the expected parameter order for the restriction service method, helping prevent future confusion.\n\n\n\n\n\n<details>\n<summary><b>Using Gemini Code Assist</b></summary>\n<br>\n\nThe full guide for Gemini Code Assist can be found on our [documentation page](https://developers.google.com/gemini-code-assist/docs/review-github-code), here are some quick tips.\n\n<b>Invoking Gemini</b>\n\nYou can request assistance from Gemini at any point in your pull request via creating an issue comment (i.e. comment on the pull request page) using either `/gemini <command>` or `@gemini-code-assist <command>`. Below is a summary of the supported commands.\n\nFeature | Command | Description\n--- | --- | ---\nCode Review | `/gemini review` | Performs a code review for the current pull request in its current state.\nPull Request Summary | `/gemini summary` | Provides a summary of the current pull request in its current state.\nComment | @gemini-code-assist | Responds in comments when explicitly tagged, both in issue comments and review comments.\nHelp | `/gemini help` | Displays a list of available commands.\n\n<b>Customization</b>\n\nTo customize Gemini Code Assist for GitHub experience, repository maintainers can create a configuration file and/or provide a custom code review style guide (such as PEP-8 for Python) by creating and adding files to a `.gemini/` folder in the base of the repository. Detailed instructions can be found [here](https://developers.google.com/gemini-code-assist/docs/customize-gemini-behavior-github).\n\n<b>Limitations & Feedback</b>\n\nGemini Code Assist is currently in preview and may make mistakes. Please leave feedback on any instances where its feedback is incorrect or counter productive. You can react with :thumbsup: and :thumbsdown: on @gemini-code-assist comments to provide feedback.\n\n<b>You can also get AI-powered code generation, chat, as well as code reviews directly in the IDE at no cost with the [Gemini Code Assist IDE Extension](https://cloud.google.com/products/gemini/code-assist).</b>\n</details>\n\n\n\n\n[^1]: Review the [Privacy Notices](https://policies.google.com/privacy), [Generative AI Prohibited Use Policy](https://policies.google.com/terms/generative-ai/use-policy), [Terms of Service](https://policies.google.com/terms), and learn how to configureGemini Code Assist in GitHub [here](https://developers.google.com/gemini-code-assist/docs/review-github-code). Gemini can make mistakes, so double check it and [use code with caution](https://support.google.com/legal/answer/13505487).\n",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_01",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-16T14:26:22Z",
+      "user": "gemini-code-assist[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "![medium](https://www.gstatic.com/codereviewagent/medium-priority.svg)\n\nEnsure the comment accurately reflects the parameter order being used in the `is_allowed` call below.\n\n```suggestion\n# IMPORTANT: Parameter order is (provider_type, resolved_name, model_name)\n# resolved_name is the canonical model name, model_name is the user input\n```",
+      "commit_id": "9ab04db603665d262a4866da7ea508b2d7ea1b50",
+      "created_at": "2025-06-16T14:27:18Z",
+      "diff_hunk": "@@ -73,7 +73,9 @@ def get_capabilities(self, model_name: str) -> ModelCapabilities:\n         from utils.model_restrictions import get_restriction_service\n \n         restriction_service = get_restriction_service()\n-        if not restriction_service.is_allowed(ProviderType.GOOGLE, model_name, resolved_name):\n+        # IMPORTANT: Parameter order is (provider_type, model_name, original_name)\n+        # resolved_name is the canonical model name, model_name is the user input\n+        if not restriction_service.is_allowed(ProviderType.GOOGLE, resolved_name, model_name):",
+      "evidence_id": "REVIEW_02",
+      "kind": "inline_review_comment",
+      "path": "providers/gemini.py",
+      "state": null,
+      "submitted_at": null,
+      "user": "gemini-code-assist[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "![medium](https://www.gstatic.com/codereviewagent/medium-priority.svg)\n\nEnsure the comment accurately reflects the parameter order being used in the `is_allowed` call below.\n\n```suggestion\n# IMPORTANT: Parameter order is (provider_type, resolved_name, model_name)\n# resolved_name is the canonical model name, model_name is the user input\n```",
+      "commit_id": "9ab04db603665d262a4866da7ea508b2d7ea1b50",
+      "created_at": "2025-06-16T14:27:19Z",
+      "diff_hunk": "@@ -253,7 +255,9 @@ def validate_model_name(self, model_name: str) -> bool:\n         from utils.model_restrictions import get_restriction_service\n \n         restriction_service = get_restriction_service()\n-        if not restriction_service.is_allowed(ProviderType.GOOGLE, model_name, resolved_name):\n+        # IMPORTANT: Parameter order is (provider_type, model_name, original_name)\n+        # resolved_name is the canonical model name, model_name is the user input\n+        if not restriction_service.is_allowed(ProviderType.GOOGLE, resolved_name, model_name):",
+      "evidence_id": "REVIEW_03",
+      "kind": "inline_review_comment",
+      "path": "providers/gemini.py",
+      "state": null,
+      "submitted_at": null,
+      "user": "gemini-code-assist[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "## Code Review\n\nThis pull request effectively addresses the parameter order regression for `restriction_service.is_allowed()` calls in the Gemini provider. The changes correctly swap the `model_name` and `resolved_name` arguments to align with the method's definition, ensuring that the canonical model name and the original user input are passed in the correct order. The added comments are clear and improve the maintainability by explaining the parameter mapping at the call sites. The fix seems robust and directly resolves the issue of incorrect model access restriction.",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_04",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-16T14:27:19Z",
+      "user": "gemini-code-assist[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "guidedways",
+      "commit_id": null,
+      "created_at": "2025-06-16T14:56:23Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_01",
+      "message": "Crazy me - please can you add integration / unit tests to validate that this was broken and is now fixed so we're certain this time."
+    },
+    {
+      "actor": "guidedways",
+      "commit_id": null,
+      "created_at": "2025-06-16T15:08:56Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_02",
+      "message": "It's important we get this in since previous was WIP so I'll merge, would appreciate if you could open a new one for the tests"
+    },
+    {
+      "actor": "guidedways",
+      "commit_id": "f55f2b0a0f0e479571eda6cade36a8742d1f2b19",
+      "created_at": "2025-06-16T15:12:16Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "guidedways",
+      "commit_id": null,
+      "created_at": "2025-06-16T15:12:17Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "Ming",
+      "commit_id": "9ab04db603665d262a4866da7ea508b2d7ea1b50",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_05",
+      "message": "Fix Google model restriction parameter order regression\n\n- Fixed swapped parameters in restriction_service.is_allowed() calls\n- Parameter order should be (provider_type, model_name, original_name)\n- Regression introduced in merge commit 39c50a1, breaking Gemini model access\n- Added comments to prevent future parameter order confusion\n- Resolves Gemini model is not allowed by restriction policy errors\n\n🤖 Generated with Claude Code\n\nCo-Authored-By: Claude <noreply@anthropic.com>"
+    },
+    {
+      "actor": null,
+      "commit_id": "9ab04db603665d262a4866da7ea508b2d7ea1b50",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "9ab04db603665d262a4866da7ea508b2d7ea1b50",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    }
+  ]
+}

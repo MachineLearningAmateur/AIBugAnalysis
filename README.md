@@ -24,7 +24,7 @@ This setup provides:
 - the exact 100-PR manifest;
 - a canonical blind-review protocol and rubric;
 - strict evidence-packet and review-result schemas;
-- a read-only evidence builder for the existing AIDev project;
+- a committed frozen evidence snapshot plus the maintainer-only builder that produced it;
 - incremental, resumable per-case review tooling;
 - validation and completion-marker safeguards;
 - post-completion agreement and disagreement analysis; and
@@ -32,65 +32,38 @@ This setup provides:
 
 It must never be used to run SWE-smith, generate synthetic bugs, train models, compare AIDev against SSR, modify the 100-PR sample, change the rubric based on another experiment, or perform unrelated research.
 
-## Quick start
+## Frozen evidence included
 
-Create an environment and install the project:
+This repository already contains the shared evidence needed by both reviewers:
 
-```bash
-python -m venv .venv
-# PowerShell: .venv\Scripts\Activate.ps1
-# Linux/WSL2: source .venv/bin/activate
-python -m pip install -e .
-```
+- 100 packets in `data/evidence_packets/`;
+- `data/evidence_snapshot_manifest.json` with every packet's SHA-256 hash; and
+- neutral execution artifacts where available.
 
-Check that the canonical AIDev inputs are readable without writing packets:
+Reviewers do **not** need the original AIDev project, its local filesystem path, GitHub access, or the evidence builder. Do not regenerate packets independently for each reviewer. Both reviewers must start from the same commit and validate the included snapshot with:
 
 ```bash
-python scripts/build_evidence_packets.py --check
+python -B scripts/validate_evidence_packets.py
 ```
 
-Build and freeze packets only when the evidence snapshot is ready:
+The validation command requires Python and `jsonschema`. If they are unavailable, set them up before beginning the blind review and keep the environment outside the cloned repository so shared files remain unchanged. An agent may handle this prerequisite setup.
 
-```bash
-python scripts/build_evidence_packets.py
-python scripts/validate_evidence_packets.py
-```
-
-Review workflow commands are documented in [docs/aidev_blind_review_protocol.md](docs/aidev_blind_review_protocol.md). Do not create a `COMPLETE` marker manually.
+Review workflow commands are documented in [docs/aidev_blind_review_protocol.md](docs/aidev_blind_review_protocol.md). Do not run `build_evidence_packets.py` during review and do not create a `COMPLETE` marker manually.
 
 ## Copy/paste agent prompts
 
-Use the coordinator prompt once to prepare the shared evidence. After the evidence snapshot validates, launch Codex and Claude separately with the reviewer prompt, replacing the bracketed values. Do not run both reviewers in the same agent session.
-
-### Evidence-freeze coordinator
+The maintainer has already performed the one-time evidence freeze. Run this prompt once with `REVIEWER=codex` and again, by a different person in a completely separate clone/session, with `REVIEWER=claude`:
 
 ```text
-Work in D:\Code Projects\algoverse\SSR_AIDev_Coverage.
-
-Act only as the evidence-freeze coordinator for the fixed 100-PR AIDev sample. Read README.md, docs/evidence_packet_spec.md, and docs/aidev_blind_review_protocol.md before acting.
-
-Your task is to:
-1. Confirm data/pr_manifest.csv still contains exactly the fixed 100 unique PRs.
-2. Run: python -B scripts/build_evidence_packets.py --check
-3. If that passes, run: python -B scripts/build_evidence_packets.py
-4. Run: python -B scripts/validate_evidence_packets.py
-5. Report the packet count, snapshot-manifest hash, packet-validation result, source availability, and any limitations.
-
-Do not classify any PR. Do not write into reviews/codex/** or reviews/claude/**. Do not inspect or copy old AIDev classifications, prior consensus labels, or outcome-signaling analysis. Do not browse GitHub or fetch mutable evidence. Do not alter the 100-PR manifest or canonical rubric. Do not run SWE-smith, SSR, synthetic-bug generation, training, or unrelated experiments. Stop if validation fails rather than starting a review.
-```
-
-### Independent reviewer
-
-Run this once with `REVIEWER=codex` and again in a completely separate session with `REVIEWER=claude`:
-
-```text
-Work in D:\Code Projects\algoverse\SSR_AIDev_Coverage.
+Work from the root of your clone of the AIBugAnalysis repository.
 
 You are beginning the independent blind AIDev review as REVIEWER=[codex|claude]. Your exact model is MODEL=[exact model name or UNKNOWN] and provider is PROVIDER=[provider name or UNKNOWN].
 
 First read README.md and your role-specific instruction file: AGENTS.md for Codex or CLAUDE.md for Claude. Then read docs/aidev_blind_review_protocol.md, docs/aidev_review_rubric.md, and docs/evidence_packet_spec.md in full.
 
 This is an independent blind review. Do not inspect prior AI labels, prior consensus results, old AIDev classifier output, mutable web evidence, or the other reviewer's directory or outputs. Once review starts, every shared repository file is read-only. Codex may modify only reviews/codex/**; Claude may modify only reviews/claude/**. Do not modify README.md, docs/**, data/**, schemas/**, scripts/**, analysis/**, the manifest, or the rubric.
+
+The frozen evidence is already included in this repository. Do not look for, clone, or request a separate AIDev source repository. Do not run scripts/build_evidence_packets.py. If Python or jsonschema is unavailable, set up the required runtime outside this repository before initializing the review.
 
 Before reviewing, confirm data/evidence_snapshot_manifest.json exists and run:
 python -B scripts/validate_evidence_packets.py

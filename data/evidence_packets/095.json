@@ -1,0 +1,128 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "UNAVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "095",
+  "ci": [],
+  "comments": [],
+  "commits": [
+    {
+      "author": "MontrealAI",
+      "committer": "MontrealAI",
+      "evidence_id": "COMMIT_01",
+      "message": "[alpha_factory] add preflight optional missing test",
+      "observed_at": null,
+      "sha": "f79689bac369123e11d4fa6411b52e678dcce1f4"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "ae0133b0144028e30eb69b786284becabf33c7ce",
+    "body": "## Summary\n- ensure preflight doesn't fail when optional packages are absent\n- add regression test for missing optional deps\n\n## Testing\n- `pre-commit run --files tests/test_preflight_optional_missing.py`\n- `pytest tests/test_preflight_optional_missing.py -q`\n\n------\nhttps://chatgpt.com/codex/tasks/task_e_68812d6cc2a483339975120a3545c18d",
+    "closed_at": "2025-07-23T18:52:32Z",
+    "created_at": "2025-07-23T18:51:54Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "codex/review-missing_optional-logic-in-preflight.py",
+    "head_sha": "f79689bac369123e11d4fa6411b52e678dcce1f4",
+    "merged_at": "2025-07-23T18:52:32Z",
+    "state": "closed",
+    "title": "[alpha_factory] allow missing optional deps"
+  },
+  "pr_diff": {
+    "content": "diff --git a/tests/test_preflight_optional_missing.py b/tests/test_preflight_optional_missing.py\nnew file mode 100644\nindex 000000000..6e953d525\n--- /dev/null\n+++ b/tests/test_preflight_optional_missing.py\n@@ -0,0 +1,45 @@\n+# SPDX-License-Identifier: Apache-2.0\n+\"\"\"Ensure preflight passes when optional dependencies are missing.\"\"\"\n+\n+from __future__ import annotations\n+\n+import os\n+import unittest\n+import contextlib\n+from unittest import mock\n+\n+from alpha_factory_v1.scripts import preflight\n+\n+\n+class TestPreflightOptionalMissing(unittest.TestCase):\n+    def test_missing_optional_packages_ok(self) -> None:\n+        def fake_check_pkg(name: str) -> bool:\n+            # Required packages are always present\n+            if name in {\"pytest\", \"prometheus_client\"}:\n+                return True\n+            # Simulate all optional deps missing\n+            if name in preflight.OPTIONAL_DEPS:\n+                return False\n+            return True\n+\n+        patches = [\n+            mock.patch.object(preflight, \"check_python\", return_value=True),\n+            mock.patch.object(preflight, \"check_cmd\", return_value=True),\n+            mock.patch.object(preflight, \"check_node\", return_value=True),\n+            mock.patch.object(preflight, \"check_docker_daemon\", return_value=True),\n+            mock.patch.object(preflight, \"check_docker_compose\", return_value=True),\n+            mock.patch.object(preflight, \"check_patch_in_sandbox\", return_value=True),\n+            mock.patch.object(preflight, \"check_pkg\", side_effect=fake_check_pkg),\n+            mock.patch.object(preflight, \"check_openai_agents_version\", return_value=True),\n+            mock.patch.object(preflight, \"ensure_dir\", return_value=None),\n+        ]\n+        with mock.patch.dict(os.environ, {\"OPENAI_API_KEY\": \"\", \"ANTHROPIC_API_KEY\": \"\"}, clear=False):\n+            with contextlib.ExitStack() as stack:\n+                for p in patches:\n+                    stack.enter_context(p)\n+                # Should not raise SystemExit\n+                preflight.main([\"--offline\"])\n+\n+\n+if __name__ == \"__main__\":  # pragma: no cover\n+    unittest.main()\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 3698,
+  "pr_url": "https://github.com/MontrealAI/AGI-Alpha-Agent-v0/pull/3698",
+  "repo": "MontrealAI/AGI-Alpha-Agent-v0",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "MontrealAI",
+      "commit_id": null,
+      "created_at": "2025-07-23T18:51:55Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "MontrealAI",
+      "commit_id": null,
+      "created_at": "2025-07-23T18:52:32Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "MontrealAI",
+      "commit_id": "4625a5523d8c3219377da87804d69dac2fe3cfdd",
+      "created_at": "2025-07-23T18:52:32Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "MONTREAL.AI",
+      "commit_id": "f79689bac369123e11d4fa6411b52e678dcce1f4",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_04",
+      "message": "[alpha_factory] add preflight optional missing test"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "040",
+  "ci": [],
+  "comments": [
+    {
+      "body": "[vc]: #SlPBRVOEyo91+V6WFKcBs/+VlbG1fXoAzNkZMubXu+4=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJqc2NvbmYuZXMiLCJpbnNwZWN0b3JVcmwiOiJodHRwczovL3ZlcmNlbC5jb20vbWlkdWRldi1wcm8vanNjb25mLmVzL0VVU3RGTDNTNWFOZExrVEd4aU1kNUtWaGZaaWUiLCJwcmV2aWV3VXJsIjoianNjb25mZXMtZ2l0LWNvcGlsb3QtZml4LTk2LW1pZHVkZXYtcHJvLnZlcmNlbC5hcHAiLCJuZXh0Q29tbWl0U3RhdHVzIjoiREVQTE9ZRUQiLCJsaXZlRmVlZGJhY2siOnsicmVzb2x2ZWQiOjAsInVucmVzb2x2ZWQiOjAsInRvdGFsIjowLCJsaW5rIjoianNjb25mZXMtZ2l0LWNvcGlsb3QtZml4LTk2LW1pZHVkZXYtcHJvLnZlcmNlbC5hcHAifSwicm9vdERpcmVjdG9yeSI6bnVsbH1dfQ==\n**The latest updates on your projects**. Learn more about [Vercel for Git ↗︎](https://vercel.link/github-learn-more)\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **jsconf.es** | ✅ Ready ([Inspect](https://vercel.com/midudev-pro/jsconf.es/EUStFL3S5aNdLkTGxiMd5KVhfZie)) | [Visit Preview](https://jsconfes-git-copilot-fix-96-midudev-pro.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/jsconfes-git-copilot-fix-96-midudev-pro.vercel.app?via=pr-comment-feedback-link) | May 19, 2025 6:22pm |\n\n",
+      "created_at": "2025-05-19T18:14:20Z",
+      "evidence_id": "COMMENT_01",
+      "user": "vercel[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "Está genial. Ya que estamos, habría que arreglar que no se están guardando las preguntas leidas. No sé si es un problema del localStorage, pero no se está guardando el estado de artículo leido. ¿Puedes revisar?",
+      "created_at": "2025-05-20T08:19:41Z",
+      "evidence_id": "COMMENT_02",
+      "user": "midudev",
+      "user_type": "User"
+    }
+  ],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan for issue",
+      "observed_at": null,
+      "sha": "be547834839cddf827477faab2e482d22e1c23c1"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_02",
+      "message": "Remove Agenda section and links\n\nCo-authored-by: midudev <1561955+midudev@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "751422443a1b4ae074c791befeea52ed946e6d00"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "Como el evento ya ha terminado, tendríamos que eliminar la sección de Agenda y eliminar del navbar esa opción también. Y cualquier enlace que dirija ahí.",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 96,
+      "state": "closed",
+      "title": "Eliminar la sección de Agenda",
+      "url": "https://github.com/midudev/jsconf.es/issues/96"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "a04516331d0eaddcc9a50a37087e5a8149a7bd38",
+    "body": "This PR removes the Agenda section and all navigation links to it from the website, as requested in issue #96.\n\n## Changes made:\n\n- Removed the `AgendaSection` component from the main page (`src/pages/index.astro`)\n- Removed the \"AGENDA\" link from the desktop navigation menu (`src/components/Menu.astro`)\n- Removed the \"AGENDA\" link from the mobile navigation menu (`src/sections/Header.astro`)\n- Verified that no other references to the Agenda section exist in the codebase\n\nThese changes are minimal and focused specifically on removing the Agenda section while maintaining all other functionality of the website.\n\nFixes #96.\n\n---\n\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+    "closed_at": "2025-05-20T08:17:50Z",
+    "created_at": "2025-05-19T18:14:18Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-96",
+    "head_sha": "751422443a1b4ae074c791befeea52ed946e6d00",
+    "merged_at": null,
+    "state": "closed",
+    "title": "Remove Agenda section and navigation links"
+  },
+  "pr_diff": {
+    "content": "diff --git a/src/components/Menu.astro b/src/components/Menu.astro\nindex e525224..01e2fd4 100644\n--- a/src/components/Menu.astro\n+++ b/src/components/Menu.astro\n@@ -1,7 +1,6 @@\n ---\n const sections = [\n   { name: 'HOME', href: '/#home' },\n-  { name: 'AGENDA', href: '/#agenda' },\n   { name: 'SPEAKERS', href: '/#speakers' },\n   { name: 'SPONSORS', href: '/#sponsors' },\n   { name: 'TALLERES', href: '/#workshops' },\ndiff --git a/src/pages/index.astro b/src/pages/index.astro\nindex 86a2a3c..a696cb5 100644\n--- a/src/pages/index.astro\n+++ b/src/pages/index.astro\n@@ -7,7 +7,6 @@ import WhySection from '@/sections/Why.astro'\n import SpeakersSection from '@/sections/Speakers.astro'\n import SponsorsSection from '@/sections/Sponsors.astro'\n import WorkshopsSection from '@/sections/Workshops.astro'\n-import AgendaSection from '@/sections/Agenda.astro'\n import PresenterSection from '@/sections/Presenter.astro'\n import RunAndFunSection from '@/sections/RunAndFun.astro'\n ---\n@@ -19,7 +18,6 @@ import RunAndFunSection from '@/sections/RunAndFun.astro'\n   <SpeakersSection />\n   <SponsorsSection />\n   <WorkshopsSection />\n-  <AgendaSection />\n   <PresenterSection />\n   <RunAndFunSection />\n </Layout>\ndiff --git a/src/sections/Header.astro b/src/sections/Header.astro\nindex ff5667e..68f28e2 100644\n--- a/src/sections/Header.astro\n+++ b/src/sections/Header.astro\n@@ -6,7 +6,6 @@ import Menu from '@/components/Menu.astro'\n \n const sections = [\n   { name: 'HOME', href: '/#home' },\n-  { name: 'AGENDA', href: '/#agenda' },\n   { name: 'CHARLAS', href: '/#speakers' },\n   { name: 'SPONSORS', href: '/#sponsors' },\n   { name: 'TALLERES', href: '/#workshop' },\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 97,
+  "pr_url": "https://github.com/midudev/jsconf.es/pull/97",
+  "repo": "midudev/jsconf.es",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T18:14:19Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T18:14:19Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-19T18:14:20Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_03",
+      "message": "[vc]: #SlPBRVOEyo91+V6WFKcBs/+VlbG1fXoAzNkZMubXu+4=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJqc2NvbmYuZXMiLCJpbnNwZWN0b3JVcmwiOiJodHRwczovL3ZlcmNlbC5jb20vbWlkdWRldi1wcm8vanNjb25mLmVzL0VVU3RGTDNTNWFOZExrVEd4aU1kNUtWaGZaaWUiLCJwcmV2aWV3VXJsIjoianNjb25mZXMtZ2l0LWNvcGlsb3QtZml4LTk2LW1pZHVkZXYtcHJvLnZlcmNlbC5hcHAiLCJuZXh0Q29tbWl0U3RhdHVzIjoiREVQTE9ZRUQiLCJsaXZlRmVlZGJhY2siOnsicmVzb2x2ZWQiOjAsInVucmVzb2x2ZWQiOjAsInRvdGFsIjowLCJsaW5rIjoianNjb25mZXMtZ2l0LWNvcGlsb3QtZml4LTk2LW1pZHVkZXYtcHJvLnZlcmNlbC5hcHAifSwicm9vdERpcmVjdG9yeSI6bnVsbH1dfQ==\n**The latest updates on your projects**. Learn more about [Vercel for Git ↗︎](https://vercel.link/github-learn-more)\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **jsconf.es** | ✅ Ready ([Inspect](https://vercel.com/midudev-pro/jsconf.es/EUStFL3S5aNdLkTGxiMd5KVhfZie)) | [Visit Preview](https://jsconfes-git-copilot-fix-96-midudev-pro.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/jsconfes-git-copilot-fix-96-midudev-pro.vercel.app?via=pr-comment-feedback-link) | May 19, 2025 6:22pm |\n\n"
+    },
+    {
+      "actor": "midudev",
+      "commit_id": null,
+      "created_at": "2025-05-19T18:14:20Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-19T18:14:39Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-19T18:22:39Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T18:22:53Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T18:22:54Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "midudev",
+      "commit_id": null,
+      "created_at": "2025-05-19T18:23:00Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "midudev",
+      "commit_id": null,
+      "created_at": "2025-05-20T08:17:50Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_10",
+      "message": null
+    },
+    {
+      "actor": "midudev",
+      "commit_id": null,
+      "created_at": "2025-05-20T08:19:41Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_11",
+      "message": "Está genial. Ya que estamos, habría que arreglar que no se están guardando las preguntas leidas. No sé si es un problema del localStorage, pero no se está guardando el estado de artículo leido. ¿Puedes revisar?"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "be547834839cddf827477faab2e482d22e1c23c1",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_12",
+      "message": "Initial plan for issue"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "751422443a1b4ae074c791befeea52ed946e6d00",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_13",
+      "message": "Remove Agenda section and links\n\nCo-authored-by: midudev <1561955+midudev@users.noreply.github.com>"
+    }
+  ]
+}

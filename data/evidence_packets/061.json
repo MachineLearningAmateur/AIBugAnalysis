@@ -1,0 +1,883 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "061",
+  "ci": [],
+  "comments": [
+    {
+      "body": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n",
+      "created_at": "2024-12-24T16:24:04Z",
+      "evidence_id": "COMMENT_01",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "Closing due to inactivity.",
+      "created_at": "2025-01-23T18:31:10Z",
+      "evidence_id": "COMMENT_02",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "commits": [
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_01",
+      "message": "fix: Replace form-data with formdata-node\n\n- Remove form-data package dependency\n- Add formdata-node and form-data-encoder packages\n- Update code to use FormData from formdata-node\n- Update test mocks to use formdata-node\n- Handle ReadableStream attachments properly\n\nFixes #609",
+      "observed_at": null,
+      "sha": "3331d6db6fbe470c0af720cb288b194f456a804a"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_02",
+      "message": "fix: resolve lint issues in messages.ts\n\n- Remove unused Blob import\n- Replace while(true) with proper stream reading loop",
+      "observed_at": null,
+      "sha": "18fd2f15cf423f095173817d0cdc30466321dec7"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_03",
+      "message": "style: fix prettier formatting issues",
+      "observed_at": null,
+      "sha": "6469f347a905ca7e90c58ca4efe55a68bfe41175"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_04",
+      "message": "fix: handle ReadableStream attachments correctly in form data",
+      "observed_at": null,
+      "sha": "d14fb0f0dd40596d1a892233da7bcd28b8796283"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_05",
+      "message": "fix: add ReadableStream import for attachment handling",
+      "observed_at": null,
+      "sha": "ce41780124dc5d931eee0ee584d19d65015f997a"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_06",
+      "message": "fix: improve attachment handling in form data",
+      "observed_at": null,
+      "sha": "45118df750a7cb4ebb2cb34f29d215b695e705a4"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_07",
+      "message": "fix: improve ReadableStream attachment handling in form data",
+      "observed_at": null,
+      "sha": "d3719b16dded10566d25b4d0ec1413f09672eaec"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_08",
+      "message": "fix: handle both web ReadableStream and NodeJS.ReadableStream in form data",
+      "observed_at": null,
+      "sha": "031b8ce3ce872f0ac056e59c87c0ad08b487f094"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_09",
+      "message": "fix: improve Node.js stream type handling in form data",
+      "observed_at": null,
+      "sha": "a9568acba704062243b3a12e66c334e8f0e33181"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_10",
+      "message": "fix: replace @ts-ignore with proper type guard for Node.js streams",
+      "observed_at": null,
+      "sha": "9268bfa64a643186249aa48bf54640a13ca629e9"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_11",
+      "message": "style: fix prettier formatting issues",
+      "observed_at": null,
+      "sha": "5e8480c6923216a8280150c7fbeb1ec8c01bc69a"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_12",
+      "message": "fix: update FormData mock to handle File objects correctly",
+      "observed_at": null,
+      "sha": "e884d2820e01215e672ce8cbf70ed58789e3579f"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_13",
+      "message": "fix: prefix unused filename parameter with underscore",
+      "observed_at": null,
+      "sha": "31c68c3df60c7e5babc342b77a6a498181a2b00d"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_14",
+      "message": "fix: add form._getAppendedData to FormData mock",
+      "observed_at": null,
+      "sha": "7423f1adbe6be1033800ef4891e23bff80bc7a25"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_15",
+      "message": "style: fix prettier formatting in drafts.spec.ts",
+      "observed_at": null,
+      "sha": "46035ba0d3bb90e19df35b7dc39a48ca214de4b7"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_16",
+      "message": "fix: update FormData mock to handle form property correctly",
+      "observed_at": null,
+      "sha": "8bcf5abf891dd1ba11a1f203b8037fa274116ae1"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_17",
+      "message": "fix: improve FormData mock to handle form property access via Proxy",
+      "observed_at": null,
+      "sha": "f132d0f91072e61d253a4fdf83035df3aa6a61f8"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_18",
+      "message": "style: fix prettier formatting in drafts.spec.ts",
+      "observed_at": null,
+      "sha": "c2c7c705e9028bd7faf2ed10edcc1da29b3aecb6"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_19",
+      "message": "fix: improve FormData mock to handle nested form property access",
+      "observed_at": null,
+      "sha": "2c275d1540f00d55b5387c36165baf58a9605ee4"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_20",
+      "message": "fix: simplify FormData mock to use single data store and fix form property access",
+      "observed_at": null,
+      "sha": "c799b47c80b92159b27fec8465259e9750da6662"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_21",
+      "message": "fix: add return type annotation to FormData mock Proxy handler",
+      "observed_at": null,
+      "sha": "a7002d1a91ff7f3ca9c33ad6ee38a13eb9b1cd06"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_22",
+      "message": "fix: improve FormData mock to handle nested form property access",
+      "observed_at": null,
+      "sha": "7a7b0d551f37d3e301b568cc21e4a7aac9f32bd7"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_23",
+      "message": "fix: simplify FormData mock with circular reference for better form property access",
+      "observed_at": null,
+      "sha": "a9394ed4fc4338a98d7b617dcb0aa67dc1f55fc2"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_24",
+      "message": "fix: improve FormData mock with proper Proxy implementation for form property access",
+      "observed_at": null,
+      "sha": "ccd2193c5a05adbbc32eeed46205973b932afdbf"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_25",
+      "message": "style: fix prettier formatting in drafts.spec.ts",
+      "observed_at": null,
+      "sha": "bfaa229e0dd2d60f52914d6fb0de1a576774ec8e"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_26",
+      "message": "fix: update FormData mock to return same proxy for form property",
+      "observed_at": null,
+      "sha": "f32a4f41ca2a61ab809074cf1f67ca119e1bc35e"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_27",
+      "message": "fix: improve FormData mock with proper property descriptors",
+      "observed_at": null,
+      "sha": "94381bb2104960c4e00826702139de5da46942e2"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_28",
+      "message": "fix: update FormData mock to properly implement MockedFormData interface",
+      "observed_at": null,
+      "sha": "582294d8341bbb55c875d037115d5139b22585aa"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_29",
+      "message": "style: fix prettier formatting in drafts.spec.ts",
+      "observed_at": null,
+      "sha": "4acf3d6094573c9022d8a4a2aa89fbbebd603414"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_30",
+      "message": "fix: simplify FormData mock and update interface for better form property access",
+      "observed_at": null,
+      "sha": "5f193c477d8d4fdbfcc9e1771301ddacce766396"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_05"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_06"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_07"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_08"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_09"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_10"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_11"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_12"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_13"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_14"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_15"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_16"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_17"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_18"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_19"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_20"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_21"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_22"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_23"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_24"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_25"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_26"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_27"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_28"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_29"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_30"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_19"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_20"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_21"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_22"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_23"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_24"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_25"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_26"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_27"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_28"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_29"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_30"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "**Describe the bug**\r\n\r\nWhen we send a message with an attachment that exceeds `Messages.MAXIMUM_JSON_ATTACHMENT_SIZE` causes the error:\r\n\r\n```\r\nReferenceError: require is not defined\r\n```\r\n\r\n![image](https://github.com/user-attachments/assets/9acf26f0-9e2e-4e15-96b9-72c88d3919d2)\r\n\r\n\r\n**To Reproduce**\r\n\r\n```\r\nSend a message with a pdf file attachment of more than 4MB in size. Use SDK version `7.6.2` and esm. \r\n```\r\n\r\n**Expected behavior**\r\n\r\nSend the message without an error.\r\n\r\n**SDK Version:**\r\n\r\nThe issue happens with version `7.6.2`. With version `7.5.2` is works. \r\n\r\nIt seems to be broken after implementation of #586\r\n\r\n**Additional context**\r\n\r\n```js\r\n{\r\n  \"app\": {\r\n    \"app_start_time\": \"2024-11-26T06:43:21.196Z\",\r\n    \"app_memory\": 205467648,\r\n    \"free_memory\": 164134912,\r\n    \"type\": \"app\"\r\n  },\r\n  \"browser\": {\r\n    \"name\": \"axios\",\r\n    \"version\": \"1.7.7\",\r\n    \"type\": \"browser\"\r\n  },\r\n  \"culture\": {\r\n    \"locale\": \"en-US\",\r\n    \"timezone\": \"UTC\",\r\n    \"type\": \"culture\"\r\n  },\r\n  \"device\": {\r\n    \"arch\": \"x64\",\r\n    \"memory_size\": 16780316672,\r\n    \"free_memory\": 10111979520,\r\n    \"boot_time\": \"2024-10-27T03:13:52.112Z\",\r\n    \"processor_count\": 2,\r\n    \"cpu_description\": \"Intel(R) Xeon(R) CPU @ 2.20GHz\",\r\n    \"processor_frequency\": 0,\r\n    \"type\": \"device\"\r\n  },\r\n  \"os\": {\r\n    \"name\": \"Alpine Linux\",\r\n    \"version\": \"3.20.3\\n\",\r\n    \"kernel_version\": \"6.1.100+\",\r\n    \"type\": \"os\"\r\n  },\r\n  \"runtime\": {\r\n    \"name\": \"node\",\r\n    \"version\": \"v22.11.0\",\r\n    \"type\": \"runtime\"\r\n  }\r\n}\r\n```\r\n",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 609,
+      "state": "closed",
+      "title": "ReferenceError: require is not defined",
+      "url": "https://github.com/nylas/nylas-nodejs/issues/609"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "5a0800bd7b1bc0894a42a1eb33f1a4f8a53114c4",
+    "body": "Replaced 'require' usage to support ESM by replacing form-data with formdata-node.\n\nChanges made:\n- Remove form-data package dependency\n- Add formdata-node and form-data-encoder packages\n- Update code to use FormData from formdata-node\n- Update test mocks to use formdata-node\n- Handle ReadableStream attachments properly\n\nResolves #609\n\nLink to Devin run: https://app.devin.ai/sessions/df9130fe51c44ad18f3ecad9bb834aa2",
+    "closed_at": "2025-01-23T18:31:10Z",
+    "created_at": "2024-12-24T16:23:59Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "devin/1735057415-replace-formdata",
+    "head_sha": "9d322d10492f6e8196c94590c643c49dde570bb7",
+    "merged_at": null,
+    "state": "closed",
+    "title": "Fix: Replace form-data with formdata-node (Issue #609)"
+  },
+  "pr_diff": {
+    "content": "diff --git a/package-lock.json b/package-lock.json\nindex 78ce4021..88e6a7e3 100644\n--- a/package-lock.json\n+++ b/package-lock.json\n@@ -10,8 +10,8 @@\n       \"license\": \"MIT\",\n       \"dependencies\": {\n         \"change-case\": \"^4.1.2\",\n-        \"eslint-plugin-import\": \"^2.28.1\",\n-        \"form-data\": \"^4.0.0\",\n+        \"form-data-encoder\": \"^4.0.2\",\n+        \"formdata-node\": \"^6.0.3\",\n         \"mime-types\": \"^2.1.35\",\n         \"node-fetch\": \"^2.6.12\",\n         \"uuid\": \"^8.3.2\"\n@@ -1913,7 +1913,8 @@\n     \"node_modules/asynckit\": {\n       \"version\": \"0.4.0\",\n       \"resolved\": \"https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz\",\n-      \"integrity\": \"sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==\"\n+      \"integrity\": \"sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==\",\n+      \"dev\": true\n     },\n     \"node_modules/available-typed-arrays\": {\n       \"version\": \"1.0.5\",\n@@ -2425,6 +2426,7 @@\n       \"version\": \"1.0.8\",\n       \"resolved\": \"https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz\",\n       \"integrity\": \"sha512-FQN4MRfuJeHf7cBbBMJFXhKSDq+2kAArBlmRBvcvFE5BB1HZKXtSFASDhdlz9zOYwxh8lDdnvmMOe/+5cdoEdg==\",\n+      \"dev\": true,\n       \"dependencies\": {\n         \"delayed-stream\": \"~1.0.0\"\n       },\n@@ -2545,6 +2547,7 @@\n       \"version\": \"1.0.0\",\n       \"resolved\": \"https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz\",\n       \"integrity\": \"sha512-ZySD7Nf91aLB0RxL4KGrKHBXl7Eds1DAmEdcoVawXnLD7SDhpNgtuII2aAkg7a7QS41jxPSZ17p4VdGnMHk3MQ==\",\n+      \"dev\": true,\n       \"engines\": {\n         \"node\": \">=0.4.0\"\n       }\n@@ -3351,17 +3354,22 @@\n         \"is-callable\": \"^1.1.3\"\n       }\n     },\n-    \"node_modules/form-data\": {\n-      \"version\": \"4.0.0\",\n-      \"resolved\": \"https://registry.npmjs.org/form-data/-/form-data-4.0.0.tgz\",\n-      \"integrity\": \"sha512-ETEklSGi5t0QMZuiXoA/Q6vcnxcLQP5vdugSpuAyi6SVGi2clPPp+xgEhuMaHC+zGgn31Kd235W35f7Hykkaww==\",\n-      \"dependencies\": {\n-        \"asynckit\": \"^0.4.0\",\n-        \"combined-stream\": \"^1.0.8\",\n-        \"mime-types\": \"^2.1.12\"\n-      },\n+    \"node_modules/form-data-encoder\": {\n+      \"version\": \"4.0.2\",\n+      \"resolved\": \"https://registry.npmjs.org/form-data-encoder/-/form-data-encoder-4.0.2.tgz\",\n+      \"integrity\": \"sha512-KQVhvhK8ZkWzxKxOr56CPulAhH3dobtuQ4+hNQ+HekH/Wp5gSOafqRAeTphQUJAIk0GBvHZgJ2ZGRWd5kphMuw==\",\n+      \"license\": \"MIT\",\n       \"engines\": {\n-        \"node\": \">= 6\"\n+        \"node\": \">= 18\"\n+      }\n+    },\n+    \"node_modules/formdata-node\": {\n+      \"version\": \"6.0.3\",\n+      \"resolved\": \"https://registry.npmjs.org/formdata-node/-/formdata-node-6.0.3.tgz\",\n+      \"integrity\": \"sha512-8e1++BCiTzUno9v5IZ2J6bv4RU+3UKDmqWUQD0MIMVCd9AdhWkO1gw57oo1mNEX1dMq2EGI+FbWz4B92pscSQg==\",\n+      \"license\": \"MIT\",\n+      \"engines\": {\n+        \"node\": \">= 18\"\n       }\n     },\n     \"node_modules/fs.realpath\": {\n@@ -9437,7 +9445,8 @@\n     \"asynckit\": {\n       \"version\": \"0.4.0\",\n       \"resolved\": \"https://registry.npmjs.org/asynckit/-/asynckit-0.4.0.tgz\",\n-      \"integrity\": \"sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==\"\n+      \"integrity\": \"sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==\",\n+      \"dev\": true\n     },\n     \"available-typed-arrays\": {\n       \"version\": \"1.0.5\",\n@@ -9819,6 +9828,7 @@\n       \"version\": \"1.0.8\",\n       \"resolved\": \"https://registry.npmjs.org/combined-stream/-/combined-stream-1.0.8.tgz\",\n       \"integrity\": \"sha512-FQN4MRfuJeHf7cBbBMJFXhKSDq+2kAArBlmRBvcvFE5BB1HZKXtSFASDhdlz9zOYwxh8lDdnvmMOe/+5cdoEdg==\",\n+      \"dev\": true,\n       \"requires\": {\n         \"delayed-stream\": \"~1.0.0\"\n       }\n@@ -9914,7 +9924,8 @@\n     \"delayed-stream\": {\n       \"version\": \"1.0.0\",\n       \"resolved\": \"https://registry.npmjs.org/delayed-stream/-/delayed-stream-1.0.0.tgz\",\n-      \"integrity\": \"sha512-ZySD7Nf91aLB0RxL4KGrKHBXl7Eds1DAmEdcoVawXnLD7SDhpNgtuII2aAkg7a7QS41jxPSZ17p4VdGnMHk3MQ==\"\n+      \"integrity\": \"sha512-ZySD7Nf91aLB0RxL4KGrKHBXl7Eds1DAmEdcoVawXnLD7SDhpNgtuII2aAkg7a7QS41jxPSZ17p4VdGnMHk3MQ==\",\n+      \"dev\": true\n     },\n     \"detect-newline\": {\n       \"version\": \"3.1.0\",\n@@ -10546,15 +10557,15 @@\n         \"is-callable\": \"^1.1.3\"\n       }\n     },\n-    \"form-data\": {\n-      \"version\": \"4.0.0\",\n-      \"resolved\": \"https://registry.npmjs.org/form-data/-/form-data-4.0.0.tgz\",\n-      \"integrity\": \"sha512-ETEklSGi5t0QMZuiXoA/Q6vcnxcLQP5vdugSpuAyi6SVGi2clPPp+xgEhuMaHC+zGgn31Kd235W35f7Hykkaww==\",\n-      \"requires\": {\n-        \"asynckit\": \"^0.4.0\",\n-        \"combined-stream\": \"^1.0.8\",\n-        \"mime-types\": \"^2.1.12\"\n-      }\n+    \"form-data-encoder\": {\n+      \"version\": \"4.0.2\",\n+      \"resolved\": \"https://registry.npmjs.org/form-data-encoder/-/form-data-encoder-4.0.2.tgz\",\n+      \"integrity\": \"sha512-KQVhvhK8ZkWzxKxOr56CPulAhH3dobtuQ4+hNQ+HekH/Wp5gSOafqRAeTphQUJAIk0GBvHZgJ2ZGRWd5kphMuw==\"\n+    },\n+    \"formdata-node\": {\n+      \"version\": \"6.0.3\",\n+      \"resolved\": \"https://registry.npmjs.org/formdata-node/-/formdata-node-6.0.3.tgz\",\n+      \"integrity\": \"sha512-8e1++BCiTzUno9v5IZ2J6bv4RU+3UKDmqWUQD0MIMVCd9AdhWkO1gw57oo1mNEX1dMq2EGI+FbWz4B92pscSQg==\"\n     },\n     \"fs.realpath\": {\n       \"version\": \"1.0.0\",\ndiff --git a/package.json b/package.json\nindex 7abb47f0..001f50f6 100644\n--- a/package.json\n+++ b/package.json\n@@ -40,7 +40,8 @@\n   \"license\": \"MIT\",\n   \"dependencies\": {\n     \"change-case\": \"^4.1.2\",\n-    \"form-data\": \"^4.0.0\",\n+    \"form-data-encoder\": \"^4.0.2\",\n+    \"formdata-node\": \"^6.0.3\",\n     \"mime-types\": \"^2.1.35\",\n     \"node-fetch\": \"^2.6.12\",\n     \"uuid\": \"^8.3.2\"\n@@ -56,8 +57,8 @@\n     \"eslint\": \"^5.14.0\",\n     \"eslint-config-prettier\": \"^4.0.0\",\n     \"eslint-plugin-custom-rules\": \"^0.0.0\",\n-    \"eslint-plugin-prettier\": \"^3.0.1\",\n     \"eslint-plugin-import\": \"^2.28.1\",\n+    \"eslint-plugin-prettier\": \"^3.0.1\",\n     \"jest\": \"^29.6.1\",\n     \"prettier\": \"^1.19.1\",\n     \"ts-jest\": \"^29.1.1\",\ndiff --git a/src/apiClient.ts b/src/apiClient.ts\nindex 1e118b3b..a9a5595c 100644\n--- a/src/apiClient.ts\n+++ b/src/apiClient.ts\n@@ -7,7 +7,8 @@ import {\n } from './models/error.js';\n import { objKeysToCamelCase, objKeysToSnakeCase } from './utils.js';\n import { SDK_VERSION } from './version.js';\n-import FormData from 'form-data';\n+import { FormData } from 'formdata-node';\n+import { FormDataEncoder } from 'form-data-encoder';\n import { snakeCase } from 'change-case';\n \n /**\n@@ -26,7 +27,7 @@ export interface RequestOptionsParams {\n   headers?: Record<string, string>;\n   queryParams?: Record<string, any>;\n   body?: any;\n-  form?: FormData;\n+  form?: FormData | any; // Support both formdata-node and legacy form-data types\n   overrides?: OverridableNylasConfig;\n }\n \n@@ -209,9 +210,10 @@ export default class APIClient {\n \n     if (optionParams.form) {\n       requestOptions.body = optionParams.form;\n+      const encoder = new FormDataEncoder(optionParams.form);\n       requestOptions.headers = {\n         ...requestOptions.headers,\n-        ...optionParams.form.getHeaders(),\n+        'content-type': encoder.contentType,\n       };\n     }\n \ndiff --git a/src/resources/messages.ts b/src/resources/messages.ts\nindex 734b0f50..d7269f68 100644\n--- a/src/resources/messages.ts\n+++ b/src/resources/messages.ts\n@@ -1,4 +1,5 @@\n-import FormData from 'form-data';\n+import { FormData, File } from 'formdata-node';\n+import { ReadableStream } from 'node:stream/web';\n import APIClient, { RequestOptionsParams } from '../apiClient.js';\n import { Overrides } from '../config.js';\n import {\n@@ -220,7 +221,7 @@ export class Messages extends Resource {\n       }, 0) || 0;\n \n     if (attachmentSize >= Messages.MAXIMUM_JSON_ATTACHMENT_SIZE) {\n-      requestOptions.form = Messages._buildFormRequest(requestBody);\n+      requestOptions.form = await Messages._buildFormRequest(requestBody);\n     } else {\n       if (requestBody.attachments) {\n         const processedAttachments = await encodeAttachmentStreams(\n@@ -308,13 +309,10 @@ export class Messages extends Resource {\n     });\n   }\n \n-  static _buildFormRequest(\n+  static async _buildFormRequest(\n     requestBody: CreateDraftRequest | UpdateDraftRequest | SendMessageRequest\n-  ): FormData {\n-    // FormData imports are funky, cjs needs to use .default, es6 doesn't\n-    const FD = require('form-data');\n-    const FormDataConstructor = FD.default || FD;\n-    const form: FormData = new FormDataConstructor();\n+  ): Promise<FormData> {\n+    const form = new FormData();\n \n     // Split out the message payload from the attachments\n     const messagePayload = {\n@@ -324,13 +322,39 @@ export class Messages extends Resource {\n     form.append('message', JSON.stringify(objKeysToSnakeCase(messagePayload)));\n \n     // Add a separate form field for each attachment\n-    requestBody.attachments?.forEach((attachment, index) => {\n-      const contentId = attachment.contentId || `file${index}`;\n-      form.append(contentId, attachment.content, {\n-        filename: attachment.filename,\n-        contentType: attachment.contentType,\n-      });\n-    });\n+    if (requestBody.attachments) {\n+      for (const [index, attachment] of requestBody.attachments.entries()) {\n+        const contentId = attachment.contentId || `file${index}`;\n+        // Handle different types of content (Buffer, ReadableStream, string)\n+        let file;\n+        // Type guard for Node.js streams\n+        const isNodeStream = (value: unknown): value is { pipe: Function } => {\n+          return (\n+            value !== null &&\n+            typeof value === 'object' &&\n+            typeof (value as any).pipe === 'function'\n+          );\n+        };\n+\n+        if (attachment.content instanceof ReadableStream) {\n+          // For web ReadableStream\n+          file = attachment.content;\n+        } else if (isNodeStream(attachment.content)) {\n+          // For Node.js streams (which have pipe method)\n+          file = attachment.content;\n+        } else if (\n+          attachment.content instanceof Buffer ||\n+          typeof attachment.content === 'string'\n+        ) {\n+          file = new File([attachment.content], attachment.filename, {\n+            type: attachment.contentType,\n+          });\n+        } else {\n+          throw new Error('Unsupported attachment content type');\n+        }\n+        form.append(contentId, file);\n+      }\n+    }\n \n     return form;\n   }\ndiff --git a/tests/resources/drafts.spec.ts b/tests/resources/drafts.spec.ts\nindex 47ea8f4e..967c47b0 100644\n--- a/tests/resources/drafts.spec.ts\n+++ b/tests/resources/drafts.spec.ts\n@@ -6,16 +6,50 @@ import { createReadableStream, MockedFormData } from '../testUtils';\n jest.mock('../src/apiClient');\n \n // Mock the FormData constructor\n-jest.mock('form-data', () => {\n-  return jest.fn().mockImplementation(function(this: MockedFormData) {\n-    const appendedData: Record<string, any> = {};\n+jest.mock('formdata-node', () => {\n+  return {\n+    FormData: jest.fn().mockImplementation(() => {\n+      const appendedData: Record<string, any> = {};\n \n-    this.append = (key: string, value: any): void => {\n-      appendedData[key] = value;\n-    };\n+      const getAppendedData = () => appendedData;\n \n-    this._getAppendedData = (): Record<string, any> => appendedData;\n-  });\n+      const createMockFormData = () => {\n+        const formData = {\n+          append(key: string, value: any): void {\n+            if (value && typeof value === 'object' && 'content' in value) {\n+              // Handle File objects\n+              appendedData[key] = value.content;\n+            } else {\n+              appendedData[key] = value;\n+            }\n+          },\n+          _getAppendedData: getAppendedData,\n+          form: {\n+            _getAppendedData: getAppendedData,\n+            append(key: string, value: any): void {\n+              if (value && typeof value === 'object' && 'content' in value) {\n+                // Handle File objects\n+                appendedData[key] = value.content;\n+              } else {\n+                appendedData[key] = value;\n+              }\n+            },\n+          },\n+        };\n+\n+        return formData as MockedFormData;\n+      };\n+\n+      const mockFormData = createMockFormData() as MockedFormData;\n+\n+      return mockFormData;\n+    }),\n+    File: jest.fn().mockImplementation((content: any[], name: string) => ({\n+      content,\n+      name,\n+    })),\n+    Blob: jest.fn(),\n+  };\n });\n \n describe('Drafts', () => {\ndiff --git a/tests/resources/messages.spec.ts b/tests/resources/messages.spec.ts\nindex 20393683..a7116ee2 100644\n--- a/tests/resources/messages.spec.ts\n+++ b/tests/resources/messages.spec.ts\n@@ -5,16 +5,18 @@ import { CreateAttachmentRequest } from '../../src/models/attachments';\n jest.mock('../src/apiClient');\n \n // Mock the FormData constructor\n-jest.mock('form-data', () => {\n-  return jest.fn().mockImplementation(function(this: MockedFormData) {\n-    const appendedData: Record<string, any> = {};\n+jest.mock('formdata-node', () => {\n+  return {\n+    FormData: jest.fn().mockImplementation(function(this: MockedFormData) {\n+      const appendedData: Record<string, any> = {};\n \n-    this.append = (key: string, value: any): void => {\n-      appendedData[key] = value;\n-    };\n+      this.append = (key: string, value: any): void => {\n+        appendedData[key] = value;\n+      };\n \n-    this._getAppendedData = (): Record<string, any> => appendedData;\n-  });\n+      this._getAppendedData = (): Record<string, any> => appendedData;\n+    }),\n+  };\n });\n \n describe('Messages', () => {\ndiff --git a/tests/testUtils.ts b/tests/testUtils.ts\nindex 07816cac..0a2b5cdc 100644\n--- a/tests/testUtils.ts\n+++ b/tests/testUtils.ts\n@@ -5,6 +5,9 @@ import { Readable } from 'stream';\n export interface MockedFormData {\n   append(key: string, value: any): void;\n   _getAppendedData(): Record<string, any>;\n+  form: MockedFormData & {\n+    _getAppendedData(): Record<string, any>;\n+  };\n }\n \n export const mockedFetch = fetch as jest.MockedFunction<typeof fetch>;\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 614,
+  "pr_url": "https://github.com/nylas/nylas-nodejs/pull/614",
+  "repo": "nylas/nylas-nodejs",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T16:24:04Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_01",
+      "message": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n"
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T16:24:04Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T16:28:11Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T16:31:13Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T16:35:42Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T16:39:19Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T16:43:12Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T16:45:50Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T16:49:28Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T16:51:43Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_10",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T16:55:09Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_11",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T16:59:26Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_12",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T17:03:03Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_13",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T17:05:40Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_14",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2024-12-24T17:08:51Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_15",
+      "message": null
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "3331d6db6fbe470c0af720cb288b194f456a804a",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_16",
+      "message": "fix: Replace form-data with formdata-node\n\n- Remove form-data package dependency\n- Add formdata-node and form-data-encoder packages\n- Update code to use FormData from formdata-node\n- Update test mocks to use formdata-node\n- Handle ReadableStream attachments properly\n\nFixes #609"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "18fd2f15cf423f095173817d0cdc30466321dec7",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_17",
+      "message": "fix: resolve lint issues in messages.ts\n\n- Remove unused Blob import\n- Replace while(true) with proper stream reading loop"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "6469f347a905ca7e90c58ca4efe55a68bfe41175",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_18",
+      "message": "style: fix prettier formatting issues"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "d14fb0f0dd40596d1a892233da7bcd28b8796283",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_19",
+      "message": "fix: handle ReadableStream attachments correctly in form data"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "ce41780124dc5d931eee0ee584d19d65015f997a",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_20",
+      "message": "fix: add ReadableStream import for attachment handling"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "45118df750a7cb4ebb2cb34f29d215b695e705a4",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_21",
+      "message": "fix: improve attachment handling in form data"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "d3719b16dded10566d25b4d0ec1413f09672eaec",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_22",
+      "message": "fix: improve ReadableStream attachment handling in form data"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "031b8ce3ce872f0ac056e59c87c0ad08b487f094",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_23",
+      "message": "fix: handle both web ReadableStream and NodeJS.ReadableStream in form data"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "a9568acba704062243b3a12e66c334e8f0e33181",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_24",
+      "message": "fix: improve Node.js stream type handling in form data"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "9268bfa64a643186249aa48bf54640a13ca629e9",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_25",
+      "message": "fix: replace @ts-ignore with proper type guard for Node.js streams"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "5e8480c6923216a8280150c7fbeb1ec8c01bc69a",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_26",
+      "message": "style: fix prettier formatting issues"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "e884d2820e01215e672ce8cbf70ed58789e3579f",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_27",
+      "message": "fix: update FormData mock to handle File objects correctly"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "31c68c3df60c7e5babc342b77a6a498181a2b00d",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_28",
+      "message": "fix: prefix unused filename parameter with underscore"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "7423f1adbe6be1033800ef4891e23bff80bc7a25",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_29",
+      "message": "fix: add form._getAppendedData to FormData mock"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "46035ba0d3bb90e19df35b7dc39a48ca214de4b7",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_30",
+      "message": "style: fix prettier formatting in drafts.spec.ts"
+    }
+  ]
+}

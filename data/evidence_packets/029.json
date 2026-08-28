@@ -1,0 +1,255 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "029",
+  "ci": [],
+  "comments": [
+    {
+      "body": "###  ⚠️  No Changeset found\n\nLatest commit: 66e1154cc503300568cefde945643c73517f350c\n\nMerging this PR will not cause a version bump for any packages. If these changes should not result in a new version, you're good to go. **If these changes should result in a version bump, you need to add a changeset.**\n\n<details><summary>This PR includes no changesets</summary>\n\n  When changesets are added to this PR, you'll see the packages that this PR includes changesets for and the associated semver types\n\n</details>\n\n[Click here to learn what changesets are, and how to add one](https://github.com/changesets/changesets/blob/main/docs/adding-a-changeset.md).\n\n[Click here if you're a maintainer who wants to add a changeset to this PR](https://github.com/liam-hq/liam/new/remote-cache-storybook?filename=.changeset/tall-hotels-hear.md&value=---%0A%22%40liam-hq%2Fstorybook%22%3A%20patch%0A---%0A%0Afix(storybook)%3A%20update%20Vercel%20build%20command%20to%20use%20monorepo%20structure%0A)\n\n",
+      "created_at": "2025-06-19T07:04:25Z",
+      "evidence_id": "COMMENT_01",
+      "user": "changeset-bot[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "[vc]: #0pHJE3/CXon0WdGsnc7ErnXv0vAii6xWxx0+UN1G9PY=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJsaWFtLWRvY3MiLCJyb290RGlyZWN0b3J5IjoiZnJvbnRlbmQvYXBwcy9kb2NzIiwiaW5zcGVjdG9yVXJsIjoiaHR0cHM6Ly92ZXJjZWwuY29tL2xpYW1ieC9saWFtLWRvY3MvSHRTVVk2UVBhNGh6eXhKc0Jtd2p4OEZuZmQ1WSIsInByZXZpZXdVcmwiOiJsaWFtLWRvY3MtZ2l0LXJlbW90ZS1jYWNoZS1zdG9yeWJvb2stbGlhbWJ4LnZlcmNlbC5hcHAiLCJuZXh0Q29tbWl0U3RhdHVzIjoiSUdOT1JFRCIsImxpdmVGZWVkYmFjayI6eyJyZXNvbHZlZCI6MCwidW5yZXNvbHZlZCI6MCwidG90YWwiOjAsImxpbmsiOiIifX0seyJuYW1lIjoibGlhbS1lcmQtc2FtcGxlIiwicm9vdERpcmVjdG9yeSI6ImZyb250ZW5kL2FwcHMvZXJkLXNhbXBsZSIsImluc3BlY3RvclVybCI6Imh0dHBzOi8vdmVyY2VsLmNvbS9saWFtYngvbGlhbS1lcmQtc2FtcGxlLzd3Q0NSWlJNMm5zdTVMY20xanFuOFRBTmRtZU0iLCJwcmV2aWV3VXJsIjoibGlhbS1lcmQtc2FtcGxlLWdpdC1yZW1vdGUtY2FjaGUtc3Rvcnlib29rLWxpYW1ieC52ZXJjZWwuYXBwIiwibmV4dENvbW1pdFN0YXR1cyI6IkRFUExPWUVEIiwibGl2ZUZlZWRiYWNrIjp7InJlc29sdmVkIjowLCJ1bnJlc29sdmVkIjowLCJ0b3RhbCI6MCwibGluayI6ImxpYW0tZXJkLXNhbXBsZS1naXQtcmVtb3RlLWNhY2hlLXN0b3J5Ym9vay1saWFtYngudmVyY2VsLmFwcCJ9fSx7Im5hbWUiOiJsaWFtLWFwcCIsInJvb3REaXJlY3RvcnkiOiJmcm9udGVuZC9hcHBzL2FwcCIsImluc3BlY3RvclVybCI6Imh0dHBzOi8vdmVyY2VsLmNvbS9saWFtYngvbGlhbS1hcHAvQm54QmtiS0xUMU02ZUNFZnNia0x2VnVlOXhFViIsInByZXZpZXdVcmwiOiJsaWFtLWFwcC1naXQtcmVtb3RlLWNhY2hlLXN0b3J5Ym9vay1saWFtYngudmVyY2VsLmFwcCIsIm5leHRDb21taXRTdGF0dXMiOiJERVBMT1lFRCIsImxpdmVGZWVkYmFjayI6eyJyZXNvbHZlZCI6MCwidW5yZXNvbHZlZCI6MCwidG90YWwiOjAsImxpbmsiOiJsaWFtLWFwcC1naXQtcmVtb3RlLWNhY2hlLXN0b3J5Ym9vay1saWFtYngudmVyY2VsLmFwcCJ9fSx7Im5hbWUiOiJsaWFtLXN0b3J5Ym9vayIsInJvb3REaXJlY3RvcnkiOiJmcm9udGVuZC9pbnRlcm5hbC1wYWNrYWdlcy9zdG9yeWJvb2siLCJpbnNwZWN0b3JVcmwiOiJodHRwczovL3ZlcmNlbC5jb20vbGlhbWJ4L2xpYW0tc3Rvcnlib29rL0hzRnJZSlVvZmVxVVc1M25jNTQ0WDJqR0xodjUiLCJwcmV2aWV3VXJsIjoibGlhbS1zdG9yeWJvb2stZ2l0LXJlbW90ZS1jYWNoZS1zdG9yeWJvb2stbGlhbWJ4LnZlcmNlbC5hcHAiLCJuZXh0Q29tbWl0U3RhdHVzIjoiREVQTE9ZRUQiLCJsaXZlRmVlZGJhY2siOnsicmVzb2x2ZWQiOjAsInVucmVzb2x2ZWQiOjAsInRvdGFsIjowLCJsaW5rIjoibGlhbS1zdG9yeWJvb2stZ2l0LXJlbW90ZS1jYWNoZS1zdG9yeWJvb2stbGlhbWJ4LnZlcmNlbC5hcHAifX1dfQ==\n**The latest updates on your projects**. Learn more about [Vercel for Git ↗︎](https://vercel.link/github-learn-more)\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **liam-app** | ✅ Ready ([Inspect](https://vercel.com/liambx/liam-app/BnxBkbKLT1M6eCEfsbkLvVue9xEV)) | [Visit Preview](https://liam-app-git-remote-cache-storybook-liambx.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/liam-app-git-remote-cache-storybook-liambx.vercel.app?via=pr-comment-feedback-link) | Jun 19, 2025 7:12am |\n| **liam-erd-sample** | ✅ Ready ([Inspect](https://vercel.com/liambx/liam-erd-sample/7wCCRZRM2nsu5Lcm1jqn8TANdmeM)) | [Visit Preview](https://liam-erd-sample-git-remote-cache-storybook-liambx.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/liam-erd-sample-git-remote-cache-storybook-liambx.vercel.app?via=pr-comment-feedback-link) | Jun 19, 2025 7:12am |\n| **liam-storybook** | ✅ Ready ([Inspect](https://vercel.com/liambx/liam-storybook/HsFrYJUofeqUW53nc544X2jGLhv5)) | [Visit Preview](https://liam-storybook-git-remote-cache-storybook-liambx.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/liam-storybook-git-remote-cache-storybook-liambx.vercel.app?via=pr-comment-feedback-link) | Jun 19, 2025 7:12am |\n\n<details><summary>1 Skipped Deployment</summary>\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **liam-docs** | ⬜️ Ignored ([Inspect](https://vercel.com/liambx/liam-docs/HtSUY6QPa4hzyxJsBmwjx8Fnfd5Y)) | [Visit Preview](https://liam-docs-git-remote-cache-storybook-liambx.vercel.app) |  | Jun 19, 2025 7:12am |\n</details>\n\n\n\n\n",
+      "created_at": "2025-06-19T07:04:25Z",
+      "evidence_id": "COMMENT_02",
+      "user": "vercel[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "[supa]:ukygafuicaegidzpyhkm\n**Updates to [Preview Branch (remote-cache-storybook) ↗︎](https://supabase.com/dashboard/project/ukygafuicaegidzpyhkm)**\n\n| Deployments | Status                      | Updated                   |\n| ----------- | --------------------------- | ------------------------- |\n| Database    | ✅ | Thu, 19 Jun 2025 07:06:29 UTC |\n| Services    | ✅  | Thu, 19 Jun 2025 07:06:29 UTC  |\n| APIs        | ✅      | Thu, 19 Jun 2025 07:06:29 UTC      |\n\nTasks are run on every commit but only new migration files are pushed.\nClose and reopen this PR if you want to apply changes from existing seed or migration files.\n\n| Tasks          | Status                       | Updated                    |\n| -------------- | ---------------------------- | -------------------------- |\n| Configurations | ✅ | Thu, 19 Jun 2025 07:06:35 UTC |\n| Migrations     | ✅ | Thu, 19 Jun 2025 07:06:38 UTC |\n| Seeding        | ✅   | Thu, 19 Jun 2025 07:06:38 UTC   |\n| Edge Functions | ✅  | Thu, 19 Jun 2025 07:06:38 UTC  |\n\n<hr/>\n\n\n\n\nView logs for this [Workflow Run ↗︎](https://supabase.com/dashboard/project/ukygafuicaegidzpyhkm/branches).\nLearn more about [Supabase for Git ↗︎](https://supabase.com/docs/guides/platform/branching).\n",
+      "created_at": "2025-06-19T07:04:32Z",
+      "evidence_id": "COMMENT_03",
+      "user": "supabase[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "## CI Feedback 🧐\n\n#### (Feedback updated until commit https://github.com/liam-hq/liam/commit/66e1154cc503300568cefde945643c73517f350c)\n\n\nA test triggered by this PR failed. Here is an AI-generated analysis of the failure:\n\n<table><tr><td>\n\n**Action:** _e2e-tests (chromium)</td></tr>\n<tr><td>\n\n**Failed stage:** [Run e2e tests](https://github.com/liam-hq/liam/actions/runs/15751834505/job/44398410134) [❌]\n\n</td></tr>\n<tr><td>\n\n**Failed test name:** [chromium] › tests/vrt/vrt.test.ts:24:5 › top\n\n\n</td></tr>\n<tr><td>\n\n**Failure summary:**\n\nThe action failed due to a Visual Regression Test (VRT) failure in Playwright. The test 'top' failed <br>because the actual screenshot differed from the expected screenshot by 8-62 pixels (0.01 ratio). The <br>test was retried 5 times but continued to fail each time. The failure occurred in file <br><code>frontend/internal-packages/e2e/tests/vrt/vrt.test.ts</code> at line 11 in the <code>screenshot</code> function and line <br>25 in the test execution.<br>\n\n</td></tr>\n<tr><td>\n\n<details><summary>Relevant error logs:</summary>\n\n\n```yaml\n1:  ##[group]Runner Image Provisioner\n2:  Hosted Compute Agent\n...\n\n212:  CI: true\n213:  URL: https://liam-3kq1rssjl-liambx.vercel.app\n214:  ENVIRONMENT: Preview – liam-app\n215:  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n216:  ##[endgroup]\n217:  Scope: all 18 workspace projects\n218:  Lockfile is up to date, resolution step is skipped\n219:  Progress: resolved 1, reused 0, downloaded 0, added 0\n220:  Packages: +2082\n221:  ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\n222:  Progress: resolved 2082, reused 936, downloaded 0, added 0\n223:  Progress: resolved 2082, reused 2062, downloaded 0, added 300\n224:  Progress: resolved 2082, reused 2062, downloaded 0, added 909\n225:  Progress: resolved 2082, reused 2062, downloaded 0, added 1640\n226:  Progress: resolved 2082, reused 2062, downloaded 0, added 2082, done\n227:  WARN  Failed to create bin at /home/runner/work/liam/liam/frontend/apps/erd-sample/node_modules/.bin/liam. ENOENT: no such file or directory, open '/home/runner/work/liam/liam/frontend/packages/cli/dist-cli/bin/cli.js'\n228:  devDependencies:\n...\n\n239:  + vercel 41.7.8\n240:  ╭ Warning ─────────────────────────────────────────────────────────────────────╮\n241:  │                                                                              │\n242:  │   Ignored build scripts: @bundled-es-modules/glob, @depot/cli,               │\n243:  │   @prisma/engines, @sentry/cli, @tailwindcss/oxide, core-js-pure, esbuild,   │\n244:  │   protobufjs, sharp, style-dictionary.                                       │\n245:  │   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     │\n246:  │   to run scripts.                                                            │\n247:  │                                                                              │\n248:  ╰──────────────────────────────────────────────────────────────────────────────╯\n249:  frontend/apps/docs postinstall$ fumadocs-mdx\n250:  frontend/apps/docs postinstall: [MDX] types generated\n251:  frontend/apps/docs postinstall: Done\n252:  frontend/internal-packages/jobs postinstall$ cp ../../packages/db-structure/node_modules/@ruby/prism/src/prism.wasm prism.wasm\n253:  frontend/internal-packages/jobs postinstall: Done\n254:  WARN  Failed to create bin at /home/runner/work/liam/liam/frontend/apps/erd-sample/node_modules/.bin/liam. ENOENT: no such file or directory, open '/home/runner/work/liam/liam/frontend/apps/erd-sample/node_modules/@liam-hq/cli/dist-cli/bin/cli.js'\n255:  frontend/apps/app postinstall$ cp ../../packages/db-structure/node_modules/@ruby/prism/src/prism.wasm prism.wasm\n...\n\n259:  with:\n260:  path: ~/.cache/ms-playwright\n261:  key: playwright-Linux-7a61f9afa4c2dfb653a5f6f09e96bca88690a50819b935ee4629790892cd1f6c\n262:  restore-keys: playwright-Linux-\n263:  \n264:  enableCrossOsArchive: false\n265:  fail-on-cache-miss: false\n266:  lookup-only: false\n267:  save-always: false\n268:  env:\n269:  CI: true\n270:  URL: https://liam-3kq1rssjl-liambx.vercel.app\n271:  ENVIRONMENT: Preview – liam-app\n272:  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n273:  ##[endgroup]\n274:  [warning]Event Validation Error: The event type deployment_status is not supported because it's not tied to a branch or tag ref.\n275:  ##[group]Run pnpm exec playwright install --with-deps\n...\n\n1536:  |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.3 MiB\n1537:  |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.3 MiB\n1538:  FFMPEG playwright build v1011 downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1011\n1539:  ##[group]Run pnpm exec playwright test --project=\"chromium\"\n1540:  \u001b[36;1mpnpm exec playwright test --project=\"chromium\"\u001b[0m\n1541:  shell: /usr/bin/bash -e {0}\n1542:  env:\n1543:  CI: true\n1544:  URL: https://liam-3kq1rssjl-liambx.vercel.app\n1545:  ENVIRONMENT: Preview – liam-app\n1546:  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n1547:  ##[endgroup]\n1548:  Running 17 tests using 1 worker\n1549:  ················×××××F\n1550:  1) [chromium] › tests/vrt/vrt.test.ts:24:5 › top ─────────────────────────────────────────────────\n1551:  Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveScreenshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n1552:  62 pixels (ratio 0.01 of all image pixels) are different.\n...\n\n1574:  |                      ^\n1575:  12 | }\n1576:  13 |\n1577:  14 | interface TargetPage {\n1578:  at screenshot (/home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:11:22)\n1579:  at /home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:25:3\n1580:  attachment #1: top-1-expected.png (image/png) ──────────────────────────────────────────────────\n1581:  tests/vrt/vrt.test.ts-snapshots/top-1-chromium-linux.png\n1582:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1583:  attachment #2: top-1-actual.png (image/png) ────────────────────────────────────────────────────\n1584:  test-results/vrt-vrt-top-chromium/top-1-actual.png\n1585:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1586:  attachment #3: top-1-diff.png (image/png) ──────────────────────────────────────────────────────\n1587:  test-results/vrt-vrt-top-chromium/top-1-diff.png\n1588:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1589:  Error Context: test-results/vrt-vrt-top-chromium/error-context.md\n1590:  Retry #1 ───────────────────────────────────────────────────────────────────────────────────────\n1591:  Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveScreenshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n1592:  8 pixels (ratio 0.01 of all image pixels) are different.\n...\n\n1614:  |                      ^\n1615:  12 | }\n1616:  13 |\n1617:  14 | interface TargetPage {\n1618:  at screenshot (/home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:11:22)\n1619:  at /home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:25:3\n1620:  attachment #1: top-1-expected.png (image/png) ──────────────────────────────────────────────────\n1621:  tests/vrt/vrt.test.ts-snapshots/top-1-chromium-linux.png\n1622:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1623:  attachment #2: top-1-actual.png (image/png) ────────────────────────────────────────────────────\n1624:  test-results/vrt-vrt-top-chromium-retry1/top-1-actual.png\n1625:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1626:  attachment #3: top-1-diff.png (image/png) ──────────────────────────────────────────────────────\n1627:  test-results/vrt-vrt-top-chromium-retry1/top-1-diff.png\n1628:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1629:  Error Context: test-results/vrt-vrt-top-chromium-retry1/error-context.md\n1630:  attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────\n1631:  test-results/vrt-vrt-top-chromium-retry1/trace.zip\n1632:  Usage:\n1633:  pnpm exec playwright show-trace test-results/vrt-vrt-top-chromium-retry1/trace.zip\n1634:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1635:  Retry #2 ───────────────────────────────────────────────────────────────────────────────────────\n1636:  Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveScreenshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n1637:  62 pixels (ratio 0.01 of all image pixels) are different.\n...\n\n1659:  |                      ^\n1660:  12 | }\n1661:  13 |\n1662:  14 | interface TargetPage {\n1663:  at screenshot (/home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:11:22)\n1664:  at /home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:25:3\n1665:  attachment #1: top-1-expected.png (image/png) ──────────────────────────────────────────────────\n1666:  tests/vrt/vrt.test.ts-snapshots/top-1-chromium-linux.png\n1667:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1668:  attachment #2: top-1-actual.png (image/png) ────────────────────────────────────────────────────\n1669:  test-results/vrt-vrt-top-chromium-retry2/top-1-actual.png\n1670:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1671:  attachment #3: top-1-diff.png (image/png) ──────────────────────────────────────────────────────\n1672:  test-results/vrt-vrt-top-chromium-retry2/top-1-diff.png\n1673:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1674:  Error Context: test-results/vrt-vrt-top-chromium-retry2/error-context.md\n1675:  Retry #3 ───────────────────────────────────────────────────────────────────────────────────────\n1676:  Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveScreenshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n1677:  8 pixels (ratio 0.01 of all image pixels) are different.\n...\n\n1699:  |                      ^\n1700:  12 | }\n1701:  13 |\n1702:  14 | interface TargetPage {\n1703:  at screenshot (/home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:11:22)\n1704:  at /home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:25:3\n1705:  attachment #1: top-1-expected.png (image/png) ──────────────────────────────────────────────────\n1706:  tests/vrt/vrt.test.ts-snapshots/top-1-chromium-linux.png\n1707:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1708:  attachment #2: top-1-actual.png (image/png) ────────────────────────────────────────────────────\n1709:  test-results/vrt-vrt-top-chromium-retry3/top-1-actual.png\n1710:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1711:  attachment #3: top-1-diff.png (image/png) ──────────────────────────────────────────────────────\n1712:  test-results/vrt-vrt-top-chromium-retry3/top-1-diff.png\n1713:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1714:  Error Context: test-results/vrt-vrt-top-chromium-retry3/error-context.md\n1715:  Retry #4 ───────────────────────────────────────────────────────────────────────────────────────\n1716:  Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveScreenshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n1717:  8 pixels (ratio 0.01 of all image pixels) are different.\n...\n\n1739:  |                      ^\n1740:  12 | }\n1741:  13 |\n1742:  14 | interface TargetPage {\n1743:  at screenshot (/home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:11:22)\n1744:  at /home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:25:3\n1745:  attachment #1: top-1-expected.png (image/png) ──────────────────────────────────────────────────\n1746:  tests/vrt/vrt.test.ts-snapshots/top-1-chromium-linux.png\n1747:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1748:  attachment #2: top-1-actual.png (image/png) ────────────────────────────────────────────────────\n1749:  test-results/vrt-vrt-top-chromium-retry4/top-1-actual.png\n1750:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1751:  attachment #3: top-1-diff.png (image/png) ──────────────────────────────────────────────────────\n1752:  test-results/vrt-vrt-top-chromium-retry4/top-1-diff.png\n1753:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1754:  Error Context: test-results/vrt-vrt-top-chromium-retry4/error-context.md\n1755:  Retry #5 ───────────────────────────────────────────────────────────────────────────────────────\n1756:  Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveScreenshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n1757:  8 pixels (ratio 0.01 of all image pixels) are different.\n...\n\n1779:  |                      ^\n1780:  12 | }\n1781:  13 |\n1782:  14 | interface TargetPage {\n1783:  at screenshot (/home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:11:22)\n1784:  at /home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:25:3\n1785:  attachment #1: top-1-expected.png (image/png) ──────────────────────────────────────────────────\n1786:  tests/vrt/vrt.test.ts-snapshots/top-1-chromium-linux.png\n1787:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1788:  attachment #2: top-1-actual.png (image/png) ────────────────────────────────────────────────────\n1789:  test-results/vrt-vrt-top-chromium-retry5/top-1-actual.png\n1790:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1791:  attachment #3: top-1-diff.png (image/png) ──────────────────────────────────────────────────────\n1792:  test-results/vrt-vrt-top-chromium-retry5/top-1-diff.png\n1793:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1794:  Error Context: test-results/vrt-vrt-top-chromium-retry5/error-context.md\n1795:  1 failed\n1796:  [chromium] › tests/vrt/vrt.test.ts:24:5 › top ──────────────────────────────────────────────────\n1797:  16 passed (1.6m)\n1798:  ##[error]Process completed with exit code 1.\n1799:  ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02\n\n```\n</details></td></tr></table>",
+      "created_at": "2025-06-19T07:14:07Z",
+      "evidence_id": "COMMENT_04",
+      "user": "qodo-merge-for-open-source[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "commits": [
+    {
+      "author": "MH4GF",
+      "committer": "MH4GF",
+      "evidence_id": "COMMIT_01",
+      "message": "fix(storybook): update Vercel build command to use monorepo structure\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>",
+      "observed_at": null,
+      "sha": "66e1154cc503300568cefde945643c73517f350c"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_03"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_04"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "8c343b46405f26d602de6818f3fb7ddf98df2817",
+    "body": "🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\n",
+    "closed_at": "2025-06-19T07:58:34Z",
+    "created_at": "2025-06-19T07:04:21Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "remote-cache-storybook",
+    "head_sha": "66e1154cc503300568cefde945643c73517f350c",
+    "merged_at": null,
+    "state": "closed",
+    "title": "fix(storybook): update Vercel build command to use monorepo structure"
+  },
+  "pr_diff": {
+    "content": "diff --git a/frontend/internal-packages/storybook/vercel.json b/frontend/internal-packages/storybook/vercel.json\nindex 3cf8a64fc8..7e64d35ba2 100644\n--- a/frontend/internal-packages/storybook/vercel.json\n+++ b/frontend/internal-packages/storybook/vercel.json\n@@ -1,5 +1,5 @@\n {\n-  \"buildCommand\": \"mkdir -p public && mkdir -p .storybook/public && pnpm build\",\n+  \"buildCommand\": \"cd ../../.. && pnpm build --filter @liam-hq/storybook\",\n   \"outputDirectory\": \"storybook-static\",\n   \"framework\": \"storybook\",\n   \"rewrites\": [{ \"source\": \"/(.*)\", \"destination\": \"/index.html\" }]\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 2089,
+  "pr_url": "https://github.com/liam-hq/liam/pull/2089",
+  "repo": "liam-hq/liam",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "changeset-bot[bot]",
+      "commit_id": null,
+      "created_at": "2025-06-19T07:04:25Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_01",
+      "message": "###  ⚠️  No Changeset found\n\nLatest commit: 66e1154cc503300568cefde945643c73517f350c\n\nMerging this PR will not cause a version bump for any packages. If these changes should not result in a new version, you're good to go. **If these changes should result in a version bump, you need to add a changeset.**\n\n<details><summary>This PR includes no changesets</summary>\n\n  When changesets are added to this PR, you'll see the packages that this PR includes changesets for and the associated semver types\n\n</details>\n\n[Click here to learn what changesets are, and how to add one](https://github.com/changesets/changesets/blob/main/docs/adding-a-changeset.md).\n\n[Click here if you're a maintainer who wants to add a changeset to this PR](https://github.com/liam-hq/liam/new/remote-cache-storybook?filename=.changeset/tall-hotels-hear.md&value=---%0A%22%40liam-hq%2Fstorybook%22%3A%20patch%0A---%0A%0Afix(storybook)%3A%20update%20Vercel%20build%20command%20to%20use%20monorepo%20structure%0A)\n\n"
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-06-19T07:04:25Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_02",
+      "message": "[vc]: #0pHJE3/CXon0WdGsnc7ErnXv0vAii6xWxx0+UN1G9PY=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJsaWFtLWRvY3MiLCJyb290RGlyZWN0b3J5IjoiZnJvbnRlbmQvYXBwcy9kb2NzIiwiaW5zcGVjdG9yVXJsIjoiaHR0cHM6Ly92ZXJjZWwuY29tL2xpYW1ieC9saWFtLWRvY3MvSHRTVVk2UVBhNGh6eXhKc0Jtd2p4OEZuZmQ1WSIsInByZXZpZXdVcmwiOiJsaWFtLWRvY3MtZ2l0LXJlbW90ZS1jYWNoZS1zdG9yeWJvb2stbGlhbWJ4LnZlcmNlbC5hcHAiLCJuZXh0Q29tbWl0U3RhdHVzIjoiSUdOT1JFRCIsImxpdmVGZWVkYmFjayI6eyJyZXNvbHZlZCI6MCwidW5yZXNvbHZlZCI6MCwidG90YWwiOjAsImxpbmsiOiIifX0seyJuYW1lIjoibGlhbS1lcmQtc2FtcGxlIiwicm9vdERpcmVjdG9yeSI6ImZyb250ZW5kL2FwcHMvZXJkLXNhbXBsZSIsImluc3BlY3RvclVybCI6Imh0dHBzOi8vdmVyY2VsLmNvbS9saWFtYngvbGlhbS1lcmQtc2FtcGxlLzd3Q0NSWlJNMm5zdTVMY20xanFuOFRBTmRtZU0iLCJwcmV2aWV3VXJsIjoibGlhbS1lcmQtc2FtcGxlLWdpdC1yZW1vdGUtY2FjaGUtc3Rvcnlib29rLWxpYW1ieC52ZXJjZWwuYXBwIiwibmV4dENvbW1pdFN0YXR1cyI6IkRFUExPWUVEIiwibGl2ZUZlZWRiYWNrIjp7InJlc29sdmVkIjowLCJ1bnJlc29sdmVkIjowLCJ0b3RhbCI6MCwibGluayI6ImxpYW0tZXJkLXNhbXBsZS1naXQtcmVtb3RlLWNhY2hlLXN0b3J5Ym9vay1saWFtYngudmVyY2VsLmFwcCJ9fSx7Im5hbWUiOiJsaWFtLWFwcCIsInJvb3REaXJlY3RvcnkiOiJmcm9udGVuZC9hcHBzL2FwcCIsImluc3BlY3RvclVybCI6Imh0dHBzOi8vdmVyY2VsLmNvbS9saWFtYngvbGlhbS1hcHAvQm54QmtiS0xUMU02ZUNFZnNia0x2VnVlOXhFViIsInByZXZpZXdVcmwiOiJsaWFtLWFwcC1naXQtcmVtb3RlLWNhY2hlLXN0b3J5Ym9vay1saWFtYngudmVyY2VsLmFwcCIsIm5leHRDb21taXRTdGF0dXMiOiJERVBMT1lFRCIsImxpdmVGZWVkYmFjayI6eyJyZXNvbHZlZCI6MCwidW5yZXNvbHZlZCI6MCwidG90YWwiOjAsImxpbmsiOiJsaWFtLWFwcC1naXQtcmVtb3RlLWNhY2hlLXN0b3J5Ym9vay1saWFtYngudmVyY2VsLmFwcCJ9fSx7Im5hbWUiOiJsaWFtLXN0b3J5Ym9vayIsInJvb3REaXJlY3RvcnkiOiJmcm9udGVuZC9pbnRlcm5hbC1wYWNrYWdlcy9zdG9yeWJvb2siLCJpbnNwZWN0b3JVcmwiOiJodHRwczovL3ZlcmNlbC5jb20vbGlhbWJ4L2xpYW0tc3Rvcnlib29rL0hzRnJZSlVvZmVxVVc1M25jNTQ0WDJqR0xodjUiLCJwcmV2aWV3VXJsIjoibGlhbS1zdG9yeWJvb2stZ2l0LXJlbW90ZS1jYWNoZS1zdG9yeWJvb2stbGlhbWJ4LnZlcmNlbC5hcHAiLCJuZXh0Q29tbWl0U3RhdHVzIjoiREVQTE9ZRUQiLCJsaXZlRmVlZGJhY2siOnsicmVzb2x2ZWQiOjAsInVucmVzb2x2ZWQiOjAsInRvdGFsIjowLCJsaW5rIjoibGlhbS1zdG9yeWJvb2stZ2l0LXJlbW90ZS1jYWNoZS1zdG9yeWJvb2stbGlhbWJ4LnZlcmNlbC5hcHAifX1dfQ==\n**The latest updates on your projects**. Learn more about [Vercel for Git ↗︎](https://vercel.link/github-learn-more)\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **liam-app** | ✅ Ready ([Inspect](https://vercel.com/liambx/liam-app/BnxBkbKLT1M6eCEfsbkLvVue9xEV)) | [Visit Preview](https://liam-app-git-remote-cache-storybook-liambx.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/liam-app-git-remote-cache-storybook-liambx.vercel.app?via=pr-comment-feedback-link) | Jun 19, 2025 7:12am |\n| **liam-erd-sample** | ✅ Ready ([Inspect](https://vercel.com/liambx/liam-erd-sample/7wCCRZRM2nsu5Lcm1jqn8TANdmeM)) | [Visit Preview](https://liam-erd-sample-git-remote-cache-storybook-liambx.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/liam-erd-sample-git-remote-cache-storybook-liambx.vercel.app?via=pr-comment-feedback-link) | Jun 19, 2025 7:12am |\n| **liam-storybook** | ✅ Ready ([Inspect](https://vercel.com/liambx/liam-storybook/HsFrYJUofeqUW53nc544X2jGLhv5)) | [Visit Preview](https://liam-storybook-git-remote-cache-storybook-liambx.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/liam-storybook-git-remote-cache-storybook-liambx.vercel.app?via=pr-comment-feedback-link) | Jun 19, 2025 7:12am |\n\n<details><summary>1 Skipped Deployment</summary>\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **liam-docs** | ⬜️ Ignored ([Inspect](https://vercel.com/liambx/liam-docs/HtSUY6QPa4hzyxJsBmwjx8Fnfd5Y)) | [Visit Preview](https://liam-docs-git-remote-cache-storybook-liambx.vercel.app) |  | Jun 19, 2025 7:12am |\n</details>\n\n\n\n\n"
+    },
+    {
+      "actor": "supabase[bot]",
+      "commit_id": null,
+      "created_at": "2025-06-19T07:04:32Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_03",
+      "message": "[supa]:ukygafuicaegidzpyhkm\n**Updates to [Preview Branch (remote-cache-storybook) ↗︎](https://supabase.com/dashboard/project/ukygafuicaegidzpyhkm)**\n\n| Deployments | Status                      | Updated                   |\n| ----------- | --------------------------- | ------------------------- |\n| Database    | ✅ | Thu, 19 Jun 2025 07:06:29 UTC |\n| Services    | ✅  | Thu, 19 Jun 2025 07:06:29 UTC  |\n| APIs        | ✅      | Thu, 19 Jun 2025 07:06:29 UTC      |\n\nTasks are run on every commit but only new migration files are pushed.\nClose and reopen this PR if you want to apply changes from existing seed or migration files.\n\n| Tasks          | Status                       | Updated                    |\n| -------------- | ---------------------------- | -------------------------- |\n| Configurations | ✅ | Thu, 19 Jun 2025 07:06:35 UTC |\n| Migrations     | ✅ | Thu, 19 Jun 2025 07:06:38 UTC |\n| Seeding        | ✅   | Thu, 19 Jun 2025 07:06:38 UTC   |\n| Edge Functions | ✅  | Thu, 19 Jun 2025 07:06:38 UTC  |\n\n<hr/>\n\n\n\n\nView logs for this [Workflow Run ↗︎](https://supabase.com/dashboard/project/ukygafuicaegidzpyhkm/branches).\nLearn more about [Supabase for Git ↗︎](https://supabase.com/docs/guides/platform/branching).\n"
+    },
+    {
+      "actor": "github-actions[bot]",
+      "commit_id": null,
+      "created_at": "2025-06-19T07:04:33Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-06-19T07:05:32Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-06-19T07:06:04Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-06-19T07:10:52Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "qodo-merge-for-open-source[bot]",
+      "commit_id": null,
+      "created_at": "2025-06-19T07:14:07Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_08",
+      "message": "## CI Feedback 🧐\n\n#### (Feedback updated until commit https://github.com/liam-hq/liam/commit/66e1154cc503300568cefde945643c73517f350c)\n\n\nA test triggered by this PR failed. Here is an AI-generated analysis of the failure:\n\n<table><tr><td>\n\n**Action:** _e2e-tests (chromium)</td></tr>\n<tr><td>\n\n**Failed stage:** [Run e2e tests](https://github.com/liam-hq/liam/actions/runs/15751834505/job/44398410134) [❌]\n\n</td></tr>\n<tr><td>\n\n**Failed test name:** [chromium] › tests/vrt/vrt.test.ts:24:5 › top\n\n\n</td></tr>\n<tr><td>\n\n**Failure summary:**\n\nThe action failed due to a Visual Regression Test (VRT) failure in Playwright. The test 'top' failed <br>because the actual screenshot differed from the expected screenshot by 8-62 pixels (0.01 ratio). The <br>test was retried 5 times but continued to fail each time. The failure occurred in file <br><code>frontend/internal-packages/e2e/tests/vrt/vrt.test.ts</code> at line 11 in the <code>screenshot</code> function and line <br>25 in the test execution.<br>\n\n</td></tr>\n<tr><td>\n\n<details><summary>Relevant error logs:</summary>\n\n\n```yaml\n1:  ##[group]Runner Image Provisioner\n2:  Hosted Compute Agent\n...\n\n212:  CI: true\n213:  URL: https://liam-3kq1rssjl-liambx.vercel.app\n214:  ENVIRONMENT: Preview – liam-app\n215:  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n216:  ##[endgroup]\n217:  Scope: all 18 workspace projects\n218:  Lockfile is up to date, resolution step is skipped\n219:  Progress: resolved 1, reused 0, downloaded 0, added 0\n220:  Packages: +2082\n221:  ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++\n222:  Progress: resolved 2082, reused 936, downloaded 0, added 0\n223:  Progress: resolved 2082, reused 2062, downloaded 0, added 300\n224:  Progress: resolved 2082, reused 2062, downloaded 0, added 909\n225:  Progress: resolved 2082, reused 2062, downloaded 0, added 1640\n226:  Progress: resolved 2082, reused 2062, downloaded 0, added 2082, done\n227:  WARN  Failed to create bin at /home/runner/work/liam/liam/frontend/apps/erd-sample/node_modules/.bin/liam. ENOENT: no such file or directory, open '/home/runner/work/liam/liam/frontend/packages/cli/dist-cli/bin/cli.js'\n228:  devDependencies:\n...\n\n239:  + vercel 41.7.8\n240:  ╭ Warning ─────────────────────────────────────────────────────────────────────╮\n241:  │                                                                              │\n242:  │   Ignored build scripts: @bundled-es-modules/glob, @depot/cli,               │\n243:  │   @prisma/engines, @sentry/cli, @tailwindcss/oxide, core-js-pure, esbuild,   │\n244:  │   protobufjs, sharp, style-dictionary.                                       │\n245:  │   Run \"pnpm approve-builds\" to pick which dependencies should be allowed     │\n246:  │   to run scripts.                                                            │\n247:  │                                                                              │\n248:  ╰──────────────────────────────────────────────────────────────────────────────╯\n249:  frontend/apps/docs postinstall$ fumadocs-mdx\n250:  frontend/apps/docs postinstall: [MDX] types generated\n251:  frontend/apps/docs postinstall: Done\n252:  frontend/internal-packages/jobs postinstall$ cp ../../packages/db-structure/node_modules/@ruby/prism/src/prism.wasm prism.wasm\n253:  frontend/internal-packages/jobs postinstall: Done\n254:  WARN  Failed to create bin at /home/runner/work/liam/liam/frontend/apps/erd-sample/node_modules/.bin/liam. ENOENT: no such file or directory, open '/home/runner/work/liam/liam/frontend/apps/erd-sample/node_modules/@liam-hq/cli/dist-cli/bin/cli.js'\n255:  frontend/apps/app postinstall$ cp ../../packages/db-structure/node_modules/@ruby/prism/src/prism.wasm prism.wasm\n...\n\n259:  with:\n260:  path: ~/.cache/ms-playwright\n261:  key: playwright-Linux-7a61f9afa4c2dfb653a5f6f09e96bca88690a50819b935ee4629790892cd1f6c\n262:  restore-keys: playwright-Linux-\n263:  \n264:  enableCrossOsArchive: false\n265:  fail-on-cache-miss: false\n266:  lookup-only: false\n267:  save-always: false\n268:  env:\n269:  CI: true\n270:  URL: https://liam-3kq1rssjl-liambx.vercel.app\n271:  ENVIRONMENT: Preview – liam-app\n272:  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n273:  ##[endgroup]\n274:  [warning]Event Validation Error: The event type deployment_status is not supported because it's not tied to a branch or tag ref.\n275:  ##[group]Run pnpm exec playwright install --with-deps\n...\n\n1536:  |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.3 MiB\n1537:  |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.3 MiB\n1538:  FFMPEG playwright build v1011 downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1011\n1539:  ##[group]Run pnpm exec playwright test --project=\"chromium\"\n1540:  \u001b[36;1mpnpm exec playwright test --project=\"chromium\"\u001b[0m\n1541:  shell: /usr/bin/bash -e {0}\n1542:  env:\n1543:  CI: true\n1544:  URL: https://liam-3kq1rssjl-liambx.vercel.app\n1545:  ENVIRONMENT: Preview – liam-app\n1546:  PNPM_HOME: /home/runner/setup-pnpm/node_modules/.bin\n1547:  ##[endgroup]\n1548:  Running 17 tests using 1 worker\n1549:  ················×××××F\n1550:  1) [chromium] › tests/vrt/vrt.test.ts:24:5 › top ─────────────────────────────────────────────────\n1551:  Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveScreenshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n1552:  62 pixels (ratio 0.01 of all image pixels) are different.\n...\n\n1574:  |                      ^\n1575:  12 | }\n1576:  13 |\n1577:  14 | interface TargetPage {\n1578:  at screenshot (/home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:11:22)\n1579:  at /home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:25:3\n1580:  attachment #1: top-1-expected.png (image/png) ──────────────────────────────────────────────────\n1581:  tests/vrt/vrt.test.ts-snapshots/top-1-chromium-linux.png\n1582:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1583:  attachment #2: top-1-actual.png (image/png) ────────────────────────────────────────────────────\n1584:  test-results/vrt-vrt-top-chromium/top-1-actual.png\n1585:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1586:  attachment #3: top-1-diff.png (image/png) ──────────────────────────────────────────────────────\n1587:  test-results/vrt-vrt-top-chromium/top-1-diff.png\n1588:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1589:  Error Context: test-results/vrt-vrt-top-chromium/error-context.md\n1590:  Retry #1 ───────────────────────────────────────────────────────────────────────────────────────\n1591:  Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveScreenshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n1592:  8 pixels (ratio 0.01 of all image pixels) are different.\n...\n\n1614:  |                      ^\n1615:  12 | }\n1616:  13 |\n1617:  14 | interface TargetPage {\n1618:  at screenshot (/home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:11:22)\n1619:  at /home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:25:3\n1620:  attachment #1: top-1-expected.png (image/png) ──────────────────────────────────────────────────\n1621:  tests/vrt/vrt.test.ts-snapshots/top-1-chromium-linux.png\n1622:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1623:  attachment #2: top-1-actual.png (image/png) ────────────────────────────────────────────────────\n1624:  test-results/vrt-vrt-top-chromium-retry1/top-1-actual.png\n1625:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1626:  attachment #3: top-1-diff.png (image/png) ──────────────────────────────────────────────────────\n1627:  test-results/vrt-vrt-top-chromium-retry1/top-1-diff.png\n1628:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1629:  Error Context: test-results/vrt-vrt-top-chromium-retry1/error-context.md\n1630:  attachment #5: trace (application/zip) ─────────────────────────────────────────────────────────\n1631:  test-results/vrt-vrt-top-chromium-retry1/trace.zip\n1632:  Usage:\n1633:  pnpm exec playwright show-trace test-results/vrt-vrt-top-chromium-retry1/trace.zip\n1634:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1635:  Retry #2 ───────────────────────────────────────────────────────────────────────────────────────\n1636:  Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveScreenshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n1637:  62 pixels (ratio 0.01 of all image pixels) are different.\n...\n\n1659:  |                      ^\n1660:  12 | }\n1661:  13 |\n1662:  14 | interface TargetPage {\n1663:  at screenshot (/home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:11:22)\n1664:  at /home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:25:3\n1665:  attachment #1: top-1-expected.png (image/png) ──────────────────────────────────────────────────\n1666:  tests/vrt/vrt.test.ts-snapshots/top-1-chromium-linux.png\n1667:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1668:  attachment #2: top-1-actual.png (image/png) ────────────────────────────────────────────────────\n1669:  test-results/vrt-vrt-top-chromium-retry2/top-1-actual.png\n1670:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1671:  attachment #3: top-1-diff.png (image/png) ──────────────────────────────────────────────────────\n1672:  test-results/vrt-vrt-top-chromium-retry2/top-1-diff.png\n1673:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1674:  Error Context: test-results/vrt-vrt-top-chromium-retry2/error-context.md\n1675:  Retry #3 ───────────────────────────────────────────────────────────────────────────────────────\n1676:  Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveScreenshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n1677:  8 pixels (ratio 0.01 of all image pixels) are different.\n...\n\n1699:  |                      ^\n1700:  12 | }\n1701:  13 |\n1702:  14 | interface TargetPage {\n1703:  at screenshot (/home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:11:22)\n1704:  at /home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:25:3\n1705:  attachment #1: top-1-expected.png (image/png) ──────────────────────────────────────────────────\n1706:  tests/vrt/vrt.test.ts-snapshots/top-1-chromium-linux.png\n1707:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1708:  attachment #2: top-1-actual.png (image/png) ────────────────────────────────────────────────────\n1709:  test-results/vrt-vrt-top-chromium-retry3/top-1-actual.png\n1710:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1711:  attachment #3: top-1-diff.png (image/png) ──────────────────────────────────────────────────────\n1712:  test-results/vrt-vrt-top-chromium-retry3/top-1-diff.png\n1713:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1714:  Error Context: test-results/vrt-vrt-top-chromium-retry3/error-context.md\n1715:  Retry #4 ───────────────────────────────────────────────────────────────────────────────────────\n1716:  Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveScreenshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n1717:  8 pixels (ratio 0.01 of all image pixels) are different.\n...\n\n1739:  |                      ^\n1740:  12 | }\n1741:  13 |\n1742:  14 | interface TargetPage {\n1743:  at screenshot (/home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:11:22)\n1744:  at /home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:25:3\n1745:  attachment #1: top-1-expected.png (image/png) ──────────────────────────────────────────────────\n1746:  tests/vrt/vrt.test.ts-snapshots/top-1-chromium-linux.png\n1747:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1748:  attachment #2: top-1-actual.png (image/png) ────────────────────────────────────────────────────\n1749:  test-results/vrt-vrt-top-chromium-retry4/top-1-actual.png\n1750:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1751:  attachment #3: top-1-diff.png (image/png) ──────────────────────────────────────────────────────\n1752:  test-results/vrt-vrt-top-chromium-retry4/top-1-diff.png\n1753:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1754:  Error Context: test-results/vrt-vrt-top-chromium-retry4/error-context.md\n1755:  Retry #5 ───────────────────────────────────────────────────────────────────────────────────────\n1756:  Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveScreenshot\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n1757:  8 pixels (ratio 0.01 of all image pixels) are different.\n...\n\n1779:  |                      ^\n1780:  12 | }\n1781:  13 |\n1782:  14 | interface TargetPage {\n1783:  at screenshot (/home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:11:22)\n1784:  at /home/runner/work/liam/liam/frontend/internal-packages/e2e/tests/vrt/vrt.test.ts:25:3\n1785:  attachment #1: top-1-expected.png (image/png) ──────────────────────────────────────────────────\n1786:  tests/vrt/vrt.test.ts-snapshots/top-1-chromium-linux.png\n1787:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1788:  attachment #2: top-1-actual.png (image/png) ────────────────────────────────────────────────────\n1789:  test-results/vrt-vrt-top-chromium-retry5/top-1-actual.png\n1790:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1791:  attachment #3: top-1-diff.png (image/png) ──────────────────────────────────────────────────────\n1792:  test-results/vrt-vrt-top-chromium-retry5/top-1-diff.png\n1793:  ────────────────────────────────────────────────────────────────────────────────────────────────\n1794:  Error Context: test-results/vrt-vrt-top-chromium-retry5/error-context.md\n1795:  1 failed\n1796:  [chromium] › tests/vrt/vrt.test.ts:24:5 › top ──────────────────────────────────────────────────\n1797:  16 passed (1.6m)\n1798:  ##[error]Process completed with exit code 1.\n1799:  ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02\n\n```\n</details></td></tr></table>"
+    },
+    {
+      "actor": "MH4GF",
+      "commit_id": null,
+      "created_at": "2025-06-19T07:58:34Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "MH4GF",
+      "commit_id": "66e1154cc503300568cefde945643c73517f350c",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_10",
+      "message": "fix(storybook): update Vercel build command to use monorepo structure\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>"
+    }
+  ]
+}

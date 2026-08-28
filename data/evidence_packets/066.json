@@ -1,0 +1,171 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "UNAVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "UNAVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "066",
+  "ci": [],
+  "comments": [],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan",
+      "observed_at": null,
+      "sha": "f5e4985833a8b08b7e86b1004f73521b128bbbaf"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "copilot/fix-250272",
+    "base_sha": "12a7010ef2deffce4072c51e1b610cd8ec92576c",
+    "body": "## Problem\n\nChat session titles were only showing the first 50 characters of the initial message, making it difficult for users to distinguish between different chat sessions, especially when multiple sessions started with similar text.\n\nFor example, multiple sessions starting with \"hello\" would all show the same title \"hello\", providing no indication of the session's content or length.\n\n## Solution\n\nModified `ChatModel.getDefaultTitle()` to include the message count when there are multiple messages in a session:\n\n- **Single message sessions**: Continue to show just the first message (unchanged for backward compatibility)\n- **Multi-message sessions**: Show format `\"<first_message> : Chat session with <count> messages\"`\n\n## Examples\n\n```typescript\n// Before: All sessions show just \"hello\"\ngetDefaultTitle([{message: {text: \"hello\"}}]) // → \"hello\"\ngetDefaultTitle([{message: {text: \"hello\"}}, {message: {text: \"how are you?\"}}]) // → \"hello\"\n\n// After: Multi-message sessions include count\ngetDefaultTitle([{message: {text: \"hello\"}}]) // → \"hello\" (unchanged)\ngetDefaultTitle([{message: {text: \"hello\"}}, {message: {text: \"how are you?\"}}]) // → \"hello : Chat session with 2 messages\"\n```\n\n## Implementation Details\n\n- Maintains 50-character limit for titles\n- Truncates first message with ellipsis when necessary to fit count suffix\n- Added proper localization support for the \"Chat session with {0} messages\" string\n- Preserves backward compatibility for single-message sessions\n- Handles edge cases: empty messages, multiline messages, string vs object message formats\n\n## Testing\n\nAdded comprehensive test coverage including:\n- Single vs multi-message scenarios\n- Long message truncation with count preservation\n- Edge cases (empty messages, multiline text)\n- Backward compatibility verification\n- String and object message format handling\n\nThis change improves the user experience by making chat session titles more informative and helping users distinguish between different conversations in their chat history.\n\n> [!WARNING]\n>\n> <details>\n> <summary>Firewall rules blocked me from connecting to one or more addresses</summary>\n>\n> #### I tried to connect to the following addresses, but was blocked by firewall rules:\n>\n> - `electronjs.org`\n>   - Triggering command: `node-gyp                                                                           ` (dns block)\n>\n> If you need me to access, download, or install something from one of these locations, you can either:\n>\n> - Configure [Actions setup steps](https://gh.io/copilot/actions-setup-steps) to set up my environment, which run before the firewall is enabled\n> - Add the appropriate URLs or hosts to my [firewall allow list](https://gh.io/copilot/firewall-config)\n>\n> </details>\n\n\n\n<!-- START COPILOT CODING AGENT TIPS -->\n---\n\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+    "closed_at": "2025-06-25T22:01:37Z",
+    "created_at": "2025-06-25T22:00:46Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-62accdfd-efac-432d-a56d-6baca432d4d8",
+    "head_sha": "f5e4985833a8b08b7e86b1004f73521b128bbbaf",
+    "merged_at": null,
+    "state": "closed",
+    "title": "Fix chat session title formatting to include message count for multi-message sessions"
+  },
+  "pr_diff": null,
+  "pr_number": 252454,
+  "pr_url": "https://github.com/microsoft/vscode/pull/252454",
+  "repo": "microsoft/vscode",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-25T22:00:47Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-25T22:00:47Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "osortega",
+      "commit_id": null,
+      "created_at": "2025-06-25T22:00:49Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "osortega",
+      "commit_id": null,
+      "created_at": "2025-06-25T22:01:37Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-25T22:14:14Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-25T22:14:21Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "osortega",
+      "commit_id": null,
+      "created_at": "2025-06-25T22:14:22Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "f5e4985833a8b08b7e86b1004f73521b128bbbaf",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_08",
+      "message": "Initial plan"
+    }
+  ]
+}

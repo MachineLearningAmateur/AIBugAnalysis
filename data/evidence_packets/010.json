@@ -1,0 +1,234 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "UNAVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "010",
+  "ci": [],
+  "comments": [],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan",
+      "observed_at": null,
+      "sha": "ae9f838da0fc02230595d973badee88a698cdd03"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_02",
+      "message": "Fix null pointer dereference in set_ssl_ctx function\n\nCo-authored-by: ggarber <512252+ggarber@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "a0667e8e855c8979e5ba81961f4280902d9c0431"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "Hello, I find the function create_ioa_engine could return null pointer.\nhttps://github.com/coturn/coturn/blob/5ab95e1a5aa9b79f8034df67a4e6aafd54cf9daa/src/apps/relay/ns_ioalib_engine_impl.c#L364\nAnd this function is called in setup_relay_server at line 1634, and the return value will be used as the first parameter of set_ssl_ctx at line with no null check.\nhttps://github.com/coturn/coturn/blob/5ab95e1a5aa9b79f8034df67a4e6aafd54cf9daa/src/apps/relay/netengine.c#L1626-L1642\nWhile the set_ssl_ctx function may try to dereferance the null pointer at line 350.\nhttps://github.com/coturn/coturn/blob/5ab95e1a5aa9b79f8034df67a4e6aafd54cf9daa/src/apps/relay/netengine.c#L342-L350\nAnd the samilar situation in the function  create_new_listener_engine.\nhttps://github.com/coturn/coturn/blob/5ab95e1a5aa9b79f8034df67a4e6aafd54cf9daa/src/apps/relay/netengine.c#L940-L960",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 1718,
+      "state": "closed",
+      "title": "Null pointer dereferance may happen due to no null check for the return value of create_ioa_engine.",
+      "url": "https://github.com/coturn/coturn/issues/1718"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "master",
+    "base_sha": "99984fbccdfb5a84d06b71a3720d7b04cea3ab95",
+    "body": "This PR fixes a null pointer dereference vulnerability where `set_ssl_ctx()` could crash when passed a NULL engine handle.\n\n## Problem\n\nThe `create_ioa_engine()` function can return NULL when invalid parameters are provided:\n\n```c\nif (!relays_number || !relay_addrs || !tp) {\n  TURN_LOG_FUNC(TURN_LOG_LEVEL_ERROR, \"%s: Cannot create TURN engine\\n\", __FUNCTION__);\n  return NULL;\n}\n```\n\nHowever, two calling functions don't check for NULL before passing the result to `set_ssl_ctx()`:\n\n1. **`setup_relay_server()`** (line 1646):\n   ```c\n   rs->ioa_eng = create_ioa_engine(...);\n   set_ssl_ctx(rs->ioa_eng, &turn_params);  // Potential NULL dereference\n   ```\n\n2. **`create_new_listener_engine()`** (line 955):\n   ```c\n   ioa_engine_handle e = create_ioa_engine(...);\n   set_ssl_ctx(e, &turn_params);  // Potential NULL dereference\n   ```\n\nThe `set_ssl_ctx()` function then dereferences the engine parameter without checking:\n```c\nstruct event_base *base = e->event_base;  // Crashes if e is NULL\n```\n\n## Solution\n\nAdded a simple null check at the beginning of `set_ssl_ctx()`:\n\n```c\nvoid set_ssl_ctx(ioa_engine_handle e, turn_params_t *params) {\n  if (!e) {\n    return;\n  }\n  // ... rest of function unchanged\n}\n```\n\n## Impact\n\n- ✅ Prevents crashes when `create_ioa_engine()` fails due to invalid configuration\n- ✅ Minimal change with no functional impact on normal operation\n- ✅ All existing tests continue to pass\n- ✅ Follows defensive programming best practices\n\nFixes #1718.\n\n> [!WARNING]\n>\n> <details>\n> <summary>Firewall rules blocked me from connecting to one or more addresses</summary>\n>\n> #### I tried to connect to the following addresses, but was blocked by firewall rules:\n>\n> - `esm.ubuntu.com`\n>   - Triggering command: `/usr/lib/apt/methods/https` (dns block)\n>\n> If you need me to access, download, or install something from one of these locations, you can either:\n>\n> - Configure [Actions setup steps](https://gh.io/copilot/actions-setup-steps) to set up my environment, which run before the firewall is enabled\n> - Add the appropriate URLs or hosts to my [firewall allow list](https://gh.io/copilot/firewall-config)\n>\n> </details>\n\n\n\n<!-- START COPILOT CODING AGENT TIPS -->\n---\n\n💬 Share your feedback on Copilot coding agent for the chance to win a $200 gift card! Click [here](https://survey.alchemer.com/s3/8343779/Copilot-Coding-agent) to start the survey.",
+    "closed_at": "2025-07-11T10:03:31Z",
+    "created_at": "2025-07-10T13:37:35Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-1718",
+    "head_sha": "a0667e8e855c8979e5ba81961f4280902d9c0431",
+    "merged_at": null,
+    "state": "closed",
+    "title": "Fix null pointer dereference in set_ssl_ctx function"
+  },
+  "pr_diff": {
+    "content": "diff --git a/src/apps/relay/netengine.c b/src/apps/relay/netengine.c\nindex 2f83f177b..30eea7f3a 100644\n--- a/src/apps/relay/netengine.c\n+++ b/src/apps/relay/netengine.c\n@@ -340,6 +340,10 @@ static void update_ssl_ctx(evutil_socket_t sock, short events, update_ssl_ctx_cb\n }\n \n void set_ssl_ctx(ioa_engine_handle e, turn_params_t *params) {\n+  if (!e) {\n+    return;\n+  }\n+  \n   update_ssl_ctx_cb_args_t *args = (update_ssl_ctx_cb_args_t *)malloc(sizeof(update_ssl_ctx_cb_args_t));\n   args->engine = e;\n   args->params = params;\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 1719,
+  "pr_url": "https://github.com/coturn/coturn/pull/1719",
+  "repo": "coturn/coturn",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-10T13:37:35Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-10T13:37:36Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "ggarber",
+      "commit_id": null,
+      "created_at": "2025-07-10T13:37:37Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-10T13:49:09Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "ggarber",
+      "commit_id": null,
+      "created_at": "2025-07-10T13:49:16Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-10T13:49:16Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "ggarber",
+      "commit_id": null,
+      "created_at": "2025-07-11T10:03:31Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "ggarber",
+      "commit_id": null,
+      "created_at": "2025-07-11T10:03:37Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "ae9f838da0fc02230595d973badee88a698cdd03",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_09",
+      "message": "Initial plan"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "a0667e8e855c8979e5ba81961f4280902d9c0431",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_10",
+      "message": "Fix null pointer dereference in set_ssl_ctx function\n\nCo-authored-by: ggarber <512252+ggarber@users.noreply.github.com>"
+    }
+  ]
+}

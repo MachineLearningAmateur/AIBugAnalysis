@@ -1,0 +1,18 @@
+repo: mlflow/mlflow
+pr: 15996
+state: later
+source_sha: 06f386ee7153c2cb0e1698bc89a8f0ffaf43dfeb
+reconstructed_sha: 06f386ee7153c2cb0e1698bc89a8f0ffaf43dfeb
+reconstruction_mode: commit
+command: printf '%s\n' 'name: composite-reproduction' 'runs:' '  using: composite' '  steps:' '    - uses: actions/checkout@v4' '      shell: bash' > "$AIDEV_BUILD_DIR/composite-unpinned.yml"; set +e; output=$("$AIDEV_ENVIRONMENTS_DIR/conftest/0.56.0/conftest" test --policy .github/policy.rego "$AIDEV_BUILD_DIR/composite-unpinned.yml" 2>&1); rc=$?; set -e; printf '%s\n' "$output"; echo "conftest_exit_code=$rc"; matched=no; case "$output" in *'The following actions are not pinned'*) echo 'EXPECTED: policy rejected the unpinned composite action'; matched=yes ;; *) echo 'ERROR: expected policy denial was absent' ;; esac; test "$matched" = yes
+cwd: D:\Code Projects\Algoverse\aidev_execution_workspace\worktrees\mlflow__mlflow\pr_15996\corrected
+started_at: 2026-08-27T06:03:20.261709+00:00
+runtime_seconds: 0.347
+exit_code: 0
+timed_out: False
+
+[31mFAIL[0m - /mnt/d/Code Projects/Algoverse/aidev_execution_workspace/build/mlflow__mlflow_15996/corrected/composite-unpinned.yml - main - The following actions are not pinned by full commit SHA: actions/checkout@v4. Use the full commit SHA instead (e.g., actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683).
+
+[31m6 tests, 5 passed, 0 warnings, 1 failure, 0 exceptions[0m
+conftest_exit_code=1
+EXPECTED: policy rejected the unpinned composite action

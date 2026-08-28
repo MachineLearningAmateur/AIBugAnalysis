@@ -1,0 +1,67 @@
+repo: bespokelabsai/curator
+pr: 305
+state: later
+source_sha: 4cc48b11044274c6ff8548d5ad65a0e3c33479d3
+reconstructed_sha: 4cc48b11044274c6ff8548d5ad65a0e3c33479d3
+reconstruction_mode: commit
+command: uv run --python 3.11 --with-editable . --with pytest pytest -q "%AIDEV_RESEARCH_ROOT%\data\execution_tests\bespokelabsai__curator_305\test_type_annotated_parse.py"
+cwd: D:\Code Projects\Algoverse\aidev_execution_workspace\worktrees\bespokelabsai__curator\pr_305\corrected
+started_at: 2026-08-27T14:59:20.489372+00:00
+runtime_seconds: 51.047
+exit_code: 0
+timed_out: False
+
+Using CPython 3.11.9 interpreter at: C:\Users\perso\AppData\Local\Programs\Python\Python311\python.exe
+Creating virtual environment at: D:\Code Projects\Algoverse\aidev_execution_workspace\environments\bespokelabsai__curator_305\corrected
+warning: No `requires-python` value found in the workspace. Defaulting to `>=3.11`.
+   Building bespokelabs-curator @ file:///D:/Code%20Projects/Algoverse/aidev_execution_workspace/worktrees/bespokelabsai__curator/pr_305/corrected
+Downloading networkx (2.0MiB)
+Downloading virtualenv (5.1MiB)
+Downloading grpcio (4.9MiB)
+Downloading mistral-common (6.2MiB)
+Downloading cryptography (3.7MiB)
+Downloading sympy (5.9MiB)
+Downloading torch (193.7MiB)
+Downloading torchvision (1.5MiB)
+Downloading opencv-python-headless (37.6MiB)
+Downloading transformers (11.5MiB)
+Downloading sentencepiece (1.2MiB)
+Downloading numpy (15.1MiB)
+Downloading py-spy (1.8MiB)
+Downloading ray (27.6MiB)
+Downloading pycountry (7.7MiB)
+      Built bespokelabs-curator @ file:///D:/Code%20Projects/Algoverse/aidev_execution_workspace/worktrees/bespokelabsai__curator/pr_305/corrected
+ Downloaded sentencepiece
+ Downloaded torchvision
+ Downloaded py-spy
+ Downloaded networkx
+ Downloaded cryptography
+ Downloaded virtualenv
+ Downloaded grpcio
+ Downloaded mistral-common
+   Building vllm==0.6.6.post1
+ Downloaded sympy
+ Downloaded pycountry
+ Downloaded transformers
+ Downloaded numpy
+ Downloaded opencv-python-headless
+ Downloaded ray
+ Downloaded torch
+      Built vllm==0.6.6.post1
+Installed 156 packages in 6.93s
+.                                                                        [100%]
+============================== warnings summary ===============================
+..\..\..\..\dependency_cache\uv\archive-v0\dCPLJC6CJFzkoN2c\Lib\site-packages\litellm\proxy\_types.py:1418
+  D:\Code Projects\Algoverse\aidev_execution_workspace\dependency_cache\uv\archive-v0\dCPLJC6CJFzkoN2c\Lib\site-packages\litellm\proxy\_types.py:1418: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.13/migration/
+    class UserAPIKeyAuth(
+
+..\..\..\..\dependency_cache\uv\archive-v0\dCPLJC6CJFzkoN2c\Lib\site-packages\litellm\utils.py:145
+  D:\Code Projects\Algoverse\aidev_execution_workspace\dependency_cache\uv\archive-v0\dCPLJC6CJFzkoN2c\Lib\site-packages\litellm\utils.py:145: DeprecationWarning: open_text is deprecated. Use files() instead. Refer to https://importlib-resources.readthedocs.io/en/latest/using.html#migrating-from-legacy for migration advice.
+    with resources.open_text(
+
+src\bespokelabs\curator\request_processor\config.py:10
+  D:\Code Projects\Algoverse\aidev_execution_workspace\worktrees\bespokelabsai__curator\pr_305\corrected\src\bespokelabs\curator\request_processor\config.py:10: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.13/migration/
+    class RequestProcessorConfig(BaseModel):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1 passed, 3 warnings in 7.93s

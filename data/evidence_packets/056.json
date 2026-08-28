@@ -1,0 +1,648 @@
+{
+  "availability": {
+    "ci": "AVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "056",
+  "ci": [
+    {
+      "completed_at": "2025-07-16T19:23:43Z",
+      "conclusion": "success",
+      "created_at": "2025-07-16T19:23:35Z",
+      "description": null,
+      "evidence_id": "CI_01",
+      "kind": "check_run",
+      "name": "setup",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416619/job/46124471044"
+    },
+    {
+      "completed_at": "2025-07-16T19:27:54Z",
+      "conclusion": "success",
+      "created_at": "2025-07-16T19:23:39Z",
+      "description": null,
+      "evidence_id": "CI_02",
+      "kind": "check_run",
+      "name": "bundling",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416617/job/46124471120"
+    },
+    {
+      "completed_at": "2025-07-16T19:27:57Z",
+      "conclusion": "failure",
+      "created_at": "2025-07-16T19:23:43Z",
+      "description": null,
+      "evidence_id": "CI_03",
+      "kind": "check_run",
+      "name": "Firebase",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416626/job/46124471022"
+    },
+    {
+      "completed_at": "2025-07-16T19:30:58Z",
+      "conclusion": "success",
+      "created_at": "2025-07-16T19:23:43Z",
+      "description": null,
+      "evidence_id": "CI_04",
+      "kind": "check_run",
+      "name": "Lint",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416604/job/46124483907"
+    },
+    {
+      "completed_at": "2025-07-16T19:23:43Z",
+      "conclusion": "skipped",
+      "created_at": "2025-07-16T19:23:43Z",
+      "description": null,
+      "evidence_id": "CI_05",
+      "kind": "check_run",
+      "name": "approve",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416619/job/46124489155"
+    },
+    {
+      "completed_at": "2025-07-16T19:38:33Z",
+      "conclusion": "success",
+      "created_at": "2025-07-16T19:23:44Z",
+      "description": null,
+      "evidence_id": "CI_06",
+      "kind": "check_run",
+      "name": "Run the latest migration",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416630/job/46124487692"
+    },
+    {
+      "completed_at": "2025-07-16T19:25:00Z",
+      "conclusion": "failure",
+      "created_at": "2025-07-16T19:23:44Z",
+      "description": null,
+      "evidence_id": "CI_07",
+      "kind": "check_run",
+      "name": "Tests result",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416615/job/46124471085"
+    },
+    {
+      "completed_at": "2025-07-16T19:33:06Z",
+      "conclusion": "success",
+      "created_at": "2025-07-16T19:23:46Z",
+      "description": null,
+      "evidence_id": "CI_08",
+      "kind": "check_run",
+      "name": "Cypress / Component Testing",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416625/job/46124488082"
+    },
+    {
+      "completed_at": "2025-07-16T19:25:13Z",
+      "conclusion": "success",
+      "created_at": "2025-07-16T19:24:06Z",
+      "description": null,
+      "evidence_id": "CI_09",
+      "kind": "check_run",
+      "name": "Build packages",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416609/job/46124488165"
+    },
+    {
+      "completed_at": "2025-07-16T19:29:44Z",
+      "conclusion": "failure",
+      "created_at": "2025-07-16T19:25:05Z",
+      "description": null,
+      "evidence_id": "CI_10",
+      "kind": "check_run",
+      "name": "Build demo",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416625/job/46124488103"
+    },
+    {
+      "completed_at": "2025-07-16T19:33:28Z",
+      "conclusion": "failure",
+      "created_at": "2025-07-16T19:25:15Z",
+      "description": null,
+      "evidence_id": "CI_11",
+      "kind": "check_run",
+      "name": "Prerender of demo application",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416609/job/46124488205"
+    },
+    {
+      "completed_at": "2025-07-16T19:29:44Z",
+      "conclusion": "skipped",
+      "created_at": "2025-07-16T19:29:45Z",
+      "description": null,
+      "evidence_id": "CI_12",
+      "kind": "check_run",
+      "name": "Playwright / ${{ matrix.shard.os }} / ${{ matrix.shard.index }} of ${{ matrix.shard.total }}",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416625/job/46124865704"
+    },
+    {
+      "completed_at": "2025-07-16T19:29:49Z",
+      "conclusion": "success",
+      "created_at": "2025-07-16T19:29:46Z",
+      "description": null,
+      "evidence_id": "CI_13",
+      "kind": "check_run",
+      "name": "Playwright E2E Tests matrix result",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416625/job/46124865682"
+    },
+    {
+      "completed_at": "2025-07-16T19:33:06Z",
+      "conclusion": "skipped",
+      "created_at": "2025-07-16T19:33:06Z",
+      "description": null,
+      "evidence_id": "CI_14",
+      "kind": "check_run",
+      "name": "E2E result",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16328416625/job/46125083672"
+    },
+    {
+      "completed_at": "2025-07-17T09:10:36Z",
+      "conclusion": "success",
+      "created_at": "2025-07-17T09:09:59Z",
+      "description": null,
+      "evidence_id": "CI_15",
+      "kind": "check_run",
+      "name": "delete-firebase-channels",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16341023873/job/46163425444"
+    },
+    {
+      "completed_at": "2025-07-17T09:10:06Z",
+      "conclusion": "success",
+      "created_at": "2025-07-17T09:09:59Z",
+      "description": null,
+      "evidence_id": "CI_16",
+      "kind": "check_run",
+      "name": "purge-cache",
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "status": "completed",
+      "target_url": "https://github.com/taiga-family/taiga-ui/actions/runs/16341023873/job/46163425312"
+    }
+  ],
+  "comments": [
+    {
+      "body": "<!-- screenshot-bot-id: test-report -->\n\n# Pull request was closed :heavy_check_mark:\n\nAll saved screenshots (for current PR) were deleted :wastebasket:",
+      "created_at": "2025-07-16T16:12:07Z",
+      "evidence_id": "COMMENT_01",
+      "user": "lumberjack-bot[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "\nView your [CI Pipeline Execution ↗](https://cloud.nx.app/cipes/6877fc7a18e48330a3305589?utm_source=pull-request&utm_medium=comment) for commit 6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea\n\n| Command | Status | Duration | Result |\n|---------|--------|----------:|--------|\n| `nx build demo` | ❌ Failed | 3m 48s | [View ↗](https://cloud.nx.app/runs/y8KfX79MVy?utm_source=pull-request&utm_medium=comment) |\n| `nx component-test demo-cypress` | ✅ Succeeded | 3m 16s | [View ↗](https://cloud.nx.app/runs/3d2dazm87Z?utm_source=pull-request&utm_medium=comment) |\n| `nx type-check demo-playwright` | ✅ Succeeded | 6s | [View ↗](https://cloud.nx.app/runs/WIh3DXbspU?utm_source=pull-request&utm_medium=comment) |\n\n\n---\n\n☁️ [Nx Cloud](https://cloud.nx.app?utm_source=pull-request&utm_medium=comment) last updated this comment at `2025-07-16 19:38:59` UTC\n\n<!-- NX_CLOUD_APP_COMMENT_END -->",
+      "created_at": "2025-07-16T19:16:40Z",
+      "evidence_id": "COMMENT_02",
+      "user": "nx-cloud[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "@copilot I see you later",
+      "created_at": "2025-07-17T09:09:53Z",
+      "evidence_id": "COMMENT_03",
+      "user": "splincode",
+      "user_type": "User"
+    }
+  ],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan",
+      "observed_at": null,
+      "sha": "21c9ae840a93c58e352d6b9dc6e4ee7709a65ebd"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_02",
+      "message": "Initial analysis of tuiHintDirection issue in charts\n\nCo-authored-by: splincode <12021443+splincode@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "23d1673e1c2b8633a4c4ee79b61ab8e4e6bdbf95"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_03",
+      "message": "Changes before error encountered\n\nCo-authored-by: splincode <12021443+splincode@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "02b8bb09fe2dda78972a5ed6832a8d6be9ffc0be"
+    },
+    {
+      "author": "taiga-family-bot",
+      "committer": "github-actions[bot]",
+      "evidence_id": "COMMIT_04",
+      "message": "chore: apply changes after linting [bot]",
+      "observed_at": null,
+      "sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_03"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_01"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_02"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_03"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_04"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_05"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_06"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_07"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_08"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_09"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_10"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_11"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_12"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_13"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_14"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_15"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_16"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "\n### Discussed in https://github.com/orgs/taiga-family/discussions/11271\n\n**Reproduction:**\nhttps://stackblitz.com/edit/angular-rdhdm2tm-krkpnchn",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 11274,
+      "state": "open",
+      "title": "🐞 - `tuiHintDirection` is ignored in charts",
+      "url": "https://github.com/taiga-family/taiga-ui/issues/11274"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "053a53c48686d19ea6e4cfdc42621671ad61f5f6",
+    "body": "Analyzing and fixing `tuiHintDirection` being ignored in chart components.\n\n**Issue Analysis:**\nThe chart components (TuiLineChart, TuiBarChart, TuiPieChart) use `tuiHintOptionsProvider` in their `viewProviders` which sets hardcoded default directions, but they don't expose `tuiHintDirection` as an input or pass it through to their hint directives.\n\n**Plan:**\n- [x] Analyze the issue and understand the codebase structure\n- [x] Identify affected chart components (line-chart, bar-chart, pie-chart, line-days-chart)\n- [ ] Add `tuiHintDirection` input to affected chart components  \n- [ ] Forward the direction input to hint directives in templates\n- [ ] Ensure default providers don't override user-specified directions\n- [ ] Create/update tests to verify the fix\n- [ ] Build and validate changes\n\n**Root Cause:**\nChart components don't expose `tuiHintDirection` as inputs and their templates don't pass direction to hint directives. The `tuiHintOptionsProvider` sets hardcoded defaults that override user input.\n\nFixes #11274.\n\n<!-- START COPILOT CODING AGENT TIPS -->\n---\n\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+    "closed_at": "2025-07-17T09:09:53Z",
+    "created_at": "2025-07-16T16:12:02Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-11274",
+    "head_sha": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+    "merged_at": null,
+    "state": "closed",
+    "title": "[WIP] 🐞 - `tuiHintDirection` is ignored in charts"
+  },
+  "pr_diff": {
+    "content": "diff --git a/package-lock.json b/package-lock.json\nindex ec468f6b66329..956b2502c2b6e 100644\n--- a/package-lock.json\n+++ b/package-lock.json\n@@ -39532,8 +39532,8 @@\n                 \"@angular/common\": \">=16.0.0\",\n                 \"@angular/core\": \">=16.0.0\",\n                 \"@ng-web-apis/common\": \"^4.12.0\",\n-                \"@taiga-ui/cdk\": \"^4.44.0\",\n-                \"@taiga-ui/core\": \"^4.44.0\",\n+                \"@taiga-ui/cdk\": \"^4.45.0\",\n+                \"@taiga-ui/core\": \"^4.45.0\",\n                 \"@taiga-ui/polymorpheus\": \"^4.9.0\",\n                 \"tslib\": \">=2.8.1\"\n             }\n@@ -39550,10 +39550,10 @@\n                 \"@maskito/core\": \"^3.10.0\",\n                 \"@maskito/kit\": \"^3.10.0\",\n                 \"@ng-web-apis/common\": \"^4.12.0\",\n-                \"@taiga-ui/cdk\": \"^4.44.0\",\n-                \"@taiga-ui/core\": \"^4.44.0\",\n-                \"@taiga-ui/i18n\": \"^4.44.0\",\n-                \"@taiga-ui/kit\": \"^4.44.0\",\n+                \"@taiga-ui/cdk\": \"^4.45.0\",\n+                \"@taiga-ui/core\": \"^4.45.0\",\n+                \"@taiga-ui/i18n\": \"^4.45.0\",\n+                \"@taiga-ui/kit\": \"^4.45.0\",\n                 \"@taiga-ui/polymorpheus\": \"^4.9.0\",\n                 \"rxjs\": \">=7.0.0\",\n                 \"tslib\": \">=2.8.1\"\n@@ -39573,11 +39573,11 @@\n                 \"@angular/forms\": \">=16.0.0\",\n                 \"@angular/router\": \">=16.0.0\",\n                 \"@ng-web-apis/common\": \"^4.12.0\",\n-                \"@taiga-ui/addon-mobile\": \"^4.44.0\",\n-                \"@taiga-ui/cdk\": \"^4.44.0\",\n-                \"@taiga-ui/core\": \"^4.44.0\",\n-                \"@taiga-ui/kit\": \"^4.44.0\",\n-                \"@taiga-ui/legacy\": \"^4.44.0\",\n+                \"@taiga-ui/addon-mobile\": \"^4.45.0\",\n+                \"@taiga-ui/cdk\": \"^4.45.0\",\n+                \"@taiga-ui/core\": \"^4.45.0\",\n+                \"@taiga-ui/kit\": \"^4.45.0\",\n+                \"@taiga-ui/legacy\": \"^4.45.0\",\n                 \"@taiga-ui/polymorpheus\": \"^4.9.0\",\n                 \"markdown-it\": \"^14.1.0\",\n                 \"ngx-highlightjs\": \"^10.0.0\",\n@@ -39593,10 +39593,10 @@\n                 \"@angular/common\": \">=16.0.0\",\n                 \"@angular/core\": \">=16.0.0\",\n                 \"@ng-web-apis/common\": \"^4.12.0\",\n-                \"@taiga-ui/cdk\": \"^4.44.0\",\n-                \"@taiga-ui/core\": \"^4.44.0\",\n-                \"@taiga-ui/kit\": \"^4.44.0\",\n-                \"@taiga-ui/layout\": \"^4.44.0\",\n+                \"@taiga-ui/cdk\": \"^4.45.0\",\n+                \"@taiga-ui/core\": \"^4.45.0\",\n+                \"@taiga-ui/kit\": \"^4.45.0\",\n+                \"@taiga-ui/layout\": \"^4.45.0\",\n                 \"@taiga-ui/polymorpheus\": \"^4.9.0\",\n                 \"rxjs\": \">=7.0.0\",\n                 \"tslib\": \">=2.8.1\"\n@@ -39610,10 +39610,10 @@\n                 \"@angular/common\": \">=16.0.0\",\n                 \"@angular/core\": \">=16.0.0\",\n                 \"@ng-web-apis/intersection-observer\": \"^4.12.0\",\n-                \"@taiga-ui/cdk\": \"^4.44.0\",\n-                \"@taiga-ui/core\": \"^4.44.0\",\n-                \"@taiga-ui/i18n\": \"^4.44.0\",\n-                \"@taiga-ui/kit\": \"^4.44.0\",\n+                \"@taiga-ui/cdk\": \"^4.45.0\",\n+                \"@taiga-ui/core\": \"^4.45.0\",\n+                \"@taiga-ui/i18n\": \"^4.45.0\",\n+                \"@taiga-ui/kit\": \"^4.45.0\",\n                 \"@taiga-ui/polymorpheus\": \"^4.9.0\",\n                 \"rxjs\": \">=7.0.0\",\n                 \"tslib\": \">=2.8.1\"\n@@ -39668,9 +39668,9 @@\n                 \"@angular/router\": \">=16.0.0\",\n                 \"@ng-web-apis/common\": \"^4.12.0\",\n                 \"@ng-web-apis/mutation-observer\": \"^4.12.0\",\n-                \"@taiga-ui/cdk\": \"^4.44.0\",\n+                \"@taiga-ui/cdk\": \"^4.45.0\",\n                 \"@taiga-ui/event-plugins\": \"^4.6.0\",\n-                \"@taiga-ui/i18n\": \"^4.44.0\",\n+                \"@taiga-ui/i18n\": \"^4.45.0\",\n                 \"@taiga-ui/polymorpheus\": \"^4.9.0\",\n                 \"rxjs\": \">=7.0.0\",\n                 \"tslib\": \">=2.8.1\"\n@@ -39860,10 +39860,10 @@\n             \"peerDependencies\": {\n                 \"@angular/common\": \">=16.0.0\",\n                 \"@angular/core\": \">=16.0.0\",\n-                \"@taiga-ui/addon-commerce\": \"^4.44.0\",\n-                \"@taiga-ui/cdk\": \"^4.44.0\",\n-                \"@taiga-ui/core\": \"^4.44.0\",\n-                \"@taiga-ui/kit\": \"^4.44.0\",\n+                \"@taiga-ui/addon-commerce\": \"^4.45.0\",\n+                \"@taiga-ui/cdk\": \"^4.45.0\",\n+                \"@taiga-ui/core\": \"^4.45.0\",\n+                \"@taiga-ui/kit\": \"^4.45.0\",\n                 \"@taiga-ui/polymorpheus\": \"^4.9.0\",\n                 \"rxjs\": \">=7.0.0\",\n                 \"tslib\": \">=2.8.1\"\n@@ -39921,9 +39921,9 @@\n                 \"@ng-web-apis/intersection-observer\": \"^4.12.0\",\n                 \"@ng-web-apis/mutation-observer\": \"^4.12.0\",\n                 \"@ng-web-apis/resize-observer\": \"^4.12.0\",\n-                \"@taiga-ui/cdk\": \"^4.44.0\",\n-                \"@taiga-ui/core\": \"^4.44.0\",\n-                \"@taiga-ui/i18n\": \"^4.44.0\",\n+                \"@taiga-ui/cdk\": \"^4.45.0\",\n+                \"@taiga-ui/core\": \"^4.45.0\",\n+                \"@taiga-ui/i18n\": \"^4.45.0\",\n                 \"@taiga-ui/polymorpheus\": \"^4.9.0\",\n                 \"rxjs\": \">=7.0.0\",\n                 \"tslib\": \">=2.8.1\"\n@@ -39936,9 +39936,9 @@\n             \"peerDependencies\": {\n                 \"@angular/common\": \">=16.0.0\",\n                 \"@angular/core\": \">=16.0.0\",\n-                \"@taiga-ui/cdk\": \"^4.44.0\",\n-                \"@taiga-ui/core\": \"^4.44.0\",\n-                \"@taiga-ui/kit\": \"^4.44.0\",\n+                \"@taiga-ui/cdk\": \"^4.45.0\",\n+                \"@taiga-ui/core\": \"^4.45.0\",\n+                \"@taiga-ui/kit\": \"^4.45.0\",\n                 \"@taiga-ui/polymorpheus\": \"^4.9.0\",\n                 \"rxjs\": \">=7.0.0\",\n                 \"tslib\": \">=2.8.1\"\n@@ -39957,8 +39957,8 @@\n             \"name\": \"@taiga-ui/styles\",\n             \"version\": \"4.45.0\",\n             \"peerDependencies\": {\n-                \"@taiga-ui/cdk\": \"^4.44.0\",\n-                \"@taiga-ui/core\": \"^4.44.0\",\n+                \"@taiga-ui/cdk\": \"^4.45.0\",\n+                \"@taiga-ui/core\": \"^4.45.0\",\n                 \"tslib\": \">=2.8.1\"\n             }\n         },\n@@ -39970,7 +39970,7 @@\n                 \"@taiga-ui/cdk\": \"^4.45.0\"\n             },\n             \"peerDependencies\": {\n-                \"@taiga-ui/cdk\": \"^4.44.0\",\n+                \"@taiga-ui/cdk\": \"^4.45.0\",\n                 \"tslib\": \">=2.8.1\"\n             }\n         },\n@@ -39984,7 +39984,7 @@\n                 \"ts-jest\": \"29.4.0\"\n             },\n             \"peerDependencies\": {\n-                \"@taiga-ui/cdk\": \"^4.44.0\",\n+                \"@taiga-ui/cdk\": \"^4.45.0\",\n                 \"resize-observer-polyfill\": \">=1.5.1\",\n                 \"tslib\": \">=2.8.1\"\n             }\ndiff --git a/projects/addon-charts/components/bar-chart/bar-chart.component.ts b/projects/addon-charts/components/bar-chart/bar-chart.component.ts\nindex 1aa3f175d9d07..d6ba694d3b4eb 100644\n--- a/projects/addon-charts/components/bar-chart/bar-chart.component.ts\n+++ b/projects/addon-charts/components/bar-chart/bar-chart.component.ts\n@@ -16,6 +16,7 @@ import {tuiInjectId} from '@taiga-ui/cdk/services';\n import type {TuiContext, TuiMapper} from '@taiga-ui/cdk/types';\n import {tuiSum} from '@taiga-ui/cdk/utils/math';\n import {tuiPure} from '@taiga-ui/cdk/utils/miscellaneous';\n+import type {TuiHintDirection} from '@taiga-ui/core/directives/hint';\n import {\n     TuiHint,\n     TuiHintHover,\n@@ -54,6 +55,9 @@ export class TuiBarChart {\n     @Input()\n     public collapsed = false;\n \n+    @Input()\n+    public tuiHintDirection: TuiHintDirection | TuiHintDirection[] | null = null;\n+\n     @Output()\n     public readonly tapColumn = new EventEmitter<number>();\n \ndiff --git a/projects/addon-charts/components/bar-chart/bar-chart.template.html b/projects/addon-charts/components/bar-chart/bar-chart.template.html\nindex 209679de5a9df..ad5ac01456c9c 100644\n--- a/projects/addon-charts/components/bar-chart/bar-chart.template.html\n+++ b/projects/addon-charts/components/bar-chart/bar-chart.template.html\n@@ -7,6 +7,7 @@\n     [tuiHintAppearance]=\"hintAppearance\"\n     [tuiHintContext]=\"{$implicit: index}\"\n     [tuiHintDescribe]=\"getHintId(index)\"\n+    [tuiHintDirection]=\"tuiHintDirection\"\n     [tuiHintHost]=\"hintHost\"\n     (click)=\"tapColumn.emit(index)\"\n     (keydown.enter)=\"tapColumn.emit(index)\"\ndiff --git a/projects/addon-charts/components/bar-chart/test/bar-chart.component.spec.ts b/projects/addon-charts/components/bar-chart/test/bar-chart.component.spec.ts\nindex 6834933589acf..15f9de75e8f9b 100644\n--- a/projects/addon-charts/components/bar-chart/test/bar-chart.component.spec.ts\n+++ b/projects/addon-charts/components/bar-chart/test/bar-chart.component.spec.ts\n@@ -10,6 +10,7 @@ describe('BarChart', () => {\n         template: `\n             <tui-bar-chart\n                 [max]=\"max\"\n+                [tuiHintDirection]=\"hintDirection\"\n                 [value]=\"value\"\n             />\n         `,\n@@ -25,6 +26,7 @@ describe('BarChart', () => {\n         ];\n \n         public max = NaN;\n+        public hintDirection: any = 'bottom';\n     }\n \n     let fixture: ComponentFixture<Test>;\n@@ -67,4 +69,11 @@ describe('BarChart', () => {\n             ),\n         ).toBe(100);\n     });\n+\n+    it('should accept tuiHintDirection input', () => {\n+        testComponent.hintDirection = 'left';\n+        fixture.detectChanges();\n+\n+        expect(testComponent.component.tuiHintDirection).toBe('left');\n+    });\n });\ndiff --git a/projects/addon-charts/components/line-chart/line-chart.component.ts b/projects/addon-charts/components/line-chart/line-chart.component.ts\nindex 60cca15ad178d..1abc6943bf457 100644\n--- a/projects/addon-charts/components/line-chart/line-chart.component.ts\n+++ b/projects/addon-charts/components/line-chart/line-chart.component.ts\n@@ -20,6 +20,7 @@ import {tuiZoneOptimized} from '@taiga-ui/cdk/observables';\n import {tuiInjectId} from '@taiga-ui/cdk/services';\n import type {TuiStringHandler} from '@taiga-ui/cdk/types';\n import {tuiIsPresent, tuiPure} from '@taiga-ui/cdk/utils/miscellaneous';\n+import type {TuiHintDirection} from '@taiga-ui/core/directives/hint';\n import {\n     TuiHint,\n     TuiHintHover,\n@@ -100,6 +101,9 @@ export class TuiLineChart implements OnChanges {\n     @Input()\n     public dots = this.options.dots;\n \n+    @Input()\n+    public tuiHintDirection: TuiHintDirection | TuiHintDirection[] | null = null;\n+\n     public value: readonly TuiPoint[] = [];\n \n     @Input('value')\ndiff --git a/projects/addon-charts/components/line-chart/line-chart.template.html b/projects/addon-charts/components/line-chart/line-chart.template.html\nindex 85fa1ad697147..d9498d2816bb8 100644\n--- a/projects/addon-charts/components/line-chart/line-chart.template.html\n+++ b/projects/addon-charts/components/line-chart/line-chart.template.html\n@@ -62,6 +62,7 @@\n                 [tuiHint]=\"$any(hintDirective?.hint || hintContent)\"\n                 [tuiHintContext]=\"{$implicit: getImplicit(point), index: index}\"\n                 [tuiHintDescribe]=\"isFocusable ? getHintId(index) : null\"\n+                [tuiHintDirection]=\"tuiHintDirection\"\n                 [tuiHintHost]=\"hintHost\"\n                 (mouseenter)=\"onMouseEnter(index)\"\n             >\ndiff --git a/projects/addon-charts/components/line-days-chart/line-days-chart.component.ts b/projects/addon-charts/components/line-days-chart/line-days-chart.component.ts\nindex a47b6dd4449d5..503b8939cc67e 100644\n--- a/projects/addon-charts/components/line-days-chart/line-days-chart.component.ts\n+++ b/projects/addon-charts/components/line-days-chart/line-days-chart.component.ts\n@@ -22,6 +22,7 @@ import {TuiHoveredService} from '@taiga-ui/cdk/directives/hovered';\n import {tuiZonefree} from '@taiga-ui/cdk/observables';\n import type {TuiContext, TuiStringHandler} from '@taiga-ui/cdk/types';\n import {tuiIsNumber, tuiIsPresent, tuiPure} from '@taiga-ui/cdk/utils/miscellaneous';\n+import type {TuiHintDirection} from '@taiga-ui/core/directives/hint';\n import {TuiHint} from '@taiga-ui/core/directives/hint';\n import type {TuiPoint} from '@taiga-ui/core/types';\n import type {PolymorpheusContent} from '@taiga-ui/polymorpheus';\n@@ -83,6 +84,9 @@ export class TuiLineDaysChart implements AfterViewInit {\n     @Input()\n     public dots = this.options.dots;\n \n+    @Input()\n+    public tuiHintDirection: TuiHintDirection | TuiHintDirection[] | null = null;\n+\n     public zIndex = 0;\n \n     public value: ReadonlyArray<[TuiDay, number]> = [];\ndiff --git a/projects/addon-charts/components/line-days-chart/line-days-chart.template.html b/projects/addon-charts/components/line-days-chart/line-days-chart.template.html\nindex 0010f61862dc6..5b3508594c647 100644\n--- a/projects/addon-charts/components/line-days-chart/line-days-chart.template.html\n+++ b/projects/addon-charts/components/line-days-chart/line-days-chart.template.html\n@@ -6,6 +6,7 @@\n     [smoothingFactor]=\"smoothingFactor\"\n     [style.zIndex]=\"zIndex\"\n     [tuiHintContent]=\"hintContent ? hint : ''\"\n+    [tuiHintDirection]=\"tuiHintDirection\"\n     [value]=\"month\"\n     [width]=\"first ? firstWidth : getWidth(month[0]?.[0] ?? 0)\"\n     [x]=\"first ? 0 : getX(month[0]?.[0] ?? 0)\"\ndiff --git a/projects/addon-charts/components/pie-chart/pie-chart.component.ts b/projects/addon-charts/components/pie-chart/pie-chart.component.ts\nindex 39bf94808c440..ed32d3e47e709 100644\n--- a/projects/addon-charts/components/pie-chart/pie-chart.component.ts\n+++ b/projects/addon-charts/components/pie-chart/pie-chart.component.ts\n@@ -12,6 +12,7 @@ import {tuiInjectId} from '@taiga-ui/cdk/services';\n import type {TuiContext} from '@taiga-ui/cdk/types';\n import {tuiSum} from '@taiga-ui/cdk/utils/math';\n import {tuiPure} from '@taiga-ui/cdk/utils/miscellaneous';\n+import type {TuiHintDirection} from '@taiga-ui/core/directives/hint';\n import {\n     TuiHint,\n     TuiHintOptionsDirective,\n@@ -66,6 +67,9 @@ export class TuiPieChart {\n     @Input()\n     public activeItemIndex = NaN;\n \n+    @Input()\n+    public tuiHintDirection: TuiHintDirection | TuiHintDirection[] | null = null;\n+\n     @Output()\n     public readonly activeItemIndexChange = new EventEmitter<number>();\n \ndiff --git a/projects/addon-charts/components/pie-chart/pie-chart.template.html b/projects/addon-charts/components/pie-chart/pie-chart.template.html\nindex 90ff709fe2e11..5d159b0d3ac14 100644\n--- a/projects/addon-charts/components/pie-chart/pie-chart.template.html\n+++ b/projects/addon-charts/components/pie-chart/pie-chart.template.html\n@@ -40,6 +40,7 @@\n             [style.color]=\"'var(--tui-chart-categorical-' + index.toString().padStart(2, '0') + ')'\"\n             [tuiHint]=\"hintContent\"\n             [tuiHintContext]=\"{$implicit: index}\"\n+            [tuiHintDirection]=\"tuiHintDirection\"\n             [tuiPieChart]=\"segments[index] || [0, 0]\"\n             (tuiHoveredChange)=\"onHovered($event, index)\"\n         />\ndiff --git a/projects/addon-charts/components/pie-chart/test/pie-chart.component.spec.ts b/projects/addon-charts/components/pie-chart/test/pie-chart.component.spec.ts\nindex 4998f3afe9886..11f4c120b93a4 100644\n--- a/projects/addon-charts/components/pie-chart/test/pie-chart.component.spec.ts\n+++ b/projects/addon-charts/components/pie-chart/test/pie-chart.component.spec.ts\n@@ -1,5 +1,5 @@\n import {Location} from '@angular/common';\n-import {ChangeDetectionStrategy, Component} from '@angular/core';\n+import {ChangeDetectionStrategy, Component, ViewChild} from '@angular/core';\n import type {ComponentFixture} from '@angular/core/testing';\n import {TestBed} from '@angular/core/testing';\n import {TuiPieChart} from '@taiga-ui/addon-charts';\n@@ -10,12 +10,19 @@ describe('PieChart', () => {\n         standalone: true,\n         imports: [TuiPieChart],\n         template: `\n-            <tui-pie-chart [value]=\"value\" />\n+            <tui-pie-chart\n+                [tuiHintDirection]=\"hintDirection\"\n+                [value]=\"value\"\n+            />\n         `,\n         changeDetection: ChangeDetectionStrategy.OnPush,\n     })\n     class Test {\n+        @ViewChild(TuiPieChart)\n+        public readonly component!: TuiPieChart;\n+\n         public readonly value = [1, 2, 3];\n+        public hintDirection: any = 'bottom';\n     }\n \n     let fixture: ComponentFixture<Test>;\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 11352,
+  "pr_url": "https://github.com/taiga-family/taiga-ui/pull/11352",
+  "repo": "taiga-family/taiga-ui",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-16T16:12:02Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-16T16:12:02Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "splincode",
+      "commit_id": null,
+      "created_at": "2025-07-16T16:12:04Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "lumberjack-bot[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-16T16:12:07Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_04",
+      "message": "<!-- screenshot-bot-id: test-report -->\n\n# Pull request was closed :heavy_check_mark:\n\nAll saved screenshots (for current PR) were deleted :wastebasket:"
+    },
+    {
+      "actor": "splincode",
+      "commit_id": null,
+      "created_at": "2025-07-16T17:09:17Z",
+      "event": "copilot_work_finished_failure",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-16T17:09:17Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "nx-cloud[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-16T19:16:40Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_07",
+      "message": "\nView your [CI Pipeline Execution ↗](https://cloud.nx.app/cipes/6877fc7a18e48330a3305589?utm_source=pull-request&utm_medium=comment) for commit 6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea\n\n| Command | Status | Duration | Result |\n|---------|--------|----------:|--------|\n| `nx build demo` | ❌ Failed | 3m 48s | [View ↗](https://cloud.nx.app/runs/y8KfX79MVy?utm_source=pull-request&utm_medium=comment) |\n| `nx component-test demo-cypress` | ✅ Succeeded | 3m 16s | [View ↗](https://cloud.nx.app/runs/3d2dazm87Z?utm_source=pull-request&utm_medium=comment) |\n| `nx type-check demo-playwright` | ✅ Succeeded | 6s | [View ↗](https://cloud.nx.app/runs/WIh3DXbspU?utm_source=pull-request&utm_medium=comment) |\n\n\n---\n\n☁️ [Nx Cloud](https://cloud.nx.app?utm_source=pull-request&utm_medium=comment) last updated this comment at `2025-07-16 19:38:59` UTC\n\n<!-- NX_CLOUD_APP_COMMENT_END -->"
+    },
+    {
+      "actor": "splincode",
+      "commit_id": null,
+      "created_at": "2025-07-17T09:09:53Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "splincode",
+      "commit_id": null,
+      "created_at": "2025-07-17T09:09:53Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_09",
+      "message": "@copilot I see you later"
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-17T09:09:55Z",
+      "event": "mentioned",
+      "evidence_id": "TIMELINE_10",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-17T09:09:55Z",
+      "event": "subscribed",
+      "evidence_id": "TIMELINE_11",
+      "message": null
+    },
+    {
+      "actor": "splincode",
+      "commit_id": null,
+      "created_at": "2025-07-17T09:09:57Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_12",
+      "message": null
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "21c9ae840a93c58e352d6b9dc6e4ee7709a65ebd",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_13",
+      "message": "Initial plan"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "23d1673e1c2b8633a4c4ee79b61ab8e4e6bdbf95",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_14",
+      "message": "Initial analysis of tuiHintDirection issue in charts\n\nCo-authored-by: splincode <12021443+splincode@users.noreply.github.com>"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "02b8bb09fe2dda78972a5ed6832a8d6be9ffc0be",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_15",
+      "message": "Changes before error encountered\n\nCo-authored-by: splincode <12021443+splincode@users.noreply.github.com>"
+    },
+    {
+      "actor": "taiga-family-bot",
+      "commit_id": "6dc6f0fa22bb6ba8c1e54a1f1422f5be0c2a3fea",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_16",
+      "message": "chore: apply changes after linting [bot]"
+    }
+  ]
+}

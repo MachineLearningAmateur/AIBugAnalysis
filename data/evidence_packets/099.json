@@ -1,0 +1,391 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "099",
+  "ci": [],
+  "comments": [
+    {
+      "body": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR that start with 'DevinAI'.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n",
+      "created_at": "2025-05-21T13:34:18Z",
+      "evidence_id": "COMMENT_01",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "[vc]: #UZudx9qmTcwno/wSo2TJziD61mmMPG+H4xPtJB5s2So=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJjYWwiLCJyb290RGlyZWN0b3J5IjoiYXBwcy93ZWIiLCJsaXZlRmVlZGJhY2siOnsicmVzb2x2ZWQiOjAsInVucmVzb2x2ZWQiOjAsInRvdGFsIjowLCJsaW5rIjoiIn0sImluc3BlY3RvclVybCI6Imh0dHBzOi8vdmVyY2VsLmNvbS9jYWwvY2FsLzlld0ZFR0gxN2FuVHd5ZEhKZFAzcFlvYmRONGsiLCJuZXh0Q29tbWl0U3RhdHVzIjoiSUdOT1JFRCIsInByZXZpZXdVcmwiOiJjYWwtZ2l0LWRldmluLTE3NDc4MzM5ODEtZGF0ZS1yYW5nZS1maWx0ZXItYmVoYXZpb3ItY2FsLnZlcmNlbC5hcHAifV19\n**The latest updates on your projects**. Learn more about [Vercel for Git ↗︎](https://vercel.link/github-learn-more)\n\n\n<details><summary>1 Skipped Deployment</summary>\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **cal** | ⬜️ Ignored ([Inspect](https://vercel.com/cal/cal/9ewFEGH17anTwydHJdP3pYobdN4k)) | [Visit Preview](https://cal-git-devin-1747833981-date-range-filter-behavior-cal.vercel.app) |  | May 21, 2025 1:54pm |\n</details>\n\n",
+      "created_at": "2025-05-21T13:34:24Z",
+      "evidence_id": "COMMENT_02",
+      "user": "vercel[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "### Graphite Automations\n<details><summary><a href=\"https://app.graphite.dev/automations/?org=calcom&ruleId=tJdOAwF9biWptZ2BLCTk&ref=gt-automation-github-comment\">\"Add ready-for-e2e label\"</a> took an action on this PR • (05/21/25)</summary><p>1 label was added to this PR based on Keith Williams's automation.</p></details>",
+      "created_at": "2025-05-21T15:55:12Z",
+      "evidence_id": "COMMENT_03",
+      "user": "graphite-app[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "<!-- GENERATED-E2E-RESULTS -->\n## E2E results are ready!\n- [Workflow #61119.1 latest results](https://calcom.github.io/test-results/reports/devin/1747833981-date-range-filter-behavior/15166849645/1)",
+      "created_at": "2025-05-21T16:19:48Z",
+      "evidence_id": "COMMENT_04",
+      "user": "github-actions[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "commits": [
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_01",
+      "message": "fix: implement Airbnb-style date selection in DateRangePicker\n\nCo-Authored-By: eunjae@cal.com <hey@eunjae.dev>",
+      "observed_at": null,
+      "sha": "86cdf50565ff4564873d00b9532658e95656e9b7"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_02",
+      "message": "fix: add behavior for clicking on start/end date in DateRangePicker\n\nCo-Authored-By: eunjae@cal.com <hey@eunjae.dev>",
+      "observed_at": null,
+      "sha": "74b40d02db697b9be15162631a2385a7b8e66fa6"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_03"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_04"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "1dca160db08ad102a44ceea81155ac2475093ce6",
+    "body": "## Description\r\n\r\n\r\nhttps://github.com/user-attachments/assets/188fbb11-82aa-4db9-94d8-25e608d8d7d1\r\n\r\n\r\n\r\nImplemented Airbnb-style date selection behavior in the DateRangePicker component. Now when a user selects both start and end dates and then clicks another date:\r\n\r\n- If the clicked date is earlier than the start date: Reset the range selection and set the clicked date as the new start date with no end date yet.\r\n- If the clicked date is after the start date: Keep the start date and update the end date to the clicked date.\r\n\r\nThis makes the date selection behavior more predictable and matches the behavior of Airbnb's date picker.\r\n\r\n## Testing\r\n\r\n- Ran type checking with `yarn type-check:ci` - passed with no errors\r\n- Ran tests with `TZ=UTC yarn test` - all tests passed\r\n- Tested the implementation locally with `yarn dev` to verify the behavior\r\n\r\n## Link to Devin run\r\nhttps://app.devin.ai/sessions/6fb370b9d46b484a8d06f521d4471868\r\n\r\n## Requested by\r\neunjae@cal.com\r\n\r\n    \r\n<!-- This is an auto-generated description by cubic. -->\r\n---\r\n\r\n## Summary by cubic\r\nUpdated the DateRangePicker to use Airbnb-style date selection. Selecting a new date after choosing a range now resets or updates the range in a more intuitive way.\r\n\r\n- **Bug Fixes**\r\n  - Selecting a date before the current start date resets the range with the new start date.\r\n  - Selecting a date after the start date updates the end date.\r\n\r\n<!-- End of auto-generated description by cubic. -->\r\n\r\n",
+    "closed_at": "2025-05-21T16:13:55Z",
+    "created_at": "2025-05-21T13:34:14Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "devin/1747833981-date-range-filter-behavior",
+    "head_sha": "74b40d02db697b9be15162631a2385a7b8e66fa6",
+    "merged_at": "2025-05-21T16:13:55Z",
+    "state": "closed",
+    "title": "fix: improve date selection behavior in DateRangePicker"
+  },
+  "pr_diff": {
+    "content": "diff --git a/packages/ui/components/form/date-range-picker/DateRangePicker.tsx b/packages/ui/components/form/date-range-picker/DateRangePicker.tsx\nindex ed143cc39d6..490178c1fc6 100644\n--- a/packages/ui/components/form/date-range-picker/DateRangePicker.tsx\n+++ b/packages/ui/components/form/date-range-picker/DateRangePicker.tsx\n@@ -44,28 +44,22 @@ export function DatePickerWithRange({\n         onDatesChange({ startDate, endDate });\n       }\n     } else {\n-      // for Limit Future Booking (no past dates)\n-      if (!dates.startDate || !dates.endDate) {\n-        onDatesChange({ startDate: date, endDate: date });\n-      } else {\n-        const startTime = dates.startDate.getTime();\n-        const endTime = dates.endDate.getTime();\n-        const clickedTime = date.getTime();\n-\n-        if (clickedTime === startTime || clickedTime === endTime) {\n-          onDatesChange({ startDate: date, endDate: date });\n-        } else if (clickedTime < startTime) {\n-          onDatesChange({ startDate: date, endDate: dates.endDate });\n-        } else if (clickedTime > endTime) {\n+      // for Limit Future Booking and other date range selections (no past dates)\n+      if (!dates.startDate) {\n+        onDatesChange({ startDate: date, endDate: undefined });\n+      } else if (!dates.endDate) {\n+        if (date < dates.startDate) {\n+          onDatesChange({ startDate: date, endDate: dates.startDate });\n+        } else {\n           onDatesChange({ startDate: dates.startDate, endDate: date });\n+        }\n+      } else {\n+        if (date.getTime() === dates.startDate.getTime() || date.getTime() === dates.endDate.getTime()) {\n+          onDatesChange({ startDate: date, endDate: undefined });\n+        } else if (date < dates.startDate) {\n+          onDatesChange({ startDate: date, endDate: undefined });\n         } else {\n-          const startDiff = clickedTime - startTime;\n-          const endDiff = endTime - clickedTime;\n-          if (startDiff < endDiff) {\n-            onDatesChange({ startDate: date, endDate: dates.endDate });\n-          } else {\n-            onDatesChange({ startDate: dates.startDate, endDate: date });\n-          }\n+          onDatesChange({ startDate: dates.startDate, endDate: date });\n         }\n       }\n     }\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 21438,
+  "pr_url": "https://github.com/calcom/cal.com/pull/21438",
+  "repo": "calcom/cal.com",
+  "reviews": [
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_01",
+      "kind": "review",
+      "path": null,
+      "state": "APPROVED",
+      "submitted_at": "2025-05-21T15:53:51Z",
+      "user": "hbjORbj",
+      "user_type": "User"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-21T13:34:15Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-21T13:34:15Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-21T13:34:18Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_03",
+      "message": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR that start with 'DevinAI'.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n"
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-21T13:34:24Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_04",
+      "message": "[vc]: #UZudx9qmTcwno/wSo2TJziD61mmMPG+H4xPtJB5s2So=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJjYWwiLCJyb290RGlyZWN0b3J5IjoiYXBwcy93ZWIiLCJsaXZlRmVlZGJhY2siOnsicmVzb2x2ZWQiOjAsInVucmVzb2x2ZWQiOjAsInRvdGFsIjowLCJsaW5rIjoiIn0sImluc3BlY3RvclVybCI6Imh0dHBzOi8vdmVyY2VsLmNvbS9jYWwvY2FsLzlld0ZFR0gxN2FuVHd5ZEhKZFAzcFlvYmRONGsiLCJuZXh0Q29tbWl0U3RhdHVzIjoiSUdOT1JFRCIsInByZXZpZXdVcmwiOiJjYWwtZ2l0LWRldmluLTE3NDc4MzM5ODEtZGF0ZS1yYW5nZS1maWx0ZXItYmVoYXZpb3ItY2FsLnZlcmNlbC5hcHAifV19\n**The latest updates on your projects**. Learn more about [Vercel for Git ↗︎](https://vercel.link/github-learn-more)\n\n\n<details><summary>1 Skipped Deployment</summary>\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **cal** | ⬜️ Ignored ([Inspect](https://vercel.com/cal/cal/9ewFEGH17anTwydHJdP3pYobdN4k)) | [Visit Preview](https://cal-git-devin-1747833981-date-range-filter-behavior-cal.vercel.app) |  | May 21, 2025 1:54pm |\n</details>\n\n"
+    },
+    {
+      "actor": "dosubot[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-21T13:35:12Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "eunjae-lee",
+      "commit_id": null,
+      "created_at": "2025-05-21T13:50:55Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-21T13:54:59Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-21T14:27:31Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "graphite-app[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-21T15:53:57Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "hbjORbj",
+      "commit_id": null,
+      "created_at": "2025-05-21T15:53:59Z",
+      "event": "auto_squash_enabled",
+      "evidence_id": "TIMELINE_10",
+      "message": null
+    },
+    {
+      "actor": "graphite-app[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-21T15:55:12Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_11",
+      "message": "### Graphite Automations\n<details><summary><a href=\"https://app.graphite.dev/automations/?org=calcom&ruleId=tJdOAwF9biWptZ2BLCTk&ref=gt-automation-github-comment\">\"Add ready-for-e2e label\"</a> took an action on this PR • (05/21/25)</summary><p>1 label was added to this PR based on Keith Williams's automation.</p></details>"
+    },
+    {
+      "actor": "hbjORbj",
+      "commit_id": null,
+      "created_at": "2025-05-21T16:13:55Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_12",
+      "message": null
+    },
+    {
+      "actor": "hbjORbj",
+      "commit_id": "6d970d0b57bb5a9e1b33d6394d8b3b167df9fd93",
+      "created_at": "2025-05-21T16:13:55Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_13",
+      "message": null
+    },
+    {
+      "actor": "hbjORbj",
+      "commit_id": null,
+      "created_at": "2025-05-21T16:13:56Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_14",
+      "message": null
+    },
+    {
+      "actor": "github-actions[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-21T16:19:48Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_15",
+      "message": "<!-- GENERATED-E2E-RESULTS -->\n## E2E results are ready!\n- [Workflow #61119.1 latest results](https://calcom.github.io/test-results/reports/devin/1747833981-date-range-filter-behavior/15166849645/1)"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "86cdf50565ff4564873d00b9532658e95656e9b7",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_16",
+      "message": "fix: implement Airbnb-style date selection in DateRangePicker\n\nCo-Authored-By: eunjae@cal.com <hey@eunjae.dev>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "74b40d02db697b9be15162631a2385a7b8e66fa6",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_17",
+      "message": "fix: add behavior for clicking on start/end date in DateRangePicker\n\nCo-Authored-By: eunjae@cal.com <hey@eunjae.dev>"
+    },
+    {
+      "actor": null,
+      "commit_id": "74b40d02db697b9be15162631a2385a7b8e66fa6",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_18",
+      "message": null
+    }
+  ]
+}

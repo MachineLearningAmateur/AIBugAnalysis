@@ -16,6 +16,8 @@ Codex and Claude independently classify the exact same 100 frozen evidence packe
 4. No review artifact has been read from the other reviewer's directory.
 5. No old classifier, pilot label, consensus result, or live GitHub evidence has been inspected.
 
+The frozen packets are distributed with this repository. Reviewers do not need the original AIDev project and must not rebuild or refresh evidence independently.
+
 ## Directory ownership
 
 Codex writes only under `reviews/codex/`; Claude writes only under `reviews/claude/`. Once blind review begins, neither reviewer may modify any shared repository file. `README.md`, the rubric and other documentation, manifests, evidence packets, schemas, scripts, and analysis paths are read-only throughout each independent pass. Each reviewer owns only:

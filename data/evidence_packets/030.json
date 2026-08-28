@@ -1,0 +1,276 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "030",
+  "ci": [],
+  "comments": [
+    {
+      "body": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n",
+      "created_at": "2025-03-08T01:21:09Z",
+      "evidence_id": "COMMENT_01",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "[vc]: #bOvrrhfNw9Q8w3Yc1J5Mn1YKLPq2Zxn4Jb1kGbFoszw=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJtYXJpbW8tZG9jcyIsInJvb3REaXJlY3RvcnkiOiJkb2NzIiwiaW5zcGVjdG9yVXJsIjoiaHR0cHM6Ly92ZXJjZWwuY29tL21hcmltby9tYXJpbW8tZG9jcy85cTFWZWoycmR0QWZQdmE5eGZkYWU5TGd2QWNQIiwicHJldmlld1VybCI6Im1hcmltby1kb2NzLWdpdC1kZXZpbi0xNzQxMzk2NjQwLWZpeC1pc3N1ZS00MDAyLW1hcmltby52ZXJjZWwuYXBwIiwibmV4dENvbW1pdFN0YXR1cyI6IkRFUExPWUVEIiwibGl2ZUZlZWRiYWNrIjp7InJlc29sdmVkIjowLCJ1bnJlc29sdmVkIjowLCJ0b3RhbCI6MCwibGluayI6Im1hcmltby1kb2NzLWdpdC1kZXZpbi0xNzQxMzk2NjQwLWZpeC1pc3N1ZS00MDAyLW1hcmltby52ZXJjZWwuYXBwIn19LHsibmFtZSI6Im1hcmltby1zdG9yeWJvb2siLCJyb290RGlyZWN0b3J5IjoiZnJvbnRlbmQiLCJpbnNwZWN0b3JVcmwiOiJodHRwczovL3ZlcmNlbC5jb20vbWFyaW1vL21hcmltby1zdG9yeWJvb2svODNvOWtiU0s1YVdidW1yM2I1OUZuUERvcEo0UyIsInByZXZpZXdVcmwiOiJtYXJpbW8tc3Rvcnlib29rLWdpdC1kZXZpbi0xNzQxMzk2NjQwLWZpeC1pc3N1ZS00MDAyLW1hcmltby52ZXJjZWwuYXBwIiwibmV4dENvbW1pdFN0YXR1cyI6IkRFUExPWUVEIiwibGl2ZUZlZWRiYWNrIjp7InJlc29sdmVkIjowLCJ1bnJlc29sdmVkIjowLCJ0b3RhbCI6MCwibGluayI6Im1hcmltby1zdG9yeWJvb2stZ2l0LWRldmluLTE3NDEzOTY2NDAtZml4LWlzc3VlLTQwMDItbWFyaW1vLnZlcmNlbC5hcHAifX1dfQ==\n**The latest updates on your projects**. Learn more about [Vercel for Git ↗︎](https://vercel.link/github-learn-more)\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **marimo-docs** | ✅ Ready ([Inspect](https://vercel.com/marimo/marimo-docs/9q1Vej2rdtAfPva9xfdae9LgvAcP)) | [Visit Preview](https://marimo-docs-git-devin-1741396640-fix-issue-4002-marimo.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/marimo-docs-git-devin-1741396640-fix-issue-4002-marimo.vercel.app?via=pr-comment-feedback-link) | Mar 8, 2025 5:20pm |\n| **marimo-storybook** | ✅ Ready ([Inspect](https://vercel.com/marimo/marimo-storybook/83o9kbSK5aWbumr3b59FnPDopJ4S)) | [Visit Preview](https://marimo-storybook-git-devin-1741396640-fix-issue-4002-marimo.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/marimo-storybook-git-devin-1741396640-fix-issue-4002-marimo.vercel.app?via=pr-comment-feedback-link) | Mar 8, 2025 5:20pm |\n\n\n",
+      "created_at": "2025-03-08T01:21:10Z",
+      "evidence_id": "COMMENT_02",
+      "user": "vercel[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "commits": [
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_01",
+      "message": "fix: handle __future__ imports not at top of cell (#4002)\n\nCo-Authored-By: Myles Scolnick <myles@marimo.io>",
+      "observed_at": null,
+      "sha": "ed9f3dd61e1fcf7bd375b0752e4af68e46c2cca7"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_02",
+      "message": "perf: optimize future import check with early return\n\nCo-Authored-By: Myles Scolnick <myles@marimo.io>",
+      "observed_at": null,
+      "sha": "22056470c0f5b8a57632b7f30cdd2e111b09b1ef"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "ec9c63eef202ec7e99b5bf4744637a035d2e50af",
+    "body": "## Description\nThis PR fixes issue #4002 where a notebook crashes when `from __future__ import annotations` is not placed at the top of a cell.\n\nThe fix adds a preprocessing function that moves all `__future__` imports to the top of the code before compilation, which is required by Python's compiler. This ensures that future imports are always at the top of the file, preventing the SyntaxError.\n\n## Changes\n- Added `preprocess_future_imports()` function to move future imports to the top of code\n- Modified `compile_cell()` to use this preprocessing function\n- Added comprehensive tests for different future import scenarios\n\n## Testing\nAdded a new test file `tests/_ast/test_future_imports.py` that verifies:\n- Future imports already at the top remain unchanged\n- Future imports not at the top are moved to the top\n- Multiple future imports are handled correctly\n- Code without future imports remains unchanged\n- Compilation succeeds with future imports not originally at the top\n\nLink to Devin run: https://app.devin.ai/sessions/cec525600f934f4f91095d94aa67b788\nRequested by: marimo-team\n",
+    "closed_at": "2025-03-08T18:07:35Z",
+    "created_at": "2025-03-08T01:21:06Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "devin/1741396640-fix-issue-4002",
+    "head_sha": "22056470c0f5b8a57632b7f30cdd2e111b09b1ef",
+    "merged_at": null,
+    "state": "closed",
+    "title": "fix: handle __future__ imports not at top of cell (#4002)"
+  },
+  "pr_diff": {
+    "content": "diff --git a/marimo/_ast/compiler.py b/marimo/_ast/compiler.py\nindex 05bd626b39c..c5efbc12efb 100644\n--- a/marimo/_ast/compiler.py\n+++ b/marimo/_ast/compiler.py\n@@ -30,6 +30,38 @@\n     from collections.abc import Iterator\n \n \n+def preprocess_future_imports(code: str) -> str:\n+    \"\"\"Move __future__ imports to the top of the code.\n+\n+    This ensures that future imports are always at the top of the file,\n+    which is required by Python's compiler.\n+    \"\"\"\n+    # Quick check if __future__ is even in the code\n+    if \"__future__\" not in code:\n+        return code\n+\n+    # Check if the code already starts with a future import\n+    if code.lstrip().startswith(\"from __future__\"):\n+        return code\n+\n+    # Find all future import statements\n+    future_import_pattern = r\"from\\s+__future__\\s+import\\s+[^;\\n]+\"\n+    future_imports = re.findall(future_import_pattern, code)\n+\n+    if not future_imports:\n+        return code\n+\n+    # Remove future imports from original code\n+    code_without_futures = re.sub(future_import_pattern, \"\", code)\n+\n+    # Clean up any empty lines left by removing imports\n+    code_without_futures = re.sub(r\"\\n\\s*\\n\", \"\\n\", code_without_futures)\n+    code_without_futures = code_without_futures.strip()\n+\n+    # Add future imports at the top with proper newlines\n+    return \"\\n\".join(future_imports) + \"\\n\\n\" + code_without_futures\n+\n+\n def code_key(code: str) -> int:\n     return hash(code)\n \n@@ -144,6 +176,10 @@ def compile_cell(\n     # See https://github.com/pyodide/pyodide/issues/3337,\n     #     https://github.com/marimo-team/marimo/issues/1546\n     code = code.replace(\"\\u00a0\", \" \")\n+\n+    # Preprocess code to move __future__ imports to the top\n+    # This prevents SyntaxError when future imports are not at the top\n+    code = preprocess_future_imports(code)\n     module = compile(\n         code,\n         \"<unknown>\",\ndiff --git a/tests/_ast/test_future_imports.py b/tests/_ast/test_future_imports.py\nnew file mode 100644\nindex 00000000000..07a4dbc39a2\n--- /dev/null\n+++ b/tests/_ast/test_future_imports.py\n@@ -0,0 +1,53 @@\n+# Copyright 2024 Marimo. All rights reserved.\n+from __future__ import annotations\n+\n+from marimo._ast.compiler import compile_cell, preprocess_future_imports\n+from marimo._types.ids import CellId_t\n+\n+\n+class TestFutureImports:\n+    @staticmethod\n+    def test_preprocess_future_imports() -> None:\n+        # Test with future import already at top\n+        code1 = \"\"\"from __future__ import annotations\n+print('hello')\"\"\"\n+        # Future imports already at top should remain unchanged\n+        assert preprocess_future_imports(code1) == code1\n+\n+        # Test with future import not at top\n+        code2 = \"\"\"print('hello')\n+from __future__ import annotations\"\"\"\n+        expected2 = \"\"\"from __future__ import annotations\n+\n+print('hello')\"\"\"\n+        assert preprocess_future_imports(code2) == expected2\n+\n+        # Test with multiple future imports\n+        code3 = \"\"\"print('hello')\n+from __future__ import annotations\n+x = 1\n+from __future__ import division\"\"\"\n+        # Get the actual result to compare with\n+        result3 = preprocess_future_imports(code3)\n+        # Verify that future imports are at the top\n+        assert result3.startswith(\"from __future__ import annotations\")\n+        assert \"from __future__ import division\" in result3.split(\"\\n\")[1]\n+        # Verify that the original code content is preserved\n+        assert \"print('hello')\" in result3\n+        assert \"x = 1\" in result3\n+\n+        # Test with no future imports\n+        code4 = \"\"\"print('hello')\n+x = 1\"\"\"\n+        assert preprocess_future_imports(code4) == code4\n+\n+    @staticmethod\n+    def test_compile_with_future_import_not_at_top() -> None:\n+        # This test verifies that a cell with a future import not at the top\n+        # compiles successfully after the fix\n+        code = \"\"\"print('hello')\n+from __future__ import annotations\"\"\"\n+\n+        # This should not raise a SyntaxError\n+        cell = compile_cell(code, cell_id=CellId_t(\"test\"))\n+        assert cell is not None\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 4030,
+  "pr_url": "https://github.com/marimo-team/marimo/pull/4030",
+  "repo": "marimo-team/marimo",
+  "reviews": [
+    {
+      "body": "This doesn't work, `import __future__` has to be the first statement in the Python file, after comments. It's not possible to `import __future__` in a function. The only workaround that I can think of that would work would be to save it as an unparsable cell.\r\n\r\nI think we don't should commit to supporting this unless people really want it.",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_01",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-03-08T18:00:44Z",
+      "user": "akshayka",
+      "user_type": "User"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-03-08T01:21:09Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_01",
+      "message": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n"
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-03-08T01:21:10Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_02",
+      "message": "[vc]: #bOvrrhfNw9Q8w3Yc1J5Mn1YKLPq2Zxn4Jb1kGbFoszw=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJtYXJpbW8tZG9jcyIsInJvb3REaXJlY3RvcnkiOiJkb2NzIiwiaW5zcGVjdG9yVXJsIjoiaHR0cHM6Ly92ZXJjZWwuY29tL21hcmltby9tYXJpbW8tZG9jcy85cTFWZWoycmR0QWZQdmE5eGZkYWU5TGd2QWNQIiwicHJldmlld1VybCI6Im1hcmltby1kb2NzLWdpdC1kZXZpbi0xNzQxMzk2NjQwLWZpeC1pc3N1ZS00MDAyLW1hcmltby52ZXJjZWwuYXBwIiwibmV4dENvbW1pdFN0YXR1cyI6IkRFUExPWUVEIiwibGl2ZUZlZWRiYWNrIjp7InJlc29sdmVkIjowLCJ1bnJlc29sdmVkIjowLCJ0b3RhbCI6MCwibGluayI6Im1hcmltby1kb2NzLWdpdC1kZXZpbi0xNzQxMzk2NjQwLWZpeC1pc3N1ZS00MDAyLW1hcmltby52ZXJjZWwuYXBwIn19LHsibmFtZSI6Im1hcmltby1zdG9yeWJvb2siLCJyb290RGlyZWN0b3J5IjoiZnJvbnRlbmQiLCJpbnNwZWN0b3JVcmwiOiJodHRwczovL3ZlcmNlbC5jb20vbWFyaW1vL21hcmltby1zdG9yeWJvb2svODNvOWtiU0s1YVdidW1yM2I1OUZuUERvcEo0UyIsInByZXZpZXdVcmwiOiJtYXJpbW8tc3Rvcnlib29rLWdpdC1kZXZpbi0xNzQxMzk2NjQwLWZpeC1pc3N1ZS00MDAyLW1hcmltby52ZXJjZWwuYXBwIiwibmV4dENvbW1pdFN0YXR1cyI6IkRFUExPWUVEIiwibGl2ZUZlZWRiYWNrIjp7InJlc29sdmVkIjowLCJ1bnJlc29sdmVkIjowLCJ0b3RhbCI6MCwibGluayI6Im1hcmltby1zdG9yeWJvb2stZ2l0LWRldmluLTE3NDEzOTY2NDAtZml4LWlzc3VlLTQwMDItbWFyaW1vLnZlcmNlbC5hcHAifX1dfQ==\n**The latest updates on your projects**. Learn more about [Vercel for Git ↗︎](https://vercel.link/github-learn-more)\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **marimo-docs** | ✅ Ready ([Inspect](https://vercel.com/marimo/marimo-docs/9q1Vej2rdtAfPva9xfdae9LgvAcP)) | [Visit Preview](https://marimo-docs-git-devin-1741396640-fix-issue-4002-marimo.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/marimo-docs-git-devin-1741396640-fix-issue-4002-marimo.vercel.app?via=pr-comment-feedback-link) | Mar 8, 2025 5:20pm |\n| **marimo-storybook** | ✅ Ready ([Inspect](https://vercel.com/marimo/marimo-storybook/83o9kbSK5aWbumr3b59FnPDopJ4S)) | [Visit Preview](https://marimo-storybook-git-devin-1741396640-fix-issue-4002-marimo.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/marimo-storybook-git-devin-1741396640-fix-issue-4002-marimo.vercel.app?via=pr-comment-feedback-link) | Mar 8, 2025 5:20pm |\n\n\n"
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-03-08T01:22:49Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-03-08T01:23:38Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "mscolnick",
+      "commit_id": null,
+      "created_at": "2025-03-08T14:54:29Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-03-08T17:19:06Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-03-08T17:20:44Z",
+      "event": "deployed",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "mscolnick",
+      "commit_id": null,
+      "created_at": "2025-03-08T18:07:35Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "ed9f3dd61e1fcf7bd375b0752e4af68e46c2cca7",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_09",
+      "message": "fix: handle __future__ imports not at top of cell (#4002)\n\nCo-Authored-By: Myles Scolnick <myles@marimo.io>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "22056470c0f5b8a57632b7f30cdd2e111b09b1ef",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_10",
+      "message": "perf: optimize future import check with early return\n\nCo-Authored-By: Myles Scolnick <myles@marimo.io>"
+    },
+    {
+      "actor": null,
+      "commit_id": "22056470c0f5b8a57632b7f30cdd2e111b09b1ef",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_11",
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "UNAVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "085",
+  "ci": [],
+  "comments": [],
+  "commits": [
+    {
+      "author": "MontrealAI",
+      "committer": "MontrealAI",
+      "evidence_id": "COMMIT_01",
+      "message": "[alpha_factory] fix: protect agent registry with lock",
+      "observed_at": null,
+      "sha": "63af99927bc61a43a3a1a84d29bf5e98912ec1fa"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "17145559adda98dab8cba11174575f9bd06818b0",
+    "body": "## Summary\n- guard updates to AGENT_REGISTRY with a new threading.Lock\n- use the lock in health monitoring and agent retrieval helpers\n\n## Testing\n- `python scripts/check_python_deps.py`\n- `python check_env.py --auto-install`\n- `pytest -q` *(fails: 77 errors)*\n- `pre-commit run --files alpha_factory_v1/backend/agents/__init__.py` *(failed to finish)*\n\n------\nhttps://chatgpt.com/codex/tasks/task_e_685a19c59d048333896ac5bfee1257e8",
+    "closed_at": "2025-06-24T03:33:44Z",
+    "created_at": "2025-06-24T03:33:33Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "codex/introduce-threading.lock-for-agent_registry",
+    "head_sha": "63af99927bc61a43a3a1a84d29bf5e98912ec1fa",
+    "merged_at": "2025-06-24T03:33:44Z",
+    "state": "closed",
+    "title": "[alpha_factory] fix: protect agent registry with lock"
+  },
+  "pr_diff": {
+    "content": "diff --git a/alpha_factory_v1/backend/agents/__init__.py b/alpha_factory_v1/backend/agents/__init__.py\nindex 6608add3b..0438c55a7 100644\n--- a/alpha_factory_v1/backend/agents/__init__.py\n+++ b/alpha_factory_v1/backend/agents/__init__.py\n@@ -211,6 +211,7 @@ async def step(self):\n AGENT_REGISTRY: Dict[str, AgentMetadata] = {}\n CAPABILITY_GRAPH: CapabilityGraph = CapabilityGraph()\n _HEALTH_Q: \"queue.Queue[tuple[str,float,bool]]\" = queue.Queue()\n+_REGISTRY_LOCK = threading.Lock()\n \n if Counter is not None:\n     _err_counter = Counter(\n@@ -332,27 +333,28 @@ def _should_register(meta: AgentMetadata) -> bool:\n def _register(meta: AgentMetadata, *, overwrite: bool = False):\n     if not _should_register(meta):\n         return\n-    if meta.name in AGENT_REGISTRY and not overwrite:\n-        existing = AGENT_REGISTRY[meta.name]\n-        try:\n-            if _parse_version(meta.version) > _parse_version(existing.version):\n-                logger.info(\n-                    \"Overriding agent %s with newer version %s > %s\",\n-                    meta.name,\n-                    meta.version,\n-                    existing.version,\n-                )\n-                overwrite = True\n-            else:\n+    with _REGISTRY_LOCK:\n+        if meta.name in AGENT_REGISTRY and not overwrite:\n+            existing = AGENT_REGISTRY[meta.name]\n+            try:\n+                if _parse_version(meta.version) > _parse_version(existing.version):\n+                    logger.info(\n+                        \"Overriding agent %s with newer version %s > %s\",\n+                        meta.name,\n+                        meta.version,\n+                        existing.version,\n+                    )\n+                    overwrite = True\n+                else:\n+                    logger.error(\"Duplicate agent name '%s' ignored\", meta.name)\n+                    return\n+            except Exception:  # pragma: no cover - version parse failed\n                 logger.error(\"Duplicate agent name '%s' ignored\", meta.name)\n                 return\n-        except Exception:  # pragma: no cover - version parse failed\n-            logger.error(\"Duplicate agent name '%s' ignored\", meta.name)\n-            return\n \n-    AGENT_REGISTRY[meta.name] = meta\n-    for cap in meta.capabilities:\n-        CAPABILITY_GRAPH.add(cap, meta.name)\n+        AGENT_REGISTRY[meta.name] = meta\n+        for cap in meta.capabilities:\n+            CAPABILITY_GRAPH.add(cap, meta.name)\n \n     logger.info(\"✓ agent %-18s caps=%s\", meta.name, \",\".join(meta.capabilities))\n     _emit_kafka(\"agent.manifest\", meta.to_json())\n@@ -519,25 +521,31 @@ def _health_loop():\n         except queue.Empty:\n             continue\n \n-        meta = AGENT_REGISTRY.get(name)\n-        if meta and not ok:\n-            if Counter:\n-                _err_counter.labels(agent=name).inc()  # type: ignore[attr-defined]\n-            object.__setattr__(meta, \"err_count\", meta.err_count + 1)\n-            if meta.err_count >= _ERR_THRESHOLD:\n-                logger.error(\n-                    \"⛔ Quarantining agent '%s' after %d consecutive errors\",\n-                    name,\n-                    meta.err_count,\n-                )\n-                stub_meta = AgentMetadata(\n-                    name=meta.name,\n-                    cls=StubAgent,\n-                    version=meta.version + \"+stub\",\n-                    capabilities=meta.capabilities,\n-                    compliance_tags=meta.compliance_tags,\n-                )\n-                _register(stub_meta, overwrite=True)\n+        quarantine = False\n+        stub_meta: AgentMetadata | None = None\n+        with _REGISTRY_LOCK:\n+            meta = AGENT_REGISTRY.get(name)\n+            if meta and not ok:\n+                if Counter:\n+                    _err_counter.labels(agent=name).inc()  # type: ignore[attr-defined]\n+                object.__setattr__(meta, \"err_count\", meta.err_count + 1)\n+                if meta.err_count >= _ERR_THRESHOLD:\n+                    logger.error(\n+                        \"⛔ Quarantining agent '%s' after %d consecutive errors\",\n+                        name,\n+                        meta.err_count,\n+                    )\n+                    stub_meta = AgentMetadata(\n+                        name=meta.name,\n+                        cls=StubAgent,\n+                        version=meta.version + \"+stub\",\n+                        capabilities=meta.capabilities,\n+                        compliance_tags=meta.compliance_tags,\n+                    )\n+                    quarantine = True\n+\n+        if quarantine and stub_meta:\n+            _register(stub_meta, overwrite=True)\n \n         _emit_kafka(\n             \"agent.heartbeat\",\n@@ -585,18 +593,21 @@ def start_background_tasks() -> None:\n #                          public convenience API                            #\n ##############################################################################\n def list_agents(detail: bool = False):\n-    metas = sorted(AGENT_REGISTRY.values(), key=lambda m: m.name)\n+    with _REGISTRY_LOCK:\n+        metas = sorted(AGENT_REGISTRY.values(), key=lambda m: m.name)\n     return [m.as_dict() if detail else m.name for m in metas]\n \n \n def capability_agents(capability: str):\n     \"\"\"Return list of agent names exposing *capability*.\"\"\"\n-    return CAPABILITY_GRAPH.get(capability, []).copy()\n+    with _REGISTRY_LOCK:\n+        return CAPABILITY_GRAPH.get(capability, []).copy()\n \n \n def list_capabilities():\n     \"\"\"Return sorted list of all capabilities currently registered.\"\"\"\n-    return sorted(CAPABILITY_GRAPH.keys())\n+    with _REGISTRY_LOCK:\n+        return sorted(CAPABILITY_GRAPH.keys())\n \n \n def get_agent(name: str, **kwargs):\n@@ -604,7 +615,8 @@ def get_agent(name: str, **kwargs):\n     Instantiate agent by *name* and wrap its async `step()` coroutine\n     with a heartbeat probe so failures auto-quarantine.\n     \"\"\"\n-    meta = AGENT_REGISTRY[name]\n+    with _REGISTRY_LOCK:\n+        meta = AGENT_REGISTRY[name]\n     agent = meta.instantiate(**kwargs)\n \n     if hasattr(agent, \"step\") and inspect.iscoroutinefunction(agent.step):\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 2544,
+  "pr_url": "https://github.com/MontrealAI/AGI-Alpha-Agent-v0/pull/2544",
+  "repo": "MontrealAI/AGI-Alpha-Agent-v0",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "MontrealAI",
+      "commit_id": null,
+      "created_at": "2025-06-24T03:33:34Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "MontrealAI",
+      "commit_id": null,
+      "created_at": "2025-06-24T03:33:44Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "MontrealAI",
+      "commit_id": "93d3c7034e4d0d2e3d44a341fc4480621cbd4845",
+      "created_at": "2025-06-24T03:33:44Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "MONTREAL.AI",
+      "commit_id": "63af99927bc61a43a3a1a84d29bf5e98912ec1fa",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_04",
+      "message": "[alpha_factory] fix: protect agent registry with lock"
+    }
+  ]
+}

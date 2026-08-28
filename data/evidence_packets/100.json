@@ -1,0 +1,180 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "100",
+  "ci": [],
+  "comments": [
+    {
+      "body": "## [Codecov](https://app.codecov.io/gh/jkroepke/openvpn-auth-oauth2/pull/529?dropdown=coverage&src=pr&el=h1&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=Jan-Otto+Kr%C3%B6pke) Report\nAll modified and coverable lines are covered by tests :white_check_mark:\n> Project coverage is 84.42%. Comparing base [(`a641db4`)](https://app.codecov.io/gh/jkroepke/openvpn-auth-oauth2/commit/a641db43eeafdf70936657c2b3b3fccf4413f3cd?dropdown=coverage&el=desc&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=Jan-Otto+Kr%C3%B6pke) to head [(`2831f7a`)](https://app.codecov.io/gh/jkroepke/openvpn-auth-oauth2/commit/2831f7a294bf29890d1aeb7bf81ba0f895610710?dropdown=coverage&el=desc&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=Jan-Otto+Kr%C3%B6pke).\n> Report is 1 commits behind head on main.\n\n<details><summary>Additional details and impacted files</summary>\n\n\n```diff\n@@            Coverage Diff             @@\n##             main     #529      +/-   ##\n==========================================\n+ Coverage   84.18%   84.42%   +0.24%     \n==========================================\n  Files          51       51              \n  Lines        3307     3307              \n==========================================\n+ Hits         2784     2792       +8     \n+ Misses        397      390       -7     \n+ Partials      126      125       -1     \n```\n\n</details>\n\n[:umbrella: View full report in Codecov by Sentry](https://app.codecov.io/gh/jkroepke/openvpn-auth-oauth2/pull/529?dropdown=coverage&src=pr&el=continue&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=Jan-Otto+Kr%C3%B6pke).   \n:loudspeaker: Have feedback on the report? [Share it here](https://about.codecov.io/codecov-pr-comment-feedback/?utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=Jan-Otto+Kr%C3%B6pke).\n\n<details><summary> :rocket: New features to boost your workflow: </summary>\n\n- :snowflake: [Test Analytics](https://docs.codecov.com/docs/test-analytics): Detect flaky tests, report on failures, and find test suite problems.\n- :package: [JS Bundle Analysis](https://docs.codecov.com/docs/javascript-bundle-analysis): Save yourself from yourself by tracking and limiting bundle sizes in JS merges.\n</details>",
+      "created_at": "2025-06-18T08:39:10Z",
+      "evidence_id": "COMMENT_01",
+      "user": "codecov[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "commits": [
+    {
+      "author": "jkroepke",
+      "committer": "jkroepke",
+      "evidence_id": "COMMIT_01",
+      "message": "Fix manual package instructions and update Azure admin reference",
+      "observed_at": null,
+      "sha": "2831f7a294bf29890d1aeb7bf81ba0f895610710"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "a641db43eeafdf70936657c2b3b3fccf4413f3cd",
+    "body": "## Summary\n- clarify Debian installation instructions about manual DEB package\n- correct package type for RedHat based install section\n- mention verifying installed version\n- switch mention of Azure AD admin center to Entra ID admin center\n- previously corrected provider names and Viscosity spelling\n\n## Testing\n- `make fmt`\n- `make lint`\n- `make test`\n\n------\nhttps://chatgpt.com/codex/tasks/task_e_68526cc2587083218f728657922c3196",
+    "closed_at": "2025-06-18T09:00:19Z",
+    "created_at": "2025-06-18T08:37:24Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "codex/dokumente-in-markdown-anpassen",
+    "head_sha": "2831f7a294bf29890d1aeb7bf81ba0f895610710",
+    "merged_at": "2025-06-18T09:00:18Z",
+    "state": "closed",
+    "title": "Fix documentation typos and update admin references"
+  },
+  "pr_diff": {
+    "content": "diff --git a/README.md b/README.md\nindex 7b0a590f..123d493f 100644\n--- a/README.md\n+++ b/README.md\n@@ -20,8 +20,8 @@ integrating OpenVPN with OIDC providers such as\n * GitHub\n * Okta\n * Google Workspace\n-* Zittal\n-* Digitalocean\n+* Zitadel\n+* DigitalOcean\n * Keycloak\n * [... any other OIDC compatible auth server](https://github.com/jkroepke/openvpn-auth-oauth2/wiki/Providers)\n \ndiff --git a/docs/Installation.md b/docs/Installation.md\nindex 4cd11af5..7d24952e 100644\n--- a/docs/Installation.md\n+++ b/docs/Installation.md\n@@ -8,7 +8,7 @@ We provide DEB/RPM packages for Linux distributions. You can download the latest\n \n ### For Debian based distributions:\n \n-openvpn-auth-oauth2 provides a APT repository for Debian based distributions. You can add the repository to your system and install the package using the following commands:\n+openvpn-auth-oauth2 provides an APT repository for Debian based distributions. You can add the repository to your system and install the package using the following commands:\n \n ```bash\n curl -L https://raw.githubusercontent.com/jkroepke/openvpn-auth-oauth2/refs/heads/main/packaging/apt/openvpn-auth-oauth2.sources | sudo tee /etc/apt/sources.list.d/openvpn-auth-oauth2.sources\n@@ -34,7 +34,7 @@ Replace `<package_file>` with the name of the downloaded file.\n \n ### For RedHat based distributions:\n \n-1. Download the DEB package from the releases page.\n+1. Download the RPM package from the releases page.\n 2. Open a terminal.\n 3. Navigate to the directory where you downloaded the package.\n 4. Install the package using the following command:\n@@ -62,3 +62,10 @@ If you prefer to build the binary yourself, follow these steps:\n     ```bash\n     sudo mv openvpn-auth-oauth2 /usr/bin/\n     ```\n+\n+7. Verify the installation by checking the version:\n+    ```bash\n+    openvpn-auth-oauth2 --version\n+    ```\n+\n+Continue with the [Configuration Guide](./Configuration.md) to set up your provider details.\ndiff --git a/docs/OpenVPN.md b/docs/OpenVPN.md\nindex 9e7d8526..72cce362 100644\n--- a/docs/OpenVPN.md\n+++ b/docs/OpenVPN.md\n@@ -23,7 +23,7 @@\n \n - Windows: [OpenVPN Community Client for Windows 2.6.0+](https://openvpn.net/community-downloads/)\n - Mac: [Tunnelblick](https://tunnelblick.net/) [4.0.0beta10+](https://github.com/Tunnelblick/Tunnelblick/issues/676)\n-- Windows/Mac: [Viscosity](https://www.sparklabs.com/viscosity) (**Note:** Visocity denies non-https endpoints by default.)\n+- Windows/Mac: [Viscosity](https://www.sparklabs.com/viscosity) (**Note:** Viscosity denies non-https endpoints by default.)\n - Linux: [OpenVPN 3 core library 3.9+](https://github.com/OpenVPN/openvpn3)\n - Linux: [openvpn3-indicator](https://github.com/OpenVPN/openvpn3-indicator)\n \ndiff --git a/docs/Providers.md b/docs/Providers.md\nindex 9431ce78..61f70cf9 100644\n--- a/docs/Providers.md\n+++ b/docs/Providers.md\n@@ -10,7 +10,7 @@ This page documents the setup at the OIDC provider.\n ### Register an app with Microsoft Entra ID\n \n 1. Sign in to your admin account on the tenant.\n-2. Navigate to the [App registrations](https://aad.portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps) page in the Azure AD admin center.\n+2. Navigate to the [App registrations](https://aad.portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps) page in the Entra ID admin center.\n 3. Click on the `New registration` button to start the process of registering a new application.\n 4. Enter a unique name for your application in the `Name` field.\n 5. In the `Supported account types` section, select the appropriate option based on your requirements. If unsure, leave the default value selected.\n@@ -74,7 +74,7 @@ Users get the notice from Azure that they aren’t part of the group, and the lo\n \n Reference: https://learn.microsoft.com/en-us/entra/identity-platform/howto-restrict-your-app-to-a-set-of-users#assign-the-app-to-users-and-groups-to-restrict-access\n \n-How require multiple groups, check you could define `CONFIG_OAUTH2_VALIDATE_GROUPS`.\n+To require multiple groups, define `CONFIG_OAUTH2_VALIDATE_GROUPS`.\n \n </details>\n \n@@ -93,7 +93,7 @@ How require multiple groups, check you could define `CONFIG_OAUTH2_VALIDATE_GROU\n 4. In the left Nav pane, choose **\"Credentials\"**.\n 5. In the center pane, choose **\"OAuth consent screen\"** tab. Fill in **\"Product name shown to users\"** and hit save.\n 6. In the center pane, choose **\"Credentials\"** tab.\n-    * Open the \"New credentials\"** drop down\n+    * Open the **\"New credentials\"** drop-down\n     * Choose **\"OAuth client ID\"**\n     * Choose **\"Web application\"**\n     * Application name is freeform, choose something appropriate\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 529,
+  "pr_url": "https://github.com/jkroepke/openvpn-auth-oauth2/pull/529",
+  "repo": "jkroepke/openvpn-auth-oauth2",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "jkroepke",
+      "commit_id": null,
+      "created_at": "2025-06-18T08:37:25Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "jkroepke",
+      "commit_id": null,
+      "created_at": "2025-06-18T08:37:56Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "codecov[bot]",
+      "commit_id": null,
+      "created_at": "2025-06-18T08:39:10Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_03",
+      "message": "## [Codecov](https://app.codecov.io/gh/jkroepke/openvpn-auth-oauth2/pull/529?dropdown=coverage&src=pr&el=h1&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=Jan-Otto+Kr%C3%B6pke) Report\nAll modified and coverable lines are covered by tests :white_check_mark:\n> Project coverage is 84.42%. Comparing base [(`a641db4`)](https://app.codecov.io/gh/jkroepke/openvpn-auth-oauth2/commit/a641db43eeafdf70936657c2b3b3fccf4413f3cd?dropdown=coverage&el=desc&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=Jan-Otto+Kr%C3%B6pke) to head [(`2831f7a`)](https://app.codecov.io/gh/jkroepke/openvpn-auth-oauth2/commit/2831f7a294bf29890d1aeb7bf81ba0f895610710?dropdown=coverage&el=desc&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=Jan-Otto+Kr%C3%B6pke).\n> Report is 1 commits behind head on main.\n\n<details><summary>Additional details and impacted files</summary>\n\n\n```diff\n@@            Coverage Diff             @@\n##             main     #529      +/-   ##\n==========================================\n+ Coverage   84.18%   84.42%   +0.24%     \n==========================================\n  Files          51       51              \n  Lines        3307     3307              \n==========================================\n+ Hits         2784     2792       +8     \n+ Misses        397      390       -7     \n+ Partials      126      125       -1     \n```\n\n</details>\n\n[:umbrella: View full report in Codecov by Sentry](https://app.codecov.io/gh/jkroepke/openvpn-auth-oauth2/pull/529?dropdown=coverage&src=pr&el=continue&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=Jan-Otto+Kr%C3%B6pke).   \n:loudspeaker: Have feedback on the report? [Share it here](https://about.codecov.io/codecov-pr-comment-feedback/?utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=Jan-Otto+Kr%C3%B6pke).\n\n<details><summary> :rocket: New features to boost your workflow: </summary>\n\n- :snowflake: [Test Analytics](https://docs.codecov.com/docs/test-analytics): Detect flaky tests, report on failures, and find test suite problems.\n- :package: [JS Bundle Analysis](https://docs.codecov.com/docs/javascript-bundle-analysis): Save yourself from yourself by tracking and limiting bundle sizes in JS merges.\n</details>"
+    },
+    {
+      "actor": "jkroepke",
+      "commit_id": "7b35e5da8798ac465ebf3200f516bd8b91625f60",
+      "created_at": "2025-06-18T09:00:18Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "jkroepke",
+      "commit_id": null,
+      "created_at": "2025-06-18T09:00:19Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "jkroepke",
+      "commit_id": null,
+      "created_at": "2025-06-18T09:00:20Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "Jan-Otto Kröpke",
+      "commit_id": "2831f7a294bf29890d1aeb7bf81ba0f895610710",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_07",
+      "message": "Fix manual package instructions and update Azure admin reference"
+    }
+  ]
+}

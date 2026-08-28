@@ -1,0 +1,12 @@
+repo: tomhrr/cosh
+pr: 180
+state: agent
+sha: a6722d5ce25a5294335476471c39c79bc07a8a91
+command: set -o pipefail; OPENSSL_LIB_DIR=/usr/lib/x86_64-linux-gnu OPENSSL_INCLUDE_DIR=/usr/include cargo build --quiet && printf '\x22asdf\x27s\x22 \x5c\x27s m;\n' > /tmp/aidev_cosh_180.cosh && target/debug/cosh --no-cosh-conf --no-rt /tmp/aidev_cosh_180.cosh 2>&1 | tee /tmp/aidev_cosh_180.out && grep -qx '\.t' /tmp/aidev_cosh_180.out
+cwd: D:\Code Projects\Algoverse\pilots\AIDev\data\worktrees\tomhrr__cosh__180\agent
+started_at: 2026-08-27T05:39:50.151858+00:00
+runtime_seconds: 168.710
+exit_code: 0
+timed_out: False
+
+.t

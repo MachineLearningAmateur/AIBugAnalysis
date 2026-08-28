@@ -1,0 +1,373 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "002",
+  "ci": [],
+  "comments": [
+    {
+      "body": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n",
+      "created_at": "2025-03-15T17:29:07Z",
+      "evidence_id": "COMMENT_01",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "<!-- This is an auto-generated comment: summarize by coderabbit.ai -->\n<!-- This is an auto-generated comment: skip review by coderabbit.ai -->\n\n> [!IMPORTANT]\n> ## Review skipped\n> \n> Bot user detected.\n> \n> To trigger a single review, invoke the `@coderabbitai review` command.\n> \n> You can disable this status message by setting the `reviews.review_status` to `false` in the CodeRabbit configuration file.\n\n<!-- end of auto-generated comment: skip review by coderabbit.ai -->\n<!-- tips_start -->\n\n---\n\nThanks for using CodeRabbit! It's free for OSS, and your support helps us grow. If you like it, consider giving us a shout-out.\n\n<details>\n<summary>❤️ Share</summary>\n\n- [X](https://twitter.com/intent/tweet?text=I%20just%20used%20%40coderabbitai%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20the%20proprietary%20code.%20Check%20it%20out%3A&url=https%3A//coderabbit.ai)\n- [Mastodon](https://mastodon.social/share?text=I%20just%20used%20%40coderabbitai%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20the%20proprietary%20code.%20Check%20it%20out%3A%20https%3A%2F%2Fcoderabbit.ai)\n- [Reddit](https://www.reddit.com/submit?title=Great%20tool%20for%20code%20review%20-%20CodeRabbit&text=I%20just%20used%20CodeRabbit%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20proprietary%20code.%20Check%20it%20out%3A%20https%3A//coderabbit.ai)\n- [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcoderabbit.ai&mini=true&title=Great%20tool%20for%20code%20review%20-%20CodeRabbit&summary=I%20just%20used%20CodeRabbit%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20proprietary%20code)\n\n</details>\n\n<details>\n<summary>🪧 Tips</summary>\n\n### Chat\n\nThere are 3 ways to chat with [CodeRabbit](https://coderabbit.ai?utm_source=oss&utm_medium=github&utm_campaign=Cap-go/capgo&utm_content=1072):\n\n- Review comments: Directly reply to a review comment made by CodeRabbit. Example:\n  - `I pushed a fix in commit <commit_id>, please review it.`\n  - `Generate unit testing code for this file.`\n  - `Open a follow-up GitHub issue for this discussion.`\n- Files and specific lines of code (under the \"Files changed\" tab): Tag `@coderabbitai` in a new review comment at the desired location with your query. Examples:\n  - `@coderabbitai generate unit testing code for this file.`\n  -\t`@coderabbitai modularize this function.`\n- PR comments: Tag `@coderabbitai` in a new PR comment to ask questions about the PR branch. For the best results, please provide a very specific query, as very limited context is provided in this mode. Examples:\n  - `@coderabbitai gather interesting stats about this repository and render them as a table. Additionally, render a pie chart showing the language distribution in the codebase.`\n  - `@coderabbitai read src/utils.ts and generate unit testing code.`\n  - `@coderabbitai read the files in the src/scheduler package and generate a class diagram using mermaid and a README in the markdown format.`\n  - `@coderabbitai help me debug CodeRabbit configuration file.`\n\nNote: Be mindful of the bot's finite context window. It's strongly recommended to break down tasks such as reading entire modules into smaller chunks. For a focused discussion, use review comments to chat about specific files and their changes, instead of using the PR comments.\n\n### CodeRabbit Commands (Invoked using PR comments)\n\n- `@coderabbitai pause` to pause the reviews on a PR.\n- `@coderabbitai resume` to resume the paused reviews.\n- `@coderabbitai review` to trigger an incremental review. This is useful when automatic reviews are disabled for the repository.\n- `@coderabbitai full review` to do a full review from scratch and review all the files again.\n- `@coderabbitai summary` to regenerate the summary of the PR.\n- `@coderabbitai generate docstrings` to [generate docstrings](https://docs.coderabbit.ai/finishing-touches/docstrings) for this PR.\n- `@coderabbitai resolve` resolve all the CodeRabbit review comments.\n- `@coderabbitai configuration` to show the current CodeRabbit configuration for the repository.\n- `@coderabbitai help` to get help.\n\n### Other keywords and placeholders\n\n- Add `@coderabbitai ignore` anywhere in the PR description to prevent this PR from being reviewed.\n- Add `@coderabbitai summary` to generate the high-level summary at a specific location in the PR description.\n- Add `@coderabbitai` anywhere in the PR title to generate the title automatically.\n\n### CodeRabbit Configuration File (`.coderabbit.yaml`)\n\n- You can programmatically configure CodeRabbit by adding a `.coderabbit.yaml` file to the root of your repository.\n- Please see the [configuration documentation](https://docs.coderabbit.ai/guides/configure-coderabbit) for more information.\n- If your editor has YAML language server enabled, you can add the path at the top of this file to enable auto-completion and validation: `# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json`\n\n### Documentation and Community\n\n- Visit our [Documentation](https://docs.coderabbit.ai) for detailed information on how to use CodeRabbit.\n- Join our [Discord Community](http://discord.gg/coderabbit) to get help, request features, and share feedback.\n- Follow us on [X/Twitter](https://twitter.com/coderabbitai) for updates and announcements.\n\n</details>\n\n<!-- tips_end -->",
+      "created_at": "2025-03-15T17:29:10Z",
+      "evidence_id": "COMMENT_02",
+      "user": "coderabbitai[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "test are failing",
+      "created_at": "2025-03-15T18:07:35Z",
+      "evidence_id": "COMMENT_03",
+      "user": "riderx",
+      "user_type": "User"
+    },
+    {
+      "body": "still failing",
+      "created_at": "2025-03-15T18:44:25Z",
+      "evidence_id": "COMMENT_04",
+      "user": "riderx",
+      "user_type": "User"
+    },
+    {
+      "body": "still failing User Deletion > should properly handle the on_user_delete trigger",
+      "created_at": "2025-03-16T14:38:53Z",
+      "evidence_id": "COMMENT_05",
+      "user": "riderx",
+      "user_type": "User"
+    }
+  ],
+  "commits": [
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_01",
+      "message": "fix: implement comprehensive user deletion process",
+      "observed_at": null,
+      "sha": "b8a2cafc7a9b532324eb125d52245a3c7d1047c2"
+    },
+    {
+      "author": "autofix-ci[bot]",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_02",
+      "message": "[autofix.ci] apply automated fixes",
+      "observed_at": null,
+      "sha": "7b81ada39b36d637d85684b529a563cb4e35718b"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_03",
+      "message": "fix: add missing utils file and fix test imports",
+      "observed_at": null,
+      "sha": "4f795bfea387648c48722c134cbd86982fa66757"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_04",
+      "message": "fix: update user deletion test to properly insert test data",
+      "observed_at": null,
+      "sha": "0910bccb5bc06574f5c8c18a08c938440b87b0df"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_05",
+      "message": "fix: update user deletion test to use maybeSingle instead of single",
+      "observed_at": null,
+      "sha": "7ffa5a225290c339d517216097b4afcb5653367b"
+    },
+    {
+      "author": "riderx",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_06",
+      "message": "Merge branch 'main' into devin/1742059494-fix-auth-delete",
+      "observed_at": null,
+      "sha": "8d266cba600160996e9ecd48f37201bb4e1f3177"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_03"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_04"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_05"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_05"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "**Describe the bug/issue**\nWhen try to delete user from auth table it fail where it should work ",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 1003,
+      "state": "open",
+      "title": "Cannot delete user from auth table",
+      "url": "https://github.com/Cap-go/capgo/issues/1003"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "89348f001fa5bc85d9b8801a08462b4eaac4db42",
+    "body": "Fixes #1003\n\n## Problem\nUsers cannot be deleted from the auth table due to incomplete implementation of the deletion process.\n\n## Solution\n- Implemented the missing functionality in the on_user_delete.ts trigger\n- Fixed the delete_user() SQL function to handle dependencies properly\n- Added tests for the user deletion functionality\n\n## Testing\n- Added automated tests for the user deletion process\n- Manually tested user deletion\n\nLink to Devin run: https://app.devin.ai/sessions/a8fc5cd505184e74bcf45e08e9dd84e7\nRequested by: Cap-go",
+    "closed_at": "2025-03-16T14:42:55Z",
+    "created_at": "2025-03-15T17:29:02Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "devin/1742059494-fix-auth-delete",
+    "head_sha": "8d266cba600160996e9ecd48f37201bb4e1f3177",
+    "merged_at": null,
+    "state": "closed",
+    "title": "Fix: Cannot delete user from auth table"
+  },
+  "pr_diff": {
+    "content": "diff --git a/supabase/functions/_backend/triggers/on_user_delete.ts b/supabase/functions/_backend/triggers/on_user_delete.ts\nindex 1d3cb7bc2d..8e77d11d2b 100644\n--- a/supabase/functions/_backend/triggers/on_user_delete.ts\n+++ b/supabase/functions/_backend/triggers/on_user_delete.ts\n@@ -3,6 +3,7 @@ import type { DeletePayload } from '../utils/supabase.ts'\n import type { Database } from '../utils/supabase.types.ts'\n import { Hono } from 'hono/tiny'\n import { BRES, middlewareAPISecret } from '../utils/hono.ts'\n+import { supabaseAdmin } from '../utils/supabase.ts'\n \n export const app = new Hono<MiddlewareKeyVariables>()\n \n@@ -18,11 +19,105 @@ app.post('/', middlewareAPISecret, async (c) => {\n       console.log({ requestId: c.get('requestId'), context: 'Not DELETE' })\n       return c.json({ status: 'Not DELETE' }, 200)\n     }\n-    const record = body.record\n+    // Type assertion for record\n+    const record = body.record as unknown as Database['public']['Tables']['users']['Row']\n     console.log({ requestId: c.get('requestId'), context: 'record', record })\n-    // delete all user org\n-    // delete all apps from org\n-    // delete stripe customer\n+\n+    try {\n+      // Ensure record exists\n+      if (!record) {\n+        console.error({ requestId: c.get('requestId'), context: 'Missing record data' })\n+        return c.json(BRES)\n+      }\n+\n+      // Get user ID from the record\n+      const userId = record.id\n+\n+      // Get all organizations owned by the user\n+      // Type assertion for context\n+      const { data: userOrgs, error: orgsError } = await supabaseAdmin(c as any)\n+        .from('orgs')\n+        .select('id')\n+        .eq('created_by', userId)\n+\n+      if (orgsError) {\n+        console.error({ requestId: c.get('requestId'), context: 'Error fetching user orgs', error: orgsError })\n+        throw new Error(`Error fetching user orgs: ${orgsError.message}`)\n+      }\n+\n+      // Delete all apps from user's organizations\n+      if (userOrgs && userOrgs.length > 0) {\n+        const orgIds = userOrgs.map(org => org.id)\n+\n+        // Get all apps from user's organizations\n+        const { data: orgApps, error: appsError } = await supabaseAdmin(c as any)\n+          .from('apps')\n+          .select('app_id')\n+          .in('owner_org', orgIds)\n+\n+        if (appsError) {\n+          console.error({ requestId: c.get('requestId'), context: 'Error fetching org apps', error: appsError })\n+          throw new Error(`Error fetching org apps: ${appsError.message}`)\n+        }\n+\n+        // Delete each app\n+        if (orgApps && orgApps.length > 0) {\n+          for (const app of orgApps) {\n+            const { error: deleteAppError } = await supabaseAdmin(c as any)\n+              .from('apps')\n+              .delete()\n+              .eq('app_id', app.app_id)\n+\n+            if (deleteAppError) {\n+              console.error({ requestId: c.get('requestId'), context: `Error deleting app ${app.app_id}`, error: deleteAppError })\n+              throw new Error(`Error deleting app ${app.app_id}: ${deleteAppError.message}`)\n+            }\n+          }\n+        }\n+\n+        // Delete all organizations owned by the user\n+        for (const org of userOrgs) {\n+          const { error: deleteOrgError } = await supabaseAdmin(c as any)\n+            .from('orgs')\n+            .delete()\n+            .eq('id', org.id)\n+\n+          if (deleteOrgError) {\n+            console.error({ requestId: c.get('requestId'), context: `Error deleting org ${org.id}`, error: deleteOrgError })\n+            throw new Error(`Error deleting org ${org.id}: ${deleteOrgError.message}`)\n+          }\n+        }\n+      }\n+\n+      // Delete user's Stripe customer if it exists\n+      if (record.customer_id) {\n+        const { error: deleteStripeError } = await supabaseAdmin(c as any)\n+          .from('stripe_info')\n+          .delete()\n+          .eq('customer_id', record.customer_id)\n+\n+        if (deleteStripeError) {\n+          console.error({ requestId: c.get('requestId'), context: 'Error deleting Stripe customer', error: deleteStripeError })\n+          throw new Error(`Error deleting Stripe customer: ${deleteStripeError.message}`)\n+        }\n+      }\n+\n+      // Add user email to deleted_account table to prevent reuse\n+      const { error: addDeletedError } = await supabaseAdmin(c as any)\n+        .from('deleted_account')\n+        .insert({ email: record.email })\n+\n+      if (addDeletedError) {\n+        console.error({ requestId: c.get('requestId'), context: 'Error adding to deleted_account', error: addDeletedError })\n+        throw new Error(`Error adding to deleted_account: ${addDeletedError.message}`)\n+      }\n+\n+      console.log({ requestId: c.get('requestId'), context: 'User deletion completed successfully', userId })\n+    }\n+    catch (error) {\n+      console.error({ requestId: c.get('requestId'), context: 'Error in user deletion process', error })\n+      throw error\n+    }\n     return c.json(BRES)\n   }\n   catch (e) {\ndiff --git a/supabase/migrations/20250315172800_fix_delete_user.sql b/supabase/migrations/20250315172800_fix_delete_user.sql\nnew file mode 100644\nindex 0000000000..35807c598f\n--- /dev/null\n+++ b/supabase/migrations/20250315172800_fix_delete_user.sql\n@@ -0,0 +1,29 @@\n+-- Fix the delete_user function to handle dependencies properly\n+CREATE OR REPLACE FUNCTION \"public\".\"delete_user\"() RETURNS \"void\"\n+    LANGUAGE \"plpgsql\" SECURITY DEFINER\n+    AS $$\n+DECLARE\n+  user_id uuid;\n+  user_email text;\n+BEGIN\n+  -- Get current user ID and email\n+  user_id := (select auth.uid());\n+  user_email := (select auth.email());\n+  \n+  -- Add to deleted_account table to prevent email reuse\n+  INSERT INTO public.deleted_account (email, id)\n+  VALUES (user_email, user_id)\n+  ON CONFLICT (email) DO NOTHING;\n+  \n+  -- Delete the user from auth.users\n+  -- This will cascade to public.users due to the ON DELETE CASCADE constraint\n+  DELETE FROM auth.users WHERE id = user_id;\n+END;\n+$$;\n+\n+ALTER FUNCTION \"public\".\"delete_user\"() OWNER TO \"postgres\";\n+\n+-- Grant appropriate permissions\n+GRANT ALL ON FUNCTION \"public\".\"delete_user\"() TO \"authenticated\";\n+GRANT ALL ON FUNCTION \"public\".\"delete_user\"() TO \"service_role\";\n+\ndiff --git a/tests/user-deletion.test.ts b/tests/user-deletion.test.ts\nnew file mode 100644\nindex 0000000000..6937f176dd\n--- /dev/null\n+++ b/tests/user-deletion.test.ts\n@@ -0,0 +1,95 @@\n+import { getSupabaseClient, resetAndSeedAppData } from './utils'\n+import { describe, expect, it, beforeEach } from 'vitest'\n+\n+describe('User Deletion', () => {\n+  // We can't actually test deleting the current user in an automated test\n+  // So we'll test the related functionality\n+  \n+  const APP_ID = 'com.test.user.deletion'\n+  \n+  beforeEach(async () => {\n+    // Reset test data before each test\n+    await resetAndSeedAppData(APP_ID)\n+  })\n+\n+  it('should properly handle the on_user_delete trigger', async () => {\n+    // Create a test user\n+    const testEmail = `test-${Date.now()}@example.com`\n+    const { data: userData, error: createError } = await getSupabaseClient().auth.admin.createUser({\n+      email: testEmail,\n+      password: 'password123',\n+      email_confirm: true\n+    })\n+    \n+    expect(createError).toBeNull()\n+    expect(userData).toBeTruthy()\n+    expect(userData.user).toBeTruthy()\n+    \n+    const userId = userData.user.id\n+    \n+    // Insert the user into public.users table since auth.users doesn't automatically create this\n+    await getSupabaseClient()\n+      .from('users')\n+      .insert({\n+        id: userId,\n+        email: testEmail,\n+        created_at: new Date().toISOString()\n+      })\n+    \n+    // Verify user exists in public.users\n+    const { data: publicUser, error: publicUserError } = await getSupabaseClient()\n+      .from('users')\n+      .select('*')\n+      .eq('id', userId)\n+      .single()\n+    \n+    expect(publicUserError).toBeNull()\n+    expect(publicUser).toBeTruthy()\n+    \n+    // Manually trigger the deletion process\n+    // Note: We can't actually delete from auth.users in a test\n+    // So we'll simulate the trigger by deleting from public.users\n+    const { error: deleteError } = await getSupabaseClient()\n+      .from('users')\n+      .delete()\n+      .eq('id', userId)\n+    \n+    expect(deleteError).toBeNull()\n+    \n+    // Verify user is added to deleted_account table\n+    // Wait a short time for the trigger to complete\n+    await new Promise(resolve => setTimeout(resolve, 1000))\n+    \n+    const { data: deletedAccount, error: deletedAccountError } = await getSupabaseClient()\n+      .from('deleted_account')\n+      .select('*')\n+      .eq('email', testEmail)\n+      .maybeSingle() // Use maybeSingle instead of single to avoid PGRST116 error\n+    \n+    expect(deletedAccountError).toBeNull()\n+    expect(deletedAccount).toBeTruthy()\n+    expect(deletedAccount?.email).toBe(testEmail)\n+  })\n+\n+  it('should prevent reuse of deleted email addresses', async () => {\n+    // Add a test email to deleted_account\n+    const testEmail = `deleted-${Date.now()}@example.com`\n+    \n+    const { error: insertError } = await getSupabaseClient()\n+      .from('deleted_account')\n+      .insert({ email: testEmail })\n+    \n+    expect(insertError).toBeNull()\n+    \n+    // Try to create a user with the same email\n+    const { data: userData, error: createError } = await getSupabaseClient().auth.admin.createUser({\n+      email: testEmail,\n+      password: 'password123',\n+      email_confirm: true\n+    })\n+    \n+    // This should fail due to the is_not_deleted check\n+    expect(createError).toBeTruthy()\n+    expect(userData).toBeNull()\n+  })\n+})\ndiff --git a/tests/utils.ts b/tests/utils.ts\nnew file mode 100644\nindex 0000000000..325af6010f\n--- /dev/null\n+++ b/tests/utils.ts\n@@ -0,0 +1,3 @@\n+import { getSupabaseClient, resetAndSeedAppData } from './test-utils'\n+\n+export { getSupabaseClient, resetAndSeedAppData }\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 1072,
+  "pr_url": "https://github.com/Cap-go/capgo/pull/1072",
+  "repo": "Cap-go/capgo",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-03-15T17:29:07Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_01",
+      "message": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n"
+    },
+    {
+      "actor": "coderabbitai[bot]",
+      "commit_id": null,
+      "created_at": "2025-03-15T17:29:10Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_02",
+      "message": "<!-- This is an auto-generated comment: summarize by coderabbit.ai -->\n<!-- This is an auto-generated comment: skip review by coderabbit.ai -->\n\n> [!IMPORTANT]\n> ## Review skipped\n> \n> Bot user detected.\n> \n> To trigger a single review, invoke the `@coderabbitai review` command.\n> \n> You can disable this status message by setting the `reviews.review_status` to `false` in the CodeRabbit configuration file.\n\n<!-- end of auto-generated comment: skip review by coderabbit.ai -->\n<!-- tips_start -->\n\n---\n\nThanks for using CodeRabbit! It's free for OSS, and your support helps us grow. If you like it, consider giving us a shout-out.\n\n<details>\n<summary>❤️ Share</summary>\n\n- [X](https://twitter.com/intent/tweet?text=I%20just%20used%20%40coderabbitai%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20the%20proprietary%20code.%20Check%20it%20out%3A&url=https%3A//coderabbit.ai)\n- [Mastodon](https://mastodon.social/share?text=I%20just%20used%20%40coderabbitai%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20the%20proprietary%20code.%20Check%20it%20out%3A%20https%3A%2F%2Fcoderabbit.ai)\n- [Reddit](https://www.reddit.com/submit?title=Great%20tool%20for%20code%20review%20-%20CodeRabbit&text=I%20just%20used%20CodeRabbit%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20proprietary%20code.%20Check%20it%20out%3A%20https%3A//coderabbit.ai)\n- [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcoderabbit.ai&mini=true&title=Great%20tool%20for%20code%20review%20-%20CodeRabbit&summary=I%20just%20used%20CodeRabbit%20for%20my%20code%20review%2C%20and%20it%27s%20fantastic%21%20It%27s%20free%20for%20OSS%20and%20offers%20a%20free%20trial%20for%20proprietary%20code)\n\n</details>\n\n<details>\n<summary>🪧 Tips</summary>\n\n### Chat\n\nThere are 3 ways to chat with [CodeRabbit](https://coderabbit.ai?utm_source=oss&utm_medium=github&utm_campaign=Cap-go/capgo&utm_content=1072):\n\n- Review comments: Directly reply to a review comment made by CodeRabbit. Example:\n  - `I pushed a fix in commit <commit_id>, please review it.`\n  - `Generate unit testing code for this file.`\n  - `Open a follow-up GitHub issue for this discussion.`\n- Files and specific lines of code (under the \"Files changed\" tab): Tag `@coderabbitai` in a new review comment at the desired location with your query. Examples:\n  - `@coderabbitai generate unit testing code for this file.`\n  -\t`@coderabbitai modularize this function.`\n- PR comments: Tag `@coderabbitai` in a new PR comment to ask questions about the PR branch. For the best results, please provide a very specific query, as very limited context is provided in this mode. Examples:\n  - `@coderabbitai gather interesting stats about this repository and render them as a table. Additionally, render a pie chart showing the language distribution in the codebase.`\n  - `@coderabbitai read src/utils.ts and generate unit testing code.`\n  - `@coderabbitai read the files in the src/scheduler package and generate a class diagram using mermaid and a README in the markdown format.`\n  - `@coderabbitai help me debug CodeRabbit configuration file.`\n\nNote: Be mindful of the bot's finite context window. It's strongly recommended to break down tasks such as reading entire modules into smaller chunks. For a focused discussion, use review comments to chat about specific files and their changes, instead of using the PR comments.\n\n### CodeRabbit Commands (Invoked using PR comments)\n\n- `@coderabbitai pause` to pause the reviews on a PR.\n- `@coderabbitai resume` to resume the paused reviews.\n- `@coderabbitai review` to trigger an incremental review. This is useful when automatic reviews are disabled for the repository.\n- `@coderabbitai full review` to do a full review from scratch and review all the files again.\n- `@coderabbitai summary` to regenerate the summary of the PR.\n- `@coderabbitai generate docstrings` to [generate docstrings](https://docs.coderabbit.ai/finishing-touches/docstrings) for this PR.\n- `@coderabbitai resolve` resolve all the CodeRabbit review comments.\n- `@coderabbitai configuration` to show the current CodeRabbit configuration for the repository.\n- `@coderabbitai help` to get help.\n\n### Other keywords and placeholders\n\n- Add `@coderabbitai ignore` anywhere in the PR description to prevent this PR from being reviewed.\n- Add `@coderabbitai summary` to generate the high-level summary at a specific location in the PR description.\n- Add `@coderabbitai` anywhere in the PR title to generate the title automatically.\n\n### CodeRabbit Configuration File (`.coderabbit.yaml`)\n\n- You can programmatically configure CodeRabbit by adding a `.coderabbit.yaml` file to the root of your repository.\n- Please see the [configuration documentation](https://docs.coderabbit.ai/guides/configure-coderabbit) for more information.\n- If your editor has YAML language server enabled, you can add the path at the top of this file to enable auto-completion and validation: `# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json`\n\n### Documentation and Community\n\n- Visit our [Documentation](https://docs.coderabbit.ai) for detailed information on how to use CodeRabbit.\n- Join our [Discord Community](http://discord.gg/coderabbit) to get help, request features, and share feedback.\n- Follow us on [X/Twitter](https://twitter.com/coderabbitai) for updates and announcements.\n\n</details>\n\n<!-- tips_end -->"
+    },
+    {
+      "actor": "riderx",
+      "commit_id": null,
+      "created_at": "2025-03-15T18:07:35Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_03",
+      "message": "test are failing"
+    },
+    {
+      "actor": "riderx",
+      "commit_id": null,
+      "created_at": "2025-03-15T18:44:25Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_04",
+      "message": "still failing"
+    },
+    {
+      "actor": "riderx",
+      "commit_id": null,
+      "created_at": "2025-03-16T14:38:53Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_05",
+      "message": "still failing User Deletion > should properly handle the on_user_delete trigger"
+    },
+    {
+      "actor": "riderx",
+      "commit_id": null,
+      "created_at": "2025-03-16T14:42:56Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "b8a2cafc7a9b532324eb125d52245a3c7d1047c2",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_07",
+      "message": "fix: implement comprehensive user deletion process"
+    },
+    {
+      "actor": "autofix-ci[bot]",
+      "commit_id": "7b81ada39b36d637d85684b529a563cb4e35718b",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_08",
+      "message": "[autofix.ci] apply automated fixes"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "4f795bfea387648c48722c134cbd86982fa66757",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_09",
+      "message": "fix: add missing utils file and fix test imports"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "0910bccb5bc06574f5c8c18a08c938440b87b0df",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_10",
+      "message": "fix: update user deletion test to properly insert test data"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "7ffa5a225290c339d517216097b4afcb5653367b",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_11",
+      "message": "fix: update user deletion test to use maybeSingle instead of single"
+    },
+    {
+      "actor": "Martin DONADIEU",
+      "commit_id": "8d266cba600160996e9ecd48f37201bb4e1f3177",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_12",
+      "message": "Merge branch 'main' into devin/1742059494-fix-auth-delete"
+    }
+  ]
+}

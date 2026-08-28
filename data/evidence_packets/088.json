@@ -1,0 +1,480 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "088",
+  "ci": [],
+  "comments": [
+    {
+      "body": "###  🦋  Changeset detected\n\nLatest commit: c4bd514ec423cb138b51e40458346a280763ef5b\n\n**The changes in this PR will be included in the next version bump.**\n\n<details><summary>This PR includes changesets to release 2 packages</summary>\n\n  | Name                     | Type  |\n| ------------------------ | ----- |\n| @channel.io/bezier-react | Patch |\n| bezier-figma-plugin      | Patch |\n\n</details>\n\nNot sure what this means? [Click here  to learn what changesets are](https://github.com/changesets/changesets/blob/main/docs/adding-a-changeset.md).\n\n[Click here if you're a maintainer who wants to add another changeset to this PR](https://github.com/channel-io/bezier-react/new/cursor/fix-console-warnings-for-legacy-icons-eda9?filename=.changeset/silver-fans-destroy.md&value=---%0A%22%40channel.io%2Fbezier-react%22%3A%20patch%0A---%0A%0Afix(warn)%3A%20Optimize%20console%20warnings%20to%20prevent%20excessive%20output%20in%20development%0A)\n\n",
+      "created_at": "2025-07-03T02:46:04Z",
+      "evidence_id": "COMMENT_01",
+      "user": "changeset-bot[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "https://desk.channel.io/#/channels/1/team_chats/groups/1237/6865eeedbb8073bd4816",
+      "created_at": "2025-07-03T02:46:06Z",
+      "evidence_id": "COMMENT_02",
+      "user": "channeltalk[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "<!-- This is an auto-generated comment: summarize by coderabbit.ai -->\n<!-- walkthrough_start -->\n\n\"\"\"\n## Walkthrough\n\n이 변경사항은 `warn` 함수에 `scope` 파라미터를 추가하여, 동일한 스코프 내에서는 경고 메시지가 한 번만 출력되도록 최적화했습니다. 이 기능은 `Button`, `Banner`, `SectionLabel` 컴포넌트의 레거시 아이콘 사용 경고에 적용되었고, 새로운 동작을 검증하는 테스트도 추가되었습니다.\n\n## Changes\n\n| 파일/경로                                                         | 변경 요약                                                                                  |\n|-------------------------------------------------------------------|-------------------------------------------------------------------------------------------|\n| packages/bezier-react/src/utils/assert.ts                         | `warn` 함수에 선택적 `scope` 파라미터 추가, 스코프별 1회 경고 로직 및 시그니처 오버로드     |\n| packages/bezier-react/src/components/Button/Button.tsx            | `warn` 호출 시 `'Button.IconName'` 스코프 문자열 추가                                     |\n| packages/bezier-react/src/components/Banner/Banner.tsx            | `warn` 호출 시 `'Banner.IconName'` 스코프 문자열 추가                                     |\n| packages/bezier-react/src/components/SectionLabel/SectionLabel.tsx| `warn` 호출 시 각각 `'SectionLabel.LeftContent.IconName'` 및 `'SectionLabel.RightContent.IconName'` 스코프 문자열 추가 |\n| packages/bezier-react/src/utils/assert.test.ts                    | `warn`의 스코프별 1회 경고 동작 및 프로덕션 환경 미출력 테스트 케이스 추가                |\n| .changeset/warn-scope-optimization.md                             | 변경사항 요약 문서 추가                                                                   |\n\n## Sequence Diagram(s)\n\n```mermaid\nsequenceDiagram\n  participant Component as Button/Banner/SectionLabel\n  participant WarnUtil as warn()\n  participant Console as console.warn\n\n  Component->>WarnUtil: warn(\"deprecation message\", \"ScopeName\")\n  alt 개발 환경 & Scope 미사용\n    WarnUtil->>Console: console.warn(\"deprecation message\")\n  else 개발 환경 & Scope 최초 호출\n    WarnUtil->>Console: console.warn(\"deprecation message\")\n    WarnUtil->>WarnUtil: 스코프 기록\n  else 개발 환경 & Scope 재호출\n    WarnUtil-->>Console: (출력 없음)\n  else 프로덕션 환경\n    WarnUtil-->>Console: (출력 없음)\n  end\n```\n\n## Assessment against linked issues\n\n| Objective                                | Addressed | Explanation                                  |\n|-----------------------------------------|-----------|----------------------------------------------|\n| 경고 메시지를 스코프별로 한 번만 출력 (#2644) | ✅        |                                              |\n| `warn` 함수에 스코프 매개변수 추가 (#2644)       | ✅        |                                              |\n| `Button`, `Banner`, `SectionLabel` 컴포넌트에 적용 (#2644) | ✅        |                                              |\n| 테스트 코드 추가로 동작 검증 (#2644)             | ✅        |                                              |\n\n## Assessment against linked issues: Out-of-scope changes\n\n| Code Change                         | Explanation                           |\n|-----------------------------------|-------------------------------------|\n\n## Poem\n\n> 🐇  \n> 경고는 한 번만, 토끼가 외치네!  \n> 스코프를 나눠서, 중복은 이제 그만해.  \n> 버튼, 배너, 섹션레이블도  \n> 깔끔한 로그로 마음이 가볍네.  \n> 개발자 도구, 이제는 안 멈춰요!  \n>\n\"\"\"\n\n<!-- walkthrough_end -->\n\n\n---\n\n<details>\n<summary>📜 Recent review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n\n<details>\n<summary>📥 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 6c3fe1efd6ca47cb2f12c8f30f55d80fe0d9758f and c4bd514ec423cb138b51e40458346a280763ef5b.\n\n</details>\n\n<details>\n<summary>📒 Files selected for processing (1)</summary>\n\n* `.changeset/warn-scope-optimization.md` (1 hunks)\n\n</details>\n\n<details>\n<summary>🚧 Files skipped from review as they are similar to previous changes (1)</summary>\n\n* .changeset/warn-scope-optimization.md\n\n</details>\n\n<details>\n<summary>⏰ Context from checks skipped due to timeout of 90000ms (1)</summary>\n\n* GitHub Check: Chromatic\n\n</details>\n\n</details>\n<!-- internal state start -->\n\n\n<!-- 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 -->\n\n<!-- internal state end -->\n<!-- tips_start -->\n\n---\n\n\n\n<details>\n<summary>🪧 Tips</summary>\n\n### Chat\n\nThere are 3 ways to chat with [CodeRabbit](https://coderabbit.ai?utm_source=oss&utm_medium=github&utm_campaign=channel-io/bezier-react&utm_content=2661):\n\n- Review comments: Directly reply to a review comment made by CodeRabbit. Example:\n  - `I pushed a fix in commit <commit_id>, please review it.`\n  - `Explain this complex logic.`\n  - `Open a follow-up GitHub issue for this discussion.`\n- Files and specific lines of code (under the \"Files changed\" tab): Tag `@coderabbitai` in a new review comment at the desired location with your query. Examples:\n  - `@coderabbitai explain this code block.`\n  -\t`@coderabbitai modularize this function.`\n- PR comments: Tag `@coderabbitai` in a new PR comment to ask questions about the PR branch. For the best results, please provide a very specific query, as very limited context is provided in this mode. Examples:\n  - `@coderabbitai gather interesting stats about this repository and render them as a table. Additionally, render a pie chart showing the language distribution in the codebase.`\n  - `@coderabbitai read src/utils.ts and explain its main purpose.`\n  - `@coderabbitai read the files in the src/scheduler package and generate a class diagram using mermaid and a README in the markdown format.`\n  - `@coderabbitai help me debug CodeRabbit configuration file.`\n\n### Support\n\nNeed help? Create a ticket on our [support page](https://www.coderabbit.ai/contact-us/support) for assistance with any issues or questions.\n\nNote: Be mindful of the bot's finite context window. It's strongly recommended to break down tasks such as reading entire modules into smaller chunks. For a focused discussion, use review comments to chat about specific files and their changes, instead of using the PR comments.\n\n### CodeRabbit Commands (Invoked using PR comments)\n\n- `@coderabbitai pause` to pause the reviews on a PR.\n- `@coderabbitai resume` to resume the paused reviews.\n- `@coderabbitai review` to trigger an incremental review. This is useful when automatic reviews are disabled for the repository.\n- `@coderabbitai full review` to do a full review from scratch and review all the files again.\n- `@coderabbitai summary` to regenerate the summary of the PR.\n- `@coderabbitai generate docstrings` to [generate docstrings](https://docs.coderabbit.ai/finishing-touches/docstrings) for this PR.\n- `@coderabbitai generate sequence diagram` to generate a sequence diagram of the changes in this PR.\n- `@coderabbitai resolve` resolve all the CodeRabbit review comments.\n- `@coderabbitai configuration` to show the current CodeRabbit configuration for the repository.\n- `@coderabbitai help` to get help.\n\n### Other keywords and placeholders\n\n- Add `@coderabbitai ignore` anywhere in the PR description to prevent this PR from being reviewed.\n- Add `@coderabbitai summary` to generate the high-level summary at a specific location in the PR description.\n- Add `@coderabbitai` anywhere in the PR title to generate the title automatically.\n\n### CodeRabbit Configuration File (`.coderabbit.yaml`)\n\n- You can programmatically configure CodeRabbit by adding a `.coderabbit.yaml` file to the root of your repository.\n- Please see the [configuration documentation](https://docs.coderabbit.ai/guides/configure-coderabbit) for more information.\n- If your editor has YAML language server enabled, you can add the path at the top of this file to enable auto-completion and validation: `# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json`\n\n### Documentation and Community\n\n- Visit our [Documentation](https://docs.coderabbit.ai) for detailed information on how to use CodeRabbit.\n- Join our [Discord Community](http://discord.gg/coderabbit) to get help, request features, and share feedback.\n- Follow us on [X/Twitter](https://twitter.com/coderabbitai) for updates and announcements.\n\n</details>\n\n<!-- tips_end -->",
+      "created_at": "2025-07-03T02:46:07Z",
+      "evidence_id": "COMMENT_03",
+      "user": "coderabbitai[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "## [Codecov](https://app.codecov.io/gh/channel-io/bezier-react/pull/2661?dropdown=coverage&src=pr&el=h1&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=channel-io) Report\nAll modified and coverable lines are covered by tests :white_check_mark:\n> Project coverage is 79.26%. Comparing base [(`1f0c5a1`)](https://app.codecov.io/gh/channel-io/bezier-react/commit/1f0c5a1136921bcd52425ffa6c69055320e6fea4?dropdown=coverage&el=desc&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=channel-io) to head [(`c4bd514`)](https://app.codecov.io/gh/channel-io/bezier-react/commit/c4bd514ec423cb138b51e40458346a280763ef5b?dropdown=coverage&el=desc&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=channel-io).\n> Report is 1 commits behind head on main.\n\n<details><summary>Additional details and impacted files</summary>\n\n\n```diff\n@@            Coverage Diff             @@\n##             main    #2661      +/-   ##\n==========================================\n+ Coverage   79.22%   79.26%   +0.04%     \n==========================================\n  Files         145      145              \n  Lines        2869     2875       +6     \n  Branches      920      923       +3     \n==========================================\n+ Hits         2273     2279       +6     \n  Misses        562      562              \n  Partials       34       34              \n```\n\n</details>\n\n[:umbrella: View full report in Codecov by Sentry](https://app.codecov.io/gh/channel-io/bezier-react/pull/2661?dropdown=coverage&src=pr&el=continue&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=channel-io).   \n:loudspeaker: Have feedback on the report? [Share it here](https://about.codecov.io/codecov-pr-comment-feedback/?utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=channel-io).\n\n<details><summary> :rocket: New features to boost your workflow: </summary>\n\n- :snowflake: [Test Analytics](https://docs.codecov.com/docs/test-analytics): Detect flaky tests, report on failures, and find test suite problems.\n- :package: [JS Bundle Analysis](https://docs.codecov.com/docs/javascript-bundle-analysis): Save yourself from yourself by tracking and limiting bundle sizes in JS merges.\n</details>",
+      "created_at": "2025-07-03T02:48:13Z",
+      "evidence_id": "COMMENT_04",
+      "user": "codecov[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "# Chromatic Report\n\n🚀 Congratulations! Your build was successful!\n\n- [Storybook Preview](https://62bead1508281287d3c94d25-wadztrtevo.chromatic.com/)\n- [Chromatic Build](https://www.chromatic.com/build?appId=62bead1508281287d3c94d25&number=3564)",
+      "created_at": "2025-07-03T02:50:40Z",
+      "evidence_id": "COMMENT_05",
+      "user": "github-actions[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "commits": [
+    {
+      "author": "cursoragent",
+      "committer": "cursoragent",
+      "evidence_id": "COMMIT_01",
+      "message": "Optimize warn function with scoped warning suppression\n\nCo-authored-by: ed <ed@channel.io>",
+      "observed_at": null,
+      "sha": "b07582bc62e59924b4a65496d2431965429f25cb"
+    },
+    {
+      "author": "cursoragent",
+      "committer": "cursoragent",
+      "evidence_id": "COMMIT_02",
+      "message": "Optimize warn function with scope to prevent duplicate console logs\n\nCo-authored-by: ed <ed@channel.io>",
+      "observed_at": null,
+      "sha": "6c3fe1efd6ca47cb2f12c8f30f55d80fe0d9758f"
+    },
+    {
+      "author": "cursoragent",
+      "committer": "cursoragent",
+      "evidence_id": "COMMIT_03",
+      "message": "Optimize warn function with scope to prevent duplicate console logs\n\nCo-authored-by: ed <ed@channel.io>",
+      "observed_at": null,
+      "sha": "c4bd514ec423cb138b51e40458346a280763ef5b"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_02"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_03"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_03"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_04"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_05"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_19"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "### Summary\n\nlegacy 아이콘을 사용하지 않으면 뜨는 콘솔 워닝이 너무 많이 뜹니다. \n\n### Reproduction process\n\n- 사용처에서 가상 리스트를 도입안하고 쓰다가 몇백개씩 한번에 띄우게 되면 개발모드에서 UI가 블록킹되거나 개발자 도구가 멈추는 문제가 있습니다. \n- 컴포넌트 단위로 하나만 뜨게끔 해도 좋아보입니다. 테스트 코드까지 추가되길 기대합니다.\n\n\n```tsx\n//As-is\nexport function warn(message: string) {\n  if (isDev()) {\n    // eslint-disable-next-line no-console\n    console.warn(message)\n  }\n}\n\n//To-be\nconst devWarningScopes = Set()\n\nexport function warn(message: string, scope: string) {\n  if (isDev()) {\n      if (!devWarningScoeps.has(scope)) {\n           devWarningScopes.add(scope)\n           // eslint-disable-next-line no-console \n           console.warn(message)\n      }\n}\n```\n\n참고) \n\nhttps://github.com/bvaughn/react-window/blob/72db696dd8ebb7f0f287c78d037ff68ba9534183/src/createListComponent.js#L674-L682\n\nhttps://github.com/bvaughn/react-window/blob/72db696dd8ebb7f0f287c78d037ff68ba9534183/src/__tests__/FixedSizeList.js#L868-L885\n\n### Version of bezier-react\n\n3.1.3\n\n### Browser\n\n_No response_\n\n### Operating system\n\n- [x] macOS\n- [x] Windows\n- [x] Linux\n\n### Additonal Information\n\n_No response_",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 2644,
+      "state": "closed",
+      "title": "Show console warn only once",
+      "url": "https://github.com/channel-io/bezier-react/issues/2644"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "1f0c5a1136921bcd52425ffa6c69055320e6fea4",
+    "body": "<!--\r\n  How to write a good PR title:\r\n  - Follow [the Conventional Commits specification](https://www.conventionalcommits.org/en/v1.0.0/).\r\n  - Give as much context as necessary and as little as possible\r\n  - Prefix it with [WIP] while it’s a work in progress\r\n-->\r\n\r\n## Self Checklist\r\n\r\n- [x] I wrote a PR title in **English** and added an appropriate **label** to the PR.\r\n- [x] I wrote the commit message in **English** and to follow [**the Conventional Commits specification**](https://www.conventionalcommits.org/en/v1.0.0/).\r\n- [x] I [added the **changeset**](https://github.com/changesets/changesets/blob/main/docs/adding-a-changeset.md) about the changes that needed to be released. (or didn't have to)\r\n- [ ] I wrote or updated **documentation** related to the changes. (or didn't have to)\r\n- [x] I wrote or updated **tests** related to the changes. (or didn't have to)\r\n- [ ] I tested the changes in various browsers. (or didn't have to)\r\n  - Windows: Chrome, Edge, (Optional) Firefox\r\n  - macOS: Chrome, Edge, Safari, (Optional) Firefox\r\n\r\n## Related Issue\r\n\r\n<!-- Please link to issue if one exists -->\r\n\r\n- Fixes #2644\r\n\r\n## Summary\r\n\r\nOptimizes the `warn` utility function to prevent excessive console warnings in development mode, specifically addressing performance issues when many components trigger the same warning (e.g., legacy icon deprecation).\r\n\r\n## Details\r\n\r\nThis PR introduces a `scope` parameter to the `warn` function. When a `scope` is provided, the warning message for that specific scope will only be logged to the console once per development session.\r\n\r\nThis change was made to:\r\n- Prevent UI blocking and developer tool freezing caused by hundreds or thousands of identical console warnings, especially when using components with deprecated features (like legacy icons) in large lists.\r\n- Improve the developer experience by reducing console noise while still providing necessary warnings.\r\n\r\n**Key Changes:**\r\n- **`packages/bezier-react/src/utils/assert.ts`**:\r\n    - `warn` function overloaded to accept an optional `scope` string.\r\n    - Uses an internal `Set` (`devWarningScopes`) to track and ensure each scoped warning is logged only once.\r\n- **Component Updates**:\r\n    - Applied the new `scope` parameter to existing legacy icon deprecation warnings in `Button`, `Banner`, and `SectionLabel` components.\r\n- **Test Coverage**:\r\n    - Added new tests for the `warn` function to verify that warnings are logged only once per scope and that different scopes are handled independently.\r\n\r\n### Breaking change? (Yes/No)\r\n\r\nNo. This is an internal utility improvement that only affects development-mode console output.\r\n\r\n## References\r\n\r\n- Inspired by `react-window`'s warning mechanism:\r\n    - https://github.com/bvaughn/react-window/blob/72db696dd8ebb7f0f287c78d037ff68ba9534183/src/createListComponent.js#L674-L682\r\n    - https://github.com/bvaughn/react-window/blob/72db696dd8ebb7f0f287c78d037ff68ba9534183/src/__tests__/FixedSizeList.js#L868-L885\r\n\r\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n## Summary by CodeRabbit\n\n## Summary by CodeRabbit\n\n* **신규 기능**\n  * 경고 메시지에 scope(범위) 파라미터가 추가되어, 동일 범위 내에서는 경고가 한 번만 표시됩니다.\n\n* **버그 수정**\n  * Button, Banner, SectionLabel 컴포넌트의 레거시 아이콘 사용 시 과도한 경고로 인한 UI 지연 현상이 개선되었습니다.\n\n* **테스트**\n  * scope별 경고 동작을 검증하는 테스트가 추가되었습니다.\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+    "closed_at": "2025-07-03T04:41:25Z",
+    "created_at": "2025-07-03T02:46:00Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "cursor/fix-console-warnings-for-legacy-icons-eda9",
+    "head_sha": "c4bd514ec423cb138b51e40458346a280763ef5b",
+    "merged_at": "2025-07-03T04:41:25Z",
+    "state": "closed",
+    "title": "fix(warn): Optimize console warnings to prevent excessive output in development"
+  },
+  "pr_diff": {
+    "content": "diff --git a/.changeset/warn-scope-optimization.md b/.changeset/warn-scope-optimization.md\nnew file mode 100644\nindex 0000000000..02c2205dc2\n--- /dev/null\n+++ b/.changeset/warn-scope-optimization.md\n@@ -0,0 +1,10 @@\n+---\n+\"@channel.io/bezier-react\": patch\n+---\n+\n+Optimize warn function to prevent duplicate console logs\n+\n+- Add `scope` parameter to `warn` so each message logs only once per scope\n+- Apply the scoped warning to legacy-icon deprecation in Button, Banner, SectionLabel\n+- Add comprehensive tests for the new `warn` behavior\n+- Prevent UI blocking and developer tool freezing when using legacy icons with virtual lists\n\\ No newline at end of file\ndiff --git a/packages/bezier-react/src/components/Banner/Banner.tsx b/packages/bezier-react/src/components/Banner/Banner.tsx\nindex 6901b34e6d..74e0959095 100644\n--- a/packages/bezier-react/src/components/Banner/Banner.tsx\n+++ b/packages/bezier-react/src/components/Banner/Banner.tsx\n@@ -77,7 +77,8 @@ export const Banner = forwardRef<HTMLDivElement, BannerProps>(function Banner(\n ) {\n   if (isIconName(icon)) {\n     warn(\n-      'Deprecation: IconName as a value for the icon property of Banner has been deprecated. Use the Icon of bezier-icons instead.'\n+      'Deprecation: IconName as a value for the icon property of Banner has been deprecated. Use the Icon of bezier-icons instead.',\n+      'Banner.IconName'\n     )\n   }\n \ndiff --git a/packages/bezier-react/src/components/Button/Button.tsx b/packages/bezier-react/src/components/Button/Button.tsx\nindex 24f0d50942..d764b82177 100644\n--- a/packages/bezier-react/src/components/Button/Button.tsx\n+++ b/packages/bezier-react/src/components/Button/Button.tsx\n@@ -64,7 +64,8 @@ function ButtonSideContent({\n }) {\n   if (isIconName(children)) {\n     warn(\n-      'Deprecation: IconName as a value for the leftContent property of a Button has been deprecated. Use the Icon of bezier-icons instead.'\n+      'Deprecation: IconName as a value for the leftContent property of a Button has been deprecated. Use the Icon of bezier-icons instead.',\n+      'Button.IconName'\n     )\n     return (\n       <LegacyIcon\ndiff --git a/packages/bezier-react/src/components/SectionLabel/SectionLabel.tsx b/packages/bezier-react/src/components/SectionLabel/SectionLabel.tsx\nindex 9de4329932..d124503b0c 100644\n--- a/packages/bezier-react/src/components/SectionLabel/SectionLabel.tsx\n+++ b/packages/bezier-react/src/components/SectionLabel/SectionLabel.tsx\n@@ -40,7 +40,8 @@ function LeftContent({ children }: { children: SectionLabelLeftContent }) {\n \n   if (isLegacyIcon) {\n     warn(\n-      'Deprecation: IconName as a value for the icon property of SectionLabel has been deprecated. Use the Icon of bezier-icons instead.'\n+      'Deprecation: IconName as a value for the icon property of SectionLabel has been deprecated. Use the Icon of bezier-icons instead.',\n+      'SectionLabel.LeftContent.IconName'\n     )\n   }\n \n@@ -76,7 +77,8 @@ function RightContent({ children }: { children: SectionLabelRightContent }) {\n \n   if (isLegacyIcon) {\n     warn(\n-      'Deprecation: IconName as a value for the icon property of SectionLabel has been deprecated. Use the Icon of bezier-icons instead.'\n+      'Deprecation: IconName as a value for the icon property of SectionLabel has been deprecated. Use the Icon of bezier-icons instead.',\n+      'SectionLabel.RightContent.IconName'\n     )\n   }\n \ndiff --git a/packages/bezier-react/src/utils/assert.test.ts b/packages/bezier-react/src/utils/assert.test.ts\nindex 54b9773ff9..10d841caf1 100644\n--- a/packages/bezier-react/src/utils/assert.test.ts\n+++ b/packages/bezier-react/src/utils/assert.test.ts\n@@ -86,4 +86,47 @@ describe('warn', () => {\n \n     warnSpy.mockRestore()\n   })\n+\n+  it('should output the message only once per scope when scope is provided', () => {\n+    process.env.NODE_ENV = 'development'\n+\n+    const warnSpy = jest.spyOn(console, 'warn')\n+\n+    warn('Warning message', 'test-scope')\n+    warn('Warning message', 'test-scope')\n+    warn('Warning message', 'test-scope')\n+\n+    expect(warnSpy).toHaveBeenCalledTimes(1)\n+    expect(warnSpy).toHaveBeenCalledWith('Warning message')\n+\n+    warnSpy.mockRestore()\n+  })\n+\n+  it('should output different messages for different scopes', () => {\n+    process.env.NODE_ENV = 'development'\n+\n+    const warnSpy = jest.spyOn(console, 'warn')\n+\n+    warn('Warning message 1', 'scope-1')\n+    warn('Warning message 2', 'scope-2')\n+    warn('Warning message 1', 'scope-1') // Should not be called again\n+\n+    expect(warnSpy).toHaveBeenCalledTimes(2)\n+    expect(warnSpy).toHaveBeenNthCalledWith(1, 'Warning message 1')\n+    expect(warnSpy).toHaveBeenNthCalledWith(2, 'Warning message 2')\n+\n+    warnSpy.mockRestore()\n+  })\n+\n+  it('should not output warning in production environment even with scope', () => {\n+    process.env.NODE_ENV = 'production'\n+\n+    const warnSpy = jest.spyOn(console, 'warn')\n+\n+    warn('Warning message', 'test-scope')\n+\n+    expect(warnSpy).not.toHaveBeenCalled()\n+\n+    warnSpy.mockRestore()\n+  })\n })\ndiff --git a/packages/bezier-react/src/utils/assert.ts b/packages/bezier-react/src/utils/assert.ts\nindex c70f43bfc3..c7ede4107b 100644\n--- a/packages/bezier-react/src/utils/assert.ts\n+++ b/packages/bezier-react/src/utils/assert.ts\n@@ -2,10 +2,22 @@ export function isDev() {\n   return process.env.NODE_ENV !== 'production'\n }\n \n-export function warn(message: string) {\n+const devWarningScopes = new Set<string>()\n+\n+export function warn(message: string): void\n+export function warn(message: string, scope: string): void\n+export function warn(message: string, scope?: string) {\n   if (isDev()) {\n-    // eslint-disable-next-line no-console\n-    console.warn(message)\n+    if (scope) {\n+      if (!devWarningScopes.has(scope)) {\n+        devWarningScopes.add(scope)\n+        // eslint-disable-next-line no-console\n+        console.warn(message)\n+      }\n+    } else {\n+      // eslint-disable-next-line no-console\n+      console.warn(message)\n+    }\n   }\n }\n \n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 2661,
+  "pr_url": "https://github.com/channel-io/bezier-react/pull/2661",
+  "repo": "channel-io/bezier-react",
+  "reviews": [
+    {
+      "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>🧹 Nitpick comments (3)</summary><blockquote>\n\n<details>\n<summary>packages/bezier-react/src/utils/assert.ts (1)</summary><blockquote>\n\n`5-5`: **메모리 누수 가능성을 고려해주세요.**\n\n`devWarningScopes` Set이 무한정 증가할 수 있어 장기간 실행되는 개발 환경에서 메모리 누수가 발생할 수 있습니다. 개발 환경에서만 사용되므로 실제 프로덕션에는 영향이 없지만, 매우 긴 개발 세션에서는 문제가 될 수 있습니다.\n\n\nWeakSet 사용을 고려하거나 주기적으로 Set을 정리하는 메커니즘을 추가할 수 있습니다:\n\n```diff\n-const devWarningScopes = new Set<string>()\n+const devWarningScopes = new Set<string>()\n+\n+// Optional: Clear scopes periodically in very long dev sessions\n+if (typeof window !== 'undefined') {\n+  setInterval(() => {\n+    if (devWarningScopes.size > 1000) {\n+      devWarningScopes.clear()\n+    }\n+  }, 300000) // 5 minutes\n+}\n```\n\n</blockquote></details>\n<details>\n<summary>.changeset/warn-scope-optimization.md (2)</summary><blockquote>\n\n`2-2`: **따옴표 스타일을 통일해주세요**  \nChangeset YAML에서 패키지 이름은 보통 이스케이프를 위해 큰따옴표(`\"`)를 사용합니다. 사소하지만 기존 파일들과 스타일을 맞추면 가독성이 좋아집니다.  \n```diff\n-'@channel.io/bezier-react': patch\n+\"@channel.io/bezier-react\": patch\n```\n\n---\n\n`5-11`: **요약 본문 길이·형식을 간결하게 다듬으면 좋겠습니다**  \nChangeset 첫 문장은 1-라인 요약으로만 두고, 상세 내용은 빈 줄 이후 구체적으로 적는 방식이 권장됩니다. 현재는 1-라인 요약(5행) 뒤에 다시 bullet 목록이 이어지지만, 5행 문장이 다소 길어 80자를 넘을 수 있습니다.  \n예)  \n```markdown\nOptimize warn function to prevent duplicate console logs\n\n- Add `scope` parameter …\n- Apply scope to …\n```\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>📜 Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n\n<details>\n<summary>📥 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 1f0c5a1136921bcd52425ffa6c69055320e6fea4 and b07582bc62e59924b4a65496d2431965429f25cb.\n\n</details>\n\n<details>\n<summary>📒 Files selected for processing (6)</summary>\n\n* `.changeset/warn-scope-optimization.md` (1 hunks)\n* `packages/bezier-react/src/components/Banner/Banner.tsx` (1 hunks)\n* `packages/bezier-react/src/components/Button/Button.tsx` (1 hunks)\n* `packages/bezier-react/src/components/SectionLabel/SectionLabel.tsx` (2 hunks)\n* `packages/bezier-react/src/utils/assert.test.ts` (1 hunks)\n* `packages/bezier-react/src/utils/assert.ts` (1 hunks)\n\n</details>\n\n<details>\n<summary>🧰 Additional context used</summary>\n\n<details>\n<summary>🧬 Code Graph Analysis (1)</summary>\n\n<details>\n<summary>packages/bezier-react/src/utils/assert.test.ts (1)</summary><blockquote>\n\n<details>\n<summary>packages/bezier-react/src/utils/assert.ts (1)</summary>\n\n* `warn` (9-22)\n\n</details>\n\n</blockquote></details>\n\n</details>\n\n</details>\n\n<details>\n<summary>⏰ Context from checks skipped due to timeout of 90000ms (2)</summary>\n\n* GitHub Check: Chromatic\n* GitHub Check: CI\n\n</details>\n\n<details>\n<summary>🔇 Additional comments (9)</summary><blockquote>\n\n<details>\n<summary>packages/bezier-react/src/utils/assert.ts (2)</summary>\n\n`7-9`: **함수 오버로딩이 올바르게 구현되었습니다.**\n\nTypeScript 함수 오버로딩을 통해 scope 매개변수의 선택적 사용을 명확하게 정의했습니다. 이는 기존 코드와의 호환성을 유지하면서 새로운 기능을 추가하는 좋은 방법입니다.\n\n---\n\n`10-22`: **스코프 기반 경고 중복 제거 로직이 정확합니다.**\n\n구현된 로직이 올바르게 작동합니다:\n- 스코프가 제공된 경우에만 중복 제거를 수행\n- 개발 환경에서만 동작\n- 스코프별로 한 번만 경고 출력\n\nreact-window 라이브러리에서 영감을 받은 접근 방식이 적절하게 적용되었습니다.\n\n</details>\n<details>\n<summary>packages/bezier-react/src/components/Button/Button.tsx (1)</summary>\n\n`66-69`: **스코프 네이밍이 명확하고 일관성 있습니다.**\n\n`'Button.IconName'` 스코프 식별자가 컴포넌트와 경고 유형을 명확하게 나타냅니다. 이는 다른 컴포넌트들과 일관된 네이밍 패턴을 따르고 있어 디버깅과 유지보수에 도움이 됩니다.\n\n</details>\n<details>\n<summary>packages/bezier-react/src/components/Banner/Banner.tsx (1)</summary>\n\n`79-82`: **스코프 적용이 올바르고 일관성 있습니다.**\n\nBanner 컴포넌트에서도 동일한 스코프 네이밍 패턴(`'Banner.IconName'`)을 적용하여 Button 컴포넌트와 일관성을 유지했습니다. 레거시 아이콘 사용에 대한 경고가 적절하게 스코프화되었습니다.\n\n</details>\n<details>\n<summary>packages/bezier-react/src/components/SectionLabel/SectionLabel.tsx (2)</summary>\n\n`42-45`: **세밀한 스코프 구분이 적절합니다.**\n\nSectionLabel 컴포넌트의 복잡성을 고려하여 `'SectionLabel.LeftContent.IconName'`으로 좌측 콘텐츠와 우측 콘텐츠를 구분한 것이 적절합니다. 이는 개발자가 경고의 출처를 정확히 파악할 수 있게 도움을 줍니다.\n\n---\n\n`79-82`: **일관된 스코프 네이밍 패턴을 유지했습니다.**\n\n우측 콘텐츠에 대해서도 `'SectionLabel.RightContent.IconName'`으로 명확하게 구분하여, 전체 컴포넌트에서 일관된 스코프 네이밍 패턴을 유지했습니다.\n\n</details>\n<details>\n<summary>packages/bezier-react/src/utils/assert.test.ts (3)</summary>\n\n`90-103`: **스코프별 중복 제거 동작을 정확히 테스트합니다.**\n\n동일한 스코프에서 여러 번 호출해도 한 번만 경고가 출력되는지 확인하는 테스트가 정확합니다. `toHaveBeenCalledTimes(1)`로 정확한 호출 횟수를 검증하고 있습니다.\n\n---\n\n`105-119`: **서로 다른 스코프의 독립적 처리를 잘 검증합니다.**\n\n각각의 스코프가 독립적으로 처리되어 서로 다른 메시지가 모두 출력되는지 확인하는 테스트입니다. `toHaveBeenNthCalledWith`를 사용하여 호출 순서와 내용을 정확히 검증하고 있습니다.\n\n---\n\n`121-131`: **프로덕션 환경에서의 동작을 적절히 검증합니다.**\n\n스코프가 제공되어도 프로덕션 환경에서는 경고가 출력되지 않음을 확인하는 중요한 테스트입니다. 이는 성능과 보안 측면에서 필수적인 검증입니다.\n\n</details>\n\n</blockquote></details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_01",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-07-03T02:48:38Z",
+      "user": "coderabbitai[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_02",
+      "kind": "review",
+      "path": null,
+      "state": "APPROVED",
+      "submitted_at": "2025-07-03T02:49:38Z",
+      "user": "yangwooseong",
+      "user_type": "User"
+    },
+    {
+      "body": "**Actionable comments posted: 0**\n\n<details>\n<summary>🧹 Nitpick comments (1)</summary><blockquote>\n\n<details>\n<summary>.changeset/warn-scope-optimization.md (1)</summary><blockquote>\n\n`5-11`: **changeset 설명 톤 · 형식 통일 필요**\n\n- 첫 번째 본문 문장(라인 5)은 Changeset 가이드라인에 따라 `명령형 · 현재 시제`(예: “Optimize warn…” → “Optimize warn **to**…” 또는 “Optimize **the** warn…”)로 유지하되, 마침표를 제거하면 더욱 일관됩니다.\n- Bullet(라인 7-9)의 첫 단어 대·소문자 및 띄어쓰기를 맞추면 가독성이 좋아집니다.  \n  예시 diff:\n\n```diff\n- Add `scope` parameter to warn function to show warnings only once per scope\n- Apply scope to legacy icon deprecation warnings in Button, Banner, and SectionLabel components\n- Add comprehensive test coverage for the new warn function behavior\n+ Add `scope` parameter to `warn` so each message logs only once per scope\n+ Apply the scoped warning to legacy-icon deprecation in Button, Banner, SectionLabel\n+ Add comprehensive tests for the new `warn` behavior\n```\n\n- 마지막 문단(라인 11)은 bullet 리스트로 함께 묶거나 문장부호를 통일하면 좋겠습니다.\n\n작은 문구 수정이지만 릴리스 노트 가독성과 일관성을 높이는 데 도움이 됩니다.\n\n</blockquote></details>\n\n</blockquote></details>\n\n<details>\n<summary>📜 Review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n\n<details>\n<summary>📥 Commits</summary>\n\nReviewing files that changed from the base of the PR and between b07582bc62e59924b4a65496d2431965429f25cb and 6c3fe1efd6ca47cb2f12c8f30f55d80fe0d9758f.\n\n</details>\n\n<details>\n<summary>📒 Files selected for processing (1)</summary>\n\n* `.changeset/warn-scope-optimization.md` (1 hunks)\n\n</details>\n\n<details>\n<summary>⏰ Context from checks skipped due to timeout of 90000ms (1)</summary>\n\n* GitHub Check: Chromatic\n\n</details>\n\n</details>\n\n<!-- This is an auto-generated comment by CodeRabbit for review status -->",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_03",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-07-03T02:56:52Z",
+      "user": "coderabbitai[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "sungik-choi",
+      "commit_id": null,
+      "created_at": "2025-07-03T02:46:01Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "channeltalk[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-03T02:46:04Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "changeset-bot[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-03T02:46:04Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_03",
+      "message": "###  🦋  Changeset detected\n\nLatest commit: c4bd514ec423cb138b51e40458346a280763ef5b\n\n**The changes in this PR will be included in the next version bump.**\n\n<details><summary>This PR includes changesets to release 2 packages</summary>\n\n  | Name                     | Type  |\n| ------------------------ | ----- |\n| @channel.io/bezier-react | Patch |\n| bezier-figma-plugin      | Patch |\n\n</details>\n\nNot sure what this means? [Click here  to learn what changesets are](https://github.com/changesets/changesets/blob/main/docs/adding-a-changeset.md).\n\n[Click here if you're a maintainer who wants to add another changeset to this PR](https://github.com/channel-io/bezier-react/new/cursor/fix-console-warnings-for-legacy-icons-eda9?filename=.changeset/silver-fans-destroy.md&value=---%0A%22%40channel.io%2Fbezier-react%22%3A%20patch%0A---%0A%0Afix(warn)%3A%20Optimize%20console%20warnings%20to%20prevent%20excessive%20output%20in%20development%0A)\n\n"
+    },
+    {
+      "actor": "channeltalk[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-03T02:46:06Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_04",
+      "message": "https://desk.channel.io/#/channels/1/team_chats/groups/1237/6865eeedbb8073bd4816"
+    },
+    {
+      "actor": "coderabbitai[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-03T02:46:07Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_05",
+      "message": "<!-- This is an auto-generated comment: summarize by coderabbit.ai -->\n<!-- walkthrough_start -->\n\n\"\"\"\n## Walkthrough\n\n이 변경사항은 `warn` 함수에 `scope` 파라미터를 추가하여, 동일한 스코프 내에서는 경고 메시지가 한 번만 출력되도록 최적화했습니다. 이 기능은 `Button`, `Banner`, `SectionLabel` 컴포넌트의 레거시 아이콘 사용 경고에 적용되었고, 새로운 동작을 검증하는 테스트도 추가되었습니다.\n\n## Changes\n\n| 파일/경로                                                         | 변경 요약                                                                                  |\n|-------------------------------------------------------------------|-------------------------------------------------------------------------------------------|\n| packages/bezier-react/src/utils/assert.ts                         | `warn` 함수에 선택적 `scope` 파라미터 추가, 스코프별 1회 경고 로직 및 시그니처 오버로드     |\n| packages/bezier-react/src/components/Button/Button.tsx            | `warn` 호출 시 `'Button.IconName'` 스코프 문자열 추가                                     |\n| packages/bezier-react/src/components/Banner/Banner.tsx            | `warn` 호출 시 `'Banner.IconName'` 스코프 문자열 추가                                     |\n| packages/bezier-react/src/components/SectionLabel/SectionLabel.tsx| `warn` 호출 시 각각 `'SectionLabel.LeftContent.IconName'` 및 `'SectionLabel.RightContent.IconName'` 스코프 문자열 추가 |\n| packages/bezier-react/src/utils/assert.test.ts                    | `warn`의 스코프별 1회 경고 동작 및 프로덕션 환경 미출력 테스트 케이스 추가                |\n| .changeset/warn-scope-optimization.md                             | 변경사항 요약 문서 추가                                                                   |\n\n## Sequence Diagram(s)\n\n```mermaid\nsequenceDiagram\n  participant Component as Button/Banner/SectionLabel\n  participant WarnUtil as warn()\n  participant Console as console.warn\n\n  Component->>WarnUtil: warn(\"deprecation message\", \"ScopeName\")\n  alt 개발 환경 & Scope 미사용\n    WarnUtil->>Console: console.warn(\"deprecation message\")\n  else 개발 환경 & Scope 최초 호출\n    WarnUtil->>Console: console.warn(\"deprecation message\")\n    WarnUtil->>WarnUtil: 스코프 기록\n  else 개발 환경 & Scope 재호출\n    WarnUtil-->>Console: (출력 없음)\n  else 프로덕션 환경\n    WarnUtil-->>Console: (출력 없음)\n  end\n```\n\n## Assessment against linked issues\n\n| Objective                                | Addressed | Explanation                                  |\n|-----------------------------------------|-----------|----------------------------------------------|\n| 경고 메시지를 스코프별로 한 번만 출력 (#2644) | ✅        |                                              |\n| `warn` 함수에 스코프 매개변수 추가 (#2644)       | ✅        |                                              |\n| `Button`, `Banner`, `SectionLabel` 컴포넌트에 적용 (#2644) | ✅        |                                              |\n| 테스트 코드 추가로 동작 검증 (#2644)             | ✅        |                                              |\n\n## Assessment against linked issues: Out-of-scope changes\n\n| Code Change                         | Explanation                           |\n|-----------------------------------|-------------------------------------|\n\n## Poem\n\n> 🐇  \n> 경고는 한 번만, 토끼가 외치네!  \n> 스코프를 나눠서, 중복은 이제 그만해.  \n> 버튼, 배너, 섹션레이블도  \n> 깔끔한 로그로 마음이 가볍네.  \n> 개발자 도구, 이제는 안 멈춰요!  \n>\n\"\"\"\n\n<!-- walkthrough_end -->\n\n\n---\n\n<details>\n<summary>📜 Recent review details</summary>\n\n**Configuration used: CodeRabbit UI**\n**Review profile: CHILL**\n**Plan: Pro**\n\n\n<details>\n<summary>📥 Commits</summary>\n\nReviewing files that changed from the base of the PR and between 6c3fe1efd6ca47cb2f12c8f30f55d80fe0d9758f and c4bd514ec423cb138b51e40458346a280763ef5b.\n\n</details>\n\n<details>\n<summary>📒 Files selected for processing (1)</summary>\n\n* `.changeset/warn-scope-optimization.md` (1 hunks)\n\n</details>\n\n<details>\n<summary>🚧 Files skipped from review as they are similar to previous changes (1)</summary>\n\n* .changeset/warn-scope-optimization.md\n\n</details>\n\n<details>\n<summary>⏰ Context from checks skipped due to timeout of 90000ms (1)</summary>\n\n* GitHub Check: Chromatic\n\n</details>\n\n</details>\n<!-- internal state start -->\n\n\n<!-- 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 -->\n\n<!-- internal state end -->\n<!-- tips_start -->\n\n---\n\n\n\n<details>\n<summary>🪧 Tips</summary>\n\n### Chat\n\nThere are 3 ways to chat with [CodeRabbit](https://coderabbit.ai?utm_source=oss&utm_medium=github&utm_campaign=channel-io/bezier-react&utm_content=2661):\n\n- Review comments: Directly reply to a review comment made by CodeRabbit. Example:\n  - `I pushed a fix in commit <commit_id>, please review it.`\n  - `Explain this complex logic.`\n  - `Open a follow-up GitHub issue for this discussion.`\n- Files and specific lines of code (under the \"Files changed\" tab): Tag `@coderabbitai` in a new review comment at the desired location with your query. Examples:\n  - `@coderabbitai explain this code block.`\n  -\t`@coderabbitai modularize this function.`\n- PR comments: Tag `@coderabbitai` in a new PR comment to ask questions about the PR branch. For the best results, please provide a very specific query, as very limited context is provided in this mode. Examples:\n  - `@coderabbitai gather interesting stats about this repository and render them as a table. Additionally, render a pie chart showing the language distribution in the codebase.`\n  - `@coderabbitai read src/utils.ts and explain its main purpose.`\n  - `@coderabbitai read the files in the src/scheduler package and generate a class diagram using mermaid and a README in the markdown format.`\n  - `@coderabbitai help me debug CodeRabbit configuration file.`\n\n### Support\n\nNeed help? Create a ticket on our [support page](https://www.coderabbit.ai/contact-us/support) for assistance with any issues or questions.\n\nNote: Be mindful of the bot's finite context window. It's strongly recommended to break down tasks such as reading entire modules into smaller chunks. For a focused discussion, use review comments to chat about specific files and their changes, instead of using the PR comments.\n\n### CodeRabbit Commands (Invoked using PR comments)\n\n- `@coderabbitai pause` to pause the reviews on a PR.\n- `@coderabbitai resume` to resume the paused reviews.\n- `@coderabbitai review` to trigger an incremental review. This is useful when automatic reviews are disabled for the repository.\n- `@coderabbitai full review` to do a full review from scratch and review all the files again.\n- `@coderabbitai summary` to regenerate the summary of the PR.\n- `@coderabbitai generate docstrings` to [generate docstrings](https://docs.coderabbit.ai/finishing-touches/docstrings) for this PR.\n- `@coderabbitai generate sequence diagram` to generate a sequence diagram of the changes in this PR.\n- `@coderabbitai resolve` resolve all the CodeRabbit review comments.\n- `@coderabbitai configuration` to show the current CodeRabbit configuration for the repository.\n- `@coderabbitai help` to get help.\n\n### Other keywords and placeholders\n\n- Add `@coderabbitai ignore` anywhere in the PR description to prevent this PR from being reviewed.\n- Add `@coderabbitai summary` to generate the high-level summary at a specific location in the PR description.\n- Add `@coderabbitai` anywhere in the PR title to generate the title automatically.\n\n### CodeRabbit Configuration File (`.coderabbit.yaml`)\n\n- You can programmatically configure CodeRabbit by adding a `.coderabbit.yaml` file to the root of your repository.\n- Please see the [configuration documentation](https://docs.coderabbit.ai/guides/configure-coderabbit) for more information.\n- If your editor has YAML language server enabled, you can add the path at the top of this file to enable auto-completion and validation: `# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json`\n\n### Documentation and Community\n\n- Visit our [Documentation](https://docs.coderabbit.ai) for detailed information on how to use CodeRabbit.\n- Join our [Discord Community](http://discord.gg/coderabbit) to get help, request features, and share feedback.\n- Follow us on [X/Twitter](https://twitter.com/coderabbitai) for updates and announcements.\n\n</details>\n\n<!-- tips_end -->"
+    },
+    {
+      "actor": "sungik-choi",
+      "commit_id": null,
+      "created_at": "2025-07-03T02:46:27Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "codecov[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-03T02:48:13Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_07",
+      "message": "## [Codecov](https://app.codecov.io/gh/channel-io/bezier-react/pull/2661?dropdown=coverage&src=pr&el=h1&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=channel-io) Report\nAll modified and coverable lines are covered by tests :white_check_mark:\n> Project coverage is 79.26%. Comparing base [(`1f0c5a1`)](https://app.codecov.io/gh/channel-io/bezier-react/commit/1f0c5a1136921bcd52425ffa6c69055320e6fea4?dropdown=coverage&el=desc&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=channel-io) to head [(`c4bd514`)](https://app.codecov.io/gh/channel-io/bezier-react/commit/c4bd514ec423cb138b51e40458346a280763ef5b?dropdown=coverage&el=desc&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=channel-io).\n> Report is 1 commits behind head on main.\n\n<details><summary>Additional details and impacted files</summary>\n\n\n```diff\n@@            Coverage Diff             @@\n##             main    #2661      +/-   ##\n==========================================\n+ Coverage   79.22%   79.26%   +0.04%     \n==========================================\n  Files         145      145              \n  Lines        2869     2875       +6     \n  Branches      920      923       +3     \n==========================================\n+ Hits         2273     2279       +6     \n  Misses        562      562              \n  Partials       34       34              \n```\n\n</details>\n\n[:umbrella: View full report in Codecov by Sentry](https://app.codecov.io/gh/channel-io/bezier-react/pull/2661?dropdown=coverage&src=pr&el=continue&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=channel-io).   \n:loudspeaker: Have feedback on the report? [Share it here](https://about.codecov.io/codecov-pr-comment-feedback/?utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=channel-io).\n\n<details><summary> :rocket: New features to boost your workflow: </summary>\n\n- :snowflake: [Test Analytics](https://docs.codecov.com/docs/test-analytics): Detect flaky tests, report on failures, and find test suite problems.\n- :package: [JS Bundle Analysis](https://docs.codecov.com/docs/javascript-bundle-analysis): Save yourself from yourself by tracking and limiting bundle sizes in JS merges.\n</details>"
+    },
+    {
+      "actor": "sungik-choi",
+      "commit_id": null,
+      "created_at": "2025-07-03T02:48:42Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "github-actions[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-03T02:50:40Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_09",
+      "message": "# Chromatic Report\n\n🚀 Congratulations! Your build was successful!\n\n- [Storybook Preview](https://62bead1508281287d3c94d25-wadztrtevo.chromatic.com/)\n- [Chromatic Build](https://www.chromatic.com/build?appId=62bead1508281287d3c94d25&number=3564)"
+    },
+    {
+      "actor": "sungik-choi",
+      "commit_id": null,
+      "created_at": "2025-07-03T04:41:25Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_10",
+      "message": null
+    },
+    {
+      "actor": "sungik-choi",
+      "commit_id": "1bc025d92125c36aaea4eb0b83a898bf97a79e24",
+      "created_at": "2025-07-03T04:41:25Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_11",
+      "message": null
+    },
+    {
+      "actor": "sungik-choi",
+      "commit_id": null,
+      "created_at": "2025-07-03T04:41:27Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_12",
+      "message": null
+    },
+    {
+      "actor": "sungik-choi",
+      "commit_id": "30e8a4910828705ab2c054797bd0a8efe5c682c0",
+      "created_at": "2025-07-07T06:29:26Z",
+      "event": "referenced",
+      "evidence_id": "TIMELINE_13",
+      "message": null
+    },
+    {
+      "actor": "Cursor Agent",
+      "commit_id": "b07582bc62e59924b4a65496d2431965429f25cb",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_14",
+      "message": "Optimize warn function with scoped warning suppression\n\nCo-authored-by: ed <ed@channel.io>"
+    },
+    {
+      "actor": "Cursor Agent",
+      "commit_id": "6c3fe1efd6ca47cb2f12c8f30f55d80fe0d9758f",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_15",
+      "message": "Optimize warn function with scope to prevent duplicate console logs\n\nCo-authored-by: ed <ed@channel.io>"
+    },
+    {
+      "actor": "Cursor Agent",
+      "commit_id": "c4bd514ec423cb138b51e40458346a280763ef5b",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_16",
+      "message": "Optimize warn function with scope to prevent duplicate console logs\n\nCo-authored-by: ed <ed@channel.io>"
+    },
+    {
+      "actor": null,
+      "commit_id": "b07582bc62e59924b4a65496d2431965429f25cb",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_17",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "b07582bc62e59924b4a65496d2431965429f25cb",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_18",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "6c3fe1efd6ca47cb2f12c8f30f55d80fe0d9758f",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_19",
+      "message": null
+    }
+  ]
+}

@@ -1,0 +1,791 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "087",
+  "ci": [],
+  "comments": [
+    {
+      "body": "@AaronRobinsonMSFT, would you mind giving this a quick review?  I did some brief local testing and things look OK.",
+      "created_at": "2025-06-06T22:12:45Z",
+      "evidence_id": "COMMENT_01",
+      "user": "brianrob",
+      "user_type": "User"
+    }
+  ],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan for issue",
+      "observed_at": null,
+      "sha": "b7825403e82e6bddd1356e4951f43329a98cbd41"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_02",
+      "message": "Fix P/Invoke buffer handling by replacing StringBuilder with char arrays\n\nCo-authored-by: brianrob <6210322+brianrob@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "ef47370d81439103248e42807e8e6006a3a19d76"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_03",
+      "message": "Remove unnecessary EmbeddedResource exclusion and add unit tests for WindowsDeviceToVolumeMap\n\nCo-authored-by: brianrob <6210322+brianrob@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "00e1fd6c22bc58c6186872acff39aaae394d53fa"
+    },
+    {
+      "author": "brianrob",
+      "committer": "brianrob",
+      "evidence_id": "COMMIT_04",
+      "message": "Move WindowsDeviceToVolumeMapTests from Platform to Utilities directory.",
+      "observed_at": null,
+      "sha": "1040b2488799932a4864630ec5a9ab293079f450"
+    },
+    {
+      "author": "brianrob",
+      "committer": "brianrob",
+      "evidence_id": "COMMIT_05",
+      "message": "Create and use WindowsFactAttribute to limit tests to only run on\nWindows.",
+      "observed_at": null,
+      "sha": "50c8c7dcc3155dfeac441676ff417bca6399a021"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_02"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_03"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_04"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_05"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_06"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_07"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_08"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_09"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_10"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_11"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_12"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_13"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_14"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_15"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_19"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_20"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_21"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_22"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_23"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_24"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_25"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_26"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_27"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_28"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "Copied from https://github.com/dotnet/runtime/issues/116381\n\n### Description\n\nWhile attempting to capture all threads using `EventPipeSession` and `SymbolReader`, I'm seeing sporadic crashes with an `ArgumentOutOfRangeException` during P/Invoke.\n\nThe code we use is very similar to https://github.com/dotnet/diagnostics/blob/main/src/Tools/dotnet-stack/ReportCommand.cs, except that we expose the list of threads and their stacks via a web-based API endpoint. We additionally call `Microsoft.Diagnostics.Tracing.Stacks.TraceEventStackSource.GetSourceLine()`.\n\nOur code passes a `TextWriter` to capture inner logs. They revealed that during the crash, a buffer wasn't large enough.\n\nHere's the disassembled code from `Microsoft.Diagnostics.Utilities.WindowsDeviceToVolumeMap`:\n```c#\nprivate void Initialize()\n{\n  StringBuilder stringBuilder = new StringBuilder(1024, 1024);\n  IntPtr firstVolume = Interop.FindFirstVolume(stringBuilder, 1024U);\n  try\n  {\n    do\n    {\n      string str = stringBuilder.ToString();\n      string empty = string.Empty;\n      string lpDeviceName = str;\n      if (lpDeviceName.StartsWith(\"\\\\\\\\?\\\\\"))\n        lpDeviceName = lpDeviceName.Substring(\"\\\\\\\\?\\\\\".Length);\n      if (lpDeviceName.EndsWith(\"\\\\\"))\n        lpDeviceName = lpDeviceName.Substring(0, lpDeviceName.Length - \"\\\\\".Length);\n      if (Interop.QueryDosDevice(lpDeviceName, stringBuilder, 1024) > 0U)\n        empty = stringBuilder.ToString();\n      if (str.Length > 0 && empty.Length > 0)\n        this._deviceNameToVolumeNameMap.Add(empty, str);\n    }\n    while (Interop.FindNextVolume(firstVolume, stringBuilder, 1024U));\n  }\n  finally\n  {\n    if (firstVolume != IntPtr.Zero)\n      Interop.FindVolumeClose(firstVolume);\n  }\n}\n```\n\nAnd this is our full stack trace:\n```\n[xUnit.net 00:00:02.89]     Steeltoe.Management.Endpoint.Test.Actuators.ThreadDump.EventPipeThreadDumperTest.Can_resolve_source_location_from_pdb [FAIL]\nNo test matches the given testcase filter `Category=MemoryDumps` in D:\\a\\Steeltoe\\Steeltoe\\src\\Management\\test\\Tasks.Test\\bin\\Release\\net8.0\\Steeltoe.Management.Tasks.Test.dll\n  Failed Steeltoe.Management.Endpoint.Test.Actuators.ThreadDump.EventPipeThreadDumperTest.Can_resolve_source_location_from_pdb [1 s]\n  Error Message:\n   System.InvalidOperationException : Failed to create a thread dump. Captured log:\nCreated SymbolReader with SymbolPath \nSymbol Path Updated to D:\\a\\Steeltoe\\Steeltoe\\src\\Management\\test\\Endpoint.Test\\bin\\Release\\net8.0\nSymbol Path update forces clearing Pdb lookup cache\nGetSourceLine: Getting source line for code address index 00000006\nGetSourceLine: address for code address is 7ffd7[50](https://github.com/SteeltoeOSS/Steeltoe/actions/runs/15489935891/job/43612904588#step:9:51)6d88e module System.Private.CoreLib.il\nGetSourceLine: Found JITTed method System.Threading.Monitor.Wait(class System.Object,int32), index 000000DD token 6003645\nFindSymbolFilePath: *{ Locating PDB D:\\a\\_work\\1\\s\\artifacts\\obj\\coreclr\\System.Private.CoreLib\\x64\\Release\\System.Private.CoreLib.pdb GUID 3595096a-4e6a-37b5-79a4-dbde996e9a9a Age 1 Version \nFindSymbolFilePath: Pdb is for DLL C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\8.0.16\\System.Private.CoreLib.il.dll\nFindSymbolFilePath: Checking relative to DLL path C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\8.0.16\\System.Private.CoreLib.il.dll\nFindSymbolFilePath: Probed file location C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\8.0.16\\System.Private.CoreLib.pdb does not exist\nFindSymbolFilePath: Probed file location C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\8.0.16\\symbols.pri\\retail\\dll\\System.Private.CoreLib.pdb does not exist\nFindSymbolFilePath: Probed file location C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\8.0.16\\symbols\\retail\\dll\\System.Private.CoreLib.pdb does not exist\nFindSymbolFilePath: Probed file location D:\\a\\_work\\1\\s\\artifacts\\obj\\coreclr\\System.Private.CoreLib\\x64\\Release\\System.Private.CoreLib.pdb does not exist\nFindSymbolFilePath: Probed file location D:\\a\\Steeltoe\\Steeltoe\\src\\Management\\test\\Endpoint.Test\\bin\\Release\\net8.0\\System.Private.CoreLib.pdb does not exist\nFindSymbolFilePath: *} Failed to find PDB System.Private.CoreLib.pdb GUID 3595096a-4e6a-37b5-79a4-dbde996e9a9a Age 1 Version \nThe file C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\8.0.16\\System.Private.CoreLib.il.dll does not exist on the local machine\n\n---- System.ArgumentOutOfRangeException : capacity ('1025') must be less than or equal to '1024'. (Parameter 'capacity')\nActual value was 1025.\n  Stack Trace:\n     at Steeltoe.Management.Endpoint.Actuators.ThreadDump.EventPipeThreadDumper.CaptureLogOutputAsync[TResult](Func`2 action, CancellationToken cancellationToken) in D:\\a\\Steeltoe\\Steeltoe\\src\\Management\\src\\Endpoint\\Actuators\\ThreadDump\\EventPipeThreadDumper.cs:line 123\n   at Steeltoe.Management.Endpoint.Actuators.ThreadDump.EventPipeThreadDumper.DumpThreadsAsync(CancellationToken cancellationToken) in D:\\a\\Steeltoe\\Steeltoe\\src\\Management\\src\\Endpoint\\Actuators\\ThreadDump\\EventPipeThreadDumper.cs:line 62\n   at Steeltoe.Management.Endpoint.Test.Actuators.ThreadDump.EventPipeThreadDumperTest.Can_resolve_source_location_from_pdb() in D:\\a\\Steeltoe\\Steeltoe\\src\\Management\\test\\Endpoint.Test\\Actuators\\ThreadDump\\EventPipeThreadDumperTest.cs:line 33\n--- End of stack trace from previous location ---\n----- Inner Stack Trace -----\n   at System.ArgumentOutOfRangeException.ThrowGreater[T](T value, T other, String paramName)\n   at System.Text.StringBuilder.ReplaceBufferAnsiInternal(SByte* newBuffer, Int32 newLength)\n   at Microsoft.Diagnostics.Utilities.Interop.FindNextVolume(IntPtr hFindVolume, StringBuilder lpszVolumeName, UInt32 cchBufferLength)\n   at Microsoft.Diagnostics.Utilities.WindowsDeviceToVolumeMap.Initialize()\n   at Microsoft.Diagnostics.Utilities.WindowsDeviceToVolumeMap..ctor()\n   at Microsoft.Diagnostics.Tracing.Etlx.TraceCodeAddresses.OpenPdbForModuleFile(SymbolReader symReader, TraceModuleFile moduleFile)\n   at Microsoft.Diagnostics.Tracing.Etlx.TraceCodeAddresses.GetSourceLine(SymbolReader reader, CodeAddressIndex codeAddressIndex)\n   at Microsoft.Diagnostics.Tracing.Stacks.TraceEventStackSource.GetSourceLine(StackSourceFrameIndex frameIndex, SymbolReader reader)\n   at Steeltoe.Management.Endpoint.Actuators.ThreadDump.EventPipeThreadDumper.GetStackTrace(Int32 threadId, StackSourceSample stackSourceSample, TraceEventStackSource stackSource, SymbolReader symbolReader)+MoveNext() in D:\\a\\Steeltoe\\Steeltoe\\src\\Management\\src\\Endpoint\\Actuators\\ThreadDump\\EventPipeThreadDumper.cs:line 300\n   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)\n   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)\n   at Steeltoe.Management.Endpoint.Actuators.ThreadDump.EventPipeThreadDumper.ReadStackSource(MutableTraceEventStackSource stackSource, SymbolReader symbolReader)+MoveNext() in D:\\a\\Steeltoe\\Steeltoe\\src\\Management\\src\\Endpoint\\Actuators\\ThreadDump\\EventPipeThreadDumper.cs:line 269\n   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)\n   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)\n   at Steeltoe.Management.Endpoint.Actuators.ThreadDump.EventPipeThreadDumper.GetThreadsFromEventPipeSessionAsync(EventPipeSession session, TextWriter logWriter, CancellationToken cancellationToken) in D:\\a\\Steeltoe\\Steeltoe\\src\\Management\\src\\Endpoint\\Actuators\\ThreadDump\\EventPipeThreadDumper.cs:line 1[53](https://github.com/SteeltoeOSS/Steeltoe/actions/runs/15489935891/job/43612904588#step:9:54)\n   at Steeltoe.Management.Endpoint.Actuators.ThreadDump.EventPipeThreadDumper.<>c__DisplayClass6_0.<<DumpThreadsAsync>b__0>d.MoveNext() in D:\\a\\Steeltoe\\Steeltoe\\src\\Management\\src\\Endpoint\\Actuators\\ThreadDump\\EventPipeThreadDumper.cs:line 73\n--- End of stack trace from previous location ---\n   at Steeltoe.Management.Endpoint.Actuators.ThreadDump.EventPipeThreadDumper.CaptureLogOutputAsync[TResult](Func`2 action, CancellationToken cancellationToken) in D:\\a\\Steeltoe\\Steeltoe\\src\\Management\\src\\Endpoint\\Actuators\\ThreadDump\\EventPipeThreadDumper.cs:line 97\n```\n\nI'm unsure whether this is a problem with the tracing libraries or the runtime itself. I don't understand why capacity needs to be 1025 instead of the 1024 buffer size. Maybe something to do with a null-terminated string?\n\n### Reproduction Steps\n\nNearly impossible to reproduce.\n\n### Expected behavior\n\nNo crash when taking/walking a memory dump.\n\n### Actual behavior\n\n`System.ArgumentOutOfRangeException : capacity ('1025') must be less than or equal to '1024'. (Parameter 'capacity')`\n\n### Regression?\n\n_No response_\n\n### Known Workarounds\n\n-\n\n### Configuration\n\nRuns on .NET 8 Windows in a cloud-hosted Azure DevOps pipeline.\n\nFull logs at https://github.com/SteeltoeOSS/Steeltoe/actions/runs/15489935891/job/43612904588.\n\n### Other information\n\n_No response_",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 2226,
+      "state": "closed",
+      "title": "Possible off-by-one error in buffer handling during P/Invoke",
+      "url": "https://github.com/microsoft/perfview/issues/2226"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "57555a57e569150b270723186845ec4d7b0280a4",
+    "body": "This PR addresses a sporadic crash with `ArgumentOutOfRangeException` that occurs during Windows volume enumeration when the Windows API returns a string that is 1025 characters long (including null terminator) but the StringBuilder buffer was created with both initial capacity and max capacity of 1024.\n\n## Problem\n\nThe issue manifests as:\n```\nSystem.ArgumentOutOfRangeException : capacity ('1025') must be less than or equal to '1024'. (Parameter 'capacity')\nActual value was 1025.\n```\n\nThis occurs in `WindowsDeviceToVolumeMap.Initialize()` when calling Windows APIs (`FindFirstVolume`, `FindNextVolume`, `QueryDosDevice`) that use `StringBuilder` parameters with fixed capacity constraints.\n\n## Root Cause\n\nThe current code used `StringBuilder` with fixed max capacity (1024):\n```csharp\nStringBuilder builder = new StringBuilder((int)Interop.MAX_PATH, (int)Interop.MAX_PATH);\n```\n\nWhen Windows APIs return strings that include the null terminator, they may require 1025 characters total. The StringBuilder cannot expand beyond its max capacity, causing the exception.\n\n## Solution\n\nReplaced `StringBuilder` parameters with `char[]` arrays and implemented manual buffer management:\n\n1. **Updated P/Invoke declarations**: Changed from `StringBuilder` to `char[]` parameters with explicit `CharSet.Unicode`\n2. **Manual buffer management**: Use `char[1024]` buffer with proper null-termination handling  \n3. **Added CharArrayToString helper**: Safely converts null-terminated char arrays to strings\n4. **Fixed build issues**: Excluded problematic embedded resource patterns\n\n### Key Changes\n\n```csharp\n// Before: StringBuilder with capacity constraints\n[DllImport(\"kernel32.dll\", SetLastError = true)]\ninternal static extern IntPtr FindFirstVolume(\n    [Out] StringBuilder lpszVolumeName, uint cchBufferLength);\n\n// After: char array with proper character set handling\n[DllImport(\"kernel32.dll\", SetLastError = true, CharSet = CharSet.Unicode)]\ninternal static extern IntPtr FindFirstVolume(\n    [Out] char[] lpszVolumeName, uint cchBufferLength);\n```\n\nThis approach follows Microsoft's P/Invoke best practices and eliminates the capacity constraint issue entirely while maintaining all existing functionality.\n\nFixes #2226.\n\n---\n\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+    "closed_at": "2025-06-06T23:51:24Z",
+    "created_at": "2025-06-06T20:23:46Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-2226",
+    "head_sha": "50c8c7dcc3155dfeac441676ff417bca6399a021",
+    "merged_at": "2025-06-06T23:51:24Z",
+    "state": "closed",
+    "title": "Fix off-by-one error in P/Invoke buffer handling for Windows volume enumeration"
+  },
+  "pr_diff": {
+    "content": "diff --git a/src/TraceEvent/TraceEvent.Tests/Platform/Utilities.cs b/src/TraceEvent/TraceEvent.Tests/Platform/Utilities.cs\nnew file mode 100644\nindex 000000000..db65fec97\n--- /dev/null\n+++ b/src/TraceEvent/TraceEvent.Tests/Platform/Utilities.cs\n@@ -0,0 +1,16 @@\n+﻿using System.Runtime.InteropServices;\n+using Xunit;\n+\n+namespace TraceEventTests\n+{\n+    public class WindowsFactAttribute : FactAttribute\n+    {\n+        public WindowsFactAttribute()\n+        {\n+            if (!RuntimeInformation.IsOSPlatform(OSPlatform.Windows))\n+            {\n+                Skip = \"Test requires Windows platform\";\n+            }\n+        }\n+    }\n+}\ndiff --git a/src/TraceEvent/TraceEvent.Tests/Utilities/WindowsDeviceToVolumeMapTests.cs b/src/TraceEvent/TraceEvent.Tests/Utilities/WindowsDeviceToVolumeMapTests.cs\nnew file mode 100644\nindex 000000000..006ccb638\n--- /dev/null\n+++ b/src/TraceEvent/TraceEvent.Tests/Utilities/WindowsDeviceToVolumeMapTests.cs\n@@ -0,0 +1,84 @@\n+using System;\n+using Microsoft.Diagnostics.Utilities;\n+using Xunit;\n+using Xunit.Abstractions;\n+\n+namespace TraceEventTests\n+{\n+    public class WindowsDeviceToVolumeMapTests\n+    {\n+        private readonly ITestOutputHelper _output;\n+\n+        public WindowsDeviceToVolumeMapTests(ITestOutputHelper output)\n+        {\n+            _output = output;\n+        }\n+\n+        [WindowsFact]\n+        public void WindowsDeviceToVolumeMap_Initialize_DoesNotThrow()\n+        {\n+            // Test that initialization doesn't throw\n+            WindowsDeviceToVolumeMap map = null;\n+            Exception exception = Record.Exception(() => map = new WindowsDeviceToVolumeMap());\n+            \n+            Assert.Null(exception);\n+            Assert.NotNull(map);\n+            \n+            _output.WriteLine(\"WindowsDeviceToVolumeMap initialized successfully\");\n+        }\n+\n+        [WindowsFact]\n+        public void WindowsDeviceToVolumeMap_ConvertDevicePathToVolumePath_DoesNotThrow()\n+        {\n+            WindowsDeviceToVolumeMap map = new WindowsDeviceToVolumeMap();\n+            \n+            // Test with some example device paths that might exist\n+            string[] testPaths = new[]\n+            {\n+                @\"\\Device\\HarddiskVolume1\\Windows\\System32\\kernel32.dll\",\n+                @\"\\Device\\HarddiskVolume2\\Program Files\\test.exe\",\n+                @\"\\\\Device\\VhdHardDisk{12345678-1234-1234-1234-123456789abc}\\test\\file.txt\",\n+                @\"C:\\Windows\\System32\\kernel32.dll\", // Regular path should pass through unchanged\n+                @\"\", // Empty string\n+                @\"\\SomeOtherDevicePath\\file.txt\" // Non-matching device path\n+            };\n+\n+            foreach (string testPath in testPaths)\n+            {\n+                Exception exception = Record.Exception(() =>\n+                {\n+                    string result = map.ConvertDevicePathToVolumePath(testPath);\n+                    _output.WriteLine($\"Input: '{testPath}' -> Output: '{result}'\");\n+                });\n+                \n+                Assert.Null(exception);\n+            }\n+        }\n+\n+        [WindowsFact]\n+        public void WindowsDeviceToVolumeMap_ShowDeviceToVolumeMapping()\n+        {\n+            WindowsDeviceToVolumeMap map = new WindowsDeviceToVolumeMap();\n+\n+            // Use reflection to access the private _deviceNameToVolumeNameMap field\n+            var mapField = typeof(WindowsDeviceToVolumeMap).GetField(\"_deviceNameToVolumeNameMap\", \n+                System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);\n+            \n+            Assert.NotNull(mapField);\n+            \n+            var deviceToVolumeMap = mapField.GetValue(map) as System.Collections.Generic.Dictionary<string, string>;\n+            Assert.NotNull(deviceToVolumeMap);\n+\n+            _output.WriteLine($\"Found {deviceToVolumeMap.Count} device-to-volume mappings:\");\n+            \n+            foreach (var kvp in deviceToVolumeMap)\n+            {\n+                _output.WriteLine($\"  Device: '{kvp.Key}' -> Volume: '{kvp.Value}'\");\n+            }\n+\n+            // The map should contain at least one mapping on a typical Windows system\n+            // but we can't assert this since it depends on the system configuration\n+            _output.WriteLine($\"Total mappings found: {deviceToVolumeMap.Count}\");\n+        }\n+    }\n+}\n\\ No newline at end of file\ndiff --git a/src/TraceEvent/Utilities/WindowsDeviceToVolumeMap.cs b/src/TraceEvent/Utilities/WindowsDeviceToVolumeMap.cs\nindex e6765cb7c..c6883d198 100644\n--- a/src/TraceEvent/Utilities/WindowsDeviceToVolumeMap.cs\n+++ b/src/TraceEvent/Utilities/WindowsDeviceToVolumeMap.cs\n@@ -92,16 +92,16 @@ public string ConvertDevicePathToVolumePath(string inputPath)\n \n         private void Initialize()\n         {\n-            // Create a string builder which will act as the buffer used to receive the volume and device names.\n-            StringBuilder builder = new StringBuilder((int)Interop.MAX_PATH, (int)Interop.MAX_PATH);\n+            // Create a character buffer which will act as the buffer used to receive the volume and device names.\n+            char[] buffer = new char[Interop.MAX_PATH];\n \n             // Get the first volume.\n-            IntPtr findHandle = Interop.FindFirstVolume(builder, Interop.MAX_PATH);\n+            IntPtr findHandle = Interop.FindFirstVolume(buffer, Interop.MAX_PATH);\n             try\n             {\n                 do\n                 {\n-                    string volumeName = builder.ToString();\n+                    string volumeName = CharArrayToString(buffer);\n                     string deviceName = string.Empty;\n                     string lookupKey = volumeName;\n \n@@ -116,10 +116,10 @@ private void Initialize()\n                     }\n \n                     // Get the device name.\n-                    uint charsWritten = Interop.QueryDosDevice(lookupKey, builder, (int)Interop.MAX_PATH);\n+                    uint charsWritten = Interop.QueryDosDevice(lookupKey, buffer, (int)Interop.MAX_PATH);\n                     if (charsWritten > 0)\n                     {\n-                        deviceName = builder.ToString();\n+                        deviceName = CharArrayToString(buffer);\n                     }\n \n                     // Save the mapping.\n@@ -128,7 +128,7 @@ private void Initialize()\n                         _deviceNameToVolumeNameMap.Add(deviceName, volumeName);\n                     }\n                 }\n-                while (Interop.FindNextVolume(findHandle, builder, Interop.MAX_PATH));\n+                while (Interop.FindNextVolume(findHandle, buffer, Interop.MAX_PATH));\n             }\n             finally\n             {\n@@ -140,6 +140,27 @@ private void Initialize()\n             }\n         }\n \n+        /// <summary>\n+        /// Converts a null-terminated char array to a string.\n+        /// </summary>\n+        /// <param name=\"charArray\">The char array to convert.</param>\n+        /// <returns>The string representation, trimmed at the first null character.</returns>\n+        private static string CharArrayToString(char[] charArray)\n+        {\n+            // Find the first null character or use the entire array length\n+            int length = 0;\n+            for (int i = 0; i < charArray.Length; i++)\n+            {\n+                if (charArray[i] == '\\0')\n+                {\n+                    break;\n+                }\n+                length++;\n+            }\n+            \n+            return length > 0 ? new string(charArray, 0, length) : string.Empty;\n+        }\n+\n         /// <summary>\n         /// Disable the AppContextSwitch \"UseLegacyPathHandling\", as legacy path handling doesn't support usage of volume-based paths.\n         /// This is done via reflection because PerfView and TraceEvent target .NET 4.5 which doesn't have access to AppContext.  If this is\n@@ -181,25 +202,25 @@ internal static class Interop\n     {\n         public const UInt32 MAX_PATH = 1024;\n \n-        [DllImport(\"kernel32.dll\", SetLastError = true)]\n+        [DllImport(\"kernel32.dll\", SetLastError = true, CharSet = CharSet.Unicode)]\n         internal static extern IntPtr FindFirstVolume(\n-            [Out] StringBuilder lpszVolumeName,\n+            [Out] char[] lpszVolumeName,\n             uint cchBufferLength);\n \n-        [DllImport(\"kernel32.dll\", SetLastError = true)]\n+        [DllImport(\"kernel32.dll\", SetLastError = true, CharSet = CharSet.Unicode)]\n         internal static extern bool FindNextVolume(\n             IntPtr hFindVolume,\n-            [Out] StringBuilder lpszVolumeName,\n+            [Out] char[] lpszVolumeName,\n             uint cchBufferLength);\n \n         [DllImport(\"kernel32.dll\", SetLastError = true)]\n         internal static extern bool FindVolumeClose(\n             IntPtr hFindVolume);\n \n-        [DllImport(\"kernel32.dll\", SetLastError = true)]\n+        [DllImport(\"kernel32.dll\", SetLastError = true, CharSet = CharSet.Unicode)]\n         internal static extern uint QueryDosDevice(\n             string lpDeviceName,\n-            StringBuilder lpTargetPath,\n+            [Out] char[] lpTargetPath,\n             int ucchMax);\n     }\n }\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 2227,
+  "pr_url": "https://github.com/microsoft/perfview/pull/2227",
+  "repo": "microsoft/perfview",
+  "reviews": [
+    {
+      "body": "Please remove this line from the change.",
+      "commit_id": "50c8c7dcc3155dfeac441676ff417bca6399a021",
+      "created_at": "2025-06-06T20:36:15Z",
+      "diff_hunk": "@@ -95,6 +95,7 @@\n     <Compile Remove=\"Ctf/CtfTracing.Tests/**/*.*\" />\n     <Compile Remove=\"TraceEvent.Tests/**/*.*\" />\n     <Compile Remove=\"Samples/**/*.*\" />\n+    <EmbeddedResource Remove=\"**/*.resx\" />",
+      "evidence_id": "REVIEW_01",
+      "kind": "inline_review_comment",
+      "path": "src/TraceEvent/TraceEvent.csproj",
+      "state": null,
+      "submitted_at": null,
+      "user": "brianrob",
+      "user_type": "User"
+    },
+    {
+      "body": "@copilot, can you please write a unit test for this class?  I don't think you'll be able to write something that can validate the output, but you can write something that ensures that this code doesn't throw, and outputs the values found in `_deviceNameToVolumeNameMap` for a developer to view.",
+      "commit_id": "50c8c7dcc3155dfeac441676ff417bca6399a021",
+      "created_at": "2025-06-06T20:58:43Z",
+      "diff_hunk": "@@ -92,16 +92,16 @@ public string ConvertDevicePathToVolumePath(string inputPath)\n \n         private void Initialize()\n         {",
+      "evidence_id": "REVIEW_02",
+      "kind": "inline_review_comment",
+      "path": "src/TraceEvent/Utilities/WindowsDeviceToVolumeMap.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "brianrob",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_03",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-06T20:58:49Z",
+      "user": "brianrob",
+      "user_type": "User"
+    },
+    {
+      "body": "Removed the EmbeddedResource Remove line as requested in commit 00e1fd6.",
+      "commit_id": "50c8c7dcc3155dfeac441676ff417bca6399a021",
+      "created_at": "2025-06-06T21:03:12Z",
+      "diff_hunk": "@@ -95,6 +95,7 @@\n     <Compile Remove=\"Ctf/CtfTracing.Tests/**/*.*\" />\n     <Compile Remove=\"TraceEvent.Tests/**/*.*\" />\n     <Compile Remove=\"Samples/**/*.*\" />\n+    <EmbeddedResource Remove=\"**/*.resx\" />",
+      "evidence_id": "REVIEW_04",
+      "kind": "inline_review_comment",
+      "path": "src/TraceEvent/TraceEvent.csproj",
+      "state": null,
+      "submitted_at": null,
+      "user": "Copilot",
+      "user_type": "Bot"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_05",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-06T21:03:12Z",
+      "user": "copilot-swe-agent[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "Added comprehensive unit tests for WindowsDeviceToVolumeMap class in commit 00e1fd6. The tests verify that the class doesn't throw during initialization and path conversion, and include a test that outputs all discovered device-to-volume mappings for developer inspection. All tests pass successfully on .NET 8.0.",
+      "commit_id": "50c8c7dcc3155dfeac441676ff417bca6399a021",
+      "created_at": "2025-06-06T21:03:19Z",
+      "diff_hunk": "@@ -92,16 +92,16 @@ public string ConvertDevicePathToVolumePath(string inputPath)\n \n         private void Initialize()\n         {",
+      "evidence_id": "REVIEW_06",
+      "kind": "inline_review_comment",
+      "path": "src/TraceEvent/Utilities/WindowsDeviceToVolumeMap.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "Copilot",
+      "user_type": "Bot"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_07",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-06T21:03:19Z",
+      "user": "copilot-swe-agent[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "Does this need to ever grow? With the [`\\\\?\\` prefix](https://learn.microsoft.com/windows/win32/fileio/naming-a-file#win32-file-namespaces), I thought the path length can be upwards of 32k.",
+      "commit_id": "50c8c7dcc3155dfeac441676ff417bca6399a021",
+      "created_at": "2025-06-06T22:23:28Z",
+      "diff_hunk": "@@ -92,16 +92,16 @@ public string ConvertDevicePathToVolumePath(string inputPath)\n \n         private void Initialize()\n         {\n-            // Create a string builder which will act as the buffer used to receive the volume and device names.\n-            StringBuilder builder = new StringBuilder((int)Interop.MAX_PATH, (int)Interop.MAX_PATH);\n+            // Create a character buffer which will act as the buffer used to receive the volume and device names.\n+            char[] buffer = new char[Interop.MAX_PATH];",
+      "evidence_id": "REVIEW_08",
+      "kind": "inline_review_comment",
+      "path": "src/TraceEvent/Utilities/WindowsDeviceToVolumeMap.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "AaronRobinsonMSFT",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_09",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-06T22:23:28Z",
+      "user": "AaronRobinsonMSFT",
+      "user_type": "User"
+    },
+    {
+      "body": "I don't believe so.  From what I can find, these functions are not subject to the 32K limit and are instead subject to the existing `MAX_PATH` limitation.  In fact, 1024 is likely larger than necessary given the documentation.\r\n\r\nHere is what I looked at for `MAX_PATH` limits: https://learn.microsoft.com/en-us/windows/win32/fileio/maximum-file-path-limitation?tabs=registry\r\nHere is an example of calling these specific APIs: https://learn.microsoft.com/en-us/windows/win32/fileio/displaying-volume-paths\r\n\r\nTogether, the documentation implies that a `MAX_PATH` of 260 chars is correct.",
+      "commit_id": "50c8c7dcc3155dfeac441676ff417bca6399a021",
+      "created_at": "2025-06-06T22:41:10Z",
+      "diff_hunk": "@@ -92,16 +92,16 @@ public string ConvertDevicePathToVolumePath(string inputPath)\n \n         private void Initialize()\n         {\n-            // Create a string builder which will act as the buffer used to receive the volume and device names.\n-            StringBuilder builder = new StringBuilder((int)Interop.MAX_PATH, (int)Interop.MAX_PATH);\n+            // Create a character buffer which will act as the buffer used to receive the volume and device names.\n+            char[] buffer = new char[Interop.MAX_PATH];",
+      "evidence_id": "REVIEW_10",
+      "kind": "inline_review_comment",
+      "path": "src/TraceEvent/Utilities/WindowsDeviceToVolumeMap.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "brianrob",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_11",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-06T22:41:10Z",
+      "user": "brianrob",
+      "user_type": "User"
+    },
+    {
+      "body": "Okay.",
+      "commit_id": "50c8c7dcc3155dfeac441676ff417bca6399a021",
+      "created_at": "2025-06-06T22:48:30Z",
+      "diff_hunk": "@@ -92,16 +92,16 @@ public string ConvertDevicePathToVolumePath(string inputPath)\n \n         private void Initialize()\n         {\n-            // Create a string builder which will act as the buffer used to receive the volume and device names.\n-            StringBuilder builder = new StringBuilder((int)Interop.MAX_PATH, (int)Interop.MAX_PATH);\n+            // Create a character buffer which will act as the buffer used to receive the volume and device names.\n+            char[] buffer = new char[Interop.MAX_PATH];",
+      "evidence_id": "REVIEW_12",
+      "kind": "inline_review_comment",
+      "path": "src/TraceEvent/Utilities/WindowsDeviceToVolumeMap.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "AaronRobinsonMSFT",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_13",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-06T22:48:30Z",
+      "user": "AaronRobinsonMSFT",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_14",
+      "kind": "review",
+      "path": null,
+      "state": "APPROVED",
+      "submitted_at": "2025-06-06T22:48:36Z",
+      "user": "AaronRobinsonMSFT",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_15",
+      "kind": "review",
+      "path": null,
+      "state": "APPROVED",
+      "submitted_at": "2025-06-06T22:56:07Z",
+      "user": "marklio",
+      "user_type": "User"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-06T20:23:46Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-06T20:23:46Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": null,
+      "created_at": "2025-06-06T20:23:48Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-06T20:35:39Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-06T20:35:40Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": null,
+      "created_at": "2025-06-06T20:35:50Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": null,
+      "created_at": "2025-06-06T20:58:54Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": null,
+      "created_at": "2025-06-06T21:03:42Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": null,
+      "created_at": "2025-06-06T22:12:45Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_09",
+      "message": "@AaronRobinsonMSFT, would you mind giving this a quick review?  I did some brief local testing and things look OK."
+    },
+    {
+      "actor": "AaronRobinsonMSFT",
+      "commit_id": null,
+      "created_at": "2025-06-06T22:12:47Z",
+      "event": "mentioned",
+      "evidence_id": "TIMELINE_10",
+      "message": null
+    },
+    {
+      "actor": "AaronRobinsonMSFT",
+      "commit_id": null,
+      "created_at": "2025-06-06T22:12:47Z",
+      "event": "subscribed",
+      "evidence_id": "TIMELINE_11",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": null,
+      "created_at": "2025-06-06T22:17:31Z",
+      "event": "ready_for_review",
+      "evidence_id": "TIMELINE_12",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": null,
+      "created_at": "2025-06-06T22:17:32Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_13",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": null,
+      "created_at": "2025-06-06T22:17:32Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_14",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": null,
+      "created_at": "2025-06-06T22:17:32Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_15",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": null,
+      "created_at": "2025-06-06T22:17:32Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_16",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": "8dd8b7b7ddc11e31d2ea966e291fbf74f3b74ab0",
+      "created_at": "2025-06-06T23:51:24Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_17",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": null,
+      "created_at": "2025-06-06T23:51:25Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_18",
+      "message": null
+    },
+    {
+      "actor": "brianrob",
+      "commit_id": null,
+      "created_at": "2025-06-06T23:51:28Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_19",
+      "message": null
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "b7825403e82e6bddd1356e4951f43329a98cbd41",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_20",
+      "message": "Initial plan for issue"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "ef47370d81439103248e42807e8e6006a3a19d76",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_21",
+      "message": "Fix P/Invoke buffer handling by replacing StringBuilder with char arrays\n\nCo-authored-by: brianrob <6210322+brianrob@users.noreply.github.com>"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "00e1fd6c22bc58c6186872acff39aaae394d53fa",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_22",
+      "message": "Remove unnecessary EmbeddedResource exclusion and add unit tests for WindowsDeviceToVolumeMap\n\nCo-authored-by: brianrob <6210322+brianrob@users.noreply.github.com>"
+    },
+    {
+      "actor": "Brian Robbins",
+      "commit_id": "1040b2488799932a4864630ec5a9ab293079f450",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_23",
+      "message": "Move WindowsDeviceToVolumeMapTests from Platform to Utilities directory."
+    },
+    {
+      "actor": "Brian Robbins",
+      "commit_id": "50c8c7dcc3155dfeac441676ff417bca6399a021",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_24",
+      "message": "Create and use WindowsFactAttribute to limit tests to only run on\nWindows."
+    },
+    {
+      "actor": null,
+      "commit_id": "ef47370d81439103248e42807e8e6006a3a19d76",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_25",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "50c8c7dcc3155dfeac441676ff417bca6399a021",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_26",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "50c8c7dcc3155dfeac441676ff417bca6399a021",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_27",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "50c8c7dcc3155dfeac441676ff417bca6399a021",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_28",
+      "message": null
+    }
+  ]
+}

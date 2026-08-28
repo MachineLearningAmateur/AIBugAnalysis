@@ -1,0 +1,17 @@
+repo: mlflow/mlflow
+pr: 15996
+state: base
+source_sha: 5a51f4736d2e73fb9e07fa1ab1d9475c2d426848
+reconstructed_sha: 5a51f4736d2e73fb9e07fa1ab1d9475c2d426848
+reconstruction_mode: commit
+command: printf '%s\n' 'name: composite-reproduction' 'runs:' '  using: composite' '  steps:' '    - uses: actions/checkout@v4' '      shell: bash' > "$AIDEV_BUILD_DIR/composite-unpinned.yml"; set +e; output=$("$AIDEV_ENVIRONMENTS_DIR/conftest/0.56.0/conftest" test --policy .github/policy.rego "$AIDEV_BUILD_DIR/composite-unpinned.yml" 2>&1); rc=$?; set -e; printf '%s\n' "$output"; echo "conftest_exit_code=$rc"; matched=no; case "$output" in *'The following actions are not pinned'*) echo 'EXPECTED: policy rejected the unpinned composite action'; matched=yes ;; *) echo 'ERROR: expected policy denial was absent' ;; esac; test "$matched" = yes
+cwd: D:\Code Projects\Algoverse\aidev_execution_workspace\worktrees\mlflow__mlflow\pr_15996\base
+started_at: 2026-08-27T06:03:19.775735+00:00
+runtime_seconds: 0.370
+exit_code: 1
+timed_out: False
+
+
+[32m6 tests, 6 passed, 0 warnings, 0 failures, 0 exceptions[0m
+conftest_exit_code=0
+ERROR: expected policy denial was absent

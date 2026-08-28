@@ -1,0 +1,141 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "093",
+  "ci": [],
+  "comments": [
+    {
+      "body": "[vc]: #y3MuUAIR6IQJLb1eJLjL4WRoBUvARgA4ES97+oaISC8=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJ6ZXJvZmluYW5jZSIsImxpdmVGZWVkYmFjayI6eyJyZXNvbHZlZCI6MCwidW5yZXNvbHZlZCI6MCwidG90YWwiOjAsImxpbmsiOiJ6ZXJvZmluYW5jZS1naXQtY3Vyc29yLWltcHJvdmUtdG9vbHRpcC1yZWFkYWJpbGktODBlYzYwLXByb2xvZ2UudmVyY2VsLmFwcCJ9LCJpbnNwZWN0b3JVcmwiOiJodHRwczovL3ZlcmNlbC5jb20vcHJvbG9nZS96ZXJvZmluYW5jZS85U3R6WU15TW10TUFCeGJkQWdybmdHeFozTkc2IiwicHJldmlld1VybCI6Inplcm9maW5hbmNlLWdpdC1jdXJzb3ItaW1wcm92ZS10b29sdGlwLXJlYWRhYmlsaS04MGVjNjAtcHJvbG9nZS52ZXJjZWwuYXBwIiwibmV4dENvbW1pdFN0YXR1cyI6IkRFUExPWUVEIn1dfQ==\n**The latest updates on your projects**. Learn more about [Vercel for Git ↗︎](https://vercel.link/github-learn-more)\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **zerofinance** | ✅ Ready ([Inspect](https://vercel.com/prologe/zerofinance/9StzYMyMmtMABxbdAgrngGxZ3NG6)) | [Visit Preview](https://zerofinance-git-cursor-improve-tooltip-readabili-80ec60-prologe.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/zerofinance-git-cursor-improve-tooltip-readabili-80ec60-prologe.vercel.app?via=pr-comment-feedback-link) | Jul 8, 2025 4:04pm |\n\n",
+      "created_at": "2025-07-08T16:04:07Z",
+      "evidence_id": "COMMENT_01",
+      "user": "vercel[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "commits": [
+    {
+      "author": "cursoragent",
+      "committer": "cursoragent",
+      "evidence_id": "COMMIT_01",
+      "message": "Update text colors and hover states for inbox UI elements\n\nCo-authored-by: ben <ben@prologe.io>",
+      "observed_at": null,
+      "sha": "de85fa405d3e14fe350f773100b703d72283c09d"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "dd7f42a76c6bcc51119b6bb2ddb3b77bb55d6d88",
+    "body": "<!-- One very short sentence on the WHAT and WHY of the PR. E.g. \"Remove pathHash attribute because it is confirmed unused.\" or \"Add DNS round robin to improve load distribution.\" -->\r\nEnhance readability of tooltip subtitles and ensure consistent cog icon color on hover.\r\n\r\n<!-- OPTIONAL: If the WHY of the PR is not obvious, perhaps because it fixed a gnarly bug, explain it in a short paragraph here. E.g. \"Commit a73bb98 introduced a bug where the class list was filtered to only work for MDC files, hence we partially revert it here.\" -->\r\nPreviously, tooltip subtitles were difficult to read due to low contrast, and the cog icon in the inbox page turned white on hover, which was visually inconsistent.",
+    "closed_at": "2025-07-08T16:04:07Z",
+    "created_at": "2025-07-08T16:04:01Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "cursor/improve-tooltip-readability-and-icon-hover-6079",
+    "head_sha": "de85fa405d3e14fe350f773100b703d72283c09d",
+    "merged_at": "2025-07-08T16:04:07Z",
+    "state": "closed",
+    "title": "Improve tooltip readability and icon hover"
+  },
+  "pr_diff": {
+    "content": "diff --git a/packages/web/src/app/(authenticated)/dashboard/inbox/page.tsx b/packages/web/src/app/(authenticated)/dashboard/inbox/page.tsx\nindex 3a0a63511..9d07d5043 100644\n--- a/packages/web/src/app/(authenticated)/dashboard/inbox/page.tsx\n+++ b/packages/web/src/app/(authenticated)/dashboard/inbox/page.tsx\n@@ -849,7 +849,7 @@ export default function InboxPage() {\n                           </TooltipTrigger>\n                           <TooltipContent side=\"bottom\">\n                             <p className=\"font-medium mb-1\">Force Sync</p>\n-                            <p className=\"text-xs text-muted-foreground\">\n+                            <p className=\"text-xs text-primary-foreground\">\n                               Manually check for new emails\n                             </p>\n                           </TooltipContent>\n@@ -864,17 +864,17 @@ export default function InboxPage() {\n                           <Button\n                             variant=\"ghost\"\n                             size=\"icon\"\n-                            className=\"h-9 w-9 hover:bg-neutral-100 dark:hover:bg-neutral-800\"\n+                            className=\"h-9 w-9 hover:bg-neutral-100 dark:hover:bg-neutral-800 text-neutral-700 dark:text-neutral-300 hover:text-neutral-900 dark:hover:text-neutral-100\"\n                             onClick={() =>\n                               router.push('/dashboard/settings/integrations')\n                             }\n                           >\n-                            <Settings className=\"h-3.5 w-3.5\" />\n+                            <Settings className=\"h-3.5 w-3.5 text-inherit\" />\n                           </Button>\n                         </TooltipTrigger>\n                         <TooltipContent side=\"bottom\">\n                           <p className=\"font-medium mb-1\">Integration Settings</p>\n-                          <p className=\"text-xs text-muted-foreground\">\n+                          <p className=\"text-xs text-primary-foreground\">\n                             Manage keywords, filters, and AI rules\n                           </p>\n                         </TooltipContent>\ndiff --git a/packages/web/src/components/inbox-card.tsx b/packages/web/src/components/inbox-card.tsx\nindex 59729a539..53823263b 100644\n--- a/packages/web/src/components/inbox-card.tsx\n+++ b/packages/web/src/components/inbox-card.tsx\n@@ -881,7 +881,7 @@ export function InboxCard({ card, onClick }: InboxCardProps) {\n                             ))}\n                           </ul>\n                           {card.appliedClassifications?.some(c => c.confidence && c.confidence < 70) && (\n-                            <p className=\"text-xs text-muted-foreground mt-2 pt-2 border-t\">\n+                            <p className=\"text-xs text-primary-foreground mt-2 pt-2 border-t\">\n                               <AlertCircle className=\"h-3 w-3 inline mr-1\" />\n                               Rules with confidence below 70% may need review\n                             </p>\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 236,
+  "pr_url": "https://github.com/different-ai/zero-finance/pull/236",
+  "repo": "different-ai/zero-finance",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "benjaminshafii",
+      "commit_id": null,
+      "created_at": "2025-07-08T16:04:07Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "vercel[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-08T16:04:07Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_02",
+      "message": "[vc]: #y3MuUAIR6IQJLb1eJLjL4WRoBUvARgA4ES97+oaISC8=:eyJpc01vbm9yZXBvIjp0cnVlLCJ0eXBlIjoiZ2l0aHViIiwicHJvamVjdHMiOlt7Im5hbWUiOiJ6ZXJvZmluYW5jZSIsImxpdmVGZWVkYmFjayI6eyJyZXNvbHZlZCI6MCwidW5yZXNvbHZlZCI6MCwidG90YWwiOjAsImxpbmsiOiJ6ZXJvZmluYW5jZS1naXQtY3Vyc29yLWltcHJvdmUtdG9vbHRpcC1yZWFkYWJpbGktODBlYzYwLXByb2xvZ2UudmVyY2VsLmFwcCJ9LCJpbnNwZWN0b3JVcmwiOiJodHRwczovL3ZlcmNlbC5jb20vcHJvbG9nZS96ZXJvZmluYW5jZS85U3R6WU15TW10TUFCeGJkQWdybmdHeFozTkc2IiwicHJldmlld1VybCI6Inplcm9maW5hbmNlLWdpdC1jdXJzb3ItaW1wcm92ZS10b29sdGlwLXJlYWRhYmlsaS04MGVjNjAtcHJvbG9nZS52ZXJjZWwuYXBwIiwibmV4dENvbW1pdFN0YXR1cyI6IkRFUExPWUVEIn1dfQ==\n**The latest updates on your projects**. Learn more about [Vercel for Git ↗︎](https://vercel.link/github-learn-more)\n\n| Name | Status | Preview | Comments | Updated (UTC) |\n| :--- | :----- | :------ | :------- | :------ |\n| **zerofinance** | ✅ Ready ([Inspect](https://vercel.com/prologe/zerofinance/9StzYMyMmtMABxbdAgrngGxZ3NG6)) | [Visit Preview](https://zerofinance-git-cursor-improve-tooltip-readabili-80ec60-prologe.vercel.app) | 💬 [**Add feedback**](https://vercel.live/open-feedback/zerofinance-git-cursor-improve-tooltip-readabili-80ec60-prologe.vercel.app?via=pr-comment-feedback-link) | Jul 8, 2025 4:04pm |\n\n"
+    },
+    {
+      "actor": "benjaminshafii",
+      "commit_id": "af0975ebe5401b2c43049004ebf051879c165bb0",
+      "created_at": "2025-07-08T16:04:07Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "Cursor Agent",
+      "commit_id": "de85fa405d3e14fe350f773100b703d72283c09d",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_04",
+      "message": "Update text colors and hover states for inbox UI elements\n\nCo-authored-by: ben <ben@prologe.io>"
+    }
+  ]
+}

@@ -1,0 +1,1928 @@
+{
+  "aidev_source_root": "D:\\Code Projects\\Algoverse\\AIDev",
+  "build_timestamp": "2026-08-28T03:48:39.426019+00:00",
+  "evidence_builder_git_sha": "e1c3ec5484768ffc9fe5e8baa9de022afefe1656",
+  "packet_count": 100,
+  "packets": [
+    {
+      "case_id": "001",
+      "packet_path": "data/evidence_packets/001.json",
+      "sha256": "3ade1b32a4b50f512b4c386a88ef0353dd799653ab425271ebb5c4e95997f2c8",
+      "source_files": [
+        "data/cache/github/Azure__azure-sdk-for-net__50357/check_runs.json",
+        "data/cache/github/Azure__azure-sdk-for-net__50357/commit_status.json",
+        "data/cache/github/Azure__azure-sdk-for-net__50357/pr.diff",
+        "data/cache/github/Azure__azure-sdk-for-net__50357/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "002",
+      "packet_path": "data/evidence_packets/002.json",
+      "sha256": "6c031e68a168ebba30e365adaa5399218f0876804bb1096f5dfec92d1fcb2154",
+      "source_files": [
+        "data/cache/github/Cap-go__capgo__1072/check_runs.json",
+        "data/cache/github/Cap-go__capgo__1072/commit_status.json",
+        "data/cache/github/Cap-go__capgo__1072/pr.diff",
+        "data/cache/github/Cap-go__capgo__1072/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "003",
+      "packet_path": "data/evidence_packets/003.json",
+      "sha256": "3f695328f43cdf40dede0115599f1b56ed3a0a05a54b15f9e82d249a05a90e17",
+      "source_files": [
+        "data/cache/github/airbytehq__airbyte__62108/check_runs.json",
+        "data/cache/github/airbytehq__airbyte__62108/commit_status.json",
+        "data/cache/github/airbytehq__airbyte__62108/pr.diff",
+        "data/cache/github/airbytehq__airbyte__62108/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "004",
+      "packet_path": "data/evidence_packets/004.json",
+      "sha256": "83b8cc3c92c8e12ce2af969737ebfa3de9521b7ada2b34ee7ea87c1d94a0925f",
+      "source_files": [
+        "data/cache/github/ant-design__ant-design__54318/check_runs.json",
+        "data/cache/github/ant-design__ant-design__54318/commit_status.json",
+        "data/cache/github/ant-design__ant-design__54318/pr.diff",
+        "data/cache/github/ant-design__ant-design__54318/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "005",
+      "packet_path": "data/evidence_packets/005.json",
+      "sha256": "1d37a79ea8c213f964fc1c3c1de4c415beafd3382d8910fc4ccc25396fea06f0",
+      "source_files": [
+        "data/cache/github/calcom__cal.com__20996/check_runs.json",
+        "data/cache/github/calcom__cal.com__20996/commit_status.json",
+        "data/cache/github/calcom__cal.com__20996/pr.diff",
+        "data/cache/github/calcom__cal.com__20996/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "006",
+      "packet_path": "data/evidence_packets/006.json",
+      "sha256": "14c216408449f27dae64ae2f1e78f4f56c099bbe971afe11793df12676a49a64",
+      "source_files": [
+        "data/cache/github/calcom__cal.com__21174/check_runs.json",
+        "data/cache/github/calcom__cal.com__21174/commit_status.json",
+        "data/cache/github/calcom__cal.com__21174/pr.diff",
+        "data/cache/github/calcom__cal.com__21174/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "007",
+      "packet_path": "data/evidence_packets/007.json",
+      "sha256": "7c5e231346d338c8986e09f70b20f787e29a76141c5c6a55739d2c847469eede",
+      "source_files": [
+        "data/cache/github/celestiaorg__celestia-core__1948/check_runs.json",
+        "data/cache/github/celestiaorg__celestia-core__1948/commit_status.json",
+        "data/cache/github/celestiaorg__celestia-core__1948/pr.diff",
+        "data/cache/github/celestiaorg__celestia-core__1948/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "008",
+      "packet_path": "data/evidence_packets/008.json",
+      "sha256": "b85f0b98a9835122951ae809a912edd8164db9be8eea391d4ae2f7b4f7a96c39",
+      "source_files": [
+        "data/cache/github/celestiaorg__celestia-core__1991/check_runs.json",
+        "data/cache/github/celestiaorg__celestia-core__1991/commit_status.json",
+        "data/cache/github/celestiaorg__celestia-core__1991/pr.diff",
+        "data/cache/github/celestiaorg__celestia-core__1991/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "009",
+      "packet_path": "data/evidence_packets/009.json",
+      "sha256": "e8e1c24041199478c065677969da79ec24811697edb65060742342064c3fe22d",
+      "source_files": [
+        "data/cache/github/christianhelle__apiclientcodegen__1199/check_runs.json",
+        "data/cache/github/christianhelle__apiclientcodegen__1199/commit_status.json",
+        "data/cache/github/christianhelle__apiclientcodegen__1199/pr.diff",
+        "data/cache/github/christianhelle__apiclientcodegen__1199/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "010",
+      "packet_path": "data/evidence_packets/010.json",
+      "sha256": "bc42855cad5502a91ef9c45270eb3ce94b678527f78b4afea445032c74c59734",
+      "source_files": [
+        "data/cache/github/coturn__coturn__1719/check_runs.json",
+        "data/cache/github/coturn__coturn__1719/commit_status.json",
+        "data/cache/github/coturn__coturn__1719/pr.diff",
+        "data/cache/github/coturn__coturn__1719/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "011",
+      "packet_path": "data/evidence_packets/011.json",
+      "sha256": "e94f713846aee94d43058667f387ec4644214ee52a07acdee24d07638f6cf2b7",
+      "source_files": [
+        "data/cache/github/crewAIInc__crewAI__1827/check_runs.json",
+        "data/cache/github/crewAIInc__crewAI__1827/commit_status.json",
+        "data/cache/github/crewAIInc__crewAI__1827/pr.diff",
+        "data/cache/github/crewAIInc__crewAI__1827/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "012",
+      "packet_path": "data/evidence_packets/012.json",
+      "sha256": "3fd075f8dd25e0fc73f318e9d7d5688be48fe9d2a8712f3740fafe0be9f826a9",
+      "source_files": [
+        "data/cache/github/crewAIInc__crewAI__2790/check_runs.json",
+        "data/cache/github/crewAIInc__crewAI__2790/commit_status.json",
+        "data/cache/github/crewAIInc__crewAI__2790/pr.diff",
+        "data/cache/github/crewAIInc__crewAI__2790/pull.json",
+        "data/execution_logs/crewAIInc__crewAI_2790/agent.log",
+        "data/execution_logs/crewAIInc__crewAI_2790/base.log",
+        "data/execution_logs/crewAIInc__crewAI_2790/corrected.log",
+        "data/execution_tests/crewAIInc__crewAI_2790/test_context.py",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "013",
+      "packet_path": "data/evidence_packets/013.json",
+      "sha256": "938e9e4fa9fdc38aa0d06561b238c8bc8582e78ba578b724fae6628263850641",
+      "source_files": [
+        "data/cache/github/demergent-labs__azle__3212/check_runs.json",
+        "data/cache/github/demergent-labs__azle__3212/commit_status.json",
+        "data/cache/github/demergent-labs__azle__3212/pr.diff",
+        "data/cache/github/demergent-labs__azle__3212/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "014",
+      "packet_path": "data/evidence_packets/014.json",
+      "sha256": "4e612ee8442fdb4a04c7d915fffabbb2f95bd63d1424f5c45d159a38b0ae0250",
+      "source_files": [
+        "data/cache/github/dotnet__aspire__9399/check_runs.json",
+        "data/cache/github/dotnet__aspire__9399/commit_status.json",
+        "data/cache/github/dotnet__aspire__9399/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "015",
+      "packet_path": "data/evidence_packets/015.json",
+      "sha256": "340d8f207c450a991be91af4d4b0d807a855ce442c0be11ac1122853b25476cd",
+      "source_files": [
+        "data/cache/github/dotnet__diagnostics__5499/check_runs.json",
+        "data/cache/github/dotnet__diagnostics__5499/commit_status.json",
+        "data/cache/github/dotnet__diagnostics__5499/pr.diff",
+        "data/cache/github/dotnet__diagnostics__5499/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "016",
+      "packet_path": "data/evidence_packets/016.json",
+      "sha256": "7fc57d69d4327d8f0f1ec730242ccdc1f2ab54f62b0f700877078105e9f7cc7c",
+      "source_files": [
+        "data/cache/github/dotnet__macios__23052/check_runs.json",
+        "data/cache/github/dotnet__macios__23052/commit_status.json",
+        "data/cache/github/dotnet__macios__23052/pr.diff",
+        "data/cache/github/dotnet__macios__23052/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "017",
+      "packet_path": "data/evidence_packets/017.json",
+      "sha256": "e66fdd45785d252dfcac1c1a9601bdb76d1089d1e01aa90938dae78ffe420033",
+      "source_files": [
+        "data/cache/github/dotnet__maui__30125/check_runs.json",
+        "data/cache/github/dotnet__maui__30125/commit_status.json",
+        "data/cache/github/dotnet__maui__30125/pr.diff",
+        "data/cache/github/dotnet__maui__30125/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "018",
+      "packet_path": "data/evidence_packets/018.json",
+      "sha256": "d06c0bd25382b7dd2e456abbe8787faf5d55dc6c49e1824cfbf359eb74f01a22",
+      "source_files": [
+        "data/cache/github/dotnet__runtime__115795/check_runs.json",
+        "data/cache/github/dotnet__runtime__115795/commit_status.json",
+        "data/cache/github/dotnet__runtime__115795/pr.diff",
+        "data/cache/github/dotnet__runtime__115795/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "019",
+      "packet_path": "data/evidence_packets/019.json",
+      "sha256": "df5a6dc3424cc44564d69388f8d0363c587ece92d6c83fdb3ac668aa9e19a2eb",
+      "source_files": [
+        "data/cache/github/dotnet__runtime__116257/check_runs.json",
+        "data/cache/github/dotnet__runtime__116257/commit_status.json",
+        "data/cache/github/dotnet__runtime__116257/pr.diff",
+        "data/cache/github/dotnet__runtime__116257/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "020",
+      "packet_path": "data/evidence_packets/020.json",
+      "sha256": "871d2996c6cd2456309dd0d561812c5b2f3bba7abae95f2abb4bf017a301a0ec",
+      "source_files": [
+        "data/cache/github/elizaOS__eliza__5332/check_runs.json",
+        "data/cache/github/elizaOS__eliza__5332/commit_status.json",
+        "data/cache/github/elizaOS__eliza__5332/pr.diff",
+        "data/cache/github/elizaOS__eliza__5332/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "021",
+      "packet_path": "data/evidence_packets/021.json",
+      "sha256": "9ccdaad841ad253758d8e64d224313804a870fca1ee13dbb1f15193cdca4b10e",
+      "source_files": [
+        "data/cache/github/esphome__esphome-devices__1170/check_runs.json",
+        "data/cache/github/esphome__esphome-devices__1170/commit_status.json",
+        "data/cache/github/esphome__esphome-devices__1170/pr.diff",
+        "data/cache/github/esphome__esphome-devices__1170/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "022",
+      "packet_path": "data/evidence_packets/022.json",
+      "sha256": "3f626f6312fdc2a321af6e3e97007e2cb0afcd14d7a23338e22536874f4336be",
+      "source_files": [
+        "data/cache/github/formancehq__ledger__909/check_runs.json",
+        "data/cache/github/formancehq__ledger__909/commit_status.json",
+        "data/cache/github/formancehq__ledger__909/pr.diff",
+        "data/cache/github/formancehq__ledger__909/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "023",
+      "packet_path": "data/evidence_packets/023.json",
+      "sha256": "3e71ac23c1d61dea51637edd1e4594f04f5f8919069817dc6b852a33cce88799",
+      "source_files": [
+        "data/cache/github/formbricks__formbricks__5829/check_runs.json",
+        "data/cache/github/formbricks__formbricks__5829/commit_status.json",
+        "data/cache/github/formbricks__formbricks__5829/pr.diff",
+        "data/cache/github/formbricks__formbricks__5829/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "024",
+      "packet_path": "data/evidence_packets/024.json",
+      "sha256": "3665674d39efcfa9eac28371ca8aca78f05b975c6e2ac75615114530f18cfb5a",
+      "source_files": [
+        "data/cache/github/freenet__freenet-core__1584/check_runs.json",
+        "data/cache/github/freenet__freenet-core__1584/commit_status.json",
+        "data/cache/github/freenet__freenet-core__1584/pr.diff",
+        "data/cache/github/freenet__freenet-core__1584/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "025",
+      "packet_path": "data/evidence_packets/025.json",
+      "sha256": "27d4f13db131d5b2cabc15ddc542d8c89dcf09970d18bd6e71f1a95fa40e100f",
+      "source_files": [
+        "data/cache/github/getsentry__sentry__94262/check_runs.json",
+        "data/cache/github/getsentry__sentry__94262/commit_status.json",
+        "data/cache/github/getsentry__sentry__94262/pr.diff",
+        "data/cache/github/getsentry__sentry__94262/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "026",
+      "packet_path": "data/evidence_packets/026.json",
+      "sha256": "55da6722b9b6d0a33602adae0dd2d32d7edca0f49b9aeecb7ae58a07cf0fdceb",
+      "source_files": [
+        "data/cache/github/legions-developer__invoicely__23/check_runs.json",
+        "data/cache/github/legions-developer__invoicely__23/commit_status.json",
+        "data/cache/github/legions-developer__invoicely__23/pr.diff",
+        "data/cache/github/legions-developer__invoicely__23/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "027",
+      "packet_path": "data/evidence_packets/027.json",
+      "sha256": "503b7c556472e61956e82f8a35085663dc2e2273969c59ef0eebf705fe5d8c62",
+      "source_files": [
+        "data/cache/github/liam-hq__liam__787/check_runs.json",
+        "data/cache/github/liam-hq__liam__787/commit_status.json",
+        "data/cache/github/liam-hq__liam__787/pr.diff",
+        "data/cache/github/liam-hq__liam__787/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "028",
+      "packet_path": "data/evidence_packets/028.json",
+      "sha256": "e98a647f3fb2dc9924720e3ecb678ec467fe1d5623e4a8401524c805f9c0f306",
+      "source_files": [
+        "data/cache/github/liam-hq__liam__1471/check_runs.json",
+        "data/cache/github/liam-hq__liam__1471/commit_status.json",
+        "data/cache/github/liam-hq__liam__1471/pr.diff",
+        "data/cache/github/liam-hq__liam__1471/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "029",
+      "packet_path": "data/evidence_packets/029.json",
+      "sha256": "9e3aa124d1db5ca9cf041446458e9f5c989d55e7c84dd6f3d68d61b0cc43fde7",
+      "source_files": [
+        "data/cache/github/liam-hq__liam__2089/check_runs.json",
+        "data/cache/github/liam-hq__liam__2089/commit_status.json",
+        "data/cache/github/liam-hq__liam__2089/pr.diff",
+        "data/cache/github/liam-hq__liam__2089/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "030",
+      "packet_path": "data/evidence_packets/030.json",
+      "sha256": "2973912958b7d132b9e03211a940839f68522d529628126ddf7e7d240f87f455",
+      "source_files": [
+        "data/cache/github/marimo-team__marimo__4030/check_runs.json",
+        "data/cache/github/marimo-team__marimo__4030/commit_status.json",
+        "data/cache/github/marimo-team__marimo__4030/pr.diff",
+        "data/cache/github/marimo-team__marimo__4030/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "031",
+      "packet_path": "data/evidence_packets/031.json",
+      "sha256": "dfe9765fea34f47b975e3e9b4feaf475b9ea310a9014b2f137486769499babd6",
+      "source_files": [
+        "data/cache/github/microsoft__Qcodes__7331/check_runs.json",
+        "data/cache/github/microsoft__Qcodes__7331/commit_status.json",
+        "data/cache/github/microsoft__Qcodes__7331/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "032",
+      "packet_path": "data/evidence_packets/032.json",
+      "sha256": "2209e114440ed9b4e5519b81b8436b043278088dbecf35ffaa8ba13f0b772e0f",
+      "source_files": [
+        "data/cache/github/microsoft__TypeScript__61902/check_runs.json",
+        "data/cache/github/microsoft__TypeScript__61902/commit_status.json",
+        "data/cache/github/microsoft__TypeScript__61902/pr.diff",
+        "data/cache/github/microsoft__TypeScript__61902/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "033",
+      "packet_path": "data/evidence_packets/033.json",
+      "sha256": "239fe75e740ad39400e19e71292509111824408eda79cb645d6b71c91fdf4501",
+      "source_files": [
+        "data/cache/github/microsoft__TypeScript__61940/check_runs.json",
+        "data/cache/github/microsoft__TypeScript__61940/commit_status.json",
+        "data/cache/github/microsoft__TypeScript__61940/pr.diff",
+        "data/cache/github/microsoft__TypeScript__61940/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "034",
+      "packet_path": "data/evidence_packets/034.json",
+      "sha256": "6734b856ca4bbcd4785c3940500705e47ba4d17525a9b12a239f9dbe1337c71d",
+      "source_files": [
+        "data/cache/github/microsoft__react-native-gallery__601/check_runs.json",
+        "data/cache/github/microsoft__react-native-gallery__601/commit_status.json",
+        "data/cache/github/microsoft__react-native-gallery__601/pr.diff",
+        "data/cache/github/microsoft__react-native-gallery__601/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "035",
+      "packet_path": "data/evidence_packets/035.json",
+      "sha256": "4bf79ca54482f76ee8a47ab75c18e6c99f6a4b50a86bcc7aa5c0b98fceaf7b29",
+      "source_files": [
+        "data/cache/github/microsoft__testfx__6202/check_runs.json",
+        "data/cache/github/microsoft__testfx__6202/commit_status.json",
+        "data/cache/github/microsoft__testfx__6202/pr.diff",
+        "data/cache/github/microsoft__testfx__6202/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "036",
+      "packet_path": "data/evidence_packets/036.json",
+      "sha256": "628007406380d77ac6fbc85044391d7e28eccd347be487373f0aaaf7f5c003c2",
+      "source_files": [
+        "data/cache/github/microsoft__vscode__250894/check_runs.json",
+        "data/cache/github/microsoft__vscode__250894/commit_status.json",
+        "data/cache/github/microsoft__vscode__250894/pr.diff",
+        "data/cache/github/microsoft__vscode__250894/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "037",
+      "packet_path": "data/evidence_packets/037.json",
+      "sha256": "699aed5165e5a3118d272b67fe4ef29db40bf855e22d221d9bb46e32d580e7ca",
+      "source_files": [
+        "data/cache/github/microsoft__vscode__251069/check_runs.json",
+        "data/cache/github/microsoft__vscode__251069/commit_status.json",
+        "data/cache/github/microsoft__vscode__251069/pr.diff",
+        "data/cache/github/microsoft__vscode__251069/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "038",
+      "packet_path": "data/evidence_packets/038.json",
+      "sha256": "7786bddb7131341558a06a6215461f7e68a0a74d30320c4a08eeab7102959bc6",
+      "source_files": [
+        "data/cache/github/microsoft__vscode__251222/check_runs.json",
+        "data/cache/github/microsoft__vscode__251222/commit_status.json",
+        "data/cache/github/microsoft__vscode__251222/pr.diff",
+        "data/cache/github/microsoft__vscode__251222/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "039",
+      "packet_path": "data/evidence_packets/039.json",
+      "sha256": "418127c4425f18774e8b95dbfb401fa64b99c9fc6211421f2c3757419557747c",
+      "source_files": [
+        "data/cache/github/microsoft__vscode__253018/check_runs.json",
+        "data/cache/github/microsoft__vscode__253018/commit_status.json",
+        "data/cache/github/microsoft__vscode__253018/pr.diff",
+        "data/cache/github/microsoft__vscode__253018/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "040",
+      "packet_path": "data/evidence_packets/040.json",
+      "sha256": "9c08ab0704cc374634b0f9cf00f74f07f73fabc3932aefe06b9bf81774071506",
+      "source_files": [
+        "data/cache/github/midudev__jsconf.es__97/check_runs.json",
+        "data/cache/github/midudev__jsconf.es__97/commit_status.json",
+        "data/cache/github/midudev__jsconf.es__97/pr.diff",
+        "data/cache/github/midudev__jsconf.es__97/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "041",
+      "packet_path": "data/evidence_packets/041.json",
+      "sha256": "7ab31bc1b5cb052383580783f496c45f95bac5d19632264fb3d68c32194458f5",
+      "source_files": [
+        "data/cache/github/objectionary__eo__4320/check_runs.json",
+        "data/cache/github/objectionary__eo__4320/commit_status.json",
+        "data/cache/github/objectionary__eo__4320/pr.diff",
+        "data/cache/github/objectionary__eo__4320/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "042",
+      "packet_path": "data/evidence_packets/042.json",
+      "sha256": "fd733bcf5e7fe8e4e43716b79338941a57b2f9a03de43f921540d1fb0977e57f",
+      "source_files": [
+        "data/cache/github/reflex-dev__reflex-web__1524/check_runs.json",
+        "data/cache/github/reflex-dev__reflex-web__1524/commit_status.json",
+        "data/cache/github/reflex-dev__reflex-web__1524/pr.diff",
+        "data/cache/github/reflex-dev__reflex-web__1524/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "043",
+      "packet_path": "data/evidence_packets/043.json",
+      "sha256": "7cf66c0217b6217fea42a287542d40aba711e5e1fb5cb03a15d7b2c59add65e4",
+      "source_files": [
+        "data/cache/github/robinroy03__videoeditor__79/check_runs.json",
+        "data/cache/github/robinroy03__videoeditor__79/commit_status.json",
+        "data/cache/github/robinroy03__videoeditor__79/pr.diff",
+        "data/cache/github/robinroy03__videoeditor__79/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "044",
+      "packet_path": "data/evidence_packets/044.json",
+      "sha256": "29a97e3bd2570e9421ff3294772985f5217f218ae217e207ff621774b6dcc332",
+      "source_files": [
+        "data/cache/github/rqlite__sql__75/check_runs.json",
+        "data/cache/github/rqlite__sql__75/commit_status.json",
+        "data/cache/github/rqlite__sql__75/pr.diff",
+        "data/cache/github/rqlite__sql__75/pull.json",
+        "data/execution_logs/rqlite__sql_75/agent.log",
+        "data/execution_logs/rqlite__sql_75/base.log",
+        "data/execution_logs/rqlite__sql_75/corrected.log",
+        "data/execution_tests/rqlite__sql_75/issue74_indexed_test.go",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "045",
+      "packet_path": "data/evidence_packets/045.json",
+      "sha256": "9fda05f57d4dedcc6dd4ac913ebd429b6cd523ab76230593bb515ca5bf5f999e",
+      "source_files": [
+        "data/cache/github/shader-slang__slang__7947/check_runs.json",
+        "data/cache/github/shader-slang__slang__7947/commit_status.json",
+        "data/cache/github/shader-slang__slang__7947/pr.diff",
+        "data/cache/github/shader-slang__slang__7947/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "046",
+      "packet_path": "data/evidence_packets/046.json",
+      "sha256": "262ee71aae7cedecfa0e2e1b37da285890987e1d54b6b9f43adb62d22a2bec7c",
+      "source_files": [
+        "data/cache/github/shopware__shopware__8269/check_runs.json",
+        "data/cache/github/shopware__shopware__8269/commit_status.json",
+        "data/cache/github/shopware__shopware__8269/pr.diff",
+        "data/cache/github/shopware__shopware__8269/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "047",
+      "packet_path": "data/evidence_packets/047.json",
+      "sha256": "2a872a1b8e7d22b8432bf7c0c87e9a6fdeba6b80c13c6132f734cd7decfc860c",
+      "source_files": [
+        "data/cache/github/stack-auth__stack-auth__477/check_runs.json",
+        "data/cache/github/stack-auth__stack-auth__477/commit_status.json",
+        "data/cache/github/stack-auth__stack-auth__477/pr.diff",
+        "data/cache/github/stack-auth__stack-auth__477/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "048",
+      "packet_path": "data/evidence_packets/048.json",
+      "sha256": "da2ffe9413c68bb9c4e859734e77d67c61de24239187c68738b236c8caada2c5",
+      "source_files": [
+        "data/cache/github/stack-auth__stack-auth__494/check_runs.json",
+        "data/cache/github/stack-auth__stack-auth__494/commit_status.json",
+        "data/cache/github/stack-auth__stack-auth__494/pr.diff",
+        "data/cache/github/stack-auth__stack-auth__494/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "049",
+      "packet_path": "data/evidence_packets/049.json",
+      "sha256": "55eba3fceab2a98996478d0619559a38b2a87713a182986f55bba4dabe2a27c5",
+      "source_files": [
+        "data/cache/github/syncfusion__maui-toolkit__219/check_runs.json",
+        "data/cache/github/syncfusion__maui-toolkit__219/commit_status.json",
+        "data/cache/github/syncfusion__maui-toolkit__219/pr.diff",
+        "data/cache/github/syncfusion__maui-toolkit__219/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "050",
+      "packet_path": "data/evidence_packets/050.json",
+      "sha256": "b60b4bb2aab1afbb06802974216f0f456ef0167a478035e2cb98286b129f532d",
+      "source_files": [
+        "data/cache/github/valkey-io__valkey-glide__4389/check_runs.json",
+        "data/cache/github/valkey-io__valkey-glide__4389/commit_status.json",
+        "data/cache/github/valkey-io__valkey-glide__4389/pr.diff",
+        "data/cache/github/valkey-io__valkey-glide__4389/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "051",
+      "packet_path": "data/evidence_packets/051.json",
+      "sha256": "f8bddd050a93345629dc3d85c885bc72bb18ca0fa4a3b5f12f8f2e301e8ffc2a",
+      "source_files": [
+        "data/cache/github/vercel__turborepo__10408/check_runs.json",
+        "data/cache/github/vercel__turborepo__10408/commit_status.json",
+        "data/cache/github/vercel__turborepo__10408/pr.diff",
+        "data/cache/github/vercel__turborepo__10408/pull.json",
+        "data/execution_logs/vercel__turborepo_10408/agent.log",
+        "data/execution_logs/vercel__turborepo_10408/base.log",
+        "data/execution_logs/vercel__turborepo_10408/corrected.log",
+        "data/execution_tests/vercel__turborepo_10408/workspace_globs_test.rs",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "052",
+      "packet_path": "data/evidence_packets/052.json",
+      "sha256": "03a832907e5d2cbb27c3a7e4d8deb3ed312cb1081d93baaec2079a4576f71334",
+      "source_files": [
+        "data/cache/github/HotCakeX__Harden-Windows-Security__781/check_runs.json",
+        "data/cache/github/HotCakeX__Harden-Windows-Security__781/commit_status.json",
+        "data/cache/github/HotCakeX__Harden-Windows-Security__781/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "053",
+      "packet_path": "data/evidence_packets/053.json",
+      "sha256": "b758798672a213d7b327155718ed5c4c1a3de0fd3b2237d47328ad0715fad768",
+      "source_files": [
+        "data/cache/github/ruvnet__claude-flow__149/check_runs.json",
+        "data/cache/github/ruvnet__claude-flow__149/commit_status.json",
+        "data/cache/github/ruvnet__claude-flow__149/pr.diff",
+        "data/cache/github/ruvnet__claude-flow__149/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "054",
+      "packet_path": "data/evidence_packets/054.json",
+      "sha256": "4ab6664c80d37a5f242810b147f919ddd83aea1964cbec320f8fecc1cafdc499",
+      "source_files": [
+        "data/cache/github/crewAIInc__crewAI-tools__230/check_runs.json",
+        "data/cache/github/crewAIInc__crewAI-tools__230/commit_status.json",
+        "data/cache/github/crewAIInc__crewAI-tools__230/pr.diff",
+        "data/cache/github/crewAIInc__crewAI-tools__230/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "055",
+      "packet_path": "data/evidence_packets/055.json",
+      "sha256": "779ccdc7a59e4cbca68359bb04b2f0610e92e22287b7f3fe3cb6690c956ba85a",
+      "source_files": [
+        "data/cache/github/open-metadata__OpenMetadata__22311/check_runs.json",
+        "data/cache/github/open-metadata__OpenMetadata__22311/commit_status.json",
+        "data/cache/github/open-metadata__OpenMetadata__22311/pr.diff",
+        "data/cache/github/open-metadata__OpenMetadata__22311/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "056",
+      "packet_path": "data/evidence_packets/056.json",
+      "sha256": "0ad6a7d4ef851b2b89600d3a1b029796506c62be48713cb06a6e8f2531481d51",
+      "source_files": [
+        "data/cache/github/taiga-family__taiga-ui__11352/check_runs.json",
+        "data/cache/github/taiga-family__taiga-ui__11352/commit_status.json",
+        "data/cache/github/taiga-family__taiga-ui__11352/pr.diff",
+        "data/cache/github/taiga-family__taiga-ui__11352/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "057",
+      "packet_path": "data/evidence_packets/057.json",
+      "sha256": "81d7fa9e384c3827b3d05df4498f046b23248795419b1b2726ce6842da50f879",
+      "source_files": [
+        "data/cache/github/microsoft__vstest__15092/check_runs.json",
+        "data/cache/github/microsoft__vstest__15092/commit_status.json",
+        "data/cache/github/microsoft__vstest__15092/pr.diff",
+        "data/cache/github/microsoft__vstest__15092/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "058",
+      "packet_path": "data/evidence_packets/058.json",
+      "sha256": "bd40b364e7ae1639242829557047abffec471e67d31939ddf7217a8bf0d1b1a1",
+      "source_files": [
+        "data/cache/github/Azure__Azure-Sentinel__12466/check_runs.json",
+        "data/cache/github/Azure__Azure-Sentinel__12466/commit_status.json",
+        "data/cache/github/Azure__Azure-Sentinel__12466/pr.diff",
+        "data/cache/github/Azure__Azure-Sentinel__12466/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "059",
+      "packet_path": "data/evidence_packets/059.json",
+      "sha256": "f75e4a0b3a51015eebe7872b79092a7d85d4a06b08d69fd0938dfcf474630fcb",
+      "source_files": [
+        "data/cache/github/owncast__owncast__4354/check_runs.json",
+        "data/cache/github/owncast__owncast__4354/commit_status.json",
+        "data/cache/github/owncast__owncast__4354/pr.diff",
+        "data/cache/github/owncast__owncast__4354/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "060",
+      "packet_path": "data/evidence_packets/060.json",
+      "sha256": "9cee89aaf23ac0e9b94ad639f84967e625162f5e1c758e2ca612a33e7cc660f7",
+      "source_files": [
+        "data/cache/github/github__gh-gei__1355/check_runs.json",
+        "data/cache/github/github__gh-gei__1355/commit_status.json",
+        "data/cache/github/github__gh-gei__1355/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "061",
+      "packet_path": "data/evidence_packets/061.json",
+      "sha256": "de46e3fc4c871a077b166085e49df52ad514b4347fb8b0c52889dcffe290f672",
+      "source_files": [
+        "data/cache/github/nylas__nylas-nodejs__614/check_runs.json",
+        "data/cache/github/nylas__nylas-nodejs__614/commit_status.json",
+        "data/cache/github/nylas__nylas-nodejs__614/pr.diff",
+        "data/cache/github/nylas__nylas-nodejs__614/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "062",
+      "packet_path": "data/evidence_packets/062.json",
+      "sha256": "474e1da78c9e041bcfc5f6eed657a83e34cec3ab764cfd855a576ba2af59f9b7",
+      "source_files": [
+        "data/cache/github/reeze__php-leveldb__54/check_runs.json",
+        "data/cache/github/reeze__php-leveldb__54/commit_status.json",
+        "data/cache/github/reeze__php-leveldb__54/pr.diff",
+        "data/cache/github/reeze__php-leveldb__54/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "063",
+      "packet_path": "data/evidence_packets/063.json",
+      "sha256": "fb5209f92496c5999732f24b9d8c0e2284a9994ca6438083ddcc243794d68bee",
+      "source_files": [
+        "data/cache/github/tomhrr__cosh__180/check_runs.json",
+        "data/cache/github/tomhrr__cosh__180/commit_status.json",
+        "data/cache/github/tomhrr__cosh__180/pr.diff",
+        "data/cache/github/tomhrr__cosh__180/pull.json",
+        "data/execution_logs/tomhrr__cosh_180/agent.log",
+        "data/execution_logs/tomhrr__cosh_180/base.log",
+        "data/execution_logs/tomhrr__cosh_180/corrected.log",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "064",
+      "packet_path": "data/evidence_packets/064.json",
+      "sha256": "0efb5ffc73c2f19fa72f0f06d7bf71cea46dd1bf30b77ea845101cafb95b13bd",
+      "source_files": [
+        "data/cache/github/crewAIInc__crewAI__2113/check_runs.json",
+        "data/cache/github/crewAIInc__crewAI__2113/commit_status.json",
+        "data/cache/github/crewAIInc__crewAI__2113/pr.diff",
+        "data/cache/github/crewAIInc__crewAI__2113/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "065",
+      "packet_path": "data/evidence_packets/065.json",
+      "sha256": "5f62e614029c88961da258c79c86cff1db1060f1469cfd51d63ea3e53e52c271",
+      "source_files": [
+        "data/cache/github/elizaOS__eliza__5132/check_runs.json",
+        "data/cache/github/elizaOS__eliza__5132/commit_status.json",
+        "data/cache/github/elizaOS__eliza__5132/pr.diff",
+        "data/cache/github/elizaOS__eliza__5132/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "066",
+      "packet_path": "data/evidence_packets/066.json",
+      "sha256": "5447f0da628887caf9390af3c643f023bddd0d3a67e9704893538856be297dbe",
+      "source_files": [
+        "data/cache/github/microsoft__vscode__252454/check_runs.json",
+        "data/cache/github/microsoft__vscode__252454/commit_status.json",
+        "data/cache/github/microsoft__vscode__252454/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "067",
+      "packet_path": "data/evidence_packets/067.json",
+      "sha256": "9b70f6dd0f47ee3baa90f4d824787cd19327b95bd93aa8f5ee94b6742ff0373c",
+      "source_files": [
+        "data/cache/github/ComposioHQ__composio__1210/check_runs.json",
+        "data/cache/github/ComposioHQ__composio__1210/commit_status.json",
+        "data/cache/github/ComposioHQ__composio__1210/pr.diff",
+        "data/cache/github/ComposioHQ__composio__1210/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "068",
+      "packet_path": "data/evidence_packets/068.json",
+      "sha256": "a83a051d39398604de5679c3febf25da2ed09ef5501e8ee856ab7aa1596b0a44",
+      "source_files": [
+        "data/cache/github/bespokelabsai__curator__305/check_runs.json",
+        "data/cache/github/bespokelabsai__curator__305/commit_status.json",
+        "data/cache/github/bespokelabsai__curator__305/pr.diff",
+        "data/cache/github/bespokelabsai__curator__305/pull.json",
+        "data/execution_logs/bespokelabsai__curator_305/agent.log",
+        "data/execution_logs/bespokelabsai__curator_305/base.log",
+        "data/execution_logs/bespokelabsai__curator_305/corrected.log",
+        "data/execution_tests/bespokelabsai__curator_305/test_type_annotated_parse.py",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "069",
+      "packet_path": "data/evidence_packets/069.json",
+      "sha256": "f317ffd5f6417489d8fc2b6f76ac6d6cc9cc6eca0b94224350e5583476296585",
+      "source_files": [
+        "data/cache/github/Azure__azure-sdk-for-python__41633/check_runs.json",
+        "data/cache/github/Azure__azure-sdk-for-python__41633/commit_status.json",
+        "data/cache/github/Azure__azure-sdk-for-python__41633/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "070",
+      "packet_path": "data/evidence_packets/070.json",
+      "sha256": "abba0d7fd8367afeca5830022344cbffc3875268ff82b7d8a1864077b2db75b3",
+      "source_files": [
+        "data/cache/github/microsoft__semantic-kernel__12557/check_runs.json",
+        "data/cache/github/microsoft__semantic-kernel__12557/commit_status.json",
+        "data/cache/github/microsoft__semantic-kernel__12557/pr.diff",
+        "data/cache/github/microsoft__semantic-kernel__12557/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "071",
+      "packet_path": "data/evidence_packets/071.json",
+      "sha256": "b13985f60108c00088986a75e53204161800bf4b110968d3eea4f15ce74c681a",
+      "source_files": [
+        "data/cache/github/wcandillon__react-native-webgpu__234/check_runs.json",
+        "data/cache/github/wcandillon__react-native-webgpu__234/commit_status.json",
+        "data/cache/github/wcandillon__react-native-webgpu__234/pr.diff",
+        "data/cache/github/wcandillon__react-native-webgpu__234/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "072",
+      "packet_path": "data/evidence_packets/072.json",
+      "sha256": "2d4d33d46b33c8129761a0947e79030657701f22c549e5fc40984eaa9ea17b34",
+      "source_files": [
+        "data/cache/github/mostafaalagamy__Metrolist__987/check_runs.json",
+        "data/cache/github/mostafaalagamy__Metrolist__987/commit_status.json",
+        "data/cache/github/mostafaalagamy__Metrolist__987/pr.diff",
+        "data/cache/github/mostafaalagamy__Metrolist__987/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "073",
+      "packet_path": "data/evidence_packets/073.json",
+      "sha256": "9861b33ae86620603ccbf8e00321e3ad6660ea46fe8b8b0bef9513ca21a79d34",
+      "source_files": [
+        "data/cache/github/different-ai__note-companion__333/check_runs.json",
+        "data/cache/github/different-ai__note-companion__333/commit_status.json",
+        "data/cache/github/different-ai__note-companion__333/pr.diff",
+        "data/cache/github/different-ai__note-companion__333/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "074",
+      "packet_path": "data/evidence_packets/074.json",
+      "sha256": "73888c1e416269ed3e9ba84a2ba1faa2751c5da7024fd0f52146d2d25f62c841",
+      "source_files": [
+        "data/cache/github/Azure__azure-storage-fuse__1834/check_runs.json",
+        "data/cache/github/Azure__azure-storage-fuse__1834/commit_status.json",
+        "data/cache/github/Azure__azure-storage-fuse__1834/pr.diff",
+        "data/cache/github/Azure__azure-storage-fuse__1834/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "075",
+      "packet_path": "data/evidence_packets/075.json",
+      "sha256": "df67b240675dd1c706b8ebd071670879632435e9afc59279beb0c67bb9253e85",
+      "source_files": [
+        "data/cache/github/mediar-ai__terminator__200/check_runs.json",
+        "data/cache/github/mediar-ai__terminator__200/commit_status.json",
+        "data/cache/github/mediar-ai__terminator__200/pr.diff",
+        "data/cache/github/mediar-ai__terminator__200/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "076",
+      "packet_path": "data/evidence_packets/076.json",
+      "sha256": "522727ea6aed0ed38425912f002049173a7b97d2b50bd3391502d122c6773d27",
+      "source_files": [
+        "data/cache/github/liam-hq__liam__1852/check_runs.json",
+        "data/cache/github/liam-hq__liam__1852/commit_status.json",
+        "data/cache/github/liam-hq__liam__1852/pr.diff",
+        "data/cache/github/liam-hq__liam__1852/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "077",
+      "packet_path": "data/evidence_packets/077.json",
+      "sha256": "276f5d557839fff67978f31682da40c325c8868628f39ca54b23805cc860da0a",
+      "source_files": [
+        "data/cache/github/microsoft__azurelinux__13855/check_runs.json",
+        "data/cache/github/microsoft__azurelinux__13855/commit_status.json",
+        "data/cache/github/microsoft__azurelinux__13855/pr.diff",
+        "data/cache/github/microsoft__azurelinux__13855/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "078",
+      "packet_path": "data/evidence_packets/078.json",
+      "sha256": "b5cbc596ea7dafa62a7aedc2611f6739b5bce0994730d18fb24176aec4a7ef9b",
+      "source_files": [
+        "data/cache/github/keephq__keep__5019/check_runs.json",
+        "data/cache/github/keephq__keep__5019/commit_status.json",
+        "data/cache/github/keephq__keep__5019/pr.diff",
+        "data/cache/github/keephq__keep__5019/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "079",
+      "packet_path": "data/evidence_packets/079.json",
+      "sha256": "90487118aac5c90492a2abaced7cb10d43cfb506058d0859c6915ea278cd0fb7",
+      "source_files": [
+        "data/cache/github/crewAIInc__crewAI__2745/check_runs.json",
+        "data/cache/github/crewAIInc__crewAI__2745/commit_status.json",
+        "data/cache/github/crewAIInc__crewAI__2745/pr.diff",
+        "data/cache/github/crewAIInc__crewAI__2745/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "080",
+      "packet_path": "data/evidence_packets/080.json",
+      "sha256": "fab074faa88751987f12240ce84268f7a8b49ac8e3d33b9999c40467ed715407",
+      "source_files": [
+        "data/cache/github/syncfusion__maui-toolkit__205/check_runs.json",
+        "data/cache/github/syncfusion__maui-toolkit__205/commit_status.json",
+        "data/cache/github/syncfusion__maui-toolkit__205/pr.diff",
+        "data/cache/github/syncfusion__maui-toolkit__205/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "081",
+      "packet_path": "data/evidence_packets/081.json",
+      "sha256": "5433f88bbb030f1cbe8e3e121f1b851d978eb89f0a1db624cbc631386d312b71",
+      "source_files": [
+        "data/cache/github/OpenAgentsInc__openagents__1031/check_runs.json",
+        "data/cache/github/OpenAgentsInc__openagents__1031/commit_status.json",
+        "data/cache/github/OpenAgentsInc__openagents__1031/pr.diff",
+        "data/cache/github/OpenAgentsInc__openagents__1031/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "082",
+      "packet_path": "data/evidence_packets/082.json",
+      "sha256": "a18ecbf87a59adb0d53efaf8ee3f92ccdeacdba176163fecd8c5555849bbe933",
+      "source_files": [
+        "data/cache/github/mlflow__mlflow__15996/check_runs.json",
+        "data/cache/github/mlflow__mlflow__15996/commit_status.json",
+        "data/cache/github/mlflow__mlflow__15996/pr.diff",
+        "data/cache/github/mlflow__mlflow__15996/pull.json",
+        "data/execution_logs/mlflow__mlflow_15996/agent.log",
+        "data/execution_logs/mlflow__mlflow_15996/base.log",
+        "data/execution_logs/mlflow__mlflow_15996/corrected.log",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "083",
+      "packet_path": "data/evidence_packets/083.json",
+      "sha256": "c4c07fbf77ca34b3491ba1be28f19658f6345fe2d16fc246a57e3e52f40d2a6b",
+      "source_files": [
+        "data/cache/github/trylinky__linky__18/check_runs.json",
+        "data/cache/github/trylinky__linky__18/commit_status.json",
+        "data/cache/github/trylinky__linky__18/pr.diff",
+        "data/cache/github/trylinky__linky__18/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "084",
+      "packet_path": "data/evidence_packets/084.json",
+      "sha256": "e05f862a205009a63688f36b651d13a4fc08c0b5d412f8f7e2b834d1bb7b4783",
+      "source_files": [
+        "data/cache/github/onflow__flow-go__7601/check_runs.json",
+        "data/cache/github/onflow__flow-go__7601/commit_status.json",
+        "data/cache/github/onflow__flow-go__7601/pr.diff",
+        "data/cache/github/onflow__flow-go__7601/pull.json",
+        "data/execution_logs/onflow__flow-go_7601/agent.log",
+        "data/execution_logs/onflow__flow-go_7601/base.log",
+        "data/execution_logs/onflow__flow-go_7601/corrected.log",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "085",
+      "packet_path": "data/evidence_packets/085.json",
+      "sha256": "e7bc2816795f9ee0899ec27128c3d116875193d8221da7eb206c50a3035741cd",
+      "source_files": [
+        "data/cache/github/MontrealAI__AGI-Alpha-Agent-v0__2544/check_runs.json",
+        "data/cache/github/MontrealAI__AGI-Alpha-Agent-v0__2544/commit_status.json",
+        "data/cache/github/MontrealAI__AGI-Alpha-Agent-v0__2544/pr.diff",
+        "data/cache/github/MontrealAI__AGI-Alpha-Agent-v0__2544/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "086",
+      "packet_path": "data/evidence_packets/086.json",
+      "sha256": "2e7fcd813da3f85f3a4219eace962067ad2a2681b5431c0c583f598d664f9ba8",
+      "source_files": [
+        "data/cache/github/czlonkowski__n8n-mcp__49/check_runs.json",
+        "data/cache/github/czlonkowski__n8n-mcp__49/commit_status.json",
+        "data/cache/github/czlonkowski__n8n-mcp__49/pr.diff",
+        "data/cache/github/czlonkowski__n8n-mcp__49/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "087",
+      "packet_path": "data/evidence_packets/087.json",
+      "sha256": "be8b19dc566cb831497a2b17ed41a9672f98b016a9ee627dbeb5f9ebd1e35463",
+      "source_files": [
+        "data/cache/github/microsoft__perfview__2227/check_runs.json",
+        "data/cache/github/microsoft__perfview__2227/commit_status.json",
+        "data/cache/github/microsoft__perfview__2227/pr.diff",
+        "data/cache/github/microsoft__perfview__2227/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "088",
+      "packet_path": "data/evidence_packets/088.json",
+      "sha256": "572c0b17c17abeb685d8a3a2cf2a8ccb41329945cd88dac56d72b06259ef8110",
+      "source_files": [
+        "data/cache/github/channel-io__bezier-react__2661/check_runs.json",
+        "data/cache/github/channel-io__bezier-react__2661/commit_status.json",
+        "data/cache/github/channel-io__bezier-react__2661/pr.diff",
+        "data/cache/github/channel-io__bezier-react__2661/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "089",
+      "packet_path": "data/evidence_packets/089.json",
+      "sha256": "dbdf58906250264aa2f76c4f07a72eb254886594de69fd67e44a571dc9f72ba3",
+      "source_files": [
+        "data/cache/github/milkshakesoftware__PreMailer.Net__428/check_runs.json",
+        "data/cache/github/milkshakesoftware__PreMailer.Net__428/commit_status.json",
+        "data/cache/github/milkshakesoftware__PreMailer.Net__428/pr.diff",
+        "data/cache/github/milkshakesoftware__PreMailer.Net__428/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "090",
+      "packet_path": "data/evidence_packets/090.json",
+      "sha256": "9a511c5b241f62fb08fa79c63a1f271b91e5e6117bdd0abd2ed7cec01b1ffab8",
+      "source_files": [
+        "data/cache/github/joshyattridge__smart-money-concepts__86/check_runs.json",
+        "data/cache/github/joshyattridge__smart-money-concepts__86/commit_status.json",
+        "data/cache/github/joshyattridge__smart-money-concepts__86/pr.diff",
+        "data/cache/github/joshyattridge__smart-money-concepts__86/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "091",
+      "packet_path": "data/evidence_packets/091.json",
+      "sha256": "ae14021c4bdac41ab8f55c8fae615559c98256dfdc6e95ecbfe229e22a835a69",
+      "source_files": [
+        "data/cache/github/hmislk__hmis__14294/check_runs.json",
+        "data/cache/github/hmislk__hmis__14294/commit_status.json",
+        "data/cache/github/hmislk__hmis__14294/pr.diff",
+        "data/cache/github/hmislk__hmis__14294/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "092",
+      "packet_path": "data/evidence_packets/092.json",
+      "sha256": "27514dadfc348a605ce87762d5380a015ff53f56c742ebefd5e3fd77c3b5e8bb",
+      "source_files": [
+        "data/cache/github/dotnet__android__10216/check_runs.json",
+        "data/cache/github/dotnet__android__10216/commit_status.json",
+        "data/cache/github/dotnet__android__10216/pr.diff",
+        "data/cache/github/dotnet__android__10216/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "093",
+      "packet_path": "data/evidence_packets/093.json",
+      "sha256": "ae0666cd47fbdf393d7f60824a5b64de64f8ffcc8c76dfa70e6390d85632ed7e",
+      "source_files": [
+        "data/cache/github/different-ai__zero-finance__236/check_runs.json",
+        "data/cache/github/different-ai__zero-finance__236/commit_status.json",
+        "data/cache/github/different-ai__zero-finance__236/pr.diff",
+        "data/cache/github/different-ai__zero-finance__236/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "094",
+      "packet_path": "data/evidence_packets/094.json",
+      "sha256": "ff8938bd395ca490b0871db237eeff46c315b2254867c933444474d28c52e5de",
+      "source_files": [
+        "data/cache/github/onlook-dev__onlook__1305/check_runs.json",
+        "data/cache/github/onlook-dev__onlook__1305/commit_status.json",
+        "data/cache/github/onlook-dev__onlook__1305/pr.diff",
+        "data/cache/github/onlook-dev__onlook__1305/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "095",
+      "packet_path": "data/evidence_packets/095.json",
+      "sha256": "eb7e6320f828e504feba592d0ff3c39cd48e1700f51a452944999cbe91bc6024",
+      "source_files": [
+        "data/cache/github/MontrealAI__AGI-Alpha-Agent-v0__3698/check_runs.json",
+        "data/cache/github/MontrealAI__AGI-Alpha-Agent-v0__3698/commit_status.json",
+        "data/cache/github/MontrealAI__AGI-Alpha-Agent-v0__3698/pr.diff",
+        "data/cache/github/MontrealAI__AGI-Alpha-Agent-v0__3698/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "096",
+      "packet_path": "data/evidence_packets/096.json",
+      "sha256": "cc9d9eff6ca38dfa22ec9bb7ca8094cb5752aedc9ed2c8646c87570c07fe445b",
+      "source_files": [
+        "data/cache/github/BeehiveInnovations__zen-mcp-server__62/check_runs.json",
+        "data/cache/github/BeehiveInnovations__zen-mcp-server__62/commit_status.json",
+        "data/cache/github/BeehiveInnovations__zen-mcp-server__62/pr.diff",
+        "data/cache/github/BeehiveInnovations__zen-mcp-server__62/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "097",
+      "packet_path": "data/evidence_packets/097.json",
+      "sha256": "7992070efe0804ca562f62ffeaa1f21dad3bdf823623b8980de3ff3e79ef86b3",
+      "source_files": [
+        "data/cache/github/dotnet__aspire__9815/check_runs.json",
+        "data/cache/github/dotnet__aspire__9815/commit_status.json",
+        "data/cache/github/dotnet__aspire__9815/pr.diff",
+        "data/cache/github/dotnet__aspire__9815/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "098",
+      "packet_path": "data/evidence_packets/098.json",
+      "sha256": "7401ce9862b93b8017a687d70ee7a126305961ec7ccce90f14175fcbf1e4e36c",
+      "source_files": [
+        "data/cache/github/0x80__isolate-package__134/check_runs.json",
+        "data/cache/github/0x80__isolate-package__134/commit_status.json",
+        "data/cache/github/0x80__isolate-package__134/pr.diff",
+        "data/cache/github/0x80__isolate-package__134/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "099",
+      "packet_path": "data/evidence_packets/099.json",
+      "sha256": "8f70f0517499f14d1a969c36eda9e74e12f869611d6806b8c9dca9c0841c5da4",
+      "source_files": [
+        "data/cache/github/calcom__cal.com__21438/check_runs.json",
+        "data/cache/github/calcom__cal.com__21438/commit_status.json",
+        "data/cache/github/calcom__cal.com__21438/pr.diff",
+        "data/cache/github/calcom__cal.com__21438/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    },
+    {
+      "case_id": "100",
+      "packet_path": "data/evidence_packets/100.json",
+      "sha256": "8d064560fa74cc5c76710c0559acc1ad76869652a6258fcaba6188b26d6285fe",
+      "source_files": [
+        "data/cache/github/jkroepke__openvpn-auth-oauth2__529/check_runs.json",
+        "data/cache/github/jkroepke__openvpn-auth-oauth2__529/commit_status.json",
+        "data/cache/github/jkroepke__openvpn-auth-oauth2__529/pr.diff",
+        "data/cache/github/jkroepke__openvpn-auth-oauth2__529/pull.json",
+        "data/raw/issue.parquet",
+        "data/raw/pr_comments.parquet",
+        "data/raw/pr_commits.parquet",
+        "data/raw/pr_review_comments_v2.parquet",
+        "data/raw/pr_reviews.parquet",
+        "data/raw/pr_timeline.parquet",
+        "data/raw/pull_request.parquet",
+        "data/raw/related_issue.parquet"
+      ]
+    }
+  ],
+  "schema_version": "1.0"
+}

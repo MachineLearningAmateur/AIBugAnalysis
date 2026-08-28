@@ -1,0 +1,26 @@
+repo: bespokelabsai/curator
+pr: 305
+state: agent
+source_sha: bfb1cb6585b36966caa8be499478fb2a40165268
+reconstructed_sha: 52de74e42afff02b539449a93e0f80a0b6531049
+reconstruction_mode: exact_pr_patch_on_base
+command: uv run --python 3.11 --with-editable . --with pytest pytest -q "%AIDEV_RESEARCH_ROOT%\data\execution_tests\bespokelabsai__curator_305\test_type_annotated_parse.py"
+cwd: D:\Code Projects\Algoverse\aidev_execution_workspace\worktrees\bespokelabsai__curator\pr_305\agent
+started_at: 2026-08-27T14:58:53.193920+00:00
+runtime_seconds: 7.944
+exit_code: 0
+timed_out: False
+
+warning: No `requires-python` value found in the workspace. Defaulting to `>=3.11`.
+.                                                                        [100%]
+============================== warnings summary ===============================
+..\..\..\..\dependency_cache\uv\archive-v0\xXj7PomoJZBnEmaT\Lib\site-packages\litellm\proxy\_types.py:1418
+  D:\Code Projects\Algoverse\aidev_execution_workspace\dependency_cache\uv\archive-v0\xXj7PomoJZBnEmaT\Lib\site-packages\litellm\proxy\_types.py:1418: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.13/migration/
+    class UserAPIKeyAuth(
+
+..\..\..\..\dependency_cache\uv\archive-v0\xXj7PomoJZBnEmaT\Lib\site-packages\litellm\utils.py:145
+  D:\Code Projects\Algoverse\aidev_execution_workspace\dependency_cache\uv\archive-v0\xXj7PomoJZBnEmaT\Lib\site-packages\litellm\utils.py:145: DeprecationWarning: open_text is deprecated. Use files() instead. Refer to https://importlib-resources.readthedocs.io/en/latest/using.html#migrating-from-legacy for migration advice.
+    with resources.open_text(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1 passed, 2 warnings in 5.37s

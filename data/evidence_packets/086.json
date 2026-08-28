@@ -1,0 +1,146 @@
+{
+  "availability": {
+    "ci": "AVAILABLE",
+    "comments": "UNAVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "086",
+  "ci": [
+    {
+      "completed_at": "2025-07-14T16:34:09Z",
+      "conclusion": "success",
+      "created_at": "2025-07-14T16:31:45Z",
+      "description": null,
+      "evidence_id": "CI_01",
+      "kind": "check_run",
+      "name": "Build Docker Image",
+      "sha": "7c0c748600e9ddc9eb5b3343c420c9afb4590bd8",
+      "status": "completed",
+      "target_url": "https://github.com/czlonkowski/n8n-mcp/actions/runs/16272448478/job/45943250842"
+    }
+  ],
+  "comments": [],
+  "commits": [
+    {
+      "author": "czlonkowski",
+      "committer": "czlonkowski",
+      "evidence_id": "COMMIT_01",
+      "message": "fix: exclude documentation changes from Docker builds and fix tag generation\n\n- Add paths-ignore to skip Docker builds for documentation-only changes\n- Remove problematic branch prefix from SHA tags to fix invalid tag format\n- This prevents unnecessary builds for changes to .md files, FUNDING.yml, etc.",
+      "observed_at": null,
+      "sha": "7c0c748600e9ddc9eb5b3343c420c9afb4590bd8"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "b9eca2371aed23b35b158b796fa9f8d0e232e1c3",
+    "body": "## Summary\n- Add paths-ignore to skip Docker builds for documentation-only changes\n- Fix invalid Docker tag format that was causing build failures\n\n## Problem\nThe Docker workflow was:\n1. Running unnecessarily for documentation-only changes (like FUNDING.yml)\n2. Generating invalid tags like `ghcr.io/czlonkowski/n8n-mcp:-b5e0797` due to the branch prefix in SHA tags\n\n## Solution\n- Added `paths-ignore` configuration to exclude common documentation files\n- Removed the problematic `prefix={{branch}}-` from the SHA tag generation\n- This prevents unnecessary builds and fixes the tag format error\n\n## Test plan\n- [x] Documentation-only PRs (like #48) will no longer trigger Docker builds\n- [x] SHA tags will be generated without branch prefix, avoiding invalid formats\n- [x] Regular code changes will still trigger Docker builds as expected\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>",
+    "closed_at": "2025-07-14T16:39:39Z",
+    "created_at": "2025-07-14T16:31:37Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "fix/docker-workflow-paths",
+    "head_sha": "7c0c748600e9ddc9eb5b3343c420c9afb4590bd8",
+    "merged_at": "2025-07-14T16:39:39Z",
+    "state": "closed",
+    "title": "fix: exclude documentation changes from Docker builds and fix tag generation"
+  },
+  "pr_diff": {
+    "content": "diff --git a/.github/workflows/docker-build.yml b/.github/workflows/docker-build.yml\nindex 8abc1dec7..46225b452 100644\n--- a/.github/workflows/docker-build.yml\n+++ b/.github/workflows/docker-build.yml\n@@ -7,9 +7,25 @@ on:\n       - main\n     tags:\n       - 'v*'\n+    paths-ignore:\n+      - '**.md'\n+      - '.github/FUNDING.yml'\n+      - '.github/ISSUE_TEMPLATE/**'\n+      - '.github/pull_request_template.md'\n+      - 'LICENSE'\n+      - 'ATTRIBUTION.md'\n+      - 'docs/**'\n   pull_request:\n     branches:\n       - main\n+    paths-ignore:\n+      - '**.md'\n+      - '.github/FUNDING.yml'\n+      - '.github/ISSUE_TEMPLATE/**'\n+      - '.github/pull_request_template.md'\n+      - 'LICENSE'\n+      - 'ATTRIBUTION.md'\n+      - 'docs/**'\n   workflow_dispatch:\n \n env:\n@@ -56,7 +72,7 @@ jobs:\n             type=semver,pattern={{version}}\n             type=semver,pattern={{major}}.{{minor}}\n             type=semver,pattern={{major}}\n-            type=sha,prefix={{branch}}-,format=short\n+            type=sha,format=short\n             type=raw,value=latest,enable={{is_default_branch}}\n             \n       - name: Build and push Docker image\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 49,
+  "pr_url": "https://github.com/czlonkowski/n8n-mcp/pull/49",
+  "repo": "czlonkowski/n8n-mcp",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "czlonkowski",
+      "commit_id": null,
+      "created_at": "2025-07-14T16:39:39Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "czlonkowski",
+      "commit_id": "fcd92d410eb36e6fefd2fac3db500bfc2665054e",
+      "created_at": "2025-07-14T16:39:39Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "czlonkowski",
+      "commit_id": null,
+      "created_at": "2025-07-16T23:07:08Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "czlonkowski",
+      "commit_id": "7c0c748600e9ddc9eb5b3343c420c9afb4590bd8",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_04",
+      "message": "fix: exclude documentation changes from Docker builds and fix tag generation\n\n- Add paths-ignore to skip Docker builds for documentation-only changes\n- Remove problematic branch prefix from SHA tags to fix invalid tag format\n- This prevents unnecessary builds for changes to .md files, FUNDING.yml, etc."
+    }
+  ]
+}

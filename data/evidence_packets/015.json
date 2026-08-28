@@ -1,0 +1,716 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "015",
+  "ci": [],
+  "comments": [
+    {
+      "body": "We need to come up with a different fix. Closing.",
+      "created_at": "2025-06-17T18:31:26Z",
+      "evidence_id": "COMMENT_01",
+      "user": "steveisok",
+      "user_type": "User"
+    }
+  ],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan for issue",
+      "observed_at": null,
+      "sha": "4c6ee556ea6889a665a10869d1bf1ce914eed972"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_02",
+      "message": "Fix StartEventPipeSessionWithoutStackwalkTestAsync race condition\n\nCo-authored-by: steveisok <471438+steveisok@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "cf6636b113eb957273b60bc942788214eb2b393c"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_03",
+      "message": "Use async-friendly WaitAsync instead of blocking Wait\n\nCo-authored-by: hoyosjs <19413848+hoyosjs@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "6cf6dae891a89d79c07013c0c06a400c448fa5e8"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_02"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_03"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_04"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_05"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_06"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_07"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_08"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_09"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_10"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_11"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_12"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_13"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_19"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_20"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_21"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_22"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_23"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_24"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_25"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_26"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_27"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "Re-enable this test after it is fixed.\r\n\r\nConfiguration: Ubuntu x64 Release\r\n\r\nError Message: `Microsoft.Diagnostics.NETCore.Client.ServerNotAvailableException : Could not send Stop command. The target process may have exited.`\r\n\r\nStack Trace:\r\n```\r\n   at Microsoft.Diagnostics.NETCore.Client.EventPipeSession.Stop() in /__w/1/s/src/Microsoft.Diagnostics.NETCore.Client/DiagnosticsClient/EventPipeSession.cs:line 72\r\n   at Microsoft.Diagnostics.NETCore.Client.EventPipeSessionTests.StartEventPipeSessionWithoutStackwalkTestAsync(TestConfiguration testConfig) in /__w/1/s/src/tests/Microsoft.Diagnostics.NETCore.Client/EventPipeSessionTests.cs:line 223\r\n   at Microsoft.Diagnostics.NETCore.Client.EventPipeSessionTests.StartEventPipeSessionWithoutStackwalkTestAsync(TestConfiguration testConfig) in /__w/1/s/src/tests/Microsoft.Diagnostics.NETCore.Client/EventPipeSessionTests.cs:line 240\r\n--- End of stack trace from previous location ---\r\n```\r\n\r\nBuilds:\r\nhttps://dev.azure.com/dnceng-public/public/_build/results?buildId=699794&view=ms.vss-test-web.build-test-results-tab&runId=17415602&resultId=100271&paneView=debug\r\nhttps://dev.azure.com/dnceng-public/public/_build/results?buildId=697417&view=ms.vss-test-web.build-test-results-tab&runId=17348846&resultId=100271&paneView=debug",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 4717,
+      "state": "open",
+      "title": "[Test] StartEventPipeSessionWithoutStackwalkTestAsync fails with ServerNotAvailableException",
+      "url": "https://github.com/dotnet/diagnostics/issues/4717"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "a083d65b84428784901cf8bacdf8403be18fa78f",
+    "body": "The `StartEventPipeSessionWithoutStackwalkTestAsync` test was failing with `ServerNotAvailableException: Could not send Stop command. The target process may have exited.` due to a race condition between stopping the EventPipe session and the target process exiting.\n\n## Root Cause\nThe test had the following problematic flow:\n1. Start EventPipe session on target process\n2. Start stream task to copy events to file\n3. Stream task completes and wakes up the tracee in its `finally` block\n4. Tracee receives wakeup signal and exits immediately  \n5. Test attempts to call `session.Stop()` but the process is already gone → `ServerNotAvailableException`\n\n## Solution\nFixed the race condition by reordering operations to ensure the EventPipe session is stopped before allowing the target process to exit:\n\n1. Start EventPipe session on target process\n2. Start stream task to copy events to file (no longer wakes up tracee in finally block)\n3. Wait for stream task to complete\n4. Call `session.Stop()` while process is still running ✅\n5. Wake up tracee, allowing it to exit\n6. Await final stream task cleanup\n\nThis follows the same pattern as other working tests in the file where the session is stopped/disposed before the tracee is allowed to exit.\n\n## Changes\n- Moved `session.Stop()` to execute before `runner.WakeupTracee()`\n- Removed the `finally` block that was prematurely waking up the tracee\n- Re-enabled the test by removing the `Skip` attribute\n\nThe fix is minimal (2 insertions, 5 deletions) and surgical, addressing only the race condition without affecting other functionality.\n\nFixes #4717.\n\n> [!WARNING]\n>\n> <details>\n> <summary>Firewall rules blocked me from connecting to one or more addresses</summary>\n>\n> #### I tried to connect to the following addresses, but was blocked by firewall rules:\n>\n> - `s4uvsblobprodcus326.vsblob.vsassets.io`\n>   - Triggering command: `/home/REDACTED/work/diagnostics/diagnostics/.dotnet/dotnet msbuild /m /nologo /clp:Summary /v:minimal /nr:true /warnaserror /p:TreatWarningsAsErrors=true /p:ContinuousIntegrationBuild=false /home/REDACTED/work/diagnostics/diagnostics/artifacts/toolset/restore.proj /t:__WriteToolsetLocation /clp:ErrorsOnly;NoSummary /p:__ToolsetLocationOutputFile=/home/REDACTED/work/diagnostics/diagnostics/artifacts/toolset/10.0.0-beta.25276.103.txt ` (dns block)\n>   - Triggering command: `./.dotnet/dotnet build src/tests/Microsoft.Diagnostics.NETCore.Client/Microsoft.Diagnostics.NETCore.Client.UnitTests.csproj ` (dns block)\n>\n> If you need me to access, download, or install something from one of these locations, you can either:\n>\n> - Configure [Actions setup steps](https://gh.io/copilot/actions-setup-steps) to set up my environment, which run before the firewall is enabled\n> - Add the appropriate URLs or hosts to my [firewall allow list](https://gh.io/copilot/firewall-config)\n>\n> </details>\n",
+    "closed_at": "2025-06-17T18:31:26Z",
+    "created_at": "2025-06-10T18:14:38Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-4717",
+    "head_sha": "6cf6dae891a89d79c07013c0c06a400c448fa5e8",
+    "merged_at": null,
+    "state": "closed",
+    "title": "Fix race condition in StartEventPipeSessionWithoutStackwalkTestAsync test"
+  },
+  "pr_diff": {
+    "content": "diff --git a/src/tests/Microsoft.Diagnostics.NETCore.Client/EventPipeSessionTests.cs b/src/tests/Microsoft.Diagnostics.NETCore.Client/EventPipeSessionTests.cs\nindex 3acc97be3e..7ac9d17afe 100644\n--- a/src/tests/Microsoft.Diagnostics.NETCore.Client/EventPipeSessionTests.cs\n+++ b/src/tests/Microsoft.Diagnostics.NETCore.Client/EventPipeSessionTests.cs\n@@ -173,7 +173,7 @@ private async Task StartEventPipeSessionWithSingleProviderTestCore(TestConfigura\n             runner.Stop();\n         }\n \n-        [SkippableTheory(Skip = \"https://github.com/dotnet/diagnostics/issues/4717\"), MemberData(nameof(Configurations))]\n+        [SkippableTheory, MemberData(nameof(Configurations))]\n         public async Task StartEventPipeSessionWithoutStackwalkTestAsync(TestConfiguration testConfig)\n         {\n             if (testConfig.RuntimeFrameworkVersionMajor < 9)\n@@ -210,15 +210,20 @@ public async Task StartEventPipeSessionWithoutStackwalkTestAsync(TestConfigurati\n                         // This exception can happen if the target process exits while EventPipeEventSource is in the middle of reading from the pipe.\n                         runner.WriteLine($\"Error encountered while processing events {ex}\");\n                     }\n-                    finally\n-                    {\n-                        runner.WakeupTracee();\n-                    }\n                 });\n                 runner.WriteLine(\"Waiting for stream Task\");\n-                streamTask.Wait(10000);\n+                try\n+                {\n+                    await streamTask.WaitAsync(TimeSpan.FromMilliseconds(10000));\n+                }\n+                catch (TimeoutException)\n+                {\n+                    // Continue even if the stream task doesn't complete within the timeout\n+                    runner.WriteLine(\"Stream task did not complete within timeout, proceeding to stop session\");\n+                }\n                 runner.WriteLine(\"Done waiting for stream Task\");\n                 session.Stop();\n+                runner.WakeupTracee();\n                 await streamTask;\n \n                 tmpFileStream.Close();\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 5499,
+  "pr_url": "https://github.com/dotnet/diagnostics/pull/5499",
+  "repo": "dotnet/diagnostics",
+  "reviews": [
+    {
+      "body": "Looks good to me. It looks like this test was added in https://github.com/dotnet/diagnostics/pull/4290 and the purpose of session.Stop is to ensure rundown. If we were hitting the exception in Stop due to a race with WakeupTracee closing the process, moving it to after calling Stop should work.",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_01",
+      "kind": "review",
+      "path": null,
+      "state": "DISMISSED",
+      "submitted_at": "2025-06-10T22:05:01Z",
+      "user": "mdh1418",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_02",
+      "kind": "review",
+      "path": null,
+      "state": "APPROVED",
+      "submitted_at": "2025-06-10T22:17:52Z",
+      "user": "steveisok",
+      "user_type": "User"
+    },
+    {
+      "body": "Any reason to wait like this? Not a whenany with a timeout or `WaitAsync`",
+      "commit_id": "6cf6dae891a89d79c07013c0c06a400c448fa5e8",
+      "created_at": "2025-06-10T22:22:31Z",
+      "diff_hunk": "@@ -210,15 +210,12 @@ public async Task StartEventPipeSessionWithoutStackwalkTestAsync(TestConfigurati\n                         // This exception can happen if the target process exits while EventPipeEventSource is in the middle of reading from the pipe.\n                         runner.WriteLine($\"Error encountered while processing events {ex}\");\n                     }\n-                    finally\n-                    {\n-                        runner.WakeupTracee();\n-                    }\n                 });\n                 runner.WriteLine(\"Waiting for stream Task\");\n                 streamTask.Wait(10000);",
+      "evidence_id": "REVIEW_03",
+      "kind": "inline_review_comment",
+      "path": "src/tests/Microsoft.Diagnostics.NETCore.Client/EventPipeSessionTests.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "hoyosjs",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_04",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-10T22:22:31Z",
+      "user": "hoyosjs",
+      "user_type": "User"
+    },
+    {
+      "body": "The current pattern uses `Wait(10000)` to give the stream task up to 10 seconds to complete before proceeding to stop the session (while the process is still alive). If it times out, we still stop the session and then properly await the task afterward.\n\nWould you prefer a more async-friendly approach like `await streamTask.WaitAsync(TimeSpan.FromMilliseconds(10000))` with timeout handling, or `Task.WhenAny` with a delay? The current blocking approach works but isn't as async-friendly.",
+      "commit_id": "6cf6dae891a89d79c07013c0c06a400c448fa5e8",
+      "created_at": "2025-06-10T22:27:22Z",
+      "diff_hunk": "@@ -210,15 +210,12 @@ public async Task StartEventPipeSessionWithoutStackwalkTestAsync(TestConfigurati\n                         // This exception can happen if the target process exits while EventPipeEventSource is in the middle of reading from the pipe.\n                         runner.WriteLine($\"Error encountered while processing events {ex}\");\n                     }\n-                    finally\n-                    {\n-                        runner.WakeupTracee();\n-                    }\n                 });\n                 runner.WriteLine(\"Waiting for stream Task\");\n                 streamTask.Wait(10000);",
+      "evidence_id": "REVIEW_05",
+      "kind": "inline_review_comment",
+      "path": "src/tests/Microsoft.Diagnostics.NETCore.Client/EventPipeSessionTests.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "Copilot",
+      "user_type": "Bot"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_06",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-10T22:27:22Z",
+      "user": "copilot-swe-agent[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "Let's do the former\r\n\r\n",
+      "commit_id": "6cf6dae891a89d79c07013c0c06a400c448fa5e8",
+      "created_at": "2025-06-10T22:41:37Z",
+      "diff_hunk": "@@ -210,15 +210,12 @@ public async Task StartEventPipeSessionWithoutStackwalkTestAsync(TestConfigurati\n                         // This exception can happen if the target process exits while EventPipeEventSource is in the middle of reading from the pipe.\n                         runner.WriteLine($\"Error encountered while processing events {ex}\");\n                     }\n-                    finally\n-                    {\n-                        runner.WakeupTracee();\n-                    }\n                 });\n                 runner.WriteLine(\"Waiting for stream Task\");\n                 streamTask.Wait(10000);",
+      "evidence_id": "REVIEW_07",
+      "kind": "inline_review_comment",
+      "path": "src/tests/Microsoft.Diagnostics.NETCore.Client/EventPipeSessionTests.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "hoyosjs",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_08",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-10T22:41:37Z",
+      "user": "hoyosjs",
+      "user_type": "User"
+    },
+    {
+      "body": "Updated to use `await streamTask.WaitAsync(TimeSpan.FromMilliseconds(10000))` with proper timeout handling. The change maintains the same 10-second timeout behavior but uses the async-friendly approach as requested. Commit: 6cf6dae",
+      "commit_id": "6cf6dae891a89d79c07013c0c06a400c448fa5e8",
+      "created_at": "2025-06-10T22:46:55Z",
+      "diff_hunk": "@@ -210,15 +210,12 @@ public async Task StartEventPipeSessionWithoutStackwalkTestAsync(TestConfigurati\n                         // This exception can happen if the target process exits while EventPipeEventSource is in the middle of reading from the pipe.\n                         runner.WriteLine($\"Error encountered while processing events {ex}\");\n                     }\n-                    finally\n-                    {\n-                        runner.WakeupTracee();\n-                    }\n                 });\n                 runner.WriteLine(\"Waiting for stream Task\");\n                 streamTask.Wait(10000);",
+      "evidence_id": "REVIEW_09",
+      "kind": "inline_review_comment",
+      "path": "src/tests/Microsoft.Diagnostics.NETCore.Client/EventPipeSessionTests.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "Copilot",
+      "user_type": "Bot"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_10",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-10T22:46:55Z",
+      "user": "copilot-swe-agent[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_11",
+      "kind": "review",
+      "path": null,
+      "state": "APPROVED",
+      "submitted_at": "2025-06-10T23:57:27Z",
+      "user": "hoyosjs",
+      "user_type": "User"
+    },
+    {
+      "body": "This test looked correct to me as it was before. session.EventStream.CopyTo isn't supposed to complete until the runtime closes the stream, which it shouldn't do until the session ends, which shouldn't happen until we call session.Stop().\r\n\r\nIf the runtime stops the trace prior to us calling Stop() that would be a runtime bug where the test is supposed to fail. If the process exits without us calling stop, that is either a runtime bug, some environmental issue randomly killing our test process, or a test issue that where we coded the tracee to exit too early.\r\n\r\nI'd suggest we just re-enable the test without making any changes to the body of this method. If the issue re-occurs then we should gather more diagnostics (logging/dump) on why the process exits earlier than expected.",
+      "commit_id": "6cf6dae891a89d79c07013c0c06a400c448fa5e8",
+      "created_at": "2025-06-11T01:57:37Z",
+      "diff_hunk": "@@ -210,15 +210,20 @@ public async Task StartEventPipeSessionWithoutStackwalkTestAsync(TestConfigurati\n                         // This exception can happen if the target process exits while EventPipeEventSource is in the middle of reading from the pipe.\n                         runner.WriteLine($\"Error encountered while processing events {ex}\");\n                     }\n-                    finally\n-                    {\n-                        runner.WakeupTracee();\n-                    }\n                 });\n                 runner.WriteLine(\"Waiting for stream Task\");\n-                streamTask.Wait(10000);\n+                try\n+                {\n+                    await streamTask.WaitAsync(TimeSpan.FromMilliseconds(10000));\n+                }\n+                catch (TimeoutException)\n+                {\n+                    // Continue even if the stream task doesn't complete within the timeout\n+                    runner.WriteLine(\"Stream task did not complete within timeout, proceeding to stop session\");\n+                }\n                 runner.WriteLine(\"Done waiting for stream Task\");\n                 session.Stop();",
+      "evidence_id": "REVIEW_12",
+      "kind": "inline_review_comment",
+      "path": "src/tests/Microsoft.Diagnostics.NETCore.Client/EventPipeSessionTests.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "noahfalk",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_13",
+      "kind": "review",
+      "path": null,
+      "state": "CHANGES_REQUESTED",
+      "submitted_at": "2025-06-11T01:57:45Z",
+      "user": "noahfalk",
+      "user_type": "User"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-10T18:14:39Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-10T18:14:39Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "steveisok",
+      "commit_id": null,
+      "created_at": "2025-06-10T18:14:41Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-10T18:26:37Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-10T18:26:37Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "steveisok",
+      "commit_id": null,
+      "created_at": "2025-06-10T18:26:46Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "steveisok",
+      "commit_id": null,
+      "created_at": "2025-06-10T19:43:04Z",
+      "event": "ready_for_review",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "steveisok",
+      "commit_id": null,
+      "created_at": "2025-06-10T19:43:05Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "steveisok",
+      "commit_id": null,
+      "created_at": "2025-06-10T22:17:39Z",
+      "event": "auto_squash_enabled",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "steveisok",
+      "commit_id": null,
+      "created_at": "2025-06-10T22:18:15Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_10",
+      "message": null
+    },
+    {
+      "actor": "hoyosjs",
+      "commit_id": null,
+      "created_at": "2025-06-10T22:22:36Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_11",
+      "message": null
+    },
+    {
+      "actor": "hoyosjs",
+      "commit_id": null,
+      "created_at": "2025-06-10T22:29:10Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_12",
+      "message": null
+    },
+    {
+      "actor": "hoyosjs",
+      "commit_id": null,
+      "created_at": "2025-06-10T22:41:43Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_13",
+      "message": null
+    },
+    {
+      "actor": "steveisok",
+      "commit_id": null,
+      "created_at": "2025-06-10T22:46:48Z",
+      "event": "auto_merge_disabled",
+      "evidence_id": "TIMELINE_14",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-10T22:46:48Z",
+      "event": "review_dismissed",
+      "evidence_id": "TIMELINE_15",
+      "message": null
+    },
+    {
+      "actor": "hoyosjs",
+      "commit_id": null,
+      "created_at": "2025-06-10T22:47:17Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_16",
+      "message": null
+    },
+    {
+      "actor": "steveisok",
+      "commit_id": null,
+      "created_at": "2025-06-17T18:31:26Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_17",
+      "message": null
+    },
+    {
+      "actor": "steveisok",
+      "commit_id": null,
+      "created_at": "2025-06-17T18:31:26Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_18",
+      "message": "We need to come up with a different fix. Closing."
+    },
+    {
+      "actor": "github-actions[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-18T09:10:19Z",
+      "event": "locked",
+      "evidence_id": "TIMELINE_19",
+      "message": null
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "4c6ee556ea6889a665a10869d1bf1ce914eed972",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_20",
+      "message": "Initial plan for issue"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "cf6636b113eb957273b60bc942788214eb2b393c",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_21",
+      "message": "Fix StartEventPipeSessionWithoutStackwalkTestAsync race condition\n\nCo-authored-by: steveisok <471438+steveisok@users.noreply.github.com>"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "6cf6dae891a89d79c07013c0c06a400c448fa5e8",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_22",
+      "message": "Use async-friendly WaitAsync instead of blocking Wait\n\nCo-authored-by: hoyosjs <19413848+hoyosjs@users.noreply.github.com>"
+    },
+    {
+      "actor": null,
+      "commit_id": "cf6636b113eb957273b60bc942788214eb2b393c",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_23",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "cf6636b113eb957273b60bc942788214eb2b393c",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_24",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "cf6636b113eb957273b60bc942788214eb2b393c",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_25",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "6cf6dae891a89d79c07013c0c06a400c448fa5e8",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_26",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "6cf6dae891a89d79c07013c0c06a400c448fa5e8",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_27",
+      "message": null
+    }
+  ]
+}

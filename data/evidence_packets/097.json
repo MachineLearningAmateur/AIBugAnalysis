@@ -1,0 +1,592 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "UNAVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "097",
+  "ci": [],
+  "comments": [],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan for issue",
+      "observed_at": null,
+      "sha": "525b54b60df1daa3b6eb944b3939649a2f7b2304"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_02",
+      "message": "Implement fix for user secrets duplication issue - flatten JSON to colon-separated keys\n\nCo-authored-by: davidfowl <95136+davidfowl@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "3d7eec7a96cfef080cdeb8230ee8824047cfb8ef"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_03",
+      "message": "Make FlattenJsonObject internal and add array support with comprehensive tests\n\nCo-authored-by: davidfowl <95136+davidfowl@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "53a538f0b6ded0963ac692047517841f2aa7ff36"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_04",
+      "message": "Use singleton JsonSerializerOptions for better performance\n\nCo-authored-by: davidfowl <95136+davidfowl@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "7acebca1ea1d26c4e4e1ecb9c8f979c8105410ba"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_02"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_03"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_04"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_05"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_06"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_07"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_08"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_09"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_19"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_20"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_21"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_22"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_23"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "I had this content in users secrets before starting my AspireHost app:\r\n\r\n{\r\n  \"Azure:SubscriptionId\": \"07268dd7-4c50-434b-b1ff-67b8164edb41\",\r\n  \"Azure:Tenant\": \"microsoft.onmicrosoft.com\",\r\n  \"Azure:Location\": \"eastus2\",\r\n}\r\n\r\nAfter provisioning it is looking like:\r\n\r\n{\r\n  \"Azure:SubscriptionId\": \"07268dd7-4c50-434b-b1ff-67b8164edb41\",\r\n  \"Azure:Tenant\": \"microsoft.onmicrosoft.com\",\r\n  \"Azure:Location\": \"eastus2\",\r\n  \"Azure\": {\r\n    \"Tenant\": \"microsoft.onmicrosoft.com\",\r\n    \"Deployments\": {\r\n      \"MyStorage\": {\r\n        \"Id\": \"/subscriptions/07268dd7-4c50-434b-b1ff-67b8164edb41/resourceGroups/rg-aspire-ap-desk2-aspireapp2.apphost/providers/Microsoft.Resources/deployments/MyStorage\",\r\n        \"Parameters\": \"{\\u0022principalId\\u0022:{\\u0022value\\u0022:\\u0022e2c0aecb-0cc9-412c-9ca5-703b6067cc4d\\u0022},\\u0022principalType\\u0022:{\\u0022value\\u0022:\\u0022User\\u0022},\\u0022storageName\\u0022:{\\u0022value\\u0022:\\u0022mystorage\\u0022},\\u0022location\\u0022:{\\u0022value\\u0022:\\u0022eastus2\\u0022}}\",\r\n        \"Outputs\": \"{\\u0022blobEndpoint\\u0022:{\\u0022type\\u0022:\\u0022String\\u0022,\\u0022value\\u0022:\\u0022https://mystorageqqdlvicc54dl4.blob.core.windows.net/\\u0022},\\u0022queueEndpoint\\u0022:{\\u0022type\\u0022:\\u0022String\\u0022,\\u0022value\\u0022:\\u0022https://mystorageqqdlvicc54dl4.queue.core.windows.net/\\u0022},\\u0022tableEndpoint\\u0022:{\\u0022type\\u0022:\\u0022String\\u0022,\\u0022value\\u0022:\\u0022https://mystorageqqdlvicc54dl4.table.core.windows.net/\\u0022}}\",\r\n        \"CheckSum\": \"42678a01\"\r\n      }\r\n    }\r\n  }\r\n}\r\n\r\nTenant is duped. Notice that if VS or dotnet CLI edits secrets file, its JSON is flattened with ':' like my original secrets file, so when it is edited, existing values need to be taken into account.",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 2992,
+      "state": "closed",
+      "title": "Auto provisioning adding duplicated values to user secrets",
+      "url": "https://github.com/dotnet/aspire/issues/2992"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "4cf659537878bd70bcc5035bcd82126ef467ade2",
+    "body": "## Problem\n\nAzure auto-provisioning was creating duplicate user secrets entries in both flat and nested JSON formats, leading to configuration conflicts. For example:\n\n```json\n{\n  \"Azure:SubscriptionId\": \"07268dd7-4c50-434b-b1ff-67b8164edb41\",\n  \"Azure:Tenant\": \"microsoft.onmicrosoft.com\",\n  \"Azure:Location\": \"eastus2\",\n  \"Azure\": {\n    \"Tenant\": \"microsoft.onmicrosoft.com\",\n    \"Deployments\": {\n      \"MyStorage\": {\n        \"Id\": \"/subscriptions/07268dd7-4c50-434b-b1ff-67b8164edb41/resourceGroups/rg-aspire/providers/Microsoft.Resources/deployments/MyStorage\",\n        \"Parameters\": \"{\\\"principalId\\\":{\\\"value\\\":\\\"e2c0aecb-0cc9-412c-9ca5-703b6067cc4d\\\"}}\"\n      }\n    }\n  }\n}\n```\n\nNotice `\"Azure:Tenant\"` appears both as a flat key and nested under the `\"Azure\"` object, creating duplication and potential conflicts.\n\n## Root Cause\n\nThe `JsonExtensions.Prop()` method creates nested JSON structures while existing user secrets use flat colon-separated keys (the standard .NET configuration format). When provisioning adds new values using `Prop()`, it doesn't merge with existing flat keys, leading to both formats coexisting.\n\n## Solution\n\nModified `DefaultUserSecretsManager.SaveUserSecretsAsync()` to normalize all JSON objects to flat colon-separated configuration format before saving. This ensures consistency with how Visual Studio and `dotnet user-secrets` CLI store configuration.\n\n### Key Changes\n\n1. **Added `FlattenJsonObject()` helper method** that recursively converts nested JSON to flat keys:\n   - `\"Azure\": { \"Tenant\": \"value\" }` → `\"Azure:Tenant\": \"value\"`\n   - `\"Azure\": { \"Deployments\": { \"MyStorage\": { \"Id\": \"value\" } } }` → `\"Azure:Deployments:MyStorage:Id\": \"value\"`\n\n2. **Updated `SaveUserSecretsAsync()`** to flatten the JSON before writing to disk\n\n### After Fix\n\nThe same scenario now produces clean, flat configuration:\n\n```json\n{\n  \"Azure:SubscriptionId\": \"07268dd7-4c50-434b-b1ff-67b8164edb41\",\n  \"Azure:Tenant\": \"microsoft.onmicrosoft.com\",\n  \"Azure:Location\": \"eastus2\",\n  \"Azure:Deployments:MyStorage:Id\": \"/subscriptions/07268dd7-4c50-434b-b1ff-67b8164edb41/resourceGroups/rg-aspire/providers/Microsoft.Resources/deployments/MyStorage\",\n  \"Azure:Deployments:MyStorage:Parameters\": \"{\\\"principalId\\\":{\\\"value\\\":\\\"e2c0aecb-0cc9-412c-9ca5-703b6067cc4d\\\"}}\"\n}\n```\n\n## Benefits\n\n- **Eliminates duplication**: No more conflicting flat and nested entries\n- **Maintains compatibility**: Works with existing flat secrets and .NET configuration system\n- **Follows conventions**: Matches format used by Visual Studio and `dotnet user-secrets` CLI\n- **Minimal impact**: Only affects the save operation, preserving all existing functionality\n\n## Testing\n\nAdded comprehensive unit tests covering:\n- Handling of mixed flat and nested structures\n- Preservation of existing flat values\n- Deep nesting scenarios\n- Null and primitive value handling\n- Empty object handling\n\nFixes #2992.",
+    "closed_at": "2025-06-11T08:55:38Z",
+    "created_at": "2025-06-11T06:15:48Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-2992",
+    "head_sha": "7acebca1ea1d26c4e4e1ecb9c8f979c8105410ba",
+    "merged_at": "2025-06-11T08:55:38Z",
+    "state": "closed",
+    "title": "Fix user secrets duplication issue by normalizing to flat configuration format"
+  },
+  "pr_diff": {
+    "content": "diff --git a/src/Aspire.Hosting.Azure/Provisioning/Internal/DefaultUserSecretsManager.cs b/src/Aspire.Hosting.Azure/Provisioning/Internal/DefaultUserSecretsManager.cs\nindex 583728eab7c..6a44320741b 100644\n--- a/src/Aspire.Hosting.Azure/Provisioning/Internal/DefaultUserSecretsManager.cs\n+++ b/src/Aspire.Hosting.Azure/Provisioning/Internal/DefaultUserSecretsManager.cs\n@@ -14,6 +14,10 @@ namespace Aspire.Hosting.Azure.Provisioning.Internal;\n /// </summary>\n internal sealed class DefaultUserSecretsManager(ILogger<DefaultUserSecretsManager> logger) : IUserSecretsManager\n {\n+    private static readonly JsonSerializerOptions s_jsonSerializerOptions = new()\n+    {\n+        WriteIndented = true\n+    };\n     private static string? GetUserSecretsPath()\n     {\n         return Assembly.GetEntryAssembly()?.GetCustomAttribute<UserSecretsIdAttribute>()?.UserSecretsId switch\n@@ -50,9 +54,12 @@ public async Task SaveUserSecretsAsync(JsonObject userSecrets, CancellationToken\n                 throw new InvalidOperationException(\"User secrets path could not be determined.\");\n             }\n             \n+            // Normalize to flat configuration format with colon separators\n+            var flattenedSecrets = FlattenJsonObject(userSecrets);\n+            \n             // Ensure directory exists before attempting to create secrets file\n             Directory.CreateDirectory(Path.GetDirectoryName(userSecretsPath)!);\n-            await File.WriteAllTextAsync(userSecretsPath, userSecrets.ToString(), cancellationToken).ConfigureAwait(false);\n+            await File.WriteAllTextAsync(userSecretsPath, flattenedSecrets.ToJsonString(s_jsonSerializerOptions), cancellationToken).ConfigureAwait(false);\n \n             logger.LogInformation(\"Azure resource connection strings saved to user secrets.\");\n         }\n@@ -65,4 +72,48 @@ public async Task SaveUserSecretsAsync(JsonObject userSecrets, CancellationToken\n             logger.LogWarning(ex, \"Failed to save user secrets.\");\n         }\n     }\n+\n+    /// <summary>\n+    /// Flattens a JsonObject to use colon-separated keys for configuration compatibility.\n+    /// This ensures all secrets are stored in the flat format expected by .NET configuration.\n+    /// </summary>\n+    internal static JsonObject FlattenJsonObject(JsonObject source)\n+    {\n+        var result = new JsonObject();\n+        FlattenJsonObjectRecursive(source, string.Empty, result);\n+        return result;\n+    }\n+\n+    private static void FlattenJsonObjectRecursive(JsonObject source, string prefix, JsonObject result)\n+    {\n+        foreach (var kvp in source)\n+        {\n+            var key = string.IsNullOrEmpty(prefix) ? kvp.Key : $\"{prefix}:{kvp.Key}\";\n+            \n+            if (kvp.Value is JsonObject nestedObject)\n+            {\n+                FlattenJsonObjectRecursive(nestedObject, key, result);\n+            }\n+            else if (kvp.Value is JsonArray array)\n+            {\n+                // Flatten arrays using index-based keys (standard .NET configuration format)\n+                for (int i = 0; i < array.Count; i++)\n+                {\n+                    var arrayKey = $\"{key}:{i}\";\n+                    if (array[i] is JsonObject arrayObject)\n+                    {\n+                        FlattenJsonObjectRecursive(arrayObject, arrayKey, result);\n+                    }\n+                    else\n+                    {\n+                        result[arrayKey] = array[i]?.DeepClone();\n+                    }\n+                }\n+            }\n+            else\n+            {\n+                result[key] = kvp.Value?.DeepClone();\n+            }\n+        }\n+    }\n }\n\\ No newline at end of file\ndiff --git a/tests/Aspire.Hosting.Azure.Tests/DefaultUserSecretsManagerTests.cs b/tests/Aspire.Hosting.Azure.Tests/DefaultUserSecretsManagerTests.cs\nnew file mode 100644\nindex 00000000000..449620f3a4c\n--- /dev/null\n+++ b/tests/Aspire.Hosting.Azure.Tests/DefaultUserSecretsManagerTests.cs\n@@ -0,0 +1,216 @@\n+// Licensed to the .NET Foundation under one or more agreements.\n+// The .NET Foundation licenses this file to you under the MIT license.\n+\n+using System.Text.Json.Nodes;\n+using Aspire.Hosting.Azure.Provisioning.Internal;\n+\n+namespace Aspire.Hosting.Azure.Tests;\n+\n+public class DefaultUserSecretsManagerTests\n+{\n+    [Fact]\n+    public void FlattenJsonObject_HandlesNestedStructures()\n+    {\n+        // Arrange\n+        var userSecrets = new JsonObject\n+        {\n+            [\"Azure:SubscriptionId\"] = \"existing-flat-value\",\n+            [\"Azure\"] = new JsonObject\n+            {\n+                [\"Tenant\"] = \"microsoft.onmicrosoft.com\",\n+                [\"Deployments\"] = new JsonObject\n+                {\n+                    [\"MyStorage\"] = new JsonObject\n+                    {\n+                        [\"Id\"] = \"/subscriptions/123/deployments/MyStorage\",\n+                        [\"Parameters\"] = \"{ \\\"param\\\": \\\"value\\\" }\"\n+                    }\n+                }\n+            }\n+        };\n+\n+        // Act\n+        var result = DefaultUserSecretsManager.FlattenJsonObject(userSecrets);\n+\n+        // Assert\n+        Assert.Equal(\"existing-flat-value\", result[\"Azure:SubscriptionId\"]!.ToString());\n+        Assert.Equal(\"microsoft.onmicrosoft.com\", result[\"Azure:Tenant\"]!.ToString());\n+        Assert.Equal(\"/subscriptions/123/deployments/MyStorage\", result[\"Azure:Deployments:MyStorage:Id\"]!.ToString());\n+        Assert.Equal(\"{ \\\"param\\\": \\\"value\\\" }\", result[\"Azure:Deployments:MyStorage:Parameters\"]!.ToString());\n+        \n+        // Verify no nested structures remain\n+        Assert.False(result.ContainsKey(\"Azure\"), \"Should not have nested 'Azure' object\");\n+    }\n+\n+    [Fact]\n+    public void FlattenJsonObject_HandlesSimpleFlatStructure()\n+    {\n+        // Arrange\n+        var userSecrets = new JsonObject\n+        {\n+            [\"Azure:SubscriptionId\"] = \"07268dd7-4c50-434b-b1ff-67b8164edb41\",\n+            [\"Azure:Tenant\"] = \"microsoft.onmicrosoft.com\",\n+            [\"Azure:Location\"] = \"eastus2\"\n+        };\n+\n+        // Act\n+        var result = DefaultUserSecretsManager.FlattenJsonObject(userSecrets);\n+\n+        // Assert\n+        Assert.Equal(3, result.Count);\n+        Assert.Equal(\"07268dd7-4c50-434b-b1ff-67b8164edb41\", result[\"Azure:SubscriptionId\"]!.ToString());\n+        Assert.Equal(\"microsoft.onmicrosoft.com\", result[\"Azure:Tenant\"]!.ToString());\n+        Assert.Equal(\"eastus2\", result[\"Azure:Location\"]!.ToString());\n+    }\n+\n+    [Fact]\n+    public void FlattenJsonObject_HandlesEmptyObject()\n+    {\n+        // Arrange\n+        var userSecrets = new JsonObject();\n+\n+        // Act\n+        var result = DefaultUserSecretsManager.FlattenJsonObject(userSecrets);\n+\n+        // Assert\n+        Assert.Empty(result);\n+    }\n+\n+    [Fact]\n+    public void FlattenJsonObject_HandlesDeeplyNestedStructures()\n+    {\n+        // Arrange\n+        var userSecrets = new JsonObject\n+        {\n+            [\"Level1\"] = new JsonObject\n+            {\n+                [\"Level2\"] = new JsonObject\n+                {\n+                    [\"Level3\"] = new JsonObject\n+                    {\n+                        [\"DeepValue\"] = \"nested-value\"\n+                    }\n+                }\n+            }\n+        };\n+\n+        // Act\n+        var result = DefaultUserSecretsManager.FlattenJsonObject(userSecrets);\n+\n+        // Assert\n+        Assert.Single(result);\n+        Assert.Equal(\"nested-value\", result[\"Level1:Level2:Level3:DeepValue\"]!.ToString());\n+    }\n+\n+    [Fact]\n+    public void FlattenJsonObject_PreservesNullAndPrimitiveValues()\n+    {\n+        // Arrange\n+        var userSecrets = new JsonObject\n+        {\n+            [\"StringValue\"] = \"text\",\n+            [\"NumberValue\"] = 42,\n+            [\"BoolValue\"] = true,\n+            [\"NullValue\"] = null,\n+            [\"Nested\"] = new JsonObject\n+            {\n+                [\"InnerString\"] = \"inner-text\",\n+                [\"InnerNull\"] = null\n+            }\n+        };\n+\n+        // Act\n+        var result = DefaultUserSecretsManager.FlattenJsonObject(userSecrets);\n+\n+        // Assert\n+        Assert.Equal(\"text\", result[\"StringValue\"]!.ToString());\n+        Assert.Equal(\"42\", result[\"NumberValue\"]!.ToString());\n+        Assert.Equal(\"true\", result[\"BoolValue\"]!.ToString());\n+        Assert.Null(result[\"NullValue\"]);\n+        Assert.Equal(\"inner-text\", result[\"Nested:InnerString\"]!.ToString());\n+        Assert.Null(result[\"Nested:InnerNull\"]);\n+    }\n+\n+    [Fact]\n+    public void FlattenJsonObject_HandlesArraysWithPrimitiveValues()\n+    {\n+        // Arrange\n+        var userSecrets = new JsonObject\n+        {\n+            [\"SimpleArray\"] = new JsonArray(\"value1\", \"value2\", \"value3\"),\n+            [\"NumberArray\"] = new JsonArray(1, 2, 3),\n+            [\"MixedArray\"] = new JsonArray(\"text\", 42, true, null)\n+        };\n+\n+        // Act\n+        var result = DefaultUserSecretsManager.FlattenJsonObject(userSecrets);\n+\n+        // Assert\n+        Assert.Equal(\"value1\", result[\"SimpleArray:0\"]!.ToString());\n+        Assert.Equal(\"value2\", result[\"SimpleArray:1\"]!.ToString());\n+        Assert.Equal(\"value3\", result[\"SimpleArray:2\"]!.ToString());\n+        \n+        Assert.Equal(\"1\", result[\"NumberArray:0\"]!.ToString());\n+        Assert.Equal(\"2\", result[\"NumberArray:1\"]!.ToString());\n+        Assert.Equal(\"3\", result[\"NumberArray:2\"]!.ToString());\n+        \n+        Assert.Equal(\"text\", result[\"MixedArray:0\"]!.ToString());\n+        Assert.Equal(\"42\", result[\"MixedArray:1\"]!.ToString());\n+        Assert.Equal(\"true\", result[\"MixedArray:2\"]!.ToString());\n+        Assert.Null(result[\"MixedArray:3\"]);\n+    }\n+\n+    [Fact]\n+    public void FlattenJsonObject_HandlesArraysWithObjects()\n+    {\n+        // Arrange\n+        var userSecrets = new JsonObject\n+        {\n+            [\"ObjectArray\"] = new JsonArray(\n+                new JsonObject { [\"Name\"] = \"Item1\", [\"Value\"] = \"Value1\" },\n+                new JsonObject { [\"Name\"] = \"Item2\", [\"Value\"] = \"Value2\" }\n+            ),\n+            [\"NestedConfig\"] = new JsonObject\n+            {\n+                [\"Items\"] = new JsonArray(\n+                    new JsonObject\n+                    {\n+                        [\"Id\"] = \"1\",\n+                        [\"Settings\"] = new JsonObject { [\"Enabled\"] = true }\n+                    }\n+                )\n+            }\n+        };\n+\n+        // Act\n+        var result = DefaultUserSecretsManager.FlattenJsonObject(userSecrets);\n+\n+        // Assert\n+        Assert.Equal(\"Item1\", result[\"ObjectArray:0:Name\"]!.ToString());\n+        Assert.Equal(\"Value1\", result[\"ObjectArray:0:Value\"]!.ToString());\n+        Assert.Equal(\"Item2\", result[\"ObjectArray:1:Name\"]!.ToString());\n+        Assert.Equal(\"Value2\", result[\"ObjectArray:1:Value\"]!.ToString());\n+        \n+        Assert.Equal(\"1\", result[\"NestedConfig:Items:0:Id\"]!.ToString());\n+        Assert.Equal(\"true\", result[\"NestedConfig:Items:0:Settings:Enabled\"]!.ToString());\n+    }\n+\n+    [Fact]\n+    public void FlattenJsonObject_HandlesEmptyArrays()\n+    {\n+        // Arrange\n+        var userSecrets = new JsonObject\n+        {\n+            [\"EmptyArray\"] = new JsonArray(),\n+            [\"OtherValue\"] = \"test\"\n+        };\n+\n+        // Act\n+        var result = DefaultUserSecretsManager.FlattenJsonObject(userSecrets);\n+\n+        // Assert\n+        Assert.Single(result);\n+        Assert.Equal(\"test\", result[\"OtherValue\"]!.ToString());\n+        Assert.False(result.ContainsKey(\"EmptyArray\"));\n+    }\n+}\n\\ No newline at end of file\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 9815,
+  "pr_url": "https://github.com/dotnet/aspire/pull/9815",
+  "repo": "dotnet/aspire",
+  "reviews": [
+    {
+      "body": "@copilot Expose this as an internal method so that tests don't need to do reflection. Make sure we handle arrays as well. ",
+      "commit_id": "7acebca1ea1d26c4e4e1ecb9c8f979c8105410ba",
+      "created_at": "2025-06-11T06:38:25Z",
+      "diff_hunk": "@@ -65,4 +68,32 @@ public async Task SaveUserSecretsAsync(JsonObject userSecrets, CancellationToken\n             logger.LogWarning(ex, \"Failed to save user secrets.\");\n         }\n     }\n+\n+    /// <summary>\n+    /// Flattens a JsonObject to use colon-separated keys for configuration compatibility.\n+    /// This ensures all secrets are stored in the flat format expected by .NET configuration.\n+    /// </summary>\n+    private static JsonObject FlattenJsonObject(JsonObject source)",
+      "evidence_id": "REVIEW_01",
+      "kind": "inline_review_comment",
+      "path": "src/Aspire.Hosting.Azure/Provisioning/Internal/DefaultUserSecretsManager.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "davidfowl",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_02",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-11T06:38:25Z",
+      "user": "davidfowl",
+      "user_type": "User"
+    },
+    {
+      "body": "Made the `FlattenJsonObject` method internal and added comprehensive array support with index-based keys following standard .NET configuration format. Tests now use the internal method directly without reflection. Array handling includes primitives, objects, nested scenarios, and empty arrays. Commit 53a538f addresses both requirements.",
+      "commit_id": "7acebca1ea1d26c4e4e1ecb9c8f979c8105410ba",
+      "created_at": "2025-06-11T06:46:44Z",
+      "diff_hunk": "@@ -65,4 +68,32 @@ public async Task SaveUserSecretsAsync(JsonObject userSecrets, CancellationToken\n             logger.LogWarning(ex, \"Failed to save user secrets.\");\n         }\n     }\n+\n+    /// <summary>\n+    /// Flattens a JsonObject to use colon-separated keys for configuration compatibility.\n+    /// This ensures all secrets are stored in the flat format expected by .NET configuration.\n+    /// </summary>\n+    private static JsonObject FlattenJsonObject(JsonObject source)",
+      "evidence_id": "REVIEW_03",
+      "kind": "inline_review_comment",
+      "path": "src/Aspire.Hosting.Azure/Provisioning/Internal/DefaultUserSecretsManager.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "Copilot",
+      "user_type": "Bot"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_04",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-11T06:46:44Z",
+      "user": "copilot-swe-agent[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "@copilot  Use a singleton JsonSerializerOptions ",
+      "commit_id": "7acebca1ea1d26c4e4e1ecb9c8f979c8105410ba",
+      "created_at": "2025-06-11T06:49:16Z",
+      "diff_hunk": "@@ -50,9 +50,12 @@ public async Task SaveUserSecretsAsync(JsonObject userSecrets, CancellationToken\n                 throw new InvalidOperationException(\"User secrets path could not be determined.\");\n             }\n             \n+            // Normalize to flat configuration format with colon separators\n+            var flattenedSecrets = FlattenJsonObject(userSecrets);\n+            \n             // Ensure directory exists before attempting to create secrets file\n             Directory.CreateDirectory(Path.GetDirectoryName(userSecretsPath)!);\n-            await File.WriteAllTextAsync(userSecretsPath, userSecrets.ToString(), cancellationToken).ConfigureAwait(false);\n+            await File.WriteAllTextAsync(userSecretsPath, flattenedSecrets.ToJsonString(new JsonSerializerOptions { WriteIndented = true }), cancellationToken).ConfigureAwait(false);",
+      "evidence_id": "REVIEW_05",
+      "kind": "inline_review_comment",
+      "path": "src/Aspire.Hosting.Azure/Provisioning/Internal/DefaultUserSecretsManager.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "davidfowl",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_06",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-11T06:49:16Z",
+      "user": "davidfowl",
+      "user_type": "User"
+    },
+    {
+      "body": "Updated to use a singleton JsonSerializerOptions field instead of creating a new instance each time. Commit 7acebca.",
+      "commit_id": "7acebca1ea1d26c4e4e1ecb9c8f979c8105410ba",
+      "created_at": "2025-06-11T06:59:05Z",
+      "diff_hunk": "@@ -50,9 +50,12 @@ public async Task SaveUserSecretsAsync(JsonObject userSecrets, CancellationToken\n                 throw new InvalidOperationException(\"User secrets path could not be determined.\");\n             }\n             \n+            // Normalize to flat configuration format with colon separators\n+            var flattenedSecrets = FlattenJsonObject(userSecrets);\n+            \n             // Ensure directory exists before attempting to create secrets file\n             Directory.CreateDirectory(Path.GetDirectoryName(userSecretsPath)!);\n-            await File.WriteAllTextAsync(userSecretsPath, userSecrets.ToString(), cancellationToken).ConfigureAwait(false);\n+            await File.WriteAllTextAsync(userSecretsPath, flattenedSecrets.ToJsonString(new JsonSerializerOptions { WriteIndented = true }), cancellationToken).ConfigureAwait(false);",
+      "evidence_id": "REVIEW_07",
+      "kind": "inline_review_comment",
+      "path": "src/Aspire.Hosting.Azure/Provisioning/Internal/DefaultUserSecretsManager.cs",
+      "state": null,
+      "submitted_at": null,
+      "user": "Copilot",
+      "user_type": "Bot"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_08",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-11T06:59:05Z",
+      "user": "copilot-swe-agent[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_09",
+      "kind": "review",
+      "path": null,
+      "state": "APPROVED",
+      "submitted_at": "2025-06-11T08:04:43Z",
+      "user": "mitchdenny",
+      "user_type": "User"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-11T06:15:48Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-11T06:15:49Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "davidfowl",
+      "commit_id": null,
+      "created_at": "2025-06-11T06:15:50Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-11T06:35:47Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-11T06:35:48Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "davidfowl",
+      "commit_id": null,
+      "created_at": "2025-06-11T06:35:54Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "davidfowl",
+      "commit_id": null,
+      "created_at": "2025-06-11T06:38:30Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "davidfowl",
+      "commit_id": null,
+      "created_at": "2025-06-11T06:47:05Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "davidfowl",
+      "commit_id": null,
+      "created_at": "2025-06-11T06:49:22Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "davidfowl",
+      "commit_id": null,
+      "created_at": "2025-06-11T06:59:28Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_10",
+      "message": null
+    },
+    {
+      "actor": "davidfowl",
+      "commit_id": null,
+      "created_at": "2025-06-11T07:04:45Z",
+      "event": "ready_for_review",
+      "evidence_id": "TIMELINE_11",
+      "message": null
+    },
+    {
+      "actor": "davidfowl",
+      "commit_id": null,
+      "created_at": "2025-06-11T07:05:02Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_12",
+      "message": null
+    },
+    {
+      "actor": "davidfowl",
+      "commit_id": null,
+      "created_at": "2025-06-11T08:55:38Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_13",
+      "message": null
+    },
+    {
+      "actor": "davidfowl",
+      "commit_id": "5694d167edb7fcb1fb3054d7b8371484ce509f12",
+      "created_at": "2025-06-11T08:55:38Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_14",
+      "message": null
+    },
+    {
+      "actor": "davidfowl",
+      "commit_id": null,
+      "created_at": "2025-06-11T08:55:40Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_15",
+      "message": null
+    },
+    {
+      "actor": "github-actions[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-11T09:07:07Z",
+      "event": "locked",
+      "evidence_id": "TIMELINE_16",
+      "message": null
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "525b54b60df1daa3b6eb944b3939649a2f7b2304",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_17",
+      "message": "Initial plan for issue"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "3d7eec7a96cfef080cdeb8230ee8824047cfb8ef",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_18",
+      "message": "Implement fix for user secrets duplication issue - flatten JSON to colon-separated keys\n\nCo-authored-by: davidfowl <95136+davidfowl@users.noreply.github.com>"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "53a538f0b6ded0963ac692047517841f2aa7ff36",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_19",
+      "message": "Make FlattenJsonObject internal and add array support with comprehensive tests\n\nCo-authored-by: davidfowl <95136+davidfowl@users.noreply.github.com>"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "7acebca1ea1d26c4e4e1ecb9c8f979c8105410ba",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_20",
+      "message": "Use singleton JsonSerializerOptions for better performance\n\nCo-authored-by: davidfowl <95136+davidfowl@users.noreply.github.com>"
+    },
+    {
+      "actor": null,
+      "commit_id": "3d7eec7a96cfef080cdeb8230ee8824047cfb8ef",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_21",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "53a538f0b6ded0963ac692047517841f2aa7ff36",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_22",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "7acebca1ea1d26c4e4e1ecb9c8f979c8105410ba",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_23",
+      "message": null
+    }
+  ]
+}

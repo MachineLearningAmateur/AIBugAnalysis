@@ -1,0 +1,143 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "UNAVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "081",
+  "ci": [],
+  "comments": [],
+  "commits": [
+    {
+      "author": "AtlantisPleb",
+      "committer": "AtlantisPleb",
+      "evidence_id": "COMMIT_01",
+      "message": "fix: Remove SDK import causing module resolution error on agents page (fixes #1029)\n\n- Removed unused @openagentsinc/sdk import from agent-chat.ts\n- Browser cannot resolve npm module specifiers without bundling\n- This was causing the agents page to completely fail to load\n\n🤖 Generated with Claude Code\n\nCo-Authored-By: Claude <noreply@anthropic.com>",
+      "observed_at": null,
+      "sha": "85de9c033be6513e5acf152846c2c43ed3479a6a"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "## Bug Description\n\nWhen visiting `/agents` on openagents.com, the page fails with a module resolution error:\n\n```\nUncaught TypeError: Failed to resolve module specifier \"@openagentsinc/sdk\". Relative references must start with either \"/\", \"./\", or \"../\".\n```\n\n## Root Cause\n\nIn `apps/openagents.com/src/components/agent-chat.ts` line 26, there's an import statement inside a `<script type=\"module\">` tag that runs in the browser:\n\n```javascript\nimport { Browser } from \"@openagentsinc/sdk\"\n```\n\nThe browser cannot resolve this module specifier because it's not a valid URL - browsers need either:\n- Absolute URLs (e.g., https://esm.sh/...)\n- Relative paths (e.g., ./sdk.js, ../lib/sdk.js)\n\n## Impact\n\n- The agents page is completely broken\n- Agent chat functionality doesn't work\n- Users see a blank page with console errors\n\n## Solution\n\nThe import needs to be either:\n1. Removed if not actually used (preferred if Browser isn't needed)\n2. Changed to a CDN URL like `https://esm.sh/@openagentsinc/sdk`\n3. Bundled/transpiled server-side before sending to the browser\n\n## Steps to Reproduce\n\n1. Navigate to openagents.com/agents\n2. Open browser console\n3. See the module resolution error\n\n## Affected Files\n\n- `apps/openagents.com/src/components/agent-chat.ts`",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 1029,
+      "state": "closed",
+      "title": "Agents page has module resolution error for @openagentsinc/sdk",
+      "url": "https://github.com/OpenAgentsInc/openagents/issues/1029"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "5646f4729203472ec8de832ccb4851b55f6ad5f7",
+    "body": "## Summary\nFixes critical module resolution error on /agents page that was causing complete page failure.\n\n## Bug Details (Fixes #1029)\n- Removed unused `@openagentsinc/sdk` import from `agent-chat.ts` line 26\n- Browser cannot resolve npm module specifiers without bundling\n- This was causing: `Uncaught TypeError: Failed to resolve module specifier \"@openagentsinc/sdk\"`\n\n## Impact\n- The agents page was completely broken\n- Users saw blank page with console errors\n- Agent chat functionality didn't work\n\n## Solution\nRemoved the unused SDK import since it wasn't being used in the component.\n\n## Test Plan\n- [x] Verified agent-chat.ts no longer imports SDK\n- [x] Built openagents.com successfully\n- [ ] Manually test /agents page loads without console errors\n\n🤖 Generated with [Claude Code](https://claude.ai/code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>",
+    "closed_at": "2025-06-21T22:53:43Z",
+    "created_at": "2025-06-21T21:25:18Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "fix-agents-module-error",
+    "head_sha": "85de9c033be6513e5acf152846c2c43ed3479a6a",
+    "merged_at": "2025-06-21T22:53:43Z",
+    "state": "closed",
+    "title": "fix: Remove SDK import causing module resolution error on agents page"
+  },
+  "pr_diff": {
+    "content": "diff --git a/apps/openagents.com/src/components/agent-chat.ts b/apps/openagents.com/src/components/agent-chat.ts\nindex d6672b612c..528e612575 100644\n--- a/apps/openagents.com/src/components/agent-chat.ts\n+++ b/apps/openagents.com/src/components/agent-chat.ts\n@@ -23,7 +23,6 @@ export function agentChat({ agentId: _agentId, channelId: initialChannelId }: Ag\n     <script type=\"module\">\n       // Initialize Effect runtime when component mounts\n       import { Effect, Stream, Ref } from \"https://esm.sh/effect@3.10.3\"\n-      import { Browser } from \"@openagentsinc/sdk\"\n       \n       const container = document.getElementById('agent-chat-container')\n       const initialChannelId = ${JSON.stringify(initialChannelId || null)}\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 1031,
+  "pr_url": "https://github.com/OpenAgentsInc/openagents/pull/1031",
+  "repo": "OpenAgentsInc/openagents",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "AtlantisPleb",
+      "commit_id": null,
+      "created_at": "2025-06-21T22:53:43Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "AtlantisPleb",
+      "commit_id": "24e597717c9bd0cc16b5ee915941300aadc062c5",
+      "created_at": "2025-06-21T22:53:43Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "AtlantisPleb",
+      "commit_id": null,
+      "created_at": "2025-06-21T22:53:46Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "Christopher David",
+      "commit_id": "85de9c033be6513e5acf152846c2c43ed3479a6a",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_04",
+      "message": "fix: Remove SDK import causing module resolution error on agents page (fixes #1029)\n\n- Removed unused @openagentsinc/sdk import from agent-chat.ts\n- Browser cannot resolve npm module specifiers without bundling\n- This was causing the agents page to completely fail to load\n\n🤖 Generated with Claude Code\n\nCo-Authored-By: Claude <noreply@anthropic.com>"
+    }
+  ]
+}

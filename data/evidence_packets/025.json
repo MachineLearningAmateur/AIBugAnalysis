@@ -1,0 +1,192 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "025",
+  "ci": [],
+  "comments": [
+    {
+      "body": "Nah this is not the right one",
+      "created_at": "2025-06-25T07:55:38Z",
+      "evidence_id": "COMMENT_01",
+      "user": "BYK",
+      "user_type": "User"
+    },
+    {
+      "body": "## [Codecov](https://app.codecov.io/gh/getsentry/sentry/pull/94262?dropdown=coverage&src=pr&el=h1&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=getsentry) Report\nAttention: Patch coverage is `0%` with `4 lines` in your changes missing coverage. Please review.\n\n:white_check_mark: All tests successful. No failed tests found.\n\n| [Files with missing lines](https://app.codecov.io/gh/getsentry/sentry/pull/94262?dropdown=coverage&src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=getsentry) | Patch % | Lines |\n|---|---|---|\n| [...ntry/migrations/test\\_0925\\_backfill\\_open\\_periods.py](https://app.codecov.io/gh/getsentry/sentry/pull/94262?src=pr&el=tree&filepath=tests%2Fsentry%2Fmigrations%2Ftest_0925_backfill_open_periods.py&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=getsentry#diff-dGVzdHMvc2VudHJ5L21pZ3JhdGlvbnMvdGVzdF8wOTI1X2JhY2tmaWxsX29wZW5fcGVyaW9kcy5weQ==) | 0.00% | [4 Missing :warning: ](https://app.codecov.io/gh/getsentry/sentry/pull/94262?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=getsentry) |\n\n<details><summary>Additional details and impacted files</summary>\n\n\n```diff\n@@             Coverage Diff             @@\n##           master   #94262       +/-   ##\n===========================================\n+ Coverage   77.54%   87.97%   +10.42%     \n===========================================\n  Files       10365    10367        +2     \n  Lines      599664   599690       +26     \n  Branches    23306    23306               \n===========================================\n+ Hits       465035   527573    +62538     \n+ Misses     134160    71648    -62512     \n  Partials      469      469               \n```\n\n</details>",
+      "created_at": "2025-06-25T08:19:00Z",
+      "evidence_id": "COMMENT_02",
+      "user": "codecov[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "commits": [
+    {
+      "author": "cursoragent",
+      "committer": "cursoragent",
+      "evidence_id": "COMMIT_01",
+      "message": "Fix index bounds check in open periods migration to handle edge cases",
+      "observed_at": null,
+      "sha": "92fbbcd0cb454e135246566f557525f572c9f36c"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "master",
+    "base_sha": "eb83c8f466e42259a18ce16b9e9c02922bb46a1e",
+    "body": "Fixes getsentry/self-hosted#3751\r\n\r\nA migration error in `src/sentry/migrations/0925_backfill_open_periods.py` was addressed to prevent an `IndexError` during upgrades.\r\n\r\n*   The `while` loop within the `get_open_periods_for_group` function was updated on line 73.\r\n    *   **Before**: `while activities and activities[start_index].type not in RESOLVED_ACTIVITY_TYPES:`\r\n    *   **After**: `while start_index < len(activities) and activities[start_index].type not in RESOLVED_ACTIVITY_TYPES:`\r\n    *   This change adds an upper bounds check, preventing `start_index` from exceeding the list length when all activities are of non-resolution types, which previously caused an `IndexError`.\r\n\r\n*   A new test case, `\"group_with_only_non_resolution_activities\"`, was added to `tests/sentry/migrations/test_0925_backfill_open_periods.py`.\r\n    *   This test specifically covers the edge case where a group contains only `SET_IGNORED` and `SET_UNRESOLVED` activities, validating the fix for the `IndexError`.\r\n\r\nThese changes resolve the `backfill_open_period` migration failure, ensuring successful upgrades from version 25.5.1 to 25.6.1.",
+    "closed_at": "2025-06-25T07:55:38Z",
+    "created_at": "2025-06-25T07:55:12Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "cursor/fix-migration-script-issue-10fd",
+    "head_sha": "92fbbcd0cb454e135246566f557525f572c9f36c",
+    "merged_at": null,
+    "state": "closed",
+    "title": "fix(migrations): Fix and index and data error in 0925"
+  },
+  "pr_diff": {
+    "content": "diff --git a/src/sentry/migrations/0925_backfill_open_periods.py b/src/sentry/migrations/0925_backfill_open_periods.py\nindex ead0e6f70f52..ef2a0a9c4b98 100644\n--- a/src/sentry/migrations/0925_backfill_open_periods.py\n+++ b/src/sentry/migrations/0925_backfill_open_periods.py\n@@ -70,7 +70,7 @@ def get_open_periods_for_group(\n     # Since activities can apparently exist from before the start date, we want to ensure the\n     # first open period starts at the first_seen date and ends at the first resolution activity after it.\n     start_index = 0\n-    while activities and activities[start_index].type not in RESOLVED_ACTIVITY_TYPES:\n+    while start_index < len(activities) and activities[start_index].type not in RESOLVED_ACTIVITY_TYPES:\n         start_index += 1\n \n     open_periods = []\ndiff --git a/tests/sentry/migrations/test_0925_backfill_open_periods.py b/tests/sentry/migrations/test_0925_backfill_open_periods.py\nindex 1729ffc96e76..f140520c8864 100644\n--- a/tests/sentry/migrations/test_0925_backfill_open_periods.py\n+++ b/tests/sentry/migrations/test_0925_backfill_open_periods.py\n@@ -331,6 +331,30 @@ def setup_before_migration(self, app):\n             )\n         )\n \n+        # Create a group with only non-resolution activities (tests the upper bounds check fix)\n+        group = Group.objects.create(\n+            project=self.project,\n+            status=GroupStatus.UNRESOLVED,\n+            substatus=GroupSubStatus.NEW,\n+            first_seen=self.now - timedelta(days=3),\n+        )\n+        # Add some activities that are NOT resolution types\n+        Activity.objects.create(\n+            group=group,\n+            project=self.project,\n+            type=ActivityType.SET_IGNORED.value,\n+            datetime=self.now - timedelta(days=2),\n+        )\n+        Activity.objects.create(\n+            group=group,\n+            project=self.project,\n+            type=ActivityType.SET_UNRESOLVED.value,\n+            datetime=self.now - timedelta(days=1),\n+        )\n+        self.test_cases.append(\n+            (\"group_with_only_non_resolution_activities\", group, [group.first_seen], [None], [None])\n+        )\n+\n     def test(self):\n         for description, group, starts, ends, activities in self.test_cases:\n             group.refresh_from_db()\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 94262,
+  "pr_url": "https://github.com/getsentry/sentry/pull/94262",
+  "repo": "getsentry/sentry",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "github-actions[bot]",
+      "commit_id": null,
+      "created_at": "2025-06-25T07:55:29Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "BYK",
+      "commit_id": null,
+      "created_at": "2025-06-25T07:55:38Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_02",
+      "message": "Nah this is not the right one"
+    },
+    {
+      "actor": "BYK",
+      "commit_id": null,
+      "created_at": "2025-06-25T07:55:39Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "BYK",
+      "commit_id": null,
+      "created_at": "2025-06-25T07:55:47Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "codecov[bot]",
+      "commit_id": null,
+      "created_at": "2025-06-25T08:19:00Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_05",
+      "message": "## [Codecov](https://app.codecov.io/gh/getsentry/sentry/pull/94262?dropdown=coverage&src=pr&el=h1&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=getsentry) Report\nAttention: Patch coverage is `0%` with `4 lines` in your changes missing coverage. Please review.\n\n:white_check_mark: All tests successful. No failed tests found.\n\n| [Files with missing lines](https://app.codecov.io/gh/getsentry/sentry/pull/94262?dropdown=coverage&src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=getsentry) | Patch % | Lines |\n|---|---|---|\n| [...ntry/migrations/test\\_0925\\_backfill\\_open\\_periods.py](https://app.codecov.io/gh/getsentry/sentry/pull/94262?src=pr&el=tree&filepath=tests%2Fsentry%2Fmigrations%2Ftest_0925_backfill_open_periods.py&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=getsentry#diff-dGVzdHMvc2VudHJ5L21pZ3JhdGlvbnMvdGVzdF8wOTI1X2JhY2tmaWxsX29wZW5fcGVyaW9kcy5weQ==) | 0.00% | [4 Missing :warning: ](https://app.codecov.io/gh/getsentry/sentry/pull/94262?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=getsentry) |\n\n<details><summary>Additional details and impacted files</summary>\n\n\n```diff\n@@             Coverage Diff             @@\n##           master   #94262       +/-   ##\n===========================================\n+ Coverage   77.54%   87.97%   +10.42%     \n===========================================\n  Files       10365    10367        +2     \n  Lines      599664   599690       +26     \n  Branches    23306    23306               \n===========================================\n+ Hits       465035   527573    +62538     \n+ Misses     134160    71648    -62512     \n  Partials      469      469               \n```\n\n</details>"
+    },
+    {
+      "actor": "github-actions[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-10T12:01:17Z",
+      "event": "locked",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "Cursor Agent",
+      "commit_id": "92fbbcd0cb454e135246566f557525f572c9f36c",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_07",
+      "message": "Fix index bounds check in open periods migration to handle edge cases"
+    }
+  ]
+}

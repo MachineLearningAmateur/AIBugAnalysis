@@ -1,0 +1,18 @@
+repo: rqlite/sql
+pr: 75
+state: agent
+source_sha: c6e376616d5900cfc87a42ed372a48d243994ea3
+reconstructed_sha: c6e376616d5900cfc87a42ed372a48d243994ea3
+reconstruction_mode: historical_commit
+command: test_file=aidev_issue74_test.go; trap 'rm -f "$test_file"' EXIT; cp "$AIDEV_RESEARCH_ROOT/data/execution_tests/rqlite__sql_75/issue74_indexed_test.go" "$test_file"; "$AIDEV_GO_ROOT/bin/go" test . -run '^TestIssue74RejectsIndexedByInTriggerUpdate$' -count=1
+cwd: D:\Code Projects\Algoverse\aidev_execution_workspace\worktrees\rqlite__sql\pr_75\agent
+started_at: 2026-08-27T15:33:24.328523+00:00
+runtime_seconds: 4.832
+exit_code: 1
+timed_out: False
+
+--- FAIL: TestIssue74RejectsIndexedByInTriggerUpdate (0.00s)
+    aidev_issue74_test.go:21: unexpected diagnostic: got "1:58: expected SET, found 'INDEXED'", want "1:58: expected unqualified table name, found 'INDEXED'"
+FAIL
+FAIL	github.com/rqlite/sql	0.017s
+FAIL

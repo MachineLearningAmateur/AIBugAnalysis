@@ -1,0 +1,132 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "UNAVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "UNAVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "052",
+  "ci": [],
+  "comments": [],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan",
+      "observed_at": null,
+      "sha": "c076db293b98fd359f2010948431e0199d41182b"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "76219fcbd75757d70345c492ec663b8ffd0d39de",
+    "body": "Thanks for asking me to work on this. I will get started on it and keep this PR's description up to date as I form a plan and make progress.\n\nOriginal description:\n\n> Fix DISM API Rust code that has access violations and incorrect capability state readings\n> \n> ## Current Issues:\n> 1. **Access Violation Error**: Program crashes with `STATUS_ACCESS_VIOLATION (0xc0000005)` after displaying some capabilities\n> 2. **Incorrect State Reading**: All capabilities show \"Unknown\" state instead of their actual states (should show \"Installed\", \"NotPresent\", etc.)\n> 3. **Memory Structure Mismatch**: The DISM_CAPABILITY_INFO structure definition doesn't match the actual Windows API structure\n> 4. **Invalid String Pointers**: Getting \"Misaligned_String\" and \"Error_Reading_Capability\" errors\n> \n> ## Root Cause Analysis:\n> The current code uses a generic byte buffer approach and tries multiple structure sizes, but this is fundamentally flawed because:\n> - The DISM_CAPABILITY_INFO structure has a specific, well-defined layout\n> - The state field offset is incorrect\n> - String pointer handling is not aligned with Windows API expectations\n> \n> ## Required Fix:\n> Need to implement the correct DISM_CAPABILITY_INFO structure definition based on the actual Windows DISM API specification and handle memory access properly.\n> \n> ## Current Code Behavior:\n> - Shows ~221 valid capabilities, then crashes\n> - All states show as \"Unknown\" \n> - Gets alignment errors for string pointers\n> - Cannot complete processing all 442 capabilities\n> \n> ## Expected Behavior:\n> - Display all 442 capabilities without crashing\n> - Show correct states: \"Installed\", \"NotPresent\", \"Staged\", etc.\n> - Properly read capability names and descriptions\n> - Handle memory safely without access violations\n> \n> The code must work with the Windows DISM API exactly as it's designed, not try to guess the structure layout.\n\n\n\n<!-- START COPILOT CODING AGENT TIPS -->\n---\n\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+    "closed_at": "2025-06-29T10:40:25Z",
+    "created_at": "2025-06-29T10:35:37Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-60717278-039d-4fc9-a915-4963276722ae",
+    "head_sha": "c076db293b98fd359f2010948431e0199d41182b",
+    "merged_at": null,
+    "state": "closed",
+    "title": "[WIP] Fix DISM API Rust implementation with correct structure definition and memory handling"
+  },
+  "pr_diff": null,
+  "pr_number": 781,
+  "pr_url": "https://github.com/HotCakeX/Harden-Windows-Security/pull/781",
+  "repo": "HotCakeX/Harden-Windows-Security",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-29T10:35:37Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-29T10:35:37Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "HotCakeX",
+      "commit_id": null,
+      "created_at": "2025-06-29T10:35:39Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "HotCakeX",
+      "commit_id": null,
+      "created_at": "2025-06-29T10:40:25Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "c076db293b98fd359f2010948431e0199d41182b",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_05",
+      "message": "Initial plan"
+    }
+  ]
+}

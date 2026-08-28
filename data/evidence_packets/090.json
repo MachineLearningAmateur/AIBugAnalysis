@@ -1,0 +1,141 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "UNAVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "090",
+  "ci": [],
+  "comments": [],
+  "commits": [
+    {
+      "author": "joshyattridge",
+      "committer": "joshyattridge",
+      "evidence_id": "COMMIT_01",
+      "message": "Fix typo in contribution guidelines",
+      "observed_at": null,
+      "sha": "f6d83a0dc73ecfda3378b0a63abce946a1d78796"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "master",
+    "base_sha": "95aa5e3c3335d08609306c55beff765512d29087",
+    "body": "## Summary\n- fix `stuggling` typo in README\n- fix same typo in CONTRIBUTING\n\n## Testing\n- `pytest -q`\n\n------\nhttps://chatgpt.com/codex/tasks/task_e_683f4326cc3483208df90f6cccf770cf",
+    "closed_at": "2025-06-03T18:49:01Z",
+    "created_at": "2025-06-03T18:48:32Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "codex/fix-spelling-of--stuggling--to--struggling",
+    "head_sha": "f6d83a0dc73ecfda3378b0a63abce946a1d78796",
+    "merged_at": "2025-06-03T18:49:01Z",
+    "state": "closed",
+    "title": "Fix stuggling typos"
+  },
+  "pr_diff": {
+    "content": "diff --git a/CONTRIBUTING.md b/CONTRIBUTING.md\nindex 605c9fd..6a22c91 100644\n--- a/CONTRIBUTING.md\n+++ b/CONTRIBUTING.md\n@@ -1,6 +1,6 @@\n ## Contributing\n \n-This project is still in BETA so please feel free to contribute to the project. By creating your own indicators or improving the existing ones. If you are stuggling to find something to do then please check out the issues tab for requested changes.\n+This project is still in BETA so please feel free to contribute to the project. By creating your own indicators or improving the existing ones. If you are struggling to find something to do then please check out the issues tab for requested changes.\n \n 1. Fork it (https://github.com/joshyattridge/smartmoneyconcepts/fork).\n 2. Study how it's implemented.\ndiff --git a/README.md b/README.md\nindex 750cd3b..89fcc17 100644\n--- a/README.md\n+++ b/README.md\n@@ -180,7 +180,7 @@ This method will hide the credit message when you first import the library.\n \n ## Contributing\n \n-Please feel free to contribute to the project. By creating your own indicators or improving the existing ones. If you are stuggling to find something to do then please check out the issues tab for requested changes.\n+Please feel free to contribute to the project. By creating your own indicators or improving the existing ones. If you are struggling to find something to do then please check out the issues tab for requested changes.\n \n 1. Fork it (https://github.com/joshyattridge/smartmoneyconcepts/fork).\n 2. Study how it's implemented.\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 86,
+  "pr_url": "https://github.com/joshyattridge/smart-money-concepts/pull/86",
+  "repo": "joshyattridge/smart-money-concepts",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "joshyattridge",
+      "commit_id": null,
+      "created_at": "2025-06-03T18:48:35Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "joshyattridge",
+      "commit_id": null,
+      "created_at": "2025-06-03T18:49:01Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "joshyattridge",
+      "commit_id": "19eaacd83a178270f49baa2e866bcd116af20f1c",
+      "created_at": "2025-06-03T18:49:01Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "joshyattridge",
+      "commit_id": null,
+      "created_at": "2025-06-03T18:49:05Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "Joshua Attridge",
+      "commit_id": "f6d83a0dc73ecfda3378b0a63abce946a1d78796",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_05",
+      "message": "Fix typo in contribution guidelines"
+    }
+  ]
+}

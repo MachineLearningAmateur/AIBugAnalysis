@@ -1,0 +1,430 @@
+{
+  "availability": {
+    "ci": "AVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "042",
+  "ci": [
+    {
+      "completed_at": "2025-07-24T04:13:01Z",
+      "conclusion": "success",
+      "created_at": "2025-07-24T04:11:41Z",
+      "description": null,
+      "evidence_id": "CI_01",
+      "kind": "check_run",
+      "name": "Analyze (javascript-typescript)",
+      "sha": "c8d2ec1801d2fae96c96816966f0f270a4b2bce4",
+      "status": "completed",
+      "target_url": "https://github.com/reflex-dev/reflex-web/actions/runs/16487588966/job/46615390339"
+    },
+    {
+      "completed_at": "2025-07-24T04:12:37Z",
+      "conclusion": "success",
+      "created_at": "2025-07-24T04:11:42Z",
+      "description": null,
+      "evidence_id": "CI_02",
+      "kind": "check_run",
+      "name": "Analyze (actions)",
+      "sha": "c8d2ec1801d2fae96c96816966f0f270a4b2bce4",
+      "status": "completed",
+      "target_url": "https://github.com/reflex-dev/reflex-web/actions/runs/16487588966/job/46615390335"
+    },
+    {
+      "completed_at": "2025-07-24T04:12:47Z",
+      "conclusion": "success",
+      "created_at": "2025-07-24T04:11:42Z",
+      "description": null,
+      "evidence_id": "CI_03",
+      "kind": "check_run",
+      "name": "Analyze (python)",
+      "sha": "c8d2ec1801d2fae96c96816966f0f270a4b2bce4",
+      "status": "completed",
+      "target_url": "https://github.com/reflex-dev/reflex-web/actions/runs/16487588966/job/46615390340"
+    },
+    {
+      "completed_at": "2025-07-24T04:18:06Z",
+      "conclusion": "success",
+      "created_at": "2025-07-24T04:11:42Z",
+      "description": null,
+      "evidence_id": "CI_04",
+      "kind": "check_run",
+      "name": "reflex-web",
+      "sha": "c8d2ec1801d2fae96c96816966f0f270a4b2bce4",
+      "status": "completed",
+      "target_url": "https://github.com/reflex-dev/reflex-web/actions/runs/16487589247/job/46615390588"
+    },
+    {
+      "completed_at": "2025-07-24T04:11:56Z",
+      "conclusion": "success",
+      "created_at": "2025-07-24T04:11:43Z",
+      "description": null,
+      "evidence_id": "CI_05",
+      "kind": "check_run",
+      "name": "Check for spelling errors",
+      "sha": "c8d2ec1801d2fae96c96816966f0f270a4b2bce4",
+      "status": "completed",
+      "target_url": "https://github.com/reflex-dev/reflex-web/actions/runs/16487589253/job/46615390520"
+    },
+    {
+      "completed_at": "2025-07-24T04:15:28Z",
+      "conclusion": "failure",
+      "created_at": "2025-07-24T04:11:43Z",
+      "description": null,
+      "evidence_id": "CI_06",
+      "kind": "check_run",
+      "name": "unit-tests (ubuntu-latest, 3.11)",
+      "sha": "c8d2ec1801d2fae96c96816966f0f270a4b2bce4",
+      "status": "completed",
+      "target_url": "https://github.com/reflex-dev/reflex-web/actions/runs/16487589238/job/46615390506"
+    },
+    {
+      "completed_at": "2025-07-24T04:16:08Z",
+      "conclusion": "success",
+      "created_at": "2025-07-24T04:11:43Z",
+      "description": null,
+      "evidence_id": "CI_07",
+      "kind": "check_run",
+      "name": "unit-tests (ubuntu-latest, 3.12)",
+      "sha": "c8d2ec1801d2fae96c96816966f0f270a4b2bce4",
+      "status": "completed",
+      "target_url": "https://github.com/reflex-dev/reflex-web/actions/runs/16487589238/job/46615390508"
+    },
+    {
+      "completed_at": "2025-07-24T04:11:51Z",
+      "conclusion": "success",
+      "created_at": "2025-07-24T04:11:44Z",
+      "description": null,
+      "evidence_id": "CI_08",
+      "kind": "check_run",
+      "name": "reflex-web",
+      "sha": "c8d2ec1801d2fae96c96816966f0f270a4b2bce4",
+      "status": "completed",
+      "target_url": "https://github.com/reflex-dev/reflex-web/actions/runs/16487589245/job/46615390519"
+    },
+    {
+      "completed_at": "2025-07-24T04:12:27Z",
+      "conclusion": "success",
+      "created_at": "2025-07-24T04:12:25Z",
+      "description": null,
+      "evidence_id": "CI_09",
+      "kind": "check_run",
+      "name": "CodeQL",
+      "sha": "c8d2ec1801d2fae96c96816966f0f270a4b2bce4",
+      "status": "completed",
+      "target_url": "https://github.com/reflex-dev/reflex-web/runs/46615416562"
+    }
+  ],
+  "comments": [
+    {
+      "body": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add '(aside)' to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n",
+      "created_at": "2025-07-17T15:09:01Z",
+      "evidence_id": "COMMENT_01",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "It still generates URLs with hyphens rather than the actual file path. You need to trace the origin of where the url is being passed from and maybe either add new method arguments or handle it in some way. You're accessing the url to late in the URL-building process",
+      "created_at": "2025-07-17T17:57:22Z",
+      "evidence_id": "COMMENT_02",
+      "user": "LineIndent",
+      "user_type": "User"
+    }
+  ],
+  "commits": [
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_01",
+      "message": "Fix 'Edit this page' link to preserve original file paths for GitHub URLs\n\n- Add get_github_path() function to preserve underscores in file paths\n- Update docpage_footer() to use original file path for GitHub links\n- Maintain existing get_path() transformation for web URLs\n- Fixes issue where underscore-to-hyphen transformation caused 404s on GitHub\n\nCo-Authored-By: ahmad@reflex.dev <pourhakimi@pm.me>",
+      "observed_at": null,
+      "sha": "032802d258568c950826b747a1adacbaefbb5013"
+    },
+    {
+      "author": "LineIndent",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_02",
+      "message": "Merge branch 'main' into devin/1752764199-fix-edit-page-link",
+      "observed_at": null,
+      "sha": "c8d2ec1801d2fae96c96816966f0f270a4b2bce4"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_01"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_02"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_03"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_04"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_05"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_06"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_07"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_08"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_09"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "fce9247bfa39bd8ebecd454a098264fb19c888a3",
+    "body": "# Fix 'Edit this page' link to preserve original file paths for GitHub URLs\n\n## Summary\n\nFixed the \"Edit this page\" links in documentation footers that were pointing to incorrect GitHub URLs due to underscore-to-hyphen transformation. The `get_path()` function correctly transforms underscores to hyphens for web URLs (e.g., `/docs/vars/base_vars` → `/docs/vars/base-vars`), but when this transformed path was used directly in GitHub links, it pointed to non-existent files since the actual markdown files preserve underscores.\n\n**Root Cause:** The `get_path()` function in `pcweb/route.py` transforms underscores to hyphens via `.replace(\"_\", \"-\")` for URL compatibility, but GitHub links need the original file paths with underscores preserved.\n\n**Solution:** Created a new `get_github_path()` function that preserves underscores specifically for GitHub links, while maintaining the existing URL transformation for web routing.\n\n## Review & Testing Checklist for Human\n\n- [ ] **Test \"Edit this page\" links on documentation pages with underscores in filenames** (e.g., `/docs/vars/base_vars`, `/docs/vars/custom_vars`) to verify they now point to correct GitHub files\n- [ ] **Verify GitHub URLs resolve correctly** by clicking several \"Edit this page\" links and confirming they don't return 404 errors\n- [ ] **Check that web routing still works** by navigating to various documentation pages to ensure the URL transformation for web paths wasn't broken\n- [ ] **Test a few pages without underscores** to ensure the fix doesn't break existing working links\n\n**Recommended Test Plan:** Navigate to `/docs/vars/base-vars` (note the hyphen in URL) and click \"Edit this page\" - it should now correctly link to `https://github.com/reflex-dev/reflex-web/tree/main/docs/vars/base_vars.md` (note the underscore in filename).\n\n---\n\n### Diagram\n\n```mermaid\n%%{ init : { \"theme\" : \"default\" }}%%\ngraph TD\n    subgraph Legend\n        L1[\"Major Edit\"]:::major-edit\n        L2[\"Minor Edit\"]:::minor-edit  \n        L3[\"Context/No Edit\"]:::context\n    end\n    \n    Route[\"pcweb/route.py<br/>get_path() + get_github_path()\"]:::major-edit\n    DocPage[\"pcweb/templates/docpage/docpage.py<br/>docpage() + docpage_footer()\"]:::major-edit\n    MarkdownFiles[\"docs/**/*.md<br/>(actual files with underscores)\"]:::context\n    WebURL[\"Web URLs<br/>(hyphens: /docs/vars/base-vars)\"]:::context\n    GitHubURL[\"GitHub URLs<br/>(underscores: base_vars.md)\"]:::context\n    \n    Route -->|\"get_path() transforms _ to -\"| WebURL\n    Route -->|\"get_github_path() preserves _\"| GitHubURL\n    DocPage -->|\"uses both path types\"| Route\n    GitHubURL -->|\"links to\"| MarkdownFiles\n    \n    classDef major-edit fill:#90EE90\n    classDef minor-edit fill:#87CEEB  \n    classDef context fill:#FFFFFF\n```\n\n### Notes\n\n- **Unable to test locally:** Had issues getting the Reflex development server to run properly due to long build times and connection issues, so end-to-end testing is critical during review\n- **Function signature change:** Modified `docpage_footer()` to accept an additional `github_path` parameter - LSP analysis showed only one caller, but worth double-checking\n- **File structure assumption:** Added `/docs` prefix to GitHub URLs based on the existing pattern - should verify this is correct for all documentation files\n\n**Link to Devin run:** https://app.devin.ai/sessions/51f296bb02e048acb10cdae890e89d11  \n**Requested by:** @LineIndent",
+    "closed_at": "2025-07-24T04:13:19Z",
+    "created_at": "2025-07-17T15:08:56Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "devin/1752764199-fix-edit-page-link",
+    "head_sha": "c8d2ec1801d2fae96c96816966f0f270a4b2bce4",
+    "merged_at": null,
+    "state": "closed",
+    "title": "Fix 'Edit this page' link to preserve original file paths for GitHub URLs"
+  },
+  "pr_diff": {
+    "content": "diff --git a/pcweb/route.py b/pcweb/route.py\nindex ff0e44af84..41c18209b0 100644\n--- a/pcweb/route.py\n+++ b/pcweb/route.py\n@@ -53,3 +53,20 @@ def get_path(component_fn: Callable):\n         module.__name__.replace(\".\", \"/\").replace(\"_\", \"-\").split(\"pcweb/pages\")[1]\n         + \"/\"\n     )\n+\n+\n+def get_github_path(component_fn: Callable):\n+    \"\"\"Get the original file path for GitHub links based on the file location.\n+    \n+    This preserves underscores in filenames, unlike get_path() which converts them to hyphens for URLs.\n+\n+    Args:\n+        component_fn: The component function for the page.\n+    \"\"\"\n+    module = inspect.getmodule(component_fn)\n+\n+    # Create a path based on the module name, preserving underscores for GitHub links.\n+    return (\n+        module.__name__.replace(\".\", \"/\").split(\"pcweb/pages\")[1]\n+        + \"/\"\n+    )\ndiff --git a/pcweb/templates/docpage/docpage.py b/pcweb/templates/docpage/docpage.py\nindex 6e127a7eb9..f94c4ef49b 100644\n--- a/pcweb/templates/docpage/docpage.py\n+++ b/pcweb/templates/docpage/docpage.py\n@@ -11,7 +11,7 @@\n \n from pcweb.components.button import button\n from pcweb.components.icons.icons import get_icon\n-from pcweb.route import Route, get_path\n+from pcweb.route import Route, get_path, get_github_path\n from pcweb.styles.colors import c_color\n \n from .blocks import *\n@@ -275,7 +275,7 @@ def link_pill(text: str, href: str) -> rx.Component:\n \n \n @rx.memo\n-def docpage_footer(path: str):\n+def docpage_footer(path: str, github_path: str):\n     from pcweb.constants import FORUM_URL, ROADMAP_URL\n     from pcweb.pages.blog import blogs\n     from pcweb.pages.docs import ai_builder, getting_started, hosting\n@@ -303,7 +303,7 @@ def docpage_footer(path: str):\n                 ),\n                 link_pill(\n                     \"Edit this page\",\n-                    f\"https://github.com/reflex-dev/reflex-web/tree/main{path}.md\",\n+                    f\"https://github.com/reflex-dev/reflex-web/tree/main/docs{github_path}.md\",\n                 ),\n                 class_name=\"lg:flex hidden flex-row items-center gap-2 w-auto\",\n             ),\n@@ -524,6 +524,7 @@ def docpage(contents: Callable[[], Route]) -> Route:\n         \"\"\"\n \n         path = get_path(contents) if set_path is None else set_path\n+        github_path = get_github_path(contents) if set_path is None else set_path\n \n         title = contents.__name__.replace(\"_\", \" \").title() if t is None else t\n \n@@ -648,7 +649,7 @@ def wrapper(*args, **kwargs) -> rx.Component:\n                                 *links,\n                                 class_name=\"flex flex-row gap-2 mt-8 lg:mt-10 mb-6 lg:mb-12\",\n                             ),\n-                            docpage_footer(path=path.rstrip(\"/\")),\n+                            docpage_footer(path=path.rstrip(\"/\"), github_path=github_path.rstrip(\"/\")),\n                             class_name=\"lg:mt-0 mt-6 px-4 xl:px-20 h-screen bg-slate-1\",\n                         ),\n                         class_name=\"w-full bg-slate-1 h-full mx-auto max-w-2xl \"\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 1524,
+  "pr_url": "https://github.com/reflex-dev/reflex-web/pull/1524",
+  "repo": "reflex-dev/reflex-web",
+  "reviews": [
+    {
+      "body": "## Greptile Summary\n\nThis PR fixes an important UX issue with the 'Edit this page' links in the documentation. The core problem was that these links weren't correctly pointing to source files on GitHub because of path handling differences between the website's URL structure and GitHub's file structure.\n\nThe changes introduce:\n1. A new `get_github_path()` function that preserves underscores in file paths (unlike `get_path()` which converts them to hyphens)\n2. Updates to the docpage template to use separate paths for website navigation and GitHub edit links\n\nThis separation is crucial because the documentation files are stored in a different directory structure (/docs) in the repository compared to how they're served on the website.\n\nPR Description Notes:\n- The PR description is currently a placeholder and should be updated with proper details\n\n## Confidence score: 5/5\n\n1. This PR is very safe to merge as it only affects documentation page links and doesn't touch any core functionality\n2. The changes are well-isolated, straightforward, and fix a clear UX issue without introducing risk\n3. Key files to review:\n   - pcweb/route.py\n   - pcweb/templates/docpage/docpage.py\n\n<sub>2 files reviewed, no comments</sub>\n<sub>[Edit PR Review Bot Settings](https://app.greptile.com/review/github) | [Greptile](https://greptile.com?utm_source=greptile_expert&utm_medium=github&utm_campaign=code_reviews&utm_content=reflex-web_1524)</sub>",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_01",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-07-17T15:09:37Z",
+      "user": "greptile-apps[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-17T15:08:58Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-17T15:08:59Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-17T15:09:01Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_03",
+      "message": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add '(aside)' to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n"
+    },
+    {
+      "actor": "LineIndent",
+      "commit_id": null,
+      "created_at": "2025-07-17T15:09:57Z",
+      "event": "mentioned",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "LineIndent",
+      "commit_id": null,
+      "created_at": "2025-07-17T15:09:57Z",
+      "event": "subscribed",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "LineIndent",
+      "commit_id": null,
+      "created_at": "2025-07-17T17:57:22Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_06",
+      "message": "It still generates URLs with hyphens rather than the actual file path. You need to trace the origin of where the url is being passed from and maybe either add new method arguments or handle it in some way. You're accessing the url to late in the URL-building process"
+    },
+    {
+      "actor": "LineIndent",
+      "commit_id": null,
+      "created_at": "2025-07-24T04:13:19Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "LineIndent",
+      "commit_id": null,
+      "created_at": "2025-07-24T04:13:24Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "032802d258568c950826b747a1adacbaefbb5013",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_09",
+      "message": "Fix 'Edit this page' link to preserve original file paths for GitHub URLs\n\n- Add get_github_path() function to preserve underscores in file paths\n- Update docpage_footer() to use original file path for GitHub links\n- Maintain existing get_path() transformation for web URLs\n- Fixes issue where underscore-to-hyphen transformation caused 404s on GitHub\n\nCo-Authored-By: ahmad@reflex.dev <pourhakimi@pm.me>"
+    },
+    {
+      "actor": "Ahmad Hakim",
+      "commit_id": "c8d2ec1801d2fae96c96816966f0f270a4b2bce4",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_10",
+      "message": "Merge branch 'main' into devin/1752764199-fix-edit-page-link"
+    },
+    {
+      "actor": null,
+      "commit_id": "032802d258568c950826b747a1adacbaefbb5013",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_11",
+      "message": null
+    }
+  ]
+}

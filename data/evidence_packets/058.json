@@ -1,0 +1,247 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "058",
+  "ci": [],
+  "comments": [
+    {
+      "body": "test PR",
+      "created_at": "2025-07-04T02:28:22Z",
+      "evidence_id": "COMMENT_01",
+      "user": "v-atulyadav",
+      "user_type": "User"
+    }
+  ],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan",
+      "observed_at": null,
+      "sha": "06ac4473bbe255babe3cd5a1fccd50d41326ece3"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_02",
+      "message": "Fix ZPAEvent parser pair_delimiter from space to comma\n\nCo-authored-by: v-dvedak <103933805+v-dvedak@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "0813fc100677142e05c78f2ee476b5ac64f32d3b"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "**Bug description**\nFor the ZPAEvent parser installed by the Zscaler Private Access solution in the Microsoft Sentinel content hub, if the pair_delimiter parameter passed to parse-kv() in the with clause is set to ' ' (half-width space), parsing will not work properly if the value contains a half-width space.\nHowever, when ',' (colon) is specified for the same parameter, parsing was successful.\n\n**How to reproduce**\nPlease see the screenshot below.\n※When ' ' (half-width space) is specified for the pair_delimiter parameter\n\n<!-- Failed to upload \"zpaevent_beforefix.png\" -->\n\n※When ',' (colon) is specified for the pair_delimiter parameter\n\n<!-- Failed to upload \"zpaevent_afterfix.png\" -->\n\nFrom the above, please tell me why the pair_delimiter parameter must be a half-width space.\nAlso, if this is unexpected behavior, could you change the default value of the ZPAEvent parser to specify a colon for the same parameter?\n\n**Additional context**\nIf you need any more information, please let us know what you need.",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 12464,
+      "state": "closed",
+      "title": "ZPAEvent parse",
+      "url": "https://github.com/Azure/Azure-Sentinel/issues/12464"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "master",
+    "base_sha": "61644f164d55c18a8fc45b42843275b4a0d20bb9",
+    "body": "The ZPAEvent parser was failing to parse log entries correctly when field values contained spaces. The issue was caused by using a space character (' ') as the `pair_delimiter` parameter in the `parse-kv()` function.\n\n## Problem\nWhen `parse-kv()` uses a space as the pair delimiter, it splits key-value pairs on every space character. This breaks when field values contain spaces, such as:\n- \"ZPA LSS Client\" \n- \"Allow Internal Application Group\"\n- \"Audit Logs logs from ZPA to srv-sentinel-000\"\n\nThe parser would incorrectly treat parts of these values as separate key-value pairs, causing parsing failures.\n\n## Solution\nChanged the `pair_delimiter` parameter from `' '` (space) to `','` (comma) in the ZPAEvent parser. This allows the parser to correctly split key-value pairs only on commas, while preserving spaces within field values.\n\n**Change made:**\n```diff\n- ) with (pair_delimiter=' ', kv_delimiter=':', quote='\"')\n+ ) with (pair_delimiter=',', kv_delimiter=':', quote='\"')\n```\n\n## Impact\n- Resolves parsing failures for ZPA log entries with spaces in field values\n- Maintains full compatibility with existing analytic rules that use the ZPAEvent parser\n- No breaking changes to the parser interface or output schema\n\n## Validation\n- Confirmed the change matches the working solution described in the issue\n- Verified KQL syntax is correct\n- Validated that existing analytic rules continue to reference the parser correctly\n\nFixes #12464.\n\n<!-- START COPILOT CODING AGENT TIPS -->\n---\n\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+    "closed_at": "2025-07-04T02:28:22Z",
+    "created_at": "2025-07-03T12:01:08Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-12464",
+    "head_sha": "0813fc100677142e05c78f2ee476b5ac64f32d3b",
+    "merged_at": null,
+    "state": "closed",
+    "title": "Fix ZPAEvent parser pair_delimiter to handle values with spaces"
+  },
+  "pr_diff": {
+    "content": "diff --git a/Solutions/Zscaler Private Access (ZPA)/Parsers/ZPAEvent.yaml b/Solutions/Zscaler Private Access (ZPA)/Parsers/ZPAEvent.yaml\nindex d0003bbf011..a5b709f25f8 100644\n--- a/Solutions/Zscaler Private Access (ZPA)/Parsers/ZPAEvent.yaml\t\n+++ b/Solutions/Zscaler Private Access (ZPA)/Parsers/ZPAEvent.yaml\t\n@@ -10,7 +10,7 @@ FunctionQuery: |\n     ZPA_CL\n     | extend EventVendor=\"Zscaler\",\n             EventProduct=\"Private Access\"\n-    | parse-kv Message as (LogTimestamp:string, Customer:string, NetworkSessionId:string, ConnectionID:string, NetworkProtocol:string, DoubleEncryption:string, SrcIpAddr:string, SrcNatIpAddr:string, SrcGeoLatitude:string, SrcGeoLongitude:string, SrcGeoCountry:string, ClientZEN:string, NetworkRuleName:string, ConnectorZEN:string, ConnectorIP:string, ConnectorPort:string, SrcDvcHostname:string, Application:string, AppGroup:string, DstDomainHostname:string, DstIpAddr:string, PolicyProcessingTime:string, CAProcessingTime:string, ConnectorZENSetupTime:string, ConnectionSetupTime:string, ServerSetupTime:string, AppLearnTime:string, TimestampConnectionStart:string, TimestampConnectionEnd:string, TimestampCATx:string, TimestampCARx:string, TimestampAppLearnStart:string, TimestampZENFirstRxClient:string, TimestampZENFirstTxClient:string, TimestampZENLastRxClient:string, TimestampZENLastTxClient:string, TimestampConnectorZENSetupComplete:string, TimestampZENFirstRxConnector:string, TimestampZENFirstTxConnector:string, TimestampZENLastRxConnector:string, TimestampZENLastTxConnector:string, ZENBytesRxClient:string, ZENBytesTxClient:string, ZENTotalBytesRxConnector:string, ZENBytesRxConnector:string, ZENTotalBytesTxConnector:string, ZENBytesTxConnector:string, Idp:string, Version:string, ZEN:string, CertificateCN:string, PrivateIP:string, DvcIpAddr:string, Latitude:string, Longitude:string, CountryCode:string, TimestampAuthentication:string, TimestampUnAuthentication:string, DvcHostname:string, SrcDvcOs:string, DvcType:string, TrustedNetworks:string, TrustedNetworksNames:string, SAMLAttributes:string, PosturesHit:string, PosturesMiss:string, ZENLatitude:string, ZENLongitude:string, ZENCountryCode:string, SessionType:string, Connector:string, ConnectorGroup:string, CPUUtilization:string, MemUtilization:string, ServiceCount:string, InterfaceDefRoute:string, DefRouteGW:string, PrimaryDNSResolver:string, HostUpTime:string, ConnectorUpTime:string, NumOfInterfaces:string, BytesRxInterface:string, PacketsRxInterface:string, ErrorsRxInterface:string, DiscardsRxInterface:string, BytesTxInterface:string, PacketsTxInterface:string, ErrorsTxInterface:string, DiscardsTxInterface:string, ModifiedTime:string, CreationTime:string, ModifiedBy:string, RequestID:string, AuditOldValue:string, AuditNewValue:string, AuditOperationType:string, ObjectType:string, ObjectName:string, ObjectID:string, CustomerID:string, Exporter:string, TimestampRequestReceiveStart:string,  TimestampRequestReceiveHeaderFinish:string, TimestampRequestReceiveFinish:string, TimestampRequestTransmitStart:string, TimestampRequestTransmitFinish:string, TimestampResponseReceiveStart:string, TimestampResponseReceiveFinish:string, TimestampResponseTransmitStart:string, TimestampResponseTransmitFinish:string, TotalTimeRequestReceive:string, TotalTimeRequestTransmit:string, TotalTimeResponseReceive:string, TotalTimeResponseTransmit:string, TotalTimeConnectionSetup:string, TotalTimeServerResponse:string, HttpRequestMethod:string, NetworkApplicationProtocol:string, UrlHostname:string, UrlOriginal:string, HttpUserAgentOriginal:string, HttpRequestXff:string, NameID:string, HttpStatusCode:string, HttpRequestBodyBytes:string, HttpResponseBodyBytes:string, SrcPortNumber:string, EventResultDetails:string, CorsToken:string, Origin:string, InternalReason:string, ConnectionStatus:string,  SessionStatus:string, Username:string, User:string, ServicePort:string, ServerPort:string, ApplicationPort:string, ZENTotalBytesRxClient:string, TotalBytesRx:string, ZENTotalBytesTxClient:string, TotalBytesTx:string, ) with (pair_delimiter=' ', kv_delimiter=':', quote='\"')\n+    | parse-kv Message as (LogTimestamp:string, Customer:string, NetworkSessionId:string, ConnectionID:string, NetworkProtocol:string, DoubleEncryption:string, SrcIpAddr:string, SrcNatIpAddr:string, SrcGeoLatitude:string, SrcGeoLongitude:string, SrcGeoCountry:string, ClientZEN:string, NetworkRuleName:string, ConnectorZEN:string, ConnectorIP:string, ConnectorPort:string, SrcDvcHostname:string, Application:string, AppGroup:string, DstDomainHostname:string, DstIpAddr:string, PolicyProcessingTime:string, CAProcessingTime:string, ConnectorZENSetupTime:string, ConnectionSetupTime:string, ServerSetupTime:string, AppLearnTime:string, TimestampConnectionStart:string, TimestampConnectionEnd:string, TimestampCATx:string, TimestampCARx:string, TimestampAppLearnStart:string, TimestampZENFirstRxClient:string, TimestampZENFirstTxClient:string, TimestampZENLastRxClient:string, TimestampZENLastTxClient:string, TimestampConnectorZENSetupComplete:string, TimestampZENFirstRxConnector:string, TimestampZENFirstTxConnector:string, TimestampZENLastRxConnector:string, TimestampZENLastTxConnector:string, ZENBytesRxClient:string, ZENBytesTxClient:string, ZENTotalBytesRxConnector:string, ZENBytesRxConnector:string, ZENTotalBytesTxConnector:string, ZENBytesTxConnector:string, Idp:string, Version:string, ZEN:string, CertificateCN:string, PrivateIP:string, DvcIpAddr:string, Latitude:string, Longitude:string, CountryCode:string, TimestampAuthentication:string, TimestampUnAuthentication:string, DvcHostname:string, SrcDvcOs:string, DvcType:string, TrustedNetworks:string, TrustedNetworksNames:string, SAMLAttributes:string, PosturesHit:string, PosturesMiss:string, ZENLatitude:string, ZENLongitude:string, ZENCountryCode:string, SessionType:string, Connector:string, ConnectorGroup:string, CPUUtilization:string, MemUtilization:string, ServiceCount:string, InterfaceDefRoute:string, DefRouteGW:string, PrimaryDNSResolver:string, HostUpTime:string, ConnectorUpTime:string, NumOfInterfaces:string, BytesRxInterface:string, PacketsRxInterface:string, ErrorsRxInterface:string, DiscardsRxInterface:string, BytesTxInterface:string, PacketsTxInterface:string, ErrorsTxInterface:string, DiscardsTxInterface:string, ModifiedTime:string, CreationTime:string, ModifiedBy:string, RequestID:string, AuditOldValue:string, AuditNewValue:string, AuditOperationType:string, ObjectType:string, ObjectName:string, ObjectID:string, CustomerID:string, Exporter:string, TimestampRequestReceiveStart:string,  TimestampRequestReceiveHeaderFinish:string, TimestampRequestReceiveFinish:string, TimestampRequestTransmitStart:string, TimestampRequestTransmitFinish:string, TimestampResponseReceiveStart:string, TimestampResponseReceiveFinish:string, TimestampResponseTransmitStart:string, TimestampResponseTransmitFinish:string, TotalTimeRequestReceive:string, TotalTimeRequestTransmit:string, TotalTimeResponseReceive:string, TotalTimeResponseTransmit:string, TotalTimeConnectionSetup:string, TotalTimeServerResponse:string, HttpRequestMethod:string, NetworkApplicationProtocol:string, UrlHostname:string, UrlOriginal:string, HttpUserAgentOriginal:string, HttpRequestXff:string, NameID:string, HttpStatusCode:string, HttpRequestBodyBytes:string, HttpResponseBodyBytes:string, SrcPortNumber:string, EventResultDetails:string, CorsToken:string, Origin:string, InternalReason:string, ConnectionStatus:string,  SessionStatus:string, Username:string, User:string, ServicePort:string, ServerPort:string, ApplicationPort:string, ZENTotalBytesRxClient:string, TotalBytesRx:string, ZENTotalBytesTxClient:string, TotalBytesTx:string, ) with (pair_delimiter=',', kv_delimiter=':', quote='\"')\n     | extend\n             EventResult=column_ifexists('InternalReason', column_ifexists('ConnectionStatus', '')),\n             DvcAction=column_ifexists('ConnectionStatus', column_ifexists('SessionStatus', '')),\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 12466,
+  "pr_url": "https://github.com/Azure/Azure-Sentinel/pull/12466",
+  "repo": "Azure/Azure-Sentinel",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-03T12:01:08Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-03T12:01:09Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "v-dvedak",
+      "commit_id": null,
+      "created_at": "2025-07-03T12:01:11Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-03T12:10:46Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-03T12:10:54Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "v-dvedak",
+      "commit_id": null,
+      "created_at": "2025-07-03T12:10:56Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "v-atulyadav",
+      "commit_id": null,
+      "created_at": "2025-07-04T02:28:22Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "v-atulyadav",
+      "commit_id": null,
+      "created_at": "2025-07-04T02:28:22Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_08",
+      "message": "test PR"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "06ac4473bbe255babe3cd5a1fccd50d41326ece3",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_09",
+      "message": "Initial plan"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "0813fc100677142e05c78f2ee476b5ac64f32d3b",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_10",
+      "message": "Fix ZPAEvent parser pair_delimiter from space to comma\n\nCo-authored-by: v-dvedak <103933805+v-dvedak@users.noreply.github.com>"
+    }
+  ]
+}

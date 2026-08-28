@@ -1,0 +1,31 @@
+repo: bespokelabsai/curator
+pr: 305
+state: base
+source_sha: 69abd36ba209b1099a23120216e882444104a8c0
+reconstructed_sha: 69abd36ba209b1099a23120216e882444104a8c0
+reconstruction_mode: commit
+command: uv run --python 3.11 --with-editable . --with pytest pytest -q "%AIDEV_RESEARCH_ROOT%\data\execution_tests\bespokelabsai__curator_305\test_type_annotated_parse.py"
+cwd: D:\Code Projects\Algoverse\aidev_execution_workspace\worktrees\bespokelabsai__curator\pr_305\base
+started_at: 2026-08-27T14:59:07.279371+00:00
+runtime_seconds: 13.097
+exit_code: 0
+timed_out: False
+
+Using CPython 3.11.9 interpreter at: C:\Users\perso\AppData\Local\Programs\Python\Python311\python.exe
+Creating virtual environment at: D:\Code Projects\Algoverse\aidev_execution_workspace\environments\bespokelabsai__curator_305\base
+warning: No `requires-python` value found in the workspace. Defaulting to `>=3.11`.
+   Building bespokelabs-curator @ file:///D:/Code%20Projects/Algoverse/aidev_execution_workspace/worktrees/bespokelabsai__curator/pr_305/base
+      Built bespokelabs-curator @ file:///D:/Code%20Projects/Algoverse/aidev_execution_workspace/worktrees/bespokelabsai__curator/pr_305/base
+Installed 85 packages in 936ms
+.                                                                        [100%]
+============================== warnings summary ===============================
+..\..\..\..\dependency_cache\uv\archive-v0\GyPB4xalhmtJvPkH\Lib\site-packages\litellm\proxy\_types.py:1418
+  D:\Code Projects\Algoverse\aidev_execution_workspace\dependency_cache\uv\archive-v0\GyPB4xalhmtJvPkH\Lib\site-packages\litellm\proxy\_types.py:1418: PydanticDeprecatedSince20: Support for class-based `config` is deprecated, use ConfigDict instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.13/migration/
+    class UserAPIKeyAuth(
+
+..\..\..\..\dependency_cache\uv\archive-v0\GyPB4xalhmtJvPkH\Lib\site-packages\litellm\utils.py:145
+  D:\Code Projects\Algoverse\aidev_execution_workspace\dependency_cache\uv\archive-v0\GyPB4xalhmtJvPkH\Lib\site-packages\litellm\utils.py:145: DeprecationWarning: open_text is deprecated. Use files() instead. Refer to https://importlib-resources.readthedocs.io/en/latest/using.html#migrating-from-legacy for migration advice.
+    with resources.open_text(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1 passed, 2 warnings in 7.83s

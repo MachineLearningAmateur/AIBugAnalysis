@@ -1,0 +1,565 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "094",
+  "ci": [],
+  "comments": [
+    {
+      "body": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n",
+      "created_at": "2025-02-09T07:58:31Z",
+      "evidence_id": "COMMENT_01",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "commits": [
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_01",
+      "message": "feat: UI improvements\n\n- Add hover behavior to project menu\n- Add new project submenu with carat icon\n- Update IDE name in right-click menu\n- Comment out ResizeHandles drag functionality\n- Add chat state check to prevent reordering\n\nCo-Authored-By: daniel@onlook.dev <daniel@onlook.dev>",
+      "observed_at": null,
+      "sha": "cedc1bdb48218af0be7dbce326ffc54025597efc"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_02",
+      "message": "Merge remote-tracking branch 'origin/main' into devin/1739082400-ui-improvements-fixes",
+      "observed_at": null,
+      "sha": "c1ac5dc542b2df58505ef875735159ce327a166f"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_03",
+      "message": "fix: UI improvements based on feedback\n\n- Fixed IDE type to check user preferences\n- Added menu close delay for diagonal cursor movement\n- Implemented correct routing to create/import project pages\n- Hidden corner handle circles while keeping radius control\n- Added functionality to stop initial project when navigating\n\nCo-Authored-By: daniel@onlook.dev <daniel@onlook.dev>",
+      "observed_at": null,
+      "sha": "86e0752f24f4f00dac225a1e24346328e5a6f255"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_04",
+      "message": "fix: UI improvements based on feedback\n\n- Fixed React hooks placement in RightClickMenu\n- Extracted shared navigation logic in ProjectSelect\n- Using existing ProjectTabs instead of new routes\n- Added explicit null check for instance\n\nCo-Authored-By: daniel@onlook.dev <daniel@onlook.dev>",
+      "observed_at": null,
+      "sha": "1e2a6de1b8706a6b54e2e0938800696cb7a60ab2"
+    },
+    {
+      "author": "drfarrell",
+      "committer": "drfarrell",
+      "evidence_id": "COMMIT_05",
+      "message": "improved styling of menu and right-click functionality",
+      "observed_at": null,
+      "sha": "3650b9e6d1e5d75ee2553046179c86bec926514e"
+    },
+    {
+      "author": "Kitenite",
+      "committer": "Kitenite",
+      "evidence_id": "COMMIT_06",
+      "message": "Restore resizeHandles",
+      "observed_at": null,
+      "sha": "e42a41e1824523270749a66448745931dee2ccac"
+    },
+    {
+      "author": "Kitenite",
+      "committer": "Kitenite",
+      "evidence_id": "COMMIT_07",
+      "message": "Clean up",
+      "observed_at": null,
+      "sha": "7dd4c8c713426df7024b6c84a1585850231cf293"
+    },
+    {
+      "author": "Kitenite",
+      "committer": "Kitenite",
+      "evidence_id": "COMMIT_08",
+      "message": "Clean up",
+      "observed_at": null,
+      "sha": "bd6f1ff4d73cf258bfde542568f31f56365a548a"
+    },
+    {
+      "author": "Kitenite",
+      "committer": "Kitenite",
+      "evidence_id": "COMMIT_09",
+      "message": "Use Cursor by default",
+      "observed_at": null,
+      "sha": "9dada8b9c0777020749fb6c5940921e9e45087e8"
+    },
+    {
+      "author": "Kitenite",
+      "committer": "Kitenite",
+      "evidence_id": "COMMIT_10",
+      "message": "Merge from main",
+      "observed_at": null,
+      "sha": "78e2b43e939e76dfd3cf7bdbf8428d2e15deda65"
+    },
+    {
+      "author": "Kitenite",
+      "committer": "Kitenite",
+      "evidence_id": "COMMIT_11",
+      "message": "Merge from main",
+      "observed_at": null,
+      "sha": "ec31962c6ddca9f59a9e44d4c41f6bac35ce97de"
+    },
+    {
+      "author": "Kitenite",
+      "committer": "Kitenite",
+      "evidence_id": "COMMIT_12",
+      "message": "Handle mouse enter and leave",
+      "observed_at": null,
+      "sha": "e381397ffc18ffcdf6b2add7c68ae48e81085422"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_02"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_03"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_04"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_05"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_06"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_07"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_08"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_09"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_10"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_11"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_19"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_20"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "90355329ac5fb13c8bfa7d7fedcc38c910d5df8c",
+    "body": "UI improvements and fixes based on feedback:\n\n- Fixed React hooks placement in RightClickMenu (moved to component level)\n- Extracted shared navigation logic in ProjectSelect to handleNavigateToProject\n- Using existing ProjectTabs.IMPORT_PROJECT instead of new routes\n- Added explicit null check for instance in right-click menu\n- Added menu close delay (200ms) for diagonal cursor movement\n- Hidden corner handle circles while keeping radius control\n- Added functionality to stop initial project when navigating\n\nLink to Devin run: https://app.devin.ai/sessions/92189918381744b19e671f019e01d846\nRequested by: daniel@onlook.dev",
+    "closed_at": "2025-02-10T01:31:30Z",
+    "created_at": "2025-02-09T07:58:28Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "devin/1739082400-ui-improvements-fixes",
+    "head_sha": "e381397ffc18ffcdf6b2add7c68ae48e81085422",
+    "merged_at": "2025-02-10T01:31:30Z",
+    "state": "closed",
+    "title": "fix: UI improvements based on feedback"
+  },
+  "pr_diff": {
+    "content": "diff --git a/apps/studio/electron/main/code/index.ts b/apps/studio/electron/main/code/index.ts\nindex 2757e47115..70546c6b32 100644\n--- a/apps/studio/electron/main/code/index.ts\n+++ b/apps/studio/electron/main/code/index.ts\n@@ -1,6 +1,6 @@\n import type { CodeDiff } from '@onlook/models/code';\n import type { TemplateNode } from '@onlook/models/element';\n-import { IdeType } from '@onlook/models/ide';\n+import { DEFAULT_IDE, IdeType } from '@onlook/models/ide';\n import { dialog, shell } from 'electron';\n import { GENERATE_CODE_OPTIONS } from '../run/helpers';\n import { PersistentStorage } from '../storage';\n@@ -79,7 +79,7 @@ export async function writeCode(codeDiffs: CodeDiff[]): Promise<boolean> {\n \n function getIdeFromUserSettings(): IDE {\n     const userSettings = PersistentStorage.USER_SETTINGS.read() || {};\n-    return IDE.fromType(userSettings.ideType || IdeType.VS_CODE);\n+    return IDE.fromType(userSettings.ideType || DEFAULT_IDE);\n }\n \n export function openInIde(templateNode: TemplateNode) {\ndiff --git a/apps/studio/src/lib/editor/engine/move/index.ts b/apps/studio/src/lib/editor/engine/move/index.ts\nindex b66ec71869..cd7d5eaef6 100644\n--- a/apps/studio/src/lib/editor/engine/move/index.ts\n+++ b/apps/studio/src/lib/editor/engine/move/index.ts\n@@ -16,6 +16,9 @@ export class MoveManager {\n     }\n \n     async start(el: DomElement, position: ElementPosition, webview: Electron.WebviewTag) {\n+        if (this.editorEngine.chat.isWaiting) {\n+            return;\n+        }\n         if (!this.editorEngine.elements.selected.some((selected) => selected.domId === el.domId)) {\n             console.warn('Element not selected, cannot start drag');\n             return;\ndiff --git a/apps/studio/src/routes/editor/RightClickMenu/index.tsx b/apps/studio/src/routes/editor/RightClickMenu/index.tsx\nindex 9defb61b72..c37c99abaf 100644\n--- a/apps/studio/src/routes/editor/RightClickMenu/index.tsx\n+++ b/apps/studio/src/routes/editor/RightClickMenu/index.tsx\n@@ -1,6 +1,9 @@\n-import { useEditorEngine } from '@/components/Context';\n+import { useEditorEngine, useUserManager } from '@/components/Context';\n import { EditorTabValue } from '@/lib/models';\n+import { invokeMainChannel } from '@/lib/utils';\n+import { MainChannels } from '@onlook/models/constants';\n import type { DomElement } from '@onlook/models/element';\n+import { DEFAULT_IDE, IdeType } from '@onlook/models/ide';\n import {\n     ContextMenu,\n     ContextMenuContent,\n@@ -14,6 +17,7 @@ import { cn } from '@onlook/ui/utils';\n import { observer } from 'mobx-react-lite';\n import { useEffect, useState } from 'react';\n import { Hotkey } from '/common/hotkeys';\n+import { IDE } from '/common/ide';\n \n interface RightClickMenuProps {\n     children: React.ReactNode;\n@@ -31,6 +35,18 @@ interface MenuItem {\n \n export const RightClickMenu = observer(({ children }: RightClickMenuProps) => {\n     const editorEngine = useEditorEngine();\n+    const userManager = useUserManager();\n+    const [ide, setIde] = useState<IDE>(IDE.fromType(DEFAULT_IDE));\n+\n+    useEffect(() => {\n+        async function getIdeType() {\n+            const settings = await invokeMainChannel(MainChannels.GET_USER_SETTINGS);\n+            const ideType = (settings as { ideType?: IdeType })?.ideType || DEFAULT_IDE;\n+            setIde(IDE.fromType(ideType));\n+        }\n+        getIdeType();\n+    }, [userManager.user]);\n+\n     const [menuItems, setMenuItems] = useState<MenuItem[][]>([]);\n \n     useEffect(() => {\n@@ -149,14 +165,15 @@ export const RightClickMenu = observer(({ children }: RightClickMenuProps) => {\n             instance = element.instanceId;\n             root = element.oid;\n         }\n+\n         const UPDATED_TOOL_ITEMS: MenuItem[] = [\n-            instance && {\n+            instance !== null && {\n                 label: 'View instance code',\n                 action: () => viewSource(instance),\n                 icon: <Icons.ComponentInstance className=\"mr-2 h-4 w-4\" />,\n             },\n             {\n-                label: `View ${instance ? 'component' : 'element'} code`,\n+                label: `View ${instance ? 'component' : 'element'} in ${ide.displayName}`,\n                 disabled: !root,\n                 action: () => viewSource(root),\n                 icon: instance ? (\ndiff --git a/apps/studio/src/routes/editor/TopBar/OpenCode/index.tsx b/apps/studio/src/routes/editor/TopBar/OpenCode/index.tsx\nindex ad3a0aa0b3..b6d4660071 100644\n--- a/apps/studio/src/routes/editor/TopBar/OpenCode/index.tsx\n+++ b/apps/studio/src/routes/editor/TopBar/OpenCode/index.tsx\n@@ -2,7 +2,7 @@ import { useEditorEngine, useProjectsManager, useUserManager } from '@/component\n import { invokeMainChannel } from '@/lib/utils';\n import { MainChannels } from '@onlook/models/constants';\n import type { DomElement } from '@onlook/models/element';\n-import { IdeType } from '@onlook/models/ide';\n+import { DEFAULT_IDE } from '@onlook/models/ide';\n import type { UserSettings } from '@onlook/models/settings';\n import {\n     DropdownMenu,\n@@ -26,7 +26,7 @@ const OpenCode = observer(() => {\n     const [folderPath, setFolder] = useState<string | null>(null);\n     const [instance, setInstance] = useState<string | null>(null);\n     const [root, setRoot] = useState<string | null>(null);\n-    const [ide, setIde] = useState<IDE>(IDE.VS_CODE);\n+    const [ide, setIde] = useState<IDE>(IDE.fromType(DEFAULT_IDE));\n     const [isDropdownOpen, setIsDropdownOpen] = useState(false);\n     const [isFolderHovered, setIsFolderHovered] = useState(false);\n     const [scopeDropdownIcon, animateDropdownIcon] = useAnimate();\n@@ -43,7 +43,7 @@ const OpenCode = observer(() => {\n     useEffect(() => {\n         invokeMainChannel(MainChannels.GET_USER_SETTINGS).then((res) => {\n             const settings: UserSettings = res as UserSettings;\n-            setIde(IDE.fromType(settings.ideType || IdeType.VS_CODE));\n+            setIde(IDE.fromType(settings.ideType || DEFAULT_IDE));\n         });\n     }, []);\n \ndiff --git a/apps/studio/src/routes/editor/TopBar/ProjectSelect/index.tsx b/apps/studio/src/routes/editor/TopBar/ProjectSelect/index.tsx\nindex 0db26f0fc0..5fd0ffd958 100644\n--- a/apps/studio/src/routes/editor/TopBar/ProjectSelect/index.tsx\n+++ b/apps/studio/src/routes/editor/TopBar/ProjectSelect/index.tsx\n@@ -1,30 +1,35 @@\n import { useEditorEngine, useProjectsManager, useRouteManager } from '@/components/Context';\n+import { ProjectTabs } from '@/lib/projects';\n import { Route } from '@/lib/routes';\n import { invokeMainChannel } from '@/lib/utils';\n import ProjectSettingsModal from '@/routes/projects/ProjectSettingsModal';\n import { MainChannels } from '@onlook/models/constants';\n import { Button } from '@onlook/ui/button';\n-import { Dialog, DialogContent, DialogTrigger } from '@onlook/ui/dialog';\n+import { Dialog, DialogTrigger } from '@onlook/ui/dialog';\n import {\n     DropdownMenu,\n     DropdownMenuContent,\n     DropdownMenuItem,\n     DropdownMenuSeparator,\n+    DropdownMenuSub,\n+    DropdownMenuSubContent,\n+    DropdownMenuSubTrigger,\n     DropdownMenuTrigger,\n } from '@onlook/ui/dropdown-menu';\n import { Icons } from '@onlook/ui/icons';\n+import { cn } from '@onlook/ui/utils';\n import { observer } from 'mobx-react-lite';\n-import { useState } from 'react';\n-import PricingPage from '../Profile/PricingPage';\n+import { useRef, useState } from 'react';\n \n const ProjectBreadcrumb = observer(() => {\n     const editorEngine = useEditorEngine();\n     const projectsManager = useProjectsManager();\n     const routeManager = useRouteManager();\n     const [isSettingsOpen, setIsSettingsOpen] = useState(false);\n-    const [isDropdownOpen, setIsDropdownOpen] = useState(false);\n+    const [isOpen, setIsOpen] = useState(false);\n+    const closeTimeoutRef = useRef<Timer>();\n \n-    async function handleReturn() {\n+    async function handleNavigateToProject(tab?: ProjectTabs) {\n         try {\n             await saveScreenshot();\n         } catch (error) {\n@@ -32,10 +37,17 @@ const ProjectBreadcrumb = observer(() => {\n         }\n         setTimeout(() => {\n             projectsManager.project = null;\n+            if (tab) {\n+                projectsManager.projectsTab = tab;\n+            }\n             routeManager.route = Route.PROJECTS;\n         }, 100);\n     }\n \n+    async function handleReturn() {\n+        handleNavigateToProject();\n+    }\n+\n     const handleOpenProjectFolder = () => {\n         const project = projectsManager.project;\n         if (project && project.folderPath) {\n@@ -69,10 +81,16 @@ const ProjectBreadcrumb = observer(() => {\n                 onOpenChange={(open) => (editorEngine.isPlansOpen = open)}\n             >\n                 <div className=\"mx-2 flex flex-row items-center text-small gap-2\">\n-                    <DropdownMenu open={isDropdownOpen} onOpenChange={setIsDropdownOpen}>\n+                    <DropdownMenu open={isOpen} onOpenChange={setIsOpen}>\n                         <DropdownMenuTrigger asChild>\n                             <Button\n                                 variant={'ghost'}\n+                                onMouseEnter={() => {\n+                                    if (closeTimeoutRef.current) {\n+                                        clearTimeout(closeTimeoutRef.current);\n+                                    }\n+                                    setIsOpen(true);\n+                                }}\n                                 className=\"mx-0 px-0 gap-2 text-foreground-onlook text-small hover:text-foreground-active hover:bg-transparent\"\n                             >\n                                 <Icons.OnlookLogo className=\"w-6 h-6 hidden md:block\" />\n@@ -82,7 +100,20 @@ const ProjectBreadcrumb = observer(() => {\n                                 <Icons.ChevronDown className=\"transition-all rotate-0 group-data-[state=open]:-rotate-180 duration-200 ease-in-out text-foreground-onlook \" />\n                             </Button>\n                         </DropdownMenuTrigger>\n-                        <DropdownMenuContent align=\"start\" className=\"w-48\">\n+                        <DropdownMenuContent\n+                            align=\"start\"\n+                            className=\"w-48\"\n+                            onMouseEnter={() => {\n+                                if (closeTimeoutRef.current) {\n+                                    clearTimeout(closeTimeoutRef.current);\n+                                }\n+                            }}\n+                            onMouseLeave={() => {\n+                                closeTimeoutRef.current = setTimeout(() => {\n+                                    setIsOpen(false);\n+                                }, 300);\n+                            }}\n+                        >\n                             <DropdownMenuItem onClick={handleReturn}>\n                                 <div className=\"flex row center items-center group\">\n                                     <Icons.Tokens className=\"mr-2 group-hover:rotate-12 transition-transform\" />\n@@ -90,22 +121,48 @@ const ProjectBreadcrumb = observer(() => {\n                                 </div>\n                             </DropdownMenuItem>\n                             <DropdownMenuSeparator />\n+                            <DropdownMenuSub>\n+                                <DropdownMenuSubTrigger>New Project</DropdownMenuSubTrigger>\n+                                <DropdownMenuSubContent>\n+                                    <DropdownMenuItem\n+                                        onClick={() =>\n+                                            handleNavigateToProject(ProjectTabs.PROMPT_CREATE)\n+                                        }\n+                                        className={cn(\n+                                            'focus:bg-blue-100 focus:text-blue-900',\n+                                            'hover:bg-blue-100 hover:text-blue-900',\n+                                            'dark:focus:bg-blue-900 dark:focus:text-blue-100',\n+                                            'dark:hover:bg-blue-900 dark:hover:text-blue-100',\n+                                        )}\n+                                    >\n+                                        <Icons.FilePlus className=\"mr-2 h-4 w-4\" />\n+                                        Start from scratch\n+                                    </DropdownMenuItem>\n+                                    <DropdownMenuItem\n+                                        onClick={() =>\n+                                            handleNavigateToProject(ProjectTabs.IMPORT_PROJECT)\n+                                        }\n+                                        className={cn(\n+                                            'focus:bg-teal-100 focus:text-teal-900',\n+                                            'hover:bg-teal-100 hover:text-teal-900',\n+                                            'dark:focus:bg-teal-900 dark:focus:text-teal-100',\n+                                            'dark:hover:bg-teal-900 dark:hover:text-teal-100',\n+                                        )}\n+                                    >\n+                                        <Icons.Download className=\"mr-2 h-4 w-4\" />\n+                                        Import a project\n+                                    </DropdownMenuItem>\n+                                </DropdownMenuSubContent>\n+                            </DropdownMenuSub>\n+                            <DropdownMenuSeparator />\n                             <DropdownMenuItem onClick={handleOpenProjectFolder}>\n-                                Open folder\n+                                Open project folder\n                             </DropdownMenuItem>\n-                            <DropdownMenuItem\n-                                onClick={() => {\n-                                    setIsSettingsOpen(true);\n-                                    setIsDropdownOpen(false);\n-                                    editorEngine.isPlansOpen = false;\n-                                }}\n-                            >\n+                            <DropdownMenuItem onClick={() => setIsSettingsOpen(true)}>\n                                 Settings\n                             </DropdownMenuItem>\n                             <DialogTrigger asChild>\n-                                <DropdownMenuItem onClick={() => setIsSettingsOpen(false)}>\n-                                    Subscriptions\n-                                </DropdownMenuItem>\n+                                <DropdownMenuItem>Subscriptions</DropdownMenuItem>\n                             </DialogTrigger>\n                             <DropdownMenuItem\n                                 onClick={() => window.open('https://onlook.com', '_blank')}\n@@ -115,15 +172,12 @@ const ProjectBreadcrumb = observer(() => {\n                         </DropdownMenuContent>\n                     </DropdownMenu>\n                 </div>\n-                <DialogContent className=\"w-screen h-screen max-w-none m-0 p-0 rounded-none\">\n-                    <PricingPage />\n-                </DialogContent>\n+                <ProjectSettingsModal\n+                    project={projectsManager.project}\n+                    open={isSettingsOpen}\n+                    onOpenChange={setIsSettingsOpen}\n+                />\n             </Dialog>\n-            <ProjectSettingsModal\n-                project={projectsManager.project}\n-                open={isSettingsOpen}\n-                onOpenChange={setIsSettingsOpen}\n-            />\n         </>\n     );\n });\ndiff --git a/apps/studio/src/routes/projects/SettingsTab/index.tsx b/apps/studio/src/routes/projects/SettingsTab/index.tsx\nindex 9fe72b20c4..8b75792810 100644\n--- a/apps/studio/src/routes/projects/SettingsTab/index.tsx\n+++ b/apps/studio/src/routes/projects/SettingsTab/index.tsx\n@@ -2,7 +2,7 @@ import { useProjectsManager, useUserManager } from '@/components/Context';\n import { ProjectTabs } from '@/lib/projects';\n import { invokeMainChannel } from '@/lib/utils';\n import { MainChannels } from '@onlook/models/constants';\n-import { IdeType } from '@onlook/models/ide';\n+import { DEFAULT_IDE } from '@onlook/models/ide';\n import type { UserSettings } from '@onlook/models/settings';\n import { Button } from '@onlook/ui/button';\n import {\n@@ -21,7 +21,7 @@ const SettingsTab = observer(() => {\n     const userManager = useUserManager();\n     const projectsManager = useProjectsManager();\n     const [isAnalyticsEnabled, setIsAnalyticsEnabled] = useState(false);\n-    const [ide, setIde] = useState<IDE>(IDE.VS_CODE);\n+    const [ide, setIde] = useState<IDE>(IDE.fromType(DEFAULT_IDE));\n     const [shouldWarnDelete, setShouldWarnDelete] = useState(true);\n \n     const IDEIcon = Icons[ide.icon];\n@@ -29,7 +29,7 @@ const SettingsTab = observer(() => {\n     useEffect(() => {\n         invokeMainChannel(MainChannels.GET_USER_SETTINGS).then((res) => {\n             const settings: UserSettings = res as UserSettings;\n-            setIde(IDE.fromType(settings.ideType || IdeType.VS_CODE));\n+            setIde(IDE.fromType(settings.ideType || DEFAULT_IDE));\n             setIsAnalyticsEnabled(settings.enableAnalytics || false);\n             setShouldWarnDelete(settings.shouldWarnDelete ?? true);\n         });\ndiff --git a/bun.lockb b/bun.lockb\nindex 3faf1daec0..a249af433f 100755\nBinary files a/bun.lockb and b/bun.lockb differ\ndiff --git a/packages/models/src/ide/index.ts b/packages/models/src/ide/index.ts\nindex dcd8707d29..bca4bd90f1 100644\n--- a/packages/models/src/ide/index.ts\n+++ b/packages/models/src/ide/index.ts\n@@ -4,3 +4,5 @@ export enum IdeType {\n     ZED = 'Zed',\n     WINDSURF = 'Windsurf',\n }\n+\n+export const DEFAULT_IDE = IdeType.CURSOR;\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 1305,
+  "pr_url": "https://github.com/onlook-dev/onlook/pull/1305",
+  "repo": "onlook-dev/onlook",
+  "reviews": [
+    {
+      "body": "logic: Disabling drag functionality without providing an alternative could break expected user interactions. Consider adding a TODO comment with timeline for re-implementation or clarify if this is permanent.",
+      "commit_id": "e381397ffc18ffcdf6b2add7c68ae48e81085422",
+      "created_at": "2025-02-09T07:59:02Z",
+      "diff_hunk": "@@ -293,85 +285,14 @@ export const ResizeHandles: React.FC<ResizeHandlesProps> = ({\n         }\n     };\n \n+    // Temporarily disabled drag functionality while preserving double-click\n     const handleMouseDownDimensions = (\n         startEvent: React.MouseEvent,\n         position: ResizeHandlePosition,\n         styles: Record<string, string>,\n     ) => {\n-        startEvent.preventDefault();\n-        startEvent.stopPropagation();\n-\n-        editorEngine.history.startTransaction();\n-        const startX = startEvent.clientX;\n-        const startY = startEvent.clientY;\n-        const startDimensions = {\n-            width: parseFloat(styles.width),\n-            height: parseFloat(styles.height),\n-        };\n-\n-        const captureOverlay = createCaptureOverlay(startEvent);\n-\n-        const onMouseMove = (moveEvent: MouseEvent) => {\n-            moveEvent.preventDefault();\n-            moveEvent.stopPropagation();\n-\n-            const deltaX = moveEvent.clientX - startX;\n-            const deltaY = moveEvent.clientY - startY;\n-            const adjustedDelta = {\n-                x: adaptValueToCanvas(deltaX, true),\n-                y: adaptValueToCanvas(deltaY, true),\n-            };\n-\n-            const newElementDimensions = calculateNewElementDimensions(\n-                position,\n-                startDimensions,\n-                adjustedDelta,\n-            );\n-            const newOverlayDimensions = calculateNewOverlayDimensions(\n-                position,\n-                { width, height },\n-                {\n-                    x: deltaX,\n-                    y: deltaY,\n-                },\n-            );\n-\n-            const widthChanged = newElementDimensions.width !== startDimensions.width;\n-            const heightChanged = newElementDimensions.height !== startDimensions.height;\n-\n-            if (widthChanged && heightChanged) {\n-                updateWidthHeight(\n-                    `${newElementDimensions.width}px`,\n-                    `${newElementDimensions.height}px`,\n-                );\n-                editorEngine.overlay.state.updateClickedRects({\n-                    width: newOverlayDimensions.width,\n-                    height: newOverlayDimensions.height,\n-                });\n-            } else if (widthChanged) {\n-                updateWidth(`${newElementDimensions.width}px`);\n-                editorEngine.overlay.state.updateClickedRects({\n-                    width: newOverlayDimensions.width,\n-                });\n-            } else if (heightChanged) {\n-                updateHeight(`${newElementDimensions.height}px`);\n-                editorEngine.overlay.state.updateClickedRects({\n-                    height: newOverlayDimensions.height,\n-                });\n-            }\n-        };\n-\n-        const onMouseUp = (upEvent: MouseEvent) => {\n-            upEvent.preventDefault();\n-            upEvent.stopPropagation();\n-            document.removeEventListener('mousemove', onMouseMove);\n-            document.removeEventListener('mouseup', onMouseUp);\n-            document.body.removeChild(captureOverlay);\n-            editorEngine.history.commitTransaction();\n-        };\n-\n-        document.addEventListener('mousemove', onMouseMove);\n-        document.addEventListener('mouseup', onMouseUp);\n+        // No-op to disable drag functionality\n+        return;\n     };",
+      "evidence_id": "REVIEW_01",
+      "kind": "inline_review_comment",
+      "path": "apps/studio/src/routes/editor/Canvas/Overlay/ResizeHandles.tsx",
+      "state": null,
+      "submitted_at": null,
+      "user": "greptile-apps[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "logic: useState and useEffect hooks are incorrectly placed inside updateMenuItems function. Move these hooks to the component level to follow React hooks rules.",
+      "commit_id": "e381397ffc18ffcdf6b2add7c68ae48e81085422",
+      "created_at": "2025-02-09T07:59:10Z",
+      "diff_hunk": "@@ -149,14 +152,25 @@ export const RightClickMenu = observer(({ children }: RightClickMenuProps) => {\n             instance = element.instanceId;\n             root = element.oid;\n         }\n+        const [ideType, setIdeType] = useState('IDE');\n+\n+        useEffect(() => {\n+            async function getIdeType() {\n+                const settings = await invokeMainChannel(MainChannels.GET_USER_SETTINGS);\n+                const ideType = (settings as { ideType?: IdeType })?.ideType || IdeType.VS_CODE;\n+                setIdeType(ideType === IdeType.VS_CODE ? 'VS Code' : 'IDE');\n+            }\n+            getIdeType();\n+        }, []);",
+      "evidence_id": "REVIEW_02",
+      "kind": "inline_review_comment",
+      "path": "apps/studio/src/routes/editor/RightClickMenu/index.tsx",
+      "state": null,
+      "submitted_at": null,
+      "user": "greptile-apps[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "style: Duplicate code block for saveScreenshot and route change. Consider extracting to a shared function with route parameter to reduce duplication.\n\n```suggestion\n                                    onClick={() => handleNavigate(Route.NEW_PROJECT)}\n                                >\n                                    Create a new project\n                                </DropdownMenuItem>\n                                <DropdownMenuItem\n                                    onClick={() => handleNavigate(Route.IMPORT_PROJECT)}\n```",
+      "commit_id": "e381397ffc18ffcdf6b2add7c68ae48e81085422",
+      "created_at": "2025-02-09T07:59:29Z",
+      "diff_hunk": "@@ -80,14 +97,59 @@ const ProjectBreadcrumb = observer(() => {\n                             <Icons.ChevronDown className=\"transition-all rotate-0 group-data-[state=open]:-rotate-180 duration-200 ease-in-out text-foreground-onlook \" />\n                         </Button>\n                     </DropdownMenuTrigger>\n-                    <DropdownMenuContent align=\"start\" className=\"w-48\">\n+                    <DropdownMenuContent\n+                        align=\"start\"\n+                        className=\"w-48\"\n+                        onMouseEnter={() => setIsOpen(true)}\n+                        onMouseLeave={handleMouseLeave}\n+                    >\n                         <DropdownMenuItem onClick={handleReturn}>\n                             <div className=\"flex row center items-center group\">\n                                 <Icons.Tokens className=\"mr-2 group-hover:rotate-12 transition-transform\" />\n                                 {'Go to all Projects'}\n                             </div>\n                         </DropdownMenuItem>\n                         <DropdownMenuSeparator />\n+                        <DropdownMenuSub>\n+                            <DropdownMenuSubTrigger>\n+                                <Icons.Plus className=\"mr-2 h-4 w-4\" />\n+                                New Project\n+                                <Icons.ChevronRight className=\"ml-auto h-4 w-4\" />\n+                            </DropdownMenuSubTrigger>\n+                            <DropdownMenuSubContent>\n+                                <DropdownMenuItem\n+                                    onClick={async () => {\n+                                        try {\n+                                            await saveScreenshot();\n+                                        } catch (error) {\n+                                            console.error('Failed to take screenshot:', error);\n+                                        }\n+                                        setTimeout(() => {\n+                                            projectsManager.project = null;\n+                                            routeManager.route = Route.NEW_PROJECT;\n+                                        }, 100);\n+                                    }}\n+                                >\n+                                    Create a new project\n+                                </DropdownMenuItem>\n+                                <DropdownMenuItem\n+                                    onClick={async () => {\n+                                        try {\n+                                            await saveScreenshot();\n+                                        } catch (error) {\n+                                            console.error('Failed to take screenshot:', error);\n+                                        }\n+                                        setTimeout(() => {\n+                                            projectsManager.project = null;\n+                                            routeManager.route = Route.IMPORT_PROJECT;\n+                                        }, 100);\n+                                    }}",
+      "evidence_id": "REVIEW_03",
+      "kind": "inline_review_comment",
+      "path": "apps/studio/src/routes/editor/TopBar/ProjectSelect/index.tsx",
+      "state": null,
+      "submitted_at": null,
+      "user": "greptile-apps[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "\n## PR Summary\n\nThis PR implements UI improvements and fixes based on user feedback, focusing on menu behavior and project creation workflows.\n\n- Added 200ms menu close delay in `ProjectSelect/index.tsx` to improve diagonal cursor movement between menu items\n- Added new routes `NEW_PROJECT` and `IMPORT_PROJECT` in `routes/index.ts` for improved project creation workflow\n- Temporarily disabled resize handle drag functionality in `ResizeHandles.tsx` while preserving double-click behavior\n- Added dynamic IDE type detection in `RightClickMenu/index.tsx` based on user preferences instead of hardcoding VS Code\n- Added chat waiting state check in `move/index.ts` to prevent drag operations during chat processing\n\n<sub>5 file(s) reviewed, 3 comment(s)</sub>\n<sub>[Edit PR Review Bot Settings](https://app.greptile.com/review/github) | [Greptile](https://greptile.com?utm_source=greptile_expert&utm_medium=github&utm_campaign=code_reviews&utm_content=onlook_1305)</sub>",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_04",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-02-09T07:59:52Z",
+      "user": "greptile-apps[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-09T07:58:31Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_01",
+      "message": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n"
+    },
+    {
+      "actor": "drfarrell",
+      "commit_id": null,
+      "created_at": "2025-02-09T08:32:50Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "Kitenite",
+      "commit_id": null,
+      "created_at": "2025-02-10T01:31:30Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "Kitenite",
+      "commit_id": "1cc7457b2d3cb42302a48659d4f2e9eb375161c4",
+      "created_at": "2025-02-10T01:31:30Z",
+      "event": "merged",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "Kitenite",
+      "commit_id": null,
+      "created_at": "2025-02-10T01:31:33Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "DataDeLaurier",
+      "commit_id": "f4800a64d20eaabde9e3a31f4de6146f3ba00403",
+      "created_at": "2025-04-23T15:09:54Z",
+      "event": "referenced",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "t1c1",
+      "commit_id": "bee65ad96a83cf6474101e548569de1779652447",
+      "created_at": "2025-06-05T20:33:09Z",
+      "event": "referenced",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "cedc1bdb48218af0be7dbce326ffc54025597efc",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_08",
+      "message": "feat: UI improvements\n\n- Add hover behavior to project menu\n- Add new project submenu with carat icon\n- Update IDE name in right-click menu\n- Comment out ResizeHandles drag functionality\n- Add chat state check to prevent reordering\n\nCo-Authored-By: daniel@onlook.dev <daniel@onlook.dev>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "c1ac5dc542b2df58505ef875735159ce327a166f",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_09",
+      "message": "Merge remote-tracking branch 'origin/main' into devin/1739082400-ui-improvements-fixes"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "86e0752f24f4f00dac225a1e24346328e5a6f255",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_10",
+      "message": "fix: UI improvements based on feedback\n\n- Fixed IDE type to check user preferences\n- Added menu close delay for diagonal cursor movement\n- Implemented correct routing to create/import project pages\n- Hidden corner handle circles while keeping radius control\n- Added functionality to stop initial project when navigating\n\nCo-Authored-By: daniel@onlook.dev <daniel@onlook.dev>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "1e2a6de1b8706a6b54e2e0938800696cb7a60ab2",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_11",
+      "message": "fix: UI improvements based on feedback\n\n- Fixed React hooks placement in RightClickMenu\n- Extracted shared navigation logic in ProjectSelect\n- Using existing ProjectTabs instead of new routes\n- Added explicit null check for instance\n\nCo-Authored-By: daniel@onlook.dev <daniel@onlook.dev>"
+    },
+    {
+      "actor": "Daniel R Farrell",
+      "commit_id": "3650b9e6d1e5d75ee2553046179c86bec926514e",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_12",
+      "message": "improved styling of menu and right-click functionality"
+    },
+    {
+      "actor": "Kiet Ho",
+      "commit_id": "e42a41e1824523270749a66448745931dee2ccac",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_13",
+      "message": "Restore resizeHandles"
+    },
+    {
+      "actor": "Kiet Ho",
+      "commit_id": "7dd4c8c713426df7024b6c84a1585850231cf293",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_14",
+      "message": "Clean up"
+    },
+    {
+      "actor": "Kiet Ho",
+      "commit_id": "bd6f1ff4d73cf258bfde542568f31f56365a548a",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_15",
+      "message": "Clean up"
+    },
+    {
+      "actor": "Kiet Ho",
+      "commit_id": "9dada8b9c0777020749fb6c5940921e9e45087e8",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_16",
+      "message": "Use Cursor by default"
+    },
+    {
+      "actor": "Kiet Ho",
+      "commit_id": "78e2b43e939e76dfd3cf7bdbf8428d2e15deda65",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_17",
+      "message": "Merge from main"
+    },
+    {
+      "actor": "Kiet Ho",
+      "commit_id": "ec31962c6ddca9f59a9e44d4c41f6bac35ce97de",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_18",
+      "message": "Merge from main"
+    },
+    {
+      "actor": "Kiet Ho",
+      "commit_id": "e381397ffc18ffcdf6b2add7c68ae48e81085422",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_19",
+      "message": "Handle mouse enter and leave"
+    },
+    {
+      "actor": null,
+      "commit_id": "86e0752f24f4f00dac225a1e24346328e5a6f255",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_20",
+      "message": null
+    }
+  ]
+}

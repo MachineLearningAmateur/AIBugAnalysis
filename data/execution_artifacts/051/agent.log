@@ -1,0 +1,222 @@
+repo: vercel/turborepo
+pr: 10408
+state: agent
+source_sha: 58dee2898b63c7d220a8605ca63c8d56fcc87098
+reconstructed_sha: a0f378f2109b6f23542b05c6fad579cf001f75a3
+reconstruction_mode: exact_pr_patch_on_base
+command: rustup toolchain install nightly-2025-02-14 --profile minimal; test_dir=crates/turborepo-repository/tests; test_file=$test_dir/aidev_workspace_globs.rs; mkdir -p "$test_dir"; trap 'rm -f "$test_file"' EXIT; cp "$AIDEV_RESEARCH_ROOT/data/execution_tests/vercel__turborepo_10408/workspace_globs_test.rs" "$test_file"; cargo +nightly-2025-02-14 test -p turborepo-repository --test aidev_workspace_globs -- test_workspace_globs_leading_dot_slash_normalized --exact
+cwd: D:\Code Projects\Algoverse\aidev_execution_workspace\worktrees\vercel__turborepo\pr_10408\agent
+started_at: 2026-08-27T15:39:31.290659+00:00
+runtime_seconds: 60.583
+exit_code: 101
+timed_out: False
+
+info: syncing channel updates for 'nightly-2025-02-14-x86_64-unknown-linux-gnu'
+
+  nightly-2025-02-14-x86_64-unknown-linux-gnu unchanged - rustc 1.86.0-nightly (a567209da 2025-02-13)
+
+error: rustup is not installed at '/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/cargo'
+   Compiling proc-macro2 v1.0.85
+   Compiling unicode-ident v1.0.11
+   Compiling autocfg v1.1.0
+   Compiling cfg-if v1.0.0
+   Compiling memchr v2.6.3
+   Compiling serde v1.0.210
+   Compiling once_cell v1.19.0
+   Compiling libc v0.2.158
+   Compiling syn v1.0.109
+   Compiling version_check v0.9.4
+   Compiling hashbrown v0.14.5
+   Compiling pin-project-lite v0.2.14
+   Compiling scopeguard v1.2.0
+   Compiling thiserror v1.0.63
+   Compiling unicode-segmentation v1.10.1
+   Compiling equivalent v1.0.1
+   Compiling parking_lot_core v0.9.8
+   Compiling crossbeam-utils v0.8.20
+   Compiling smallvec v1.13.1
+   Compiling object v0.36.7
+   Compiling log v0.4.20
+   Compiling serde_json v1.0.117
+   Compiling gimli v0.31.1
+   Compiling ryu v1.0.15
+   Compiling itoa v1.0.9
+   Compiling bitflags v2.5.0
+   Compiling adler2 v2.0.0
+   Compiling unicode-width v0.1.13
+   Compiling hashbrown v0.12.3
+   Compiling rustc-demangle v0.1.24
+   Compiling countme v3.0.1
+   Compiling similar v2.5.0
+   Compiling tracing-core v0.1.32
+   Compiling miniz_oxide v0.8.3
+   Compiling rustc-hash v1.1.0
+   Compiling schemars v0.8.16
+   Compiling dyn-clone v1.0.11
+   Compiling termcolor v1.2.0
+   Compiling json-strip-comments v1.0.2
+   Compiling rustc-hash v2.0.0
+   Compiling simdutf8 v0.1.4
+   Compiling dunce v1.0.4
+   Compiling drop_bomb v0.1.5
+   Compiling unicode-bom v2.0.3
+   Compiling rustix v0.38.31
+   Compiling biome_unicode_table v0.5.7
+   Compiling either v1.13.0
+   Compiling linux-raw-sys v0.4.13
+   Compiling lock_api v0.4.10
+   Compiling memoffset v0.8.0
+   Compiling memoffset v0.9.0
+   Compiling aho-corasick v1.1.2
+   Compiling owo-colors v4.1.0
+   Compiling crunchy v0.2.2
+   Compiling regex-syntax v0.8.3
+   Compiling crossbeam-epoch v0.9.15
+   Compiling is_ci v1.2.0
+   Compiling unicode-linebreak v0.1.5
+   Compiling tiny-keccak v2.0.2
+   Compiling proc-macro-error-attr v1.0.4
+   Compiling proc-macro-error v1.0.4
+   Compiling biome_string_case v0.5.7
+   Compiling minimal-lexical v0.2.1
+   Compiling supports-color v3.0.2
+   Compiling textwrap v0.16.1
+   Compiling slab v0.4.9
+   Compiling indexmap v1.9.3
+   Compiling supports-unicode v3.0.0
+   Compiling unicode-xid v0.2.4
+   Compiling supports-hyperlinks v3.1.0
+   Compiling futures-core v0.3.30
+   Compiling convert_case v0.6.0
+   Compiling camino v1.1.6
+   Compiling ucd-trie v0.1.6
+   Compiling rayon-core v1.12.1
+   Compiling same-file v1.0.6
+   Compiling futures-sink v0.3.30
+   Compiling itertools v0.11.0
+   Compiling futures-task v0.3.30
+   Compiling pin-utils v0.1.0
+   Compiling futures-io v0.3.30
+   Compiling nom v7.1.3
+   Compiling walkdir v2.5.0
+   Compiling futures-channel v0.3.30
+   Compiling itertools v0.10.5
+   Compiling semver v1.0.23
+   Compiling path-clean v1.0.1
+   Compiling fs-err v2.9.0
+   Compiling bytes v1.7.1
+   Compiling unsafe-libyaml v0.2.11
+   Compiling anyhow v1.0.82
+   Compiling fixedbitset v0.4.2
+   Compiling path-slash v0.2.1
+   Compiling bytecount v0.6.3
+   Compiling quote v1.0.36
+   Compiling async-once-cell v0.5.3
+   Compiling yansi v0.5.1
+   Compiling fastrand v2.1.0
+   Compiling diff v0.1.13
+   Compiling regex-automata v0.4.6
+   Compiling signal-hook-registry v1.4.1
+   Compiling syn v2.0.58
+   Compiling socket2 v0.5.6
+   Compiling mio v1.0.1
+   Compiling which v4.4.0
+   Compiling pretty_assertions v1.4.0
+   Compiling dashmap v6.1.0
+   Compiling parking_lot v0.12.1
+   Compiling pori v0.0.0
+   Compiling addr2line v0.24.2
+   Compiling biome_diagnostics_categories v0.5.7
+   Compiling const_format_proc_macros v0.2.29
+   Compiling getrandom v0.2.10
+   Compiling const-random-macro v0.1.16
+   Compiling crossbeam-deque v0.8.3
+   Compiling regex v1.10.4
+   Compiling serde_derive_internals v0.26.0
+   Compiling backtrace v0.3.74
+   Compiling terminal_size v0.4.1
+   Compiling tempfile v3.12.0
+   Compiling test-case-core v3.0.0
+   Compiling const_format v0.2.30
+   Compiling const-random v0.1.17
+   Compiling backtrace-ext v0.2.1
+   Compiling rayon v1.10.0
+   Compiling dlv-list v0.5.2
+   Compiling ordered-multimap v0.7.1
+   Compiling schemars_derive v0.8.16
+   Compiling biome_markup v0.5.7
+   Compiling biome_diagnostics_macros v0.5.7
+   Compiling biome_deserialize_macros v0.6.0
+   Compiling biome_deserialize_macros v0.5.7
+   Compiling test-case-macros v3.0.0
+   Compiling lazy-regex-proc_macros v2.4.1
+   Compiling rust-ini v0.20.0
+   Compiling serde_derive v1.0.210
+   Compiling thiserror-impl v1.0.63
+   Compiling tracing-attributes v0.1.27
+   Compiling bpaf_derive v0.5.7
+   Compiling miette-derive v7.5.0
+   Compiling futures-macro v0.3.30
+   Compiling tokio-macros v2.4.0
+   Compiling test-case v3.1.0
+   Compiling tokio v1.39.2
+   Compiling futures-util v0.3.30
+   Compiling bpaf v0.9.8
+   Compiling lazy-regex v2.5.0
+   Compiling miette v7.5.0
+   Compiling pest v2.7.11
+   Compiling wax v0.6.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/agent/crates/turborepo-wax)
+   Compiling tracing v0.1.40
+   Compiling pest_meta v2.7.9
+   Compiling pest_generator v2.7.9
+   Compiling indexmap v2.2.6
+   Compiling biome_text_size v0.5.7
+   Compiling node-semver v2.2.0
+   Compiling biome_text_edit v0.5.7
+   Compiling futures-executor v0.3.30
+   Compiling petgraph v0.6.5
+   Compiling serde_yaml v0.9.29
+   Compiling biome_rowan v0.5.7
+   Compiling pest_derive v2.7.9
+   Compiling futures v0.3.30
+   Compiling oxc_resolver v1.12.0
+   Compiling biome_json_syntax v0.5.7
+   Compiling turborepo-graph-utils v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/agent/crates/turborepo-graph-utils)
+   Compiling tokio-stream v0.1.15
+   Compiling biome_console v0.5.7
+   Compiling biome_json_factory v0.5.7
+   Compiling biome_diagnostics v0.5.7
+   Compiling biome_parser v0.5.7
+   Compiling biome_suppression v0.5.7
+   Compiling biome_json_parser v0.5.7
+   Compiling biome_deserialize v0.6.0
+   Compiling biome_deserialize v0.5.7
+   Compiling biome_formatter v0.5.7
+   Compiling turborepo-unescape v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/agent/crates/turborepo-unescape)
+   Compiling turborepo-errors v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/agent/crates/turborepo-errors)
+   Compiling turbopath v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/agent/crates/turborepo-paths)
+   Compiling biome_json_formatter v0.5.7
+   Compiling globwalk v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/agent/crates/turborepo-globwalk)
+   Compiling turborepo-lockfiles v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/agent/crates/turborepo-lockfiles)
+   Compiling turborepo-repository v0.1.0 (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/vercel__turborepo/pr_10408/agent/crates/turborepo-repository)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 59.41s
+     Running tests/aidev_workspace_globs.rs (/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/build/vercel__turborepo_10408/agent/cargo-target/debug/deps/aidev_workspace_globs-01056265c86d0718)
+
+running 1 test
+test test_workspace_globs_leading_dot_slash_normalized ... FAILED
+
+failures:
+
+---- test_workspace_globs_leading_dot_slash_normalized stdout ----
+
+thread 'test_workspace_globs_leading_dot_slash_normalized' panicked at crates/turborepo-repository/tests/aidev_workspace_globs.rs:22:5:
+assertion failed: globs.raw_exclusions.contains(&"packages/excluded".to_string())
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    test_workspace_globs_leading_dot_slash_normalized
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+error: test failed, to rerun pass `-p turborepo-repository --test aidev_workspace_globs`

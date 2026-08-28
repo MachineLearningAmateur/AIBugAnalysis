@@ -1,0 +1,23 @@
+repo: crewAIInc/crewAI
+pr: 2790
+state: later
+source_sha: ebcda8b2ecc5368e2329d01fca2e86802cd0322b
+reconstructed_sha: ebcda8b2ecc5368e2329d01fca2e86802cd0322b
+reconstruction_mode: commit
+command: uv run --python 3.12 --no-dev --with pytest pytest -q "%AIDEV_RESEARCH_ROOT%\data\execution_tests\crewAIInc__crewAI_2790\test_context.py"
+cwd: D:\Code Projects\Algoverse\aidev_execution_workspace\worktrees\crewAIInc__crewAI\pr_2790\corrected
+started_at: 2026-08-27T14:55:41.927868+00:00
+runtime_seconds: 13.014
+exit_code: 0
+timed_out: False
+
+warning: The `tool.uv.dev-dependencies` field (used in `pyproject.toml`) is deprecated and will be removed in a future release; use `dependency-groups.dev` instead
+Using CPython 3.12.4 interpreter at: C:\Python312\python.exe
+Creating virtual environment at: D:\Code Projects\Algoverse\aidev_execution_workspace\environments\crewAIInc__crewAI_2790\corrected
+   Building crewai @ file:///D:/Code%20Projects/Algoverse/aidev_execution_workspace/worktrees/crewAIInc__crewAI/pr_2790/corrected
+Downloading litellm (7.3MiB)
+      Built crewai @ file:///D:/Code%20Projects/Algoverse/aidev_execution_workspace/worktrees/crewAIInc__crewAI/pr_2790/corrected
+ Downloaded litellm
+Installed 146 packages in 1.05s
+.                                                                        [100%]
+1 passed in 8.68s

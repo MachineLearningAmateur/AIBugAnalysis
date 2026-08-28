@@ -1,0 +1,615 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "UNAVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "014",
+  "ci": [],
+  "comments": [
+    {
+      "body": "@adamint can you review -- the person that requested copilot do a job cannot sign off on it.\r\n\r\nthis seems reasonable, but I see there's another place we log the same thing and I'm not sure whether that one should be removed.\r\n\r\nhttps://github.com/dotnet/aspire/blob/5044bb2e2068f5db4f64ac92c0a23e34eab3b8af/src/Aspire.Dashboard/DashboardWebApplication.cs#L322",
+      "created_at": "2025-05-19T21:48:01Z",
+      "evidence_id": "COMMENT_01",
+      "user": "danmoseley",
+      "user_type": "User"
+    },
+    {
+      "body": "@copilot this is also logged at DashboardWebApplication.cs#L322. Please explain why you removed the one you did, and why the other should remain",
+      "created_at": "2025-05-19T21:50:12Z",
+      "evidence_id": "COMMENT_02",
+      "user": "danmoseley",
+      "user_type": "User"
+    },
+    {
+      "body": "\n> @copilot this is also logged at DashboardWebApplication.cs#L322. Please explain why you removed the one you did, and why the other should remain\n\nI removed the log message from DashboardLifecycleHook.cs (line 313) because it was causing duplicate information to be shown in the console. The log message at DashboardWebApplication.cs line 322 should remain because:\n\n1. The DashboardWebApplication.cs logging is the original source of the URL information, coming directly from the web server startup event.\n\n2. The log message in DashboardLifecycleHook.cs was redundant since both messages displayed nearly identical URLs (one just before the other).\n\n3. The log message in DashboardWebApplication.cs is followed by more specific endpoint information like OTLP/gRPC and OTLP/HTTP URLs, creating a consistent set of startup messages.\n\n4. The remaining login URL with token at DashboardLifecycleHook.cs (line 316) is more useful as it includes the authentication token needed to access the dashboard.\n\nThis change ensures we display only the necessary URL information while maintaining the important login URL with token, reducing console noise as requested in issue #9329.\n\nCommit: b3254cf",
+      "created_at": "2025-05-19T21:52:22Z",
+      "evidence_id": "COMMENT_03",
+      "user": "Copilot",
+      "user_type": "Bot"
+    },
+    {
+      "body": "The suggested change seems wrong at first glance - the dashboard can also be started in a mode without a token (unless something has changed recently?) and the “now listening on..” text should be logged in those cases too.\r\n\r\nOut of hours for me so I’ll take a look on my computer first thing in the morning, but I wanted to comment to clarify why I wasn’t approving immediately \r\n\r\n@danmoseley ",
+      "created_at": "2025-05-20T00:03:11Z",
+      "evidence_id": "COMMENT_04",
+      "user": "adamint",
+      "user_type": "User"
+    },
+    {
+      "body": "\n> The suggested change seems wrong at first glance - the dashboard can also be started in a mode without a token (unless something has changed recently?) and the “now listening on..” text should be ...\n\nYou're absolutely right about the dashboard being able to run without a token. I've updated the code to make the logging conditional: \n- When running with a token, only the login URL with token is shown\n- When running without a token, the basic \"Now listening on\" URL is shown\n\nThis preserves important information while still fixing the duplicate logging issue. Changes in ffde090.\n\n> [!WARNING]\n>\n> <details>\n> <summary>Firewall rules blocked me from connecting to one or more addresses</summary>\n>\n> #### I tried to connect to the following addresses, but was blocked by firewall rules:\n>\n> - `dc.services.visualstudio.com`\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet build src/Aspire.Hosting/Aspire.Hosting.csproj ` (dns block)\n> - `dnceng.pkgs.visualstudio.com`\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet msbuild /m /nologo /clp:Summary /v:minimal /nr:false /warnaserror /p:TreatWarningsAsErrors=true /p:ContinuousIntegrationBuild=true /home/REDACTED/work/aspire/aspire/artifacts/toolset/restore.proj /bl:/home/REDACTED/work/aspire/aspire/artifacts/log/Debug/ToolsetRestore.binlog /t:__WriteToolsetLocation /clp:ErrorsOnly;NoSummary /p:__ToolsetLocationOutputFile=/home/REDACTED/work/aspire/aspire/artifacts/toolset/9.0.0-beta.25225.6.txt ` (dns block)\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet build src/Aspire.Hosting/Aspire.Hosting.csproj ` (dns block)\n>   - Triggering command: `/home/REDACTED/work/_temp/ghcca-node/node/bin/node /home/REDACTED/work/_temp/copilot-developer-action-main/dist/index.js ` (dns block)\n> - `pkgs.dev.azure.com`\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet msbuild /m /nologo /clp:Summary /v:minimal /nr:false /warnaserror /p:TreatWarningsAsErrors=true /p:ContinuousIntegrationBuild=true /home/REDACTED/work/aspire/aspire/artifacts/toolset/restore.proj /bl:/home/REDACTED/work/aspire/aspire/artifacts/log/Debug/ToolsetRestore.binlog /t:__WriteToolsetLocation /clp:ErrorsOnly;NoSummary /p:__ToolsetLocationOutputFile=/home/REDACTED/work/aspire/aspire/artifacts/toolset/9.0.0-beta.25225.6.txt ` (dns block)\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet build src/Aspire.Hosting/Aspire.Hosting.csproj ` (dns block)\n>\n> If you need me to access, download, or install something from one of these locations, you can either:\n>\n> - Configure [Actions setup steps](https://gh.io/copilot/actions-setup-steps) to set up my environment, which run before the firewall is enabled\n> - Add the appropriate URLs or hosts to my [firewall allow list](https://gh.io/copilot/firewall-config)\n>\n> </details>\n",
+      "created_at": "2025-05-20T00:07:35Z",
+      "evidence_id": "COMMENT_05",
+      "user": "Copilot",
+      "user_type": "Bot"
+    },
+    {
+      "body": "This is intentional behavior. The dashboard follow's standard ASP.NET Core behavior of listing endpoints it is listening on. Then the dashboard adds an extra link at the end that includes the token.",
+      "created_at": "2025-05-20T02:12:41Z",
+      "evidence_id": "COMMENT_06",
+      "user": "JamesNK",
+      "user_type": "User"
+    },
+    {
+      "body": "\n> This is intentional behavior. The dashboard follow's standard ASP.NET Core behavior of listing endpoints it is listening on. Then the dashboard adds an extra link at the end that includes the token.\n\nI've reverted my changes in efe86b9 to restore the original behavior. You're right - showing both logs follows the standard ASP.NET Core pattern of listing all endpoints first, followed by additional context like the login URL with token. This maintains consistency with how ASP.NET Core applications normally behave.",
+      "created_at": "2025-05-20T02:16:56Z",
+      "evidence_id": "COMMENT_07",
+      "user": "Copilot",
+      "user_type": "Bot"
+    }
+  ],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan for issue",
+      "observed_at": null,
+      "sha": "96013b74e52855d03bdbeb5d8bb55a9d334dc41e"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_02",
+      "message": "Remove duplicate dashboard URL log message\n\nCo-authored-by: danmoseley <6385855+danmoseley@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "b3254cf7f8c5bed6adcbcb186ddf1a68444e9e08"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_03",
+      "message": "Fix dashboard URL logging to handle no-token case\n\nCo-authored-by: adamint <20359921+adamint@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "ffde0908f8c1f8ab34aae323d6d40836c89923c3"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_04",
+      "message": "Restore original dashboard URL logging behavior\n\nCo-authored-by: JamesNK <303201+JamesNK@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "efe86b92d20595a8d6658669dc850fa3b82aac6a"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_03"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_04"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_05"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_06"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_07"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_19"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_20"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_21"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_22"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_23"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_24"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_25"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_26"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_27"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_28"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_29"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_30"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "### Is there an existing issue for this?\n\n- [x] I have searched the existing issues\n\n### Describe the bug\n\nAfter upgrading to 9.3.0-preview.1.25265.1+3f20f4a5f2252b8e22019baa472c5c2ef4708cd7, my app host is now showing me the url twice when I start my app host\n\n```\ninfo: Aspire.Hosting.DistributedApplication[0]\n      Now listening on: https://localhost:17092\ninfo: Aspire.Hosting.DistributedApplication[0]\n      Login to the dashboard at https://localhost:17092/login?t=d2ca1b9199f540470c265f60a17cb086\n```\n\n### Expected Behavior\n\nIn 9.2, I'm pretty sure that only the second of these showed up\n```\ninfo: Aspire.Hosting.DistributedApplication[0]\n      Login to the dashboard at https://localhost:17092/login?t=d2ca1b9199f540470c265f60a17cb086\n```\n\n### Steps To Reproduce\n\n_No response_\n\n### Exceptions (if any)\n\n_No response_\n\n### .NET Version info\n\n_No response_\n\n### Anything else?\n\n_No response_",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 9329,
+      "state": "closed",
+      "title": "9.3: Duplicate urls when starting app host",
+      "url": "https://github.com/dotnet/aspire/issues/9329"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "1b76ab9271f297fa946f2fcfb47d69360f235e24",
+    "body": "When starting the Aspire dashboard, two nearly identical URLs were being logged to the console:\n\n```\ninfo: Aspire.Hosting.DistributedApplication[0]\n      Now listening on: https://localhost:17092\ninfo: Aspire.Hosting.DistributedApplication[0]\n      Login to the dashboard at https://localhost:17092/login?t=d2ca1b9199f540470c265f60a17cb086\n```\n\nThis PR removes the first \"Now listening on\" message, keeping only the more useful second message with the login token. This matches the expected behavior from Aspire 9.2 and reduces console output noise.\n\nThe fix simply removes a single logging line from the `DashboardLifecycleHook.ConfigureEnvironmentVariables` method, keeping the more specific login URL message that includes the token.\n\nFixes #9329.\n\n> [!WARNING]\n>\n> <details>\n> <summary>Firewall rules blocked me from connecting to one or more addresses</summary>\n>\n> #### I tried to connect to the following addresses, but was blocked by firewall rules:\n>\n> - `dc.services.visualstudio.com`\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet msbuild /m /nologo /clp:Summary /v:minimal /nr:true /warnaserror /p:TreatWarningsAsErrors=true /p:ContinuousIntegrationBuild=false /home/REDACTED/work/aspire/aspire/artifacts/toolset/restore.proj /t:__WriteToolsetLocation /clp:ErrorsOnly;NoSummary /p:__ToolsetLocationOutputFile=/home/REDACTED/work/aspire/aspire/artifacts/toolset/9.0.0-beta.25225.6.txt ` (dns block)\n>   - Triggering command: `./.dotnet/dotnet build ./src/Aspire.Hosting/Aspire.Hosting.csproj ` (dns block)\n> - `dnceng.pkgs.visualstudio.com`\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet msbuild /m /nologo /clp:Summary /v:minimal /nr:true /warnaserror /p:TreatWarningsAsErrors=true /p:ContinuousIntegrationBuild=false /home/REDACTED/work/aspire/aspire/artifacts/toolset/restore.proj /t:__WriteToolsetLocation /clp:ErrorsOnly;NoSummary /p:__ToolsetLocationOutputFile=/home/REDACTED/work/aspire/aspire/artifacts/toolset/9.0.0-beta.25225.6.txt ` (dns block)\n>   - Triggering command: `./.dotnet/dotnet build ./src/Aspire.Hosting/Aspire.Hosting.csproj ` (dns block)\n> - `pkgs.dev.azure.com`\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet msbuild /m /nologo /clp:Summary /v:minimal /nr:true /warnaserror /p:TreatWarningsAsErrors=true /p:ContinuousIntegrationBuild=false /home/REDACTED/work/aspire/aspire/artifacts/toolset/restore.proj /t:__WriteToolsetLocation /clp:ErrorsOnly;NoSummary /p:__ToolsetLocationOutputFile=/home/REDACTED/work/aspire/aspire/artifacts/toolset/9.0.0-beta.25225.6.txt ` (dns block)\n>   - Triggering command: `./.dotnet/dotnet build ./src/Aspire.Hosting/Aspire.Hosting.csproj ` (dns block)\n>\n> If you need me to access, download, or install something from one of these locations, you can either:\n>\n> - Configure [Actions setup steps](https://gh.io/copilot/actions-setup-steps) to set up my environment, which run before the firewall is enabled\n> - Add the appropriate URLs or hosts to my [firewall allow list](https://gh.io/copilot/firewall-config)\n>\n> </details>\n\n\n---\n\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+    "closed_at": "2025-05-20T02:18:00Z",
+    "created_at": "2025-05-19T21:12:38Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-9329",
+    "head_sha": "efe86b92d20595a8d6658669dc850fa3b82aac6a",
+    "merged_at": null,
+    "state": "closed",
+    "title": "Remove duplicate dashboard URL log message at startup"
+  },
+  "pr_diff": null,
+  "pr_number": 9399,
+  "pr_url": "https://github.com/dotnet/aspire/pull/9399",
+  "repo": "dotnet/aspire",
+  "reviews": [
+    {
+      "body": "## Pull Request Overview\n\nThis PR removes a duplicate log entry for the dashboard URL during startup to reduce noise and align logging with the expected Aspire 9.2 behavior.  \n- Removed the redundant \"Now listening on\" log message.  \n- Retained the more informative login URL message that includes the token.\n\n\n\n",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_01",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-05-19T21:48:27Z",
+      "user": "copilot-pull-request-reviewer[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:12:38Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:12:38Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "danmoseley",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:12:41Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:25:08Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:25:09Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "danmoseley",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:25:16Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "danmoseley",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:48:01Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_07",
+      "message": "@adamint can you review -- the person that requested copilot do a job cannot sign off on it.\r\n\r\nthis seems reasonable, but I see there's another place we log the same thing and I'm not sure whether that one should be removed.\r\n\r\nhttps://github.com/dotnet/aspire/blob/5044bb2e2068f5db4f64ac92c0a23e34eab3b8af/src/Aspire.Dashboard/DashboardWebApplication.cs#L322"
+    },
+    {
+      "actor": "adamint",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:48:02Z",
+      "event": "mentioned",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "adamint",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:48:02Z",
+      "event": "subscribed",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "danmoseley",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:48:20Z",
+      "event": "ready_for_review",
+      "evidence_id": "TIMELINE_10",
+      "message": null
+    },
+    {
+      "actor": "danmoseley",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:48:21Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_11",
+      "message": null
+    },
+    {
+      "actor": "danmoseley",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:50:12Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_12",
+      "message": "@copilot this is also logged at DashboardWebApplication.cs#L322. Please explain why you removed the one you did, and why the other should remain"
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:50:14Z",
+      "event": "mentioned",
+      "evidence_id": "TIMELINE_13",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:50:14Z",
+      "event": "subscribed",
+      "evidence_id": "TIMELINE_14",
+      "message": null
+    },
+    {
+      "actor": "danmoseley",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:50:20Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_15",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:52:22Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_16",
+      "message": "\n> @copilot this is also logged at DashboardWebApplication.cs#L322. Please explain why you removed the one you did, and why the other should remain\n\nI removed the log message from DashboardLifecycleHook.cs (line 313) because it was causing duplicate information to be shown in the console. The log message at DashboardWebApplication.cs line 322 should remain because:\n\n1. The DashboardWebApplication.cs logging is the original source of the URL information, coming directly from the web server startup event.\n\n2. The log message in DashboardLifecycleHook.cs was redundant since both messages displayed nearly identical URLs (one just before the other).\n\n3. The log message in DashboardWebApplication.cs is followed by more specific endpoint information like OTLP/gRPC and OTLP/HTTP URLs, creating a consistent set of startup messages.\n\n4. The remaining login URL with token at DashboardLifecycleHook.cs (line 316) is more useful as it includes the authentication token needed to access the dashboard.\n\nThis change ensures we display only the necessary URL information while maintaining the important login URL with token, reducing console noise as requested in issue #9329.\n\nCommit: b3254cf"
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:52:23Z",
+      "event": "mentioned",
+      "evidence_id": "TIMELINE_17",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:52:23Z",
+      "event": "subscribed",
+      "evidence_id": "TIMELINE_18",
+      "message": null
+    },
+    {
+      "actor": "danmoseley",
+      "commit_id": null,
+      "created_at": "2025-05-19T21:53:15Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_19",
+      "message": null
+    },
+    {
+      "actor": "adamint",
+      "commit_id": null,
+      "created_at": "2025-05-20T00:03:11Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_20",
+      "message": "The suggested change seems wrong at first glance - the dashboard can also be started in a mode without a token (unless something has changed recently?) and the “now listening on..” text should be logged in those cases too.\r\n\r\nOut of hours for me so I’ll take a look on my computer first thing in the morning, but I wanted to comment to clarify why I wasn’t approving immediately \r\n\r\n@danmoseley "
+    },
+    {
+      "actor": "adamint",
+      "commit_id": null,
+      "created_at": "2025-05-20T00:03:15Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_21",
+      "message": null
+    },
+    {
+      "actor": "danmoseley",
+      "commit_id": null,
+      "created_at": "2025-05-20T00:03:46Z",
+      "event": "mentioned",
+      "evidence_id": "TIMELINE_22",
+      "message": null
+    },
+    {
+      "actor": "danmoseley",
+      "commit_id": null,
+      "created_at": "2025-05-20T00:03:46Z",
+      "event": "subscribed",
+      "evidence_id": "TIMELINE_23",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-20T00:07:35Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_24",
+      "message": "\n> The suggested change seems wrong at first glance - the dashboard can also be started in a mode without a token (unless something has changed recently?) and the “now listening on..” text should be ...\n\nYou're absolutely right about the dashboard being able to run without a token. I've updated the code to make the logging conditional: \n- When running with a token, only the login URL with token is shown\n- When running without a token, the basic \"Now listening on\" URL is shown\n\nThis preserves important information while still fixing the duplicate logging issue. Changes in ffde090.\n\n> [!WARNING]\n>\n> <details>\n> <summary>Firewall rules blocked me from connecting to one or more addresses</summary>\n>\n> #### I tried to connect to the following addresses, but was blocked by firewall rules:\n>\n> - `dc.services.visualstudio.com`\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet build src/Aspire.Hosting/Aspire.Hosting.csproj ` (dns block)\n> - `dnceng.pkgs.visualstudio.com`\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet msbuild /m /nologo /clp:Summary /v:minimal /nr:false /warnaserror /p:TreatWarningsAsErrors=true /p:ContinuousIntegrationBuild=true /home/REDACTED/work/aspire/aspire/artifacts/toolset/restore.proj /bl:/home/REDACTED/work/aspire/aspire/artifacts/log/Debug/ToolsetRestore.binlog /t:__WriteToolsetLocation /clp:ErrorsOnly;NoSummary /p:__ToolsetLocationOutputFile=/home/REDACTED/work/aspire/aspire/artifacts/toolset/9.0.0-beta.25225.6.txt ` (dns block)\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet build src/Aspire.Hosting/Aspire.Hosting.csproj ` (dns block)\n>   - Triggering command: `/home/REDACTED/work/_temp/ghcca-node/node/bin/node /home/REDACTED/work/_temp/copilot-developer-action-main/dist/index.js ` (dns block)\n> - `pkgs.dev.azure.com`\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet msbuild /m /nologo /clp:Summary /v:minimal /nr:false /warnaserror /p:TreatWarningsAsErrors=true /p:ContinuousIntegrationBuild=true /home/REDACTED/work/aspire/aspire/artifacts/toolset/restore.proj /bl:/home/REDACTED/work/aspire/aspire/artifacts/log/Debug/ToolsetRestore.binlog /t:__WriteToolsetLocation /clp:ErrorsOnly;NoSummary /p:__ToolsetLocationOutputFile=/home/REDACTED/work/aspire/aspire/artifacts/toolset/9.0.0-beta.25225.6.txt ` (dns block)\n>   - Triggering command: `/home/REDACTED/work/aspire/aspire/.dotnet/dotnet build src/Aspire.Hosting/Aspire.Hosting.csproj ` (dns block)\n>\n> If you need me to access, download, or install something from one of these locations, you can either:\n>\n> - Configure [Actions setup steps](https://gh.io/copilot/actions-setup-steps) to set up my environment, which run before the firewall is enabled\n> - Add the appropriate URLs or hosts to my [firewall allow list](https://gh.io/copilot/firewall-config)\n>\n> </details>\n"
+    },
+    {
+      "actor": "adamint",
+      "commit_id": null,
+      "created_at": "2025-05-20T00:08:19Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_25",
+      "message": null
+    },
+    {
+      "actor": "danmoseley",
+      "commit_id": null,
+      "created_at": "2025-05-20T00:09:25Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_26",
+      "message": null
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "96013b74e52855d03bdbeb5d8bb55a9d334dc41e",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_27",
+      "message": "Initial plan for issue"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "b3254cf7f8c5bed6adcbcb186ddf1a68444e9e08",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_28",
+      "message": "Remove duplicate dashboard URL log message\n\nCo-authored-by: danmoseley <6385855+danmoseley@users.noreply.github.com>"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "ffde0908f8c1f8ab34aae323d6d40836c89923c3",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_29",
+      "message": "Fix dashboard URL logging to handle no-token case\n\nCo-authored-by: adamint <20359921+adamint@users.noreply.github.com>"
+    },
+    {
+      "actor": null,
+      "commit_id": "b3254cf7f8c5bed6adcbcb186ddf1a68444e9e08",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_30",
+      "message": null
+    }
+  ]
+}

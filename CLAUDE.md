@@ -9,6 +9,7 @@ Before reviewing, read `docs/aidev_blind_review_protocol.md`, `docs/aidev_review
 ## Hard boundaries
 
 - Review all 100 frozen packets in `data/evidence_packets/` using the recorded snapshot hashes.
+- The frozen packets are already included. Do not run the evidence builder or look for a separate local AIDev project.
 - Never read, list, search, summarize, or write anything under `reviews/codex/` before Claude's independent review is complete.
 - Never inspect old classifier output, pilot classifications, consensus labels, or outcome-signaling analyses in the source AIDev project.
 - Do not browse GitHub or obtain mutable evidence during review.

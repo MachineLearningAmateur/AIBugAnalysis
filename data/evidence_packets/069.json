@@ -1,0 +1,225 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "UNAVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "069",
+  "ci": [],
+  "comments": [
+    {
+      "body": "try again",
+      "created_at": "2025-06-17T23:58:30Z",
+      "evidence_id": "COMMENT_01",
+      "user": "kristapratico",
+      "user_type": "User"
+    }
+  ],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan for issue",
+      "observed_at": null,
+      "sha": "1b540bc798993e2653bea2973469fce7fd8893d4"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "**ACTION NEEDED:** This version of mypy will be merged on **2025-10-13**. The build will begin to fail for this library if errors are not fixed.\n\n**Library name:** azure-communication-phonenumbers\n**Mypy version:** 1.14.1\n**Mypy Build:** [Link to build (2025-07-28)](https://dev.azure.com/azure-sdk/internal/_build/results?buildId=5144743&view=logs&j=87f850b5-cf15-53c6-370a-4be21ee70ec7&t=c4b2a078-69a7-55a2-d776-67715c71590f)\n**How to fix:** Run the `next-mypy` tox command at the library package-level and resolve the typing errors.\n1) `../azure-communication-phonenumbers>pip install \"tox<5\"`\n2) `../azure-communication-phonenumbers>tox run -e next-mypy -c ../../../eng/tox/tox.ini --root .`\n\nSee the [Typing Guide](https://github.com/Azure/azure-sdk-for-python/blob/main/doc/dev/static_type_checking.md#run-mypy) for more information.",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 32840,
+      "state": "closed",
+      "title": "azure-communication-phonenumbers needs typing updates for mypy version 1.14.1",
+      "url": "https://github.com/Azure/azure-sdk-for-python/issues/32840"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "32bef6d4f1ea6136e430de8890f2877b2f92ae90",
+    "body": "Thanks for assigning this issue to me. I'm starting to work on it and will keep this PR's description up to date as I form a plan and make progress.\n\nOriginal issue description:\n\n> **ACTION NEEDED:** This version of mypy will be merged on **2025-07-14**. The build will begin to fail for this library if errors are not fixed.\n> \n> **Library name:** azure-communication-phonenumbers\n> **Mypy version:** 1.14.1\n> **Mypy Build:** [Link to build (2025-06-16)](https://dev.azure.com/azure-sdk/internal/_build/results?buildId=4977108&view=logs&j=87f850b5-cf15-53c6-370a-4be21ee70ec7&t=c4b2a078-69a7-55a2-d776-67715c71590f)\n> **How to fix:** Run the `next-mypy` tox command at the library package-level and resolve the typing errors.\n> 1) `../azure-communication-phonenumbers>pip install \"tox<5\"`\n> 2) `../azure-communication-phonenumbers>tox run -e next-mypy -c ../../../eng/tox/tox.ini --root .`\n> \n> See the [Typing Guide](https://github.com/Azure/azure-sdk-for-python/blob/main/doc/dev/static_type_checking.md#run-mypy) for more information.\n\n\nFixes #32840.\n\n<!-- START COPILOT CODING AGENT TIPS -->\n---\n\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+    "closed_at": "2025-06-18T00:40:33Z",
+    "created_at": "2025-06-17T23:33:18Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-32840",
+    "head_sha": "1b540bc798993e2653bea2973469fce7fd8893d4",
+    "merged_at": null,
+    "state": "closed",
+    "title": "[WIP] azure-communication-phonenumbers needs typing updates for mypy version 1.14.1"
+  },
+  "pr_diff": null,
+  "pr_number": 41633,
+  "pr_url": "https://github.com/Azure/azure-sdk-for-python/pull/41633",
+  "repo": "Azure/azure-sdk-for-python",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-17T23:33:18Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-17T23:33:19Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "kristapratico",
+      "commit_id": null,
+      "created_at": "2025-06-17T23:33:21Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "kristapratico",
+      "commit_id": null,
+      "created_at": "2025-06-17T23:33:22Z",
+      "event": "copilot_work_finished_failure",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-17T23:33:22Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "kristapratico",
+      "commit_id": null,
+      "created_at": "2025-06-17T23:58:30Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_06",
+      "message": "try again"
+    },
+    {
+      "actor": "kristapratico",
+      "commit_id": null,
+      "created_at": "2025-06-17T23:58:34Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "kristapratico",
+      "commit_id": null,
+      "created_at": "2025-06-17T23:58:35Z",
+      "event": "copilot_work_finished_failure",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "kristapratico",
+      "commit_id": null,
+      "created_at": "2025-06-18T00:40:33Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "1b540bc798993e2653bea2973469fce7fd8893d4",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_10",
+      "message": "Initial plan for issue"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+repo: onflow/flow-go
+pr: 7601
+state: base
+source_sha: 5c363cad3729d9442d4cdf1616c82061c40177a2
+reconstructed_sha: 5c363cad3729d9442d4cdf1616c82061c40177a2
+reconstruction_mode: commit
+command: test_file=engine/access/rpc/backend/backend_test.go; backup="$AIDEV_BUILD_DIR/backend_test.go"; cp "$test_file" "$backup"; trap 'cp "$backup" "$test_file"' EXIT; cp "$AIDEV_CORRECTED_WORKTREE/$test_file" "$test_file"; "$AIDEV_GO_ROOT/bin/go" test ./engine/access/rpc/backend -run '^TestHandler/TestGetLatestFinalizedBlockHeader$' -count=1
+cwd: D:\Code Projects\Algoverse\aidev_execution_workspace\worktrees\onflow__flow-go\pr_7601\base
+started_at: 2026-08-27T15:14:59.510050+00:00
+runtime_seconds: 57.693
+exit_code: 1
+timed_out: False
+
+--- FAIL: TestHandler (0.05s)
+    --- FAIL: TestHandler/TestGetLatestFinalizedBlockHeader (0.04s)
+        mock.go:349: test panicked: 
+            assert: mock: I don't know what to return because the method call was unexpected.
+            	Either do Mock.On("Sealed").Return(...) first, or remove the Sealed() call.
+            	This method was unexpected:
+            		Sealed()
+            		
+            	at: [/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/engine/access/rpc/backend/backend_block_headers.go:84 /mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/engine/access/rpc/backend/backend_block_headers.go:49 /mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/engine/access/rpc/backend/backend_test.go:179]
+            goroutine 16 [running]:
+            runtime/debug.Stack()
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/runtime/debug/stack.go:26 +0x5e
+            github.com/stretchr/testify/suite.failOnPanic(0xc00135b860, {0x1ca9620, 0xc000f08ad0})
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/suite/suite.go:89 +0x37
+            github.com/stretchr/testify/suite.Run.func1.1()
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/suite/suite.go:188 +0x299
+            panic({0x1ca9620?, 0xc000f08ad0?})
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/runtime/panic.go:791 +0x132
+            github.com/stretchr/testify/mock.(*Mock).fail(0xc000849ae0, {0x214a92d?, 0x4?}, {0xc001804a40?, 0x0?, 0x0?})
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/mock/mock.go:349 +0x12d
+            github.com/stretchr/testify/mock.(*Mock).MethodCalled(0xc000849ae0, {0x2b8e207, 0x6}, {0x0, 0x0, 0x0})
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/mock/mock.go:517 +0x78b
+            github.com/stretchr/testify/mock.(*Mock).Called(0xc000849ae0, {0x0, 0x0, 0x0})
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/mock/mock.go:481 +0x125
+            github.com/onflow/flow-go/state/protocol/mock.(*State).Sealed(0x0?)
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/state/protocol/mock/state.go:99 +0x25
+            github.com/onflow/flow-go/engine/access/rpc/backend.(*backendBlockHeaders).getBlockStatus(0x0?, {0x25da670, 0x38c5ac0}, 0xc00034aa50)
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/engine/access/rpc/backend/backend_block_headers.go:84 +0x2f
+            github.com/onflow/flow-go/engine/access/rpc/backend.(*backendBlockHeaders).GetLatestBlockHeader(0xc000360ef0, {0x25da670, 0x38c5ac0}, 0x0?)
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/engine/access/rpc/backend/backend_block_headers.go:49 +0x16a
+            github.com/onflow/flow-go/engine/access/rpc/backend.(*Suite).TestGetLatestFinalizedBlockHeader(0xc00135b1e0)
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/engine/access/rpc/backend/backend_test.go:179 +0x23e
+            reflect.Value.call({0xc00178cb80?, 0xc001211e20?, 0x0?}, {0x20a4ba9, 0x4}, {0xc00006df28, 0x1, 0x1dafda0?})
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/reflect/value.go:584 +0xca6
+            reflect.Value.Call({0xc00178cb80?, 0xc001211e20?, 0x32395a0?}, {0xc00006df28?, 0xf?, 0x0?})
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/reflect/value.go:368 +0xb9
+            github.com/stretchr/testify/suite.Run.func1(0xc00135b860)
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/suite/suite.go:202 +0x485
+            testing.tRunner(0xc00135b860, 0xc000be4fc0)
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/testing/testing.go:1690 +0xf4
+            created by testing.(*T).Run in goroutine 15
+            	/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/testing/testing.go:1743 +0x390
+FAIL
+FAIL	github.com/onflow/flow-go/engine/access/rpc/backend	0.431s
+FAIL

@@ -1,0 +1,512 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "036",
+  "ci": [],
+  "comments": [
+    {
+      "body": "@copilot the completions already work for `code-tunnel.exe` and other `.exe`. However, the detail property is not provided",
+      "created_at": "2025-06-10T20:25:43Z",
+      "evidence_id": "COMMENT_01",
+      "user": "meganrogge",
+      "user_type": "User"
+    },
+    {
+      "body": "\n> @copilot the completions already work for `code-tunnel.exe` and other `.exe`. However, the detail property is not provided\n\nFixed the detail property issue for `.exe` completions on Windows. The problem was that when `code-tunnel.exe` gets trimmed to `code-tunnel` for spec matching, the completion enhancement logic couldn't match the `.exe` available command with the trimmed completion items, so detail/documentation wasn't being applied.\n\nAdded Windows-specific logic to also match `.exe` commands with their trimmed versions when enhancing completion items. Now `code-tunnel.exe` completions get the same detail properties as `code-tunnel`. (a493464)",
+      "created_at": "2025-06-10T20:34:24Z",
+      "evidence_id": "COMMENT_02",
+      "user": "Copilot",
+      "user_type": "Bot"
+    }
+  ],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan for issue",
+      "observed_at": null,
+      "sha": "30a2b3633c43172354a0bc79dfcf572e047ef4a8"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_02",
+      "message": "Fix code-tunnel.exe completion trimming and add test\n\nCo-authored-by: meganrogge <29464607+meganrogge@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "5aa6958e5998510d827ffd01df4c80632b9b9374"
+    },
+    {
+      "author": "meganrogge",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_03",
+      "message": "Merge branch 'main' into copilot/fix-244918",
+      "observed_at": null,
+      "sha": "8c5ccff13ff4958dfed9520a1bcb1bfee1a39d6c"
+    },
+    {
+      "author": "meganrogge",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_04",
+      "message": "Merge branch 'main' into copilot/fix-244918",
+      "observed_at": null,
+      "sha": "6d21c14887878e434cbd63498955a993684bccba"
+    },
+    {
+      "author": "meganrogge",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_05",
+      "message": "Merge branch 'main' into copilot/fix-244918",
+      "observed_at": null,
+      "sha": "f3fb91a07b75b89cd9803bf9db9af68256b8076a"
+    },
+    {
+      "author": "meganrogge",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_06",
+      "message": "Merge branch 'main' into copilot/fix-244918",
+      "observed_at": null,
+      "sha": "ca9063f1dade06bbf25c85b1634b519e3093c596"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_05"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_19"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_20"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_21"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_22"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_23"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_24"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "![Image](https://github.com/user-attachments/assets/abc5c866-563d-439d-84ed-64baf35c7a6a)\n\nvs\n\n![Image](https://github.com/user-attachments/assets/840351b8-139c-47cd-a3a8-2e961a531303)\n\nThey're the same thing so they should both show fig results",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 244918,
+      "state": "closed",
+      "title": "code-tunnel.exe should get the same fig completions as code-tunnel on Windows",
+      "url": "https://github.com/microsoft/vscode/issues/244918"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "10066c9ec39bad2a849a2b857271d9917f33b79e",
+    "body": "Fixed an issue where `code-tunnel.exe` wasn't getting the same fig completions as `code-tunnel` on Windows due to a bug in the executable extension trimming logic.\r\n\r\n## Problem\r\n\r\nThe terminal suggest extension has logic to trim `.exe` extensions from Windows executables so they can match their corresponding fig completion specs. However, this logic had a bug when handling commands without trailing spaces:\r\n\r\n```typescript\r\n// Before: When spaceIndex is -1, substring(-1) returns the entire string\r\ncurrentCommandString = currentCommandString.substring(0, lastDotIndex) + currentCommandString.substring(spaceIndex);\r\n```\r\n\r\nThis caused `code-tunnel.exe` to become `code-tunnelcode-tunnel.exe` instead of `code-tunnel`, preventing it from matching the `code-tunnel` completion spec.\r\n\r\n## Solution\r\n\r\nUpdated the trimming logic to handle the case when no space is found after the executable:\r\n\r\n```typescript\r\n// After: Handle spaceIndex === -1 case explicitly  \r\ncurrentCommandString = currentCommandString.substring(0, lastDotIndex) + (spaceIndex === -1 ? '' : currentCommandString.substring(spaceIndex));\r\n```\r\n\r\n## Testing\r\n\r\n- **Before:** `code-tunnel.exe` → `code-tunnelcode-tunnel.exe` (broken)\r\n- **After:** `code-tunnel.exe` → `code-tunnel` (correct)\r\n\r\nAdded test case to verify `code-tunnel.exe` gets the same completions as `code-tunnel` and prevent regression.\r\n\r\nFixes #244918.\r\n\r\n> [!WARNING]\r\n>\r\n> <details>\r\n> <summary>Firewall rules blocked me from connecting to one or more addresses</summary>\r\n>\r\n> #### I tried to connect to the following addresses, but was blocked by firewall rules:\r\n>\r\n> - `electronjs.org`\r\n>   - Triggering command: `node-gyp                                                                           ` (dns block)\r\n>\r\n> If you need me to access, download, or install something from one of these locations, you can either:\r\n>\r\n> - Configure [Actions setup steps](https://gh.io/copilot/actions-setup-steps) to set up my environment, which run before the firewall is enabled\r\n> - Add the appropriate URLs or hosts to my [firewall allow list](https://gh.io/copilot/firewall-config)\r\n>\r\n> </details>\r\n\r\n\r\n---\r\n\r\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+    "closed_at": "2025-06-10T20:30:41Z",
+    "created_at": "2025-06-06T19:29:13Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-244918",
+    "head_sha": "ca9063f1dade06bbf25c85b1634b519e3093c596",
+    "merged_at": null,
+    "state": "closed",
+    "title": "Fix code-tunnel.exe completion trimming on Windows"
+  },
+  "pr_diff": {
+    "content": "diff --git a/extensions/terminal-suggest/src/terminalSuggestMain.ts b/extensions/terminal-suggest/src/terminalSuggestMain.ts\nindex ead819b23b8e0a..275e8a8a281e7c 100644\n--- a/extensions/terminal-suggest/src/terminalSuggestMain.ts\n+++ b/extensions/terminal-suggest/src/terminalSuggestMain.ts\n@@ -260,7 +260,7 @@ export async function getCompletionItemsFromSpecs(\n \t\tconst commandEndIndex = spaceIndex === -1 ? currentCommandString.length : spaceIndex;\n \t\tconst lastDotIndex = currentCommandString.lastIndexOf('.', commandEndIndex);\n \t\tif (lastDotIndex > 0) { // Don't treat dotfiles as extensions\n-\t\t\tcurrentCommandString = currentCommandString.substring(0, lastDotIndex) + currentCommandString.substring(spaceIndex);\n+\t\t\tcurrentCommandString = currentCommandString.substring(0, lastDotIndex) + (spaceIndex === -1 ? '' : currentCommandString.substring(spaceIndex));\n \t\t}\n \t}\n \ndiff --git a/extensions/terminal-suggest/src/test/terminalSuggestMain.test.ts b/extensions/terminal-suggest/src/test/terminalSuggestMain.test.ts\nindex ce4fbb7bba6e80..bfbbe657198cc5 100644\n--- a/extensions/terminal-suggest/src/test/terminalSuggestMain.test.ts\n+++ b/extensions/terminal-suggest/src/test/terminalSuggestMain.test.ts\n@@ -21,6 +21,7 @@ import { touchTestSuiteSpec } from './completions/upstream/touch.test';\n import { gitTestSuiteSpec } from './completions/upstream/git.test';\n import { osIsWindows } from '../helpers/os';\n import codeCompletionSpec from '../completions/code';\n+import codeTunnelCompletionSpec from '../completions/code-tunnel';\n import { figGenericTestSuites } from './fig.test';\n import { IFigExecuteExternals } from '../fig/execute';\n \n@@ -74,6 +75,21 @@ if (osIsWindows()) {\n \t\t\t{ input: 'code.anything |', expectedCompletions: codeSpecOptionsAndSubcommands, expectedResourceRequests: { type: 'both', cwd: testPaths.cwd } },\n \t\t]\n \t});\n+\n+\t// Get the expected completions for code-tunnel from the test suite\n+\tconst codeTunnelTestSpecs = codeTunnelTestSuite.testSpecs;\n+\tconst expectedCodeTunnelCompletions = codeTunnelTestSpecs.find(spec => spec.input === 'code-tunnel |')?.expectedCompletions || [];\n+\n+\ttestSpecs2.push({\n+\t\tname: 'Handle code-tunnel.exe extension on Windows',\n+\t\tcompletionSpecs: [codeTunnelCompletionSpec],\n+\t\tavailableCommands: [\n+\t\t\t'code-tunnel.exe',\n+\t\t],\n+\t\ttestSpecs: [\n+\t\t\t{ input: 'code-tunnel.exe |', expectedCompletions: expectedCodeTunnelCompletions, expectedResourceRequests: { type: 'both', cwd: testPaths.cwd } },\n+\t\t]\n+\t});\n }\n \n suite('Terminal Suggest', () => {\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 250894,
+  "pr_url": "https://github.com/microsoft/vscode/pull/250894",
+  "repo": "microsoft/vscode",
+  "reviews": [
+    {
+      "body": "****",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_01",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-06-08T16:12:14Z",
+      "user": "demunion",
+      "user_type": "User"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-06T19:29:13Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-06T19:29:13Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "meganrogge",
+      "commit_id": null,
+      "created_at": "2025-06-06T19:29:16Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-06T19:41:56Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-06T19:41:57Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "meganrogge",
+      "commit_id": null,
+      "created_at": "2025-06-06T19:42:03Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "meganrogge",
+      "commit_id": null,
+      "created_at": "2025-06-06T23:38:25Z",
+      "event": "milestoned",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "meganrogge",
+      "commit_id": null,
+      "created_at": "2025-06-10T20:25:43Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_08",
+      "message": "@copilot the completions already work for `code-tunnel.exe` and other `.exe`. However, the detail property is not provided"
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-10T20:25:44Z",
+      "event": "mentioned",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-10T20:25:44Z",
+      "event": "subscribed",
+      "evidence_id": "TIMELINE_10",
+      "message": null
+    },
+    {
+      "actor": "meganrogge",
+      "commit_id": null,
+      "created_at": "2025-06-10T20:25:48Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_11",
+      "message": null
+    },
+    {
+      "actor": "meganrogge",
+      "commit_id": null,
+      "created_at": "2025-06-10T20:30:42Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_12",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-10T20:34:24Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_13",
+      "message": "\n> @copilot the completions already work for `code-tunnel.exe` and other `.exe`. However, the detail property is not provided\n\nFixed the detail property issue for `.exe` completions on Windows. The problem was that when `code-tunnel.exe` gets trimmed to `code-tunnel` for spec matching, the completion enhancement logic couldn't match the `.exe` available command with the trimmed completion items, so detail/documentation wasn't being applied.\n\nAdded Windows-specific logic to also match `.exe` commands with their trimmed versions when enhancing completion items. Now `code-tunnel.exe` completions get the same detail properties as `code-tunnel`. (a493464)"
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-10T20:34:25Z",
+      "event": "mentioned",
+      "evidence_id": "TIMELINE_14",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-06-10T20:34:25Z",
+      "event": "subscribed",
+      "evidence_id": "TIMELINE_15",
+      "message": null
+    },
+    {
+      "actor": "meganrogge",
+      "commit_id": null,
+      "created_at": "2025-06-10T20:35:05Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_16",
+      "message": null
+    },
+    {
+      "actor": "vs-code-engineering[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-25T23:28:22Z",
+      "event": "locked",
+      "evidence_id": "TIMELINE_17",
+      "message": null
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "30a2b3633c43172354a0bc79dfcf572e047ef4a8",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_18",
+      "message": "Initial plan for issue"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "5aa6958e5998510d827ffd01df4c80632b9b9374",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_19",
+      "message": "Fix code-tunnel.exe completion trimming and add test\n\nCo-authored-by: meganrogge <29464607+meganrogge@users.noreply.github.com>"
+    },
+    {
+      "actor": "Megan Rogge",
+      "commit_id": "8c5ccff13ff4958dfed9520a1bcb1bfee1a39d6c",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_20",
+      "message": "Merge branch 'main' into copilot/fix-244918"
+    },
+    {
+      "actor": "Megan Rogge",
+      "commit_id": "6d21c14887878e434cbd63498955a993684bccba",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_21",
+      "message": "Merge branch 'main' into copilot/fix-244918"
+    },
+    {
+      "actor": "Megan Rogge",
+      "commit_id": "f3fb91a07b75b89cd9803bf9db9af68256b8076a",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_22",
+      "message": "Merge branch 'main' into copilot/fix-244918"
+    },
+    {
+      "actor": "Megan Rogge",
+      "commit_id": "ca9063f1dade06bbf25c85b1634b519e3093c596",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_23",
+      "message": "Merge branch 'main' into copilot/fix-244918"
+    },
+    {
+      "actor": null,
+      "commit_id": "5aa6958e5998510d827ffd01df4c80632b9b9374",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_24",
+      "message": null
+    }
+  ]
+}

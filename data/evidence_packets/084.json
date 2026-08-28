@@ -1,0 +1,2686 @@
+{
+  "availability": {
+    "ci": "AVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "AVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "AVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "084",
+  "ci": [
+    {
+      "completed_at": "2025-07-23T15:59:43Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:02Z",
+      "description": null,
+      "evidence_id": "CI_01",
+      "kind": "check_run",
+      "name": "Create Dynamic Integration Test Package Matrix",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469110"
+    },
+    {
+      "completed_at": "2025-07-23T15:59:46Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:02Z",
+      "description": null,
+      "evidence_id": "CI_02",
+      "kind": "check_run",
+      "name": "Create Dynamic Test Matrix",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469041"
+    },
+    {
+      "completed_at": "2025-07-23T15:59:45Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:02Z",
+      "description": null,
+      "evidence_id": "CI_03",
+      "kind": "check_run",
+      "name": "Create Dynamic Unit Test Insecure Package Matrix",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469047"
+    },
+    {
+      "completed_at": "2025-07-23T15:59:44Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:02Z",
+      "description": null,
+      "evidence_id": "CI_04",
+      "kind": "check_run",
+      "name": "Tidy",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469070"
+    },
+    {
+      "completed_at": "2025-07-23T16:00:34Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:03Z",
+      "description": null,
+      "evidence_id": "CI_05",
+      "kind": "check_run",
+      "name": "Build Custom Linter",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469024"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:53Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:15Z",
+      "description": null,
+      "evidence_id": "CI_06",
+      "kind": "check_run",
+      "name": "Docker Build",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469059"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:33Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:48Z",
+      "description": null,
+      "evidence_id": "CI_07",
+      "kind": "check_run",
+      "name": "Unit Tests (engine/execution/computation)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469322"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:58Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_08",
+      "kind": "check_run",
+      "name": "Unit Tests (admin)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469174"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:34Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_09",
+      "kind": "check_run",
+      "name": "Unit Tests (consensus)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469344"
+    },
+    {
+      "completed_at": "2025-07-23T16:07:35Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_10",
+      "kind": "check_run",
+      "name": "Unit Tests (engine/access)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469284"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:27Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_11",
+      "kind": "check_run",
+      "name": "Unit Tests (engine/collection)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469386"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:21Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_12",
+      "kind": "check_run",
+      "name": "Unit Tests (engine/common)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469255"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:45Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_13",
+      "kind": "check_run",
+      "name": "Unit Tests (engine/consensus)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469311"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:40Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_14",
+      "kind": "check_run",
+      "name": "Unit Tests (engine/execution)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469327"
+    },
+    {
+      "completed_at": "2025-07-23T16:05:07Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_15",
+      "kind": "check_run",
+      "name": "Unit Tests (engine/verification)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469467"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:54Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_16",
+      "kind": "check_run",
+      "name": "Unit Tests (fvm)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469262"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:51Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_17",
+      "kind": "check_run",
+      "name": "Unit Tests (ledger)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469188"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:42Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_18",
+      "kind": "check_run",
+      "name": "Unit Tests (module/dkg)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469462"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:44Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_19",
+      "kind": "check_run",
+      "name": "Unit Tests (network)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469602"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:06Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_20",
+      "kind": "check_run",
+      "name": "Unit Tests (network/alsp)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469597"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:48Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_21",
+      "kind": "check_run",
+      "name": "Unit Tests (network/p2p/connection)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469468"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:57Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_22",
+      "kind": "check_run",
+      "name": "Unit Tests (network/p2p/scoring)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469620"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:52Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_23",
+      "kind": "check_run",
+      "name": "Unit Tests (others)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469771"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:14Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_24",
+      "kind": "check_run",
+      "name": "Unit Tests (storage)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469308"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:50Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:49Z",
+      "description": null,
+      "evidence_id": "CI_25",
+      "kind": "check_run",
+      "name": "Unit Tests (utils)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469357"
+    },
+    {
+      "completed_at": "2025-07-23T16:05:54Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:50Z",
+      "description": null,
+      "evidence_id": "CI_26",
+      "kind": "check_run",
+      "name": "Unit Tests (cmd)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469179"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:50Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T15:59:50Z",
+      "description": null,
+      "evidence_id": "CI_27",
+      "kind": "check_run",
+      "name": "Unit Tests (state)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469269"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:10Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:12Z",
+      "description": null,
+      "evidence_id": "CI_28",
+      "kind": "check_run",
+      "name": "Unit Tests Insecure (insecure/integration/functional/test/gossipsub/rpc_inspector)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469192"
+    },
+    {
+      "completed_at": "2025-07-23T16:07:06Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:13Z",
+      "description": null,
+      "evidence_id": "CI_29",
+      "kind": "check_run",
+      "name": "Unit Tests (engine)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469464"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:51Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:13Z",
+      "description": null,
+      "evidence_id": "CI_30",
+      "kind": "check_run",
+      "name": "Unit Tests (network/p2p)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469711"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:04Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:13Z",
+      "description": null,
+      "evidence_id": "CI_31",
+      "kind": "check_run",
+      "name": "Unit Tests (network/p2p/node)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469618"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:28Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:13Z",
+      "description": null,
+      "evidence_id": "CI_32",
+      "kind": "check_run",
+      "name": "Unit Tests (network/test/cohort1)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469598"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:13Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:13Z",
+      "description": null,
+      "evidence_id": "CI_33",
+      "kind": "check_run",
+      "name": "Unit Tests Insecure (insecure)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469171"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:22Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:13Z",
+      "description": null,
+      "evidence_id": "CI_34",
+      "kind": "check_run",
+      "name": "Unit Tests Insecure (insecure/integration/functional/test/gossipsub/scoring)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469268"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:28Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:14Z",
+      "description": null,
+      "evidence_id": "CI_35",
+      "kind": "check_run",
+      "name": "Integration Tests Others (integration)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469178"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:22Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:14Z",
+      "description": null,
+      "evidence_id": "CI_36",
+      "kind": "check_run",
+      "name": "Unit Tests (engine/execution/ingestion)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469443"
+    },
+    {
+      "completed_at": "2025-07-23T16:03:53Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:14Z",
+      "description": null,
+      "evidence_id": "CI_37",
+      "kind": "check_run",
+      "name": "Unit Tests (network/test/cohort2)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469691"
+    },
+    {
+      "completed_at": "2025-07-23T16:07:22Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:38Z",
+      "description": null,
+      "evidence_id": "CI_38",
+      "kind": "check_run",
+      "name": "Lint (./)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469100"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:18Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:41Z",
+      "description": null,
+      "evidence_id": "CI_39",
+      "kind": "check_run",
+      "name": "Lint (./insecure/)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469125"
+    },
+    {
+      "completed_at": "2025-07-23T16:04:50Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:00:41Z",
+      "description": null,
+      "evidence_id": "CI_40",
+      "kind": "check_run",
+      "name": "Lint (./integration/)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469138"
+    },
+    {
+      "completed_at": "2025-07-23T16:07:13Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:02:34Z",
+      "description": null,
+      "evidence_id": "CI_41",
+      "kind": "check_run",
+      "name": "Unit Tests (module)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469504"
+    },
+    {
+      "completed_at": "2025-07-23T16:08:07Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:03:56Z",
+      "description": null,
+      "evidence_id": "CI_42",
+      "kind": "check_run",
+      "name": "Integration Tests (Access Cohort2 Integration Tests, make -C integration access-cohort2-tests, ub...",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469189"
+    },
+    {
+      "completed_at": "2025-07-23T16:10:53Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:03:56Z",
+      "description": null,
+      "evidence_id": "CI_43",
+      "kind": "check_run",
+      "name": "Integration Tests (Access Cohort3 Integration Tests, make -C integration access-cohort3-tests, ub...",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469161"
+    },
+    {
+      "completed_at": "2025-07-23T16:10:36Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:03:56Z",
+      "description": null,
+      "evidence_id": "CI_44",
+      "kind": "check_run",
+      "name": "Integration Tests (BFT (Gossipsub) Integration Tests, make -C integration bft-gossipsub-tests, ub...",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469214"
+    },
+    {
+      "completed_at": "2025-07-23T16:09:08Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:03:56Z",
+      "description": null,
+      "evidence_id": "CI_45",
+      "kind": "check_run",
+      "name": "Integration Tests (Execution Integration Tests, make -C integration execution-tests, ubuntu-latest)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469297"
+    },
+    {
+      "completed_at": "2025-07-23T16:08:01Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:03:56Z",
+      "description": null,
+      "evidence_id": "CI_46",
+      "kind": "check_run",
+      "name": "Integration Tests (Ghost Integration Tests, make -C integration ghost-tests, ubuntu-latest)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469275"
+    },
+    {
+      "completed_at": "2025-07-23T16:08:09Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:03:56Z",
+      "description": null,
+      "evidence_id": "CI_47",
+      "kind": "check_run",
+      "name": "Integration Tests (MVP Integration Tests, make -C integration mvp-tests, ubuntu-latest)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469329"
+    },
+    {
+      "completed_at": "2025-07-23T16:07:42Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:03:56Z",
+      "description": null,
+      "evidence_id": "CI_48",
+      "kind": "check_run",
+      "name": "Integration Tests (Network Integration Tests, make -C integration network-tests, ubuntu-latest)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469452"
+    },
+    {
+      "completed_at": "2025-07-23T16:15:39Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:03:57Z",
+      "description": null,
+      "evidence_id": "CI_49",
+      "kind": "check_run",
+      "name": "Integration Tests (Access Cohort4 Integration Tests, make -C integration access-cohort4-tests, ub...",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469185"
+    },
+    {
+      "completed_at": "2025-07-23T16:08:10Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:03:57Z",
+      "description": null,
+      "evidence_id": "CI_50",
+      "kind": "check_run",
+      "name": "Integration Tests (Collection Integration Tests, make -C integration collection-tests, ubuntu-lat...",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469314"
+    },
+    {
+      "completed_at": "2025-07-23T16:08:15Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:03:57Z",
+      "description": null,
+      "evidence_id": "CI_51",
+      "kind": "check_run",
+      "name": "Integration Tests (Consensus Integration Tests, make -C integration consensus-tests, ubuntu-latest)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469309"
+    },
+    {
+      "completed_at": "2025-07-23T16:11:08Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:03:57Z",
+      "description": null,
+      "evidence_id": "CI_52",
+      "kind": "check_run",
+      "name": "Integration Tests (Upgrade Integration Tests, make -C integration upgrades-tests, ubuntu-latest)",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469449"
+    },
+    {
+      "completed_at": "2025-07-23T16:08:31Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:03:57Z",
+      "description": null,
+      "evidence_id": "CI_53",
+      "kind": "check_run",
+      "name": "Integration Tests (Verification Integration Tests, make -C integration verification-tests, ubuntu...",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469444"
+    },
+    {
+      "completed_at": "2025-07-23T16:10:45Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:04:06Z",
+      "description": null,
+      "evidence_id": "CI_54",
+      "kind": "check_run",
+      "name": "Integration Tests (Access Cohort1 Integration Tests, make -C integration access-cohort1-tests, bu...",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469106"
+    },
+    {
+      "completed_at": "2025-07-23T16:15:57Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:04:08Z",
+      "description": null,
+      "evidence_id": "CI_55",
+      "kind": "check_run",
+      "name": "Integration Tests (Epoch Cohort2 Integration Tests, make -C integration epochs-cohort2-tests, bui...",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469259"
+    },
+    {
+      "completed_at": "2025-07-23T16:13:58Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:04:09Z",
+      "description": null,
+      "evidence_id": "CI_56",
+      "kind": "check_run",
+      "name": "Integration Tests (Epoch Cohort1 Integration Tests, make -C integration epochs-cohort1-tests, bui...",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469340"
+    },
+    {
+      "completed_at": "2025-07-23T16:43:18Z",
+      "conclusion": "success",
+      "created_at": "2025-07-23T16:37:00Z",
+      "description": null,
+      "evidence_id": "CI_57",
+      "kind": "check_run",
+      "name": "Integration Tests (BFT (Protocol) Integration Tests, make -C integration bft-protocol-tests, buil...",
+      "sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "status": "completed",
+      "target_url": "https://github.com/onflow/flow-go/actions/runs/16475691995/job/46579469323"
+    }
+  ],
+  "comments": [
+    {
+      "body": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add '(aside)' to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n",
+      "created_at": "2025-07-18T03:13:59Z",
+      "evidence_id": "COMMENT_01",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "## [Codecov](https://app.codecov.io/gh/onflow/flow-go/pull/7601?dropdown=coverage&src=pr&el=h1&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow) Report\nAttention: Patch coverage is `32.09877%` with `55 lines` in your changes missing coverage. Please review.\n| [Files with missing lines](https://app.codecov.io/gh/onflow/flow-go/pull/7601?dropdown=coverage&src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow) | Patch % | Lines |\n|---|---|---|\n| [engine/access/rpc/backend/backend\\_block\\_base.go](https://app.codecov.io/gh/onflow/flow-go/pull/7601?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow#diff-ZW5naW5lL2FjY2Vzcy9ycGMvYmFja2VuZC9iYWNrZW5kX2Jsb2NrX2Jhc2UuZ28=) | 0.00% | [21 Missing :warning: ](https://app.codecov.io/gh/onflow/flow-go/pull/7601?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow) |\n| [engine/access/rpc/backend/backend\\_block\\_details.go](https://app.codecov.io/gh/onflow/flow-go/pull/7601?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow#diff-ZW5naW5lL2FjY2Vzcy9ycGMvYmFja2VuZC9iYWNrZW5kX2Jsb2NrX2RldGFpbHMuZ28=) | 28.00% | [16 Missing and 2 partials :warning: ](https://app.codecov.io/gh/onflow/flow-go/pull/7601?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow) |\n| [engine/access/rpc/backend/backend\\_block\\_headers.go](https://app.codecov.io/gh/onflow/flow-go/pull/7601?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow#diff-ZW5naW5lL2FjY2Vzcy9ycGMvYmFja2VuZC9iYWNrZW5kX2Jsb2NrX2hlYWRlcnMuZ28=) | 30.43% | [14 Missing and 2 partials :warning: ](https://app.codecov.io/gh/onflow/flow-go/pull/7601?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow) |\n\n:loudspeaker: Thoughts on this report? [Let us know!](https://github.com/codecov/feedback/issues/255)",
+      "created_at": "2025-07-18T03:17:40Z",
+      "evidence_id": "COMMENT_02",
+      "user": "codecov-commenter",
+      "user_type": "User"
+    },
+    {
+      "body": "Devin is currently unreachable - the session may have died.",
+      "created_at": "2025-07-18T19:55:51Z",
+      "evidence_id": "COMMENT_03",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    }
+  ],
+  "commits": [
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_01",
+      "message": "Fix incorrect block status reporting in Access API\n\n- Add shared determineBlockStatus function that properly checks block finalization by comparing block IDs at the same height\n- Update GRPC backend block details and headers to use correct finalization logic instead of height-only comparison\n- Fix REST API to return actual block status instead of hardcoded BlockStatusUnknown\n- Addresses issue #7600 where unfinalized conflicting blocks were incorrectly reported as finalized/sealed\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "0fea27ab41815a9efc6486e16dae7c011297709d"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_02",
+      "message": "Refactor block status logic into backendBlockBase struct\n\n- Create backendBlockBase struct with shared determineBlockStatus method\n- Update backendBlockDetails and backendBlockHeaders to embed base struct\n- Apply PR feedback: improve error messages, add explanatory comments\n- Reorder finalization logic for better readability\n- Addresses GitHub PR comments from @peterargue on issue #7600\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "af1f25d60bbfdc062c6105bafb8c707f43046b64"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_03",
+      "message": "Remove unused imports from backend files\n\n- Remove unused protocol and storage imports from backend_block_details.go\n- Remove unused protocol and storage imports from backend_block_headers.go\n- These imports are no longer needed after refactoring to use backendBlockBase\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "6c027a11d1132e327db8c7e6f083ce7f05223d0a"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_04",
+      "message": "Remove unused imports from backend files\n\n- Remove unused protocol and storage imports from backend_block_details.go\n- Remove unused protocol and storage imports from backend_block_headers.go\n- These imports are no longer needed after refactoring to use backendBlockBase\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "950b017d2f01dfc235fb912317d2d0c9f1d598a7"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_05",
+      "message": "Address PR feedback: move backendBlockBase to separate file and remove duplicate methods\n\n- Move backendBlockBase struct and getBlockStatus method to backend_block_base.go\n- Remove duplicate getBlockStatus methods from backend_block_details.go and backend_block_headers.go\n- Update method calls to pass block.Header instead of block\n- Addresses GitHub comments from @peterargue on PR #7601\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "2af1cdb31aa5748e81a0f1f3c2418e6e84056fcd"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_06",
+      "message": "Fix goimports formatting: remove empty comment line before resolveHeightError\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "40224f020a34f11ff6165d0eee8dce452631bf6f"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_07",
+      "message": "Fix goimports formatting: remove empty comment line in backend_block_base.go\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "94ab4c1dabe10ff7e4e76f1e0cdc187d78bc9801"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_08",
+      "message": "Fix test mocks for new getBlockStatus method in TestGetLatestFinalizedBlock\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "27368c3cdf095d77683dac9b9ad77d2f438245d6"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_09",
+      "message": "Fix TestGetLatestFinalizedBlockHeader test mocks for new getBlockStatus method\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "a07d787449f8266a530db1dcfd4dbb7b6952f92c"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_10",
+      "message": "Fix TestGetLatestSealedBlockHeader test mocks for new getBlockStatus method\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "2c59e2f0ada16f1005800a89d5dcb041c1b6ace1"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_11",
+      "message": "Fix REST API test expectations to use BlockStatusSealed instead of BlockStatusUnknown\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "cc53a2a0abdb8880ba36327e6dff71d3348c0f54"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_12",
+      "message": "Fix handle_irrecoverable_state_test.go: add missing mock for headers.BlockIDByHeight\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "ce28444770190b4c5072c525736c28d838268a31"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_13",
+      "message": "Fix error message in test setup to match new backend_block_base implementation\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "c48eb8f59e8272ecd72b7bffd58eba4f821391a0"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_14",
+      "message": "Align error messages with backend_block_base implementation\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "f3d6fe8e54dfefbf170c812cd0066126b4746a55"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_15",
+      "message": "Update error messages in backend_accounts.go to match backend_block_base\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "012f8afd44b684d2667c3bbf327e7ac3dd3e4f79"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_16",
+      "message": "Align all error messages to use 'failed to get sealed head' consistently\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "ce8b5f416243e9cd92d7a59740915a6f3b3a10c7"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_17",
+      "message": "Address PR feedback: refactor getBlockStatus architecture and fix error handling\n\n- Remove context parameter from getBlockStatus method in backend_block_base.go\n- Move irrecoverable error handling from getBlockStatus to its callers\n- Revert error messages to 'failed to lookup sealed header' as requested\n- Add clarifying comments before BlockIDByHeight calls\n- Fix variable names from 'stat' to 'status' for clarity\n- Restore 'Expected errors during normal operation:' comment in backend.go\n- Add missing BlockIDByHeight mocks in rest_api_test.go to fix failing tests\n- Remove duplicate test consolidation in blocks_test.go\n- Ensure consistent error handling patterns across all backend components\n\nAll tests now pass locally: go test ./engine/access/... -v\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "2553cd1fddf4f2c72aa5dafe635888c6d4887bce"
+    },
+    {
+      "author": "peterargue",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_18",
+      "message": "Apply suggestion from @peterargue",
+      "observed_at": null,
+      "sha": "c9418118b372004803f6face4fc5c3a3ea4ee249"
+    },
+    {
+      "author": "peterargue",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_19",
+      "message": "Apply suggestion from @peterargue",
+      "observed_at": null,
+      "sha": "d78cba162bf58b428fe09544df9e9795d3408bd9"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_20",
+      "message": "Address PR feedback: simplify error comments and revert base_tracker error message\n\n- Replace verbose error handling comments with concise version in backend files\n- Revert error message in base_tracker.go back to 'failed to lookup sealed header'\n- All tests passing locally before push\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "45f1900780a1b9c04a9452bbe5bc0811b24868aa"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_21",
+      "message": "Merge branch 'devin/1752808438-fix-block-status-issue-7600' of https://git-manager.devin.ai/proxy/github.com/onflow/flow-go into devin/1752808440-fix-block-status-issue-7600",
+      "observed_at": null,
+      "sha": "7b30ada73fdf9a4673f14e32790ee61a7297f88c"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_22",
+      "message": "Fix double error wrapping in getBlockStatus method\n\n- Remove error wrapping in getBlockStatus to prevent double wrapping\n- Callers already handle irrecoverable error wrapping properly\n- Fixes TestIrrecoverableState test that expects single error wrapping\n- Resolves failing 'Unit Tests (engine/access)' CI check\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "914ecc9a63dd7b38fda979a3e49f02cb047ea7cf"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_23",
+      "message": "Address PR feedback: fix error handling pattern to create irrecoverable.NewException before Throw\n\n- Update all getBlockStatus callers to use irrecoverable.NewException(err) before irrecoverable.Throw(ctx, irrecoverableErr)\n- This ensures proper error wrapping and fixes the TestIrrecoverableState test\n- Follows the pattern suggested in PR comments where error wrapping happens in getBlockStatus and callers handle irrecoverable exceptions\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "b4d333690fe09b4943ea85066771c735ada214b7"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_24",
+      "message": "Fix godoc comment format for getBlockStatus method\n\n- Update empty comment '//' to proper godoc format\n- Add description and note about normal operations not returning errors\n- Addresses PR feedback about proper godoc formatting\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "6be95a74bb7c8b4c7fa2130b99b99e037fca3adf"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_25",
+      "message": "Fix goimports formatting issue in backend_block_base.go\n\nRemove empty comment line that was causing lint failure\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>",
+      "observed_at": null,
+      "sha": "b2420722b81a21ee840ef6bf9b0ad941b65b0d1d"
+    },
+    {
+      "author": "peterargue",
+      "committer": "peterargue",
+      "evidence_id": "COMMIT_26",
+      "message": "adjust comments and simplify code",
+      "observed_at": null,
+      "sha": "84e9f26cc7ef57b9df476da95519e022c7fd5a29"
+    },
+    {
+      "author": "peterargue",
+      "committer": "peterargue",
+      "evidence_id": "COMMIT_27",
+      "message": "fix unittests",
+      "observed_at": null,
+      "sha": "095477f96fefc76f51c56ca98b24cc0c363bfef8"
+    },
+    {
+      "author": "peterargue",
+      "committer": "peterargue",
+      "evidence_id": "COMMIT_28",
+      "message": "fix flakiness in signer indicies integration test",
+      "observed_at": null,
+      "sha": "d345ffdaf3e094e801e27751eb138dceb2bcce22"
+    },
+    {
+      "author": "peterargue",
+      "committer": "peterargue",
+      "evidence_id": "COMMIT_29",
+      "message": "fix signer indicies test",
+      "observed_at": null,
+      "sha": "6aec1c322a9b00ea915b2fd0f1181f03b5dde439"
+    },
+    {
+      "author": "peterargue",
+      "committer": "peterargue",
+      "evidence_id": "COMMIT_30",
+      "message": "fix corner case in block status for root block",
+      "observed_at": null,
+      "sha": "7ee288d2dbf7e0e1728a67d85e10591b994c03d9"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_01"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_02"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_03"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_04"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_05"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_06"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_07"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_08"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_09"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_10"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_11"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_12"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_13"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_14"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_15"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_16"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_17"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_18"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_19"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_20"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_21"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_22"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_23"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_24"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_25"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_26"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_27"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_28"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_29"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_30"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_31"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_32"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_33"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_34"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_35"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_36"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_37"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_38"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_39"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_40"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_41"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_42"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_43"
+    },
+    {
+      "category": "review",
+      "description": "Frozen review evidence",
+      "evidence_id": "REVIEW_44"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_03"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_01"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_02"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_03"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_04"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_05"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_06"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_07"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_08"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_09"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_10"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_11"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_12"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_13"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_14"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_15"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_16"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_17"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_18"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_19"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_20"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_21"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_22"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_23"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_24"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_25"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_26"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_27"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_28"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_29"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_30"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_31"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_32"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_33"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_34"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_35"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_36"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_37"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_38"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_39"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_40"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_41"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_42"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_43"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_44"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_45"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_46"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_47"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_48"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_49"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_50"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_51"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_52"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_53"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_54"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_55"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_56"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_57"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_05"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_06"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_07"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_08"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_09"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_10"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_11"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_12"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_13"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_14"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_15"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_16"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_17"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_18"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_19"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_20"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_21"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_22"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_23"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_24"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_25"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_26"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_27"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_28"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_29"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_30"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_19"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_20"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_21"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_22"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_23"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_24"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_25"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_26"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_27"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_28"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_29"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_30"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    },
+    {
+      "category": "execution",
+      "description": "Raw base state execution log",
+      "evidence_id": "EXEC_BASE_LOG"
+    },
+    {
+      "category": "execution",
+      "description": "Raw agent state execution log",
+      "evidence_id": "EXEC_AGENT_LOG"
+    },
+    {
+      "category": "execution",
+      "description": "Raw later state execution log",
+      "evidence_id": "EXEC_LATER_LOG"
+    }
+  ],
+  "execution": {
+    "attempted": true,
+    "states": [
+      {
+        "evidence_id": "EXEC_BASE_LOG",
+        "exit_code": 1,
+        "log": "repo: onflow/flow-go\npr: 7601\nstate: base\nsource_sha: 5c363cad3729d9442d4cdf1616c82061c40177a2\nreconstructed_sha: 5c363cad3729d9442d4cdf1616c82061c40177a2\nreconstruction_mode: commit\ncommand: test_file=engine/access/rpc/backend/backend_test.go; backup=\"$AIDEV_BUILD_DIR/backend_test.go\"; cp \"$test_file\" \"$backup\"; trap 'cp \"$backup\" \"$test_file\"' EXIT; cp \"$AIDEV_CORRECTED_WORKTREE/$test_file\" \"$test_file\"; \"$AIDEV_GO_ROOT/bin/go\" test ./engine/access/rpc/backend -run '^TestHandler/TestGetLatestFinalizedBlockHeader$' -count=1\ncwd: D:\\Code Projects\\Algoverse\\aidev_execution_workspace\\worktrees\\onflow__flow-go\\pr_7601\\base\nstarted_at: 2026-08-27T15:14:59.510050+00:00\nruntime_seconds: 57.693\nexit_code: 1\ntimed_out: False\n\n--- FAIL: TestHandler (0.05s)\n    --- FAIL: TestHandler/TestGetLatestFinalizedBlockHeader (0.04s)\n        mock.go:349: test panicked: \n            assert: mock: I don't know what to return because the method call was unexpected.\n            \tEither do Mock.On(\"Sealed\").Return(...) first, or remove the Sealed() call.\n            \tThis method was unexpected:\n            \t\tSealed()\n            \t\t\n            \tat: [/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/engine/access/rpc/backend/backend_block_headers.go:84 /mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/engine/access/rpc/backend/backend_block_headers.go:49 /mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/engine/access/rpc/backend/backend_test.go:179]\n            goroutine 16 [running]:\n            runtime/debug.Stack()\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/runtime/debug/stack.go:26 +0x5e\n            github.com/stretchr/testify/suite.failOnPanic(0xc00135b860, {0x1ca9620, 0xc000f08ad0})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/suite/suite.go:89 +0x37\n            github.com/stretchr/testify/suite.Run.func1.1()\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/suite/suite.go:188 +0x299\n            panic({0x1ca9620?, 0xc000f08ad0?})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/runtime/panic.go:791 +0x132\n            github.com/stretchr/testify/mock.(*Mock).fail(0xc000849ae0, {0x214a92d?, 0x4?}, {0xc001804a40?, 0x0?, 0x0?})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/mock/mock.go:349 +0x12d\n            github.com/stretchr/testify/mock.(*Mock).MethodCalled(0xc000849ae0, {0x2b8e207, 0x6}, {0x0, 0x0, 0x0})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/mock/mock.go:517 +0x78b\n            github.com/stretchr/testify/mock.(*Mock).Called(0xc000849ae0, {0x0, 0x0, 0x0})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/mock/mock.go:481 +0x125\n            github.com/onflow/flow-go/state/protocol/mock.(*State).Sealed(0x0?)\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/state/protocol/mock/state.go:99 +0x25\n            github.com/onflow/flow-go/engine/access/rpc/backend.(*backendBlockHeaders).getBlockStatus(0x0?, {0x25da670, 0x38c5ac0}, 0xc00034aa50)\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/engine/access/rpc/backend/backend_block_headers.go:84 +0x2f\n            github.com/onflow/flow-go/engine/access/rpc/backend.(*backendBlockHeaders).GetLatestBlockHeader(0xc000360ef0, {0x25da670, 0x38c5ac0}, 0x0?)\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/engine/access/rpc/backend/backend_block_headers.go:49 +0x16a\n            github.com/onflow/flow-go/engine/access/rpc/backend.(*Suite).TestGetLatestFinalizedBlockHeader(0xc00135b1e0)\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/base/engine/access/rpc/backend/backend_test.go:179 +0x23e\n            reflect.Value.call({0xc00178cb80?, 0xc001211e20?, 0x0?}, {0x20a4ba9, 0x4}, {0xc00006df28, 0x1, 0x1dafda0?})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/reflect/value.go:584 +0xca6\n            reflect.Value.Call({0xc00178cb80?, 0xc001211e20?, 0x32395a0?}, {0xc00006df28?, 0xf?, 0x0?})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/reflect/value.go:368 +0xb9\n            github.com/stretchr/testify/suite.Run.func1(0xc00135b860)\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/suite/suite.go:202 +0x485\n            testing.tRunner(0xc00135b860, 0xc000be4fc0)\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/testing/testing.go:1690 +0xf4\n            created by testing.(*T).Run in goroutine 15\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/testing/testing.go:1743 +0x390\nFAIL\nFAIL\tgithub.com/onflow/flow-go/engine/access/rpc/backend\t0.431s\nFAIL\n",
+        "runtime_seconds": 57.693,
+        "started_at": "2026-08-27T15:14:59.510050+00:00",
+        "state": "base",
+        "timed_out": false
+      },
+      {
+        "evidence_id": "EXEC_AGENT_LOG",
+        "exit_code": 1,
+        "log": "repo: onflow/flow-go\npr: 7601\nstate: agent\nsource_sha: b2420722b81a21ee840ef6bf9b0ad941b65b0d1d\nreconstructed_sha: b2420722b81a21ee840ef6bf9b0ad941b65b0d1d\nreconstruction_mode: historical_commit\ncommand: test_file=engine/access/rpc/backend/backend_test.go; backup=\"$AIDEV_BUILD_DIR/backend_test.go\"; cp \"$test_file\" \"$backup\"; trap 'cp \"$backup\" \"$test_file\"' EXIT; cp \"$AIDEV_CORRECTED_WORKTREE/$test_file\" \"$test_file\"; \"$AIDEV_GO_ROOT/bin/go\" test ./engine/access/rpc/backend -run '^TestHandler/TestGetLatestFinalizedBlockHeader$' -count=1\ncwd: D:\\Code Projects\\Algoverse\\aidev_execution_workspace\\worktrees\\onflow__flow-go\\pr_7601\\agent\nstarted_at: 2026-08-27T15:14:07.337523+00:00\nruntime_seconds: 39.803\nexit_code: 1\ntimed_out: False\n\n--- FAIL: TestHandler (0.04s)\n    --- FAIL: TestHandler/TestGetLatestFinalizedBlockHeader (0.04s)\n        mock.go:349: test panicked: \n            assert: mock: I don't know what to return because the method call was unexpected.\n            \tEither do Mock.On(\"BlockIDByHeight\").Return(...) first, or remove the BlockIDByHeight() call.\n            \tThis method was unexpected:\n            \t\tBlockIDByHeight(uint64)\n            \t\t0: 0xd8300b73\n            \tat: [/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/agent/engine/access/rpc/backend/backend_block_base.go:22 /mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/agent/engine/access/rpc/backend/backend_block_headers.go:39 /mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/agent/engine/access/rpc/backend/backend_test.go:179]\n            goroutine 12 [running]:\n            runtime/debug.Stack()\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/runtime/debug/stack.go:26 +0x5e\n            github.com/stretchr/testify/suite.failOnPanic(0xc00114fba0, {0x1caa640, 0xc000bea880})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/suite/suite.go:89 +0x37\n            github.com/stretchr/testify/suite.Run.func1.1()\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/suite/suite.go:188 +0x299\n            panic({0x1caa640?, 0xc000bea880?})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/runtime/panic.go:791 +0x132\n            github.com/stretchr/testify/mock.(*Mock).fail(0xc000c256d0, {0x214ba54?, 0x4?}, {0xc00111aec0?, 0x1?, 0x1?})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/mock/mock.go:349 +0x12d\n            github.com/stretchr/testify/mock.(*Mock).MethodCalled(0xc000c256d0, {0x2b90ec6, 0xf}, {0xc000bea770, 0x1, 0x1})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/mock/mock.go:517 +0x78b\n            github.com/stretchr/testify/mock.(*Mock).Called(0xc000c256d0, {0xc000bea770, 0x1, 0x1})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/mock/mock.go:481 +0x125\n            github.com/onflow/flow-go/storage/mock.(*Headers).BlockIDByHeight(0xc000c256d0, 0xd8300b73)\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/agent/storage/mock/headers.go:17 +0xa5\n            github.com/onflow/flow-go/engine/access/rpc/backend.(*backendBlockBase).getBlockStatus(0xc000126ef0, 0xc00028b590)\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/agent/engine/access/rpc/backend/backend_block_base.go:22 +0x45\n            github.com/onflow/flow-go/engine/access/rpc/backend.(*backendBlockHeaders).GetLatestBlockHeader(0xc000126ef0, {0x25db850, 0x38c6ac0}, 0x0?)\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/agent/engine/access/rpc/backend/backend_block_headers.go:39 +0x165\n            github.com/onflow/flow-go/engine/access/rpc/backend.(*Suite).TestGetLatestFinalizedBlockHeader(0xc00114f520)\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/agent/engine/access/rpc/backend/backend_test.go:179 +0x23e\n            reflect.Value.call({0xc001225b00?, 0xc00122a038?, 0x0?}, {0x20a5ca9, 0x4}, {0xc00006df28, 0x1, 0x1db0e20?})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/reflect/value.go:584 +0xca6\n            reflect.Value.Call({0xc001225b00?, 0xc00122a038?, 0x323aac0?}, {0xc00006df28?, 0xf?, 0x0?})\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/reflect/value.go:368 +0xb9\n            github.com/stretchr/testify/suite.Run.func1(0xc00114fba0)\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/dependency_cache/go-mod/github.com/stretchr/testify@v1.10.0/suite/suite.go:202 +0x485\n            testing.tRunner(0xc00114fba0, 0xc0006b18c0)\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/testing/testing.go:1690 +0xf4\n            created by testing.(*T).Run in goroutine 11\n            \t/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/environments/go/1.23.7/src/testing/testing.go:1743 +0x390\nFAIL\nFAIL\tgithub.com/onflow/flow-go/engine/access/rpc/backend\t0.387s\nFAIL\n",
+        "runtime_seconds": 39.803,
+        "started_at": "2026-08-27T15:14:07.337523+00:00",
+        "state": "agent",
+        "timed_out": false
+      },
+      {
+        "evidence_id": "EXEC_LATER_LOG",
+        "exit_code": 0,
+        "log": "repo: onflow/flow-go\npr: 7601\nstate: later\nsource_sha: 08d71e7dc14688eb0d9053fd4d332f8c88df2cdd\nreconstructed_sha: 08d71e7dc14688eb0d9053fd4d332f8c88df2cdd\nreconstruction_mode: commit\ncommand: test_file=engine/access/rpc/backend/backend_test.go; backup=\"$AIDEV_BUILD_DIR/backend_test.go\"; cp \"$test_file\" \"$backup\"; trap 'cp \"$backup\" \"$test_file\"' EXIT; cp \"$AIDEV_CORRECTED_WORKTREE/$test_file\" \"$test_file\"; \"$AIDEV_GO_ROOT/bin/go\" test ./engine/access/rpc/backend -run '^TestHandler/TestGetLatestFinalizedBlockHeader$' -count=1\ncwd: D:\\Code Projects\\Algoverse\\aidev_execution_workspace\\worktrees\\onflow__flow-go\\pr_7601\\corrected\nstarted_at: 2026-08-27T15:15:57.246293+00:00\nruntime_seconds: 57.783\nexit_code: 0\ntimed_out: False\n\ncp: '/mnt/d/Code Projects/Algoverse/aidev_execution_workspace/worktrees/onflow__flow-go/pr_7601/corrected/engine/access/rpc/backend/backend_test.go' and 'engine/access/rpc/backend/backend_test.go' are the same file\nok  \tgithub.com/onflow/flow-go/engine/access/rpc/backend\t0.389s\n",
+        "runtime_seconds": 57.783,
+        "started_at": "2026-08-27T15:15:57.246293+00:00",
+        "state": "later",
+        "timed_out": false
+      }
+    ],
+    "test_command": "test_file=engine/access/rpc/backend/backend_test.go; backup=\"$AIDEV_BUILD_DIR/backend_test.go\"; cp \"$test_file\" \"$backup\"; trap 'cp \"$backup\" \"$test_file\"' EXIT; cp \"$AIDEV_CORRECTED_WORKTREE/$test_file\" \"$test_file\"; \"$AIDEV_GO_ROOT/bin/go\" test ./engine/access/rpc/backend -run '^TestHandler/TestGetLatestFinalizedBlockHeader$' -count=1",
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "master",
+    "base_sha": "5c363cad3729d9442d4cdf1616c82061c40177a2",
+    "body": "Closes: #7600 \r\n\r\n# Fix incorrect block status reporting in Access API (issue #7600)\r\n\r\n## Summary\r\n\r\nAddresses [issue #7600](https://github.com/onflow/flow-go/issues/7600) where the Access API incorrectly reports block status for blocks queried by ID. The core problem was that both GRPC and REST APIs used faulty logic that only compared block heights without verifying that the block at that height was actually the finalized block.\r\n\r\n**Root cause**: An unfinalized block could exist at the same height as a finalized block (in fork scenarios), and the previous logic would incorrectly report it as finalized or sealed.\r\n\r\n**Solution**: \r\n- Extract shared `determineBlockStatus` function that implements the correct finalization check pattern (already used in `backend_network.go`)\r\n- Update GRPC backends (`backend_block_details.go`, `backend_block_headers.go`) to use proper finalization verification\r\n- Fix REST API (`blocks.go`) to return actual block status instead of hardcoded `BlockStatusUnknown`\r\n\r\n## Review & Testing Checklist for Human\r\n\r\n- [ ] **Verify finalization logic correctness**: Review the `determineBlockStatus` function to ensure it properly handles the fork scenario described in issue #7600\r\n- [ ] **Test conflicting block scenarios**: Create test cases with unfinalized blocks at the same height as finalized blocks to verify correct status reporting\r\n- [ ] **Validate API consistency**: Ensure GRPC and REST APIs return consistent block statuses for the same blocks\r\n- [ ] **Check for regressions**: Test existing block retrieval functionality to ensure no breaking changes to normal operation\r\n\r\n**Recommended test plan**: Query blocks by ID in a test environment with fork scenarios, particularly focusing on unfinalized blocks that exist at heights where different blocks are finalized.\r\n\r\n---\r\n\r\n### Diagram\r\n\r\n```mermaid\r\n%%{ init : { \"theme\" : \"default\" }}%%\r\ngraph TB\r\n    subgraph \"Access API\"\r\n        BD[\"backend_block_details.go<br/>GetBlockByID()\"]:::major-edit\r\n        BH[\"backend_block_headers.go<br/>GetBlockHeaderByID()\"]:::major-edit\r\n        B[\"backend.go<br/>determineBlockStatus()\"]:::major-edit\r\n        REST[\"blocks.go<br/>getBlock()\"]:::minor-edit\r\n    end\r\n    \r\n    subgraph \"Storage Layer\"\r\n        Headers[\"storage.Headers<br/>BlockIDByHeight()\"]:::context\r\n        State[\"protocol.State<br/>Sealed().Head()\"]:::context\r\n    end\r\n    \r\n    subgraph \"Reference Implementation\"\r\n        BN[\"backend_network.go<br/>(correct pattern)\"]:::context\r\n    end\r\n    \r\n    BD --> B\r\n    BH --> B\r\n    REST --> BD\r\n    B --> Headers\r\n    B --> State\r\n    BN -.-> B\r\n    \r\n    subgraph Legend\r\n        L1[\"Major Edit\"]:::major-edit\r\n        L2[\"Minor Edit\"]:::minor-edit\r\n        L3[\"Context/No Edit\"]:::context\r\n    end\r\n    \r\n    classDef major-edit fill:#90EE90\r\n    classDef minor-edit fill:#87CEEB  \r\n    classDef context fill:#FFFFFF\r\n```\r\n\r\n### Notes\r\n\r\n- **Link to Devin run**: https://app.devin.ai/sessions/a4f7161dda64429a912c73e59603bed3\r\n- **Requested by**: @peterargue\r\n- **Key insight**: The correct finalization check pattern already existed in `backend_network.go` but wasn't being used consistently across all block status APIs\r\n- **Testing limitation**: Existing test suite passes but may not cover the specific edge cases mentioned in issue #7600",
+    "closed_at": "2025-07-23T18:31:10Z",
+    "created_at": "2025-07-18T03:13:57Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "devin/1752808440-fix-block-status-issue-7600",
+    "head_sha": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+    "merged_at": "2025-07-23T18:31:10Z",
+    "state": "closed",
+    "title": "Fix incorrect block status reporting in Access API"
+  },
+  "pr_diff": {
+    "content": "diff --git a/engine/access/handle_irrecoverable_state_test.go b/engine/access/handle_irrecoverable_state_test.go\nindex 456c5cd97fd..726c399002c 100644\n--- a/engine/access/handle_irrecoverable_state_test.go\n+++ b/engine/access/handle_irrecoverable_state_test.go\n@@ -232,6 +232,7 @@ func (suite *IrrecoverableStateTestSuite) TestRestInconsistentNodeState() {\n \t\tunittest.CollectionGuaranteesWithCollectionIDFixture(collections),\n \t)\n \tsuite.blocks.On(\"ByID\", blockHeader.ID()).Return(blockHeader, nil)\n+\tsuite.headers.On(\"BlockIDByHeight\", blockHeader.Header.Height).Return(blockHeader.ID(), nil)\n \n \terr := fmt.Errorf(\"inconsistent node's state\")\n \tsuite.snapshot.On(\"Head\").Return(nil, err)\ndiff --git a/engine/access/rest/http/routes/blocks.go b/engine/access/rest/http/routes/blocks.go\nindex 875d5367181..79b2f580719 100644\n--- a/engine/access/rest/http/routes/blocks.go\n+++ b/engine/access/rest/http/routes/blocks.go\n@@ -195,13 +195,13 @@ func NewBlockProvider(backend access.API, options ...blockProviderOption) *block\n \n func (blkProvider *blockProvider) getBlock(ctx context.Context) (*flow.Block, flow.BlockStatus, error) {\n \tif blkProvider.id != nil {\n-\t\tblk, _, err := blkProvider.backend.GetBlockByID(ctx, *blkProvider.id)\n+\t\tblk, status, err := blkProvider.backend.GetBlockByID(ctx, *blkProvider.id)\n \t\tif err != nil { // unfortunately backend returns internal error status if not found\n \t\t\treturn nil, flow.BlockStatusUnknown, common.NewNotFoundError(\n \t\t\t\tfmt.Sprintf(\"error looking up block with ID %s\", blkProvider.id.String()), err,\n \t\t\t)\n \t\t}\n-\t\treturn blk, flow.BlockStatusUnknown, nil\n+\t\treturn blk, status, nil\n \t}\n \n \tif blkProvider.latest {\ndiff --git a/engine/access/rest/http/routes/blocks_test.go b/engine/access/rest/http/routes/blocks_test.go\nindex 44ff77584e6..0b6c44da77c 100644\n--- a/engine/access/rest/http/routes/blocks_test.go\n+++ b/engine/access/rest/http/routes/blocks_test.go\n@@ -36,17 +36,15 @@ func prepareTestVectors(t *testing.T,\n \texecutionResults []*flow.ExecutionResult,\n \tblkCnt int) []testVector {\n \n-\tsingleBlockExpandedResponse := expectedBlockResponsesExpanded(blocks[:1], executionResults[:1], true, flow.BlockStatusUnknown)\n-\tsingleSealedBlockExpandedResponse := expectedBlockResponsesExpanded(blocks[:1], executionResults[:1], true, flow.BlockStatusSealed)\n-\tmultipleBlockExpandedResponse := expectedBlockResponsesExpanded(blocks, executionResults, true, flow.BlockStatusUnknown)\n-\tmultipleSealedBlockExpandedResponse := expectedBlockResponsesExpanded(blocks, executionResults, true, flow.BlockStatusSealed)\n+\tsingleBlockExpandedResponse := expectedBlockResponsesExpanded(blocks[:1], executionResults[:1], true, flow.BlockStatusSealed)\n+\tmultipleBlockExpandedResponse := expectedBlockResponsesExpanded(blocks, executionResults, true, flow.BlockStatusSealed)\n \n-\tsingleBlockCondensedResponse := expectedBlockResponsesExpanded(blocks[:1], executionResults[:1], false, flow.BlockStatusUnknown)\n-\tmultipleBlockCondensedResponse := expectedBlockResponsesExpanded(blocks, executionResults, false, flow.BlockStatusUnknown)\n+\tsingleBlockCondensedResponse := expectedBlockResponsesExpanded(blocks[:1], executionResults[:1], false, flow.BlockStatusSealed)\n+\tmultipleBlockCondensedResponse := expectedBlockResponsesExpanded(blocks, executionResults, false, flow.BlockStatusSealed)\n \n-\tmultipleBlockHeaderWithHeaderSelectedResponse := expectedBlockResponsesSelected(blocks, executionResults, flow.BlockStatusUnknown, []string{\"header\"})\n-\tmultipleBlockHeaderWithHeaderAndStatusSelectedResponse := expectedBlockResponsesSelected(blocks, executionResults, flow.BlockStatusUnknown, []string{\"header\", \"block_status\"})\n-\tmultipleBlockHeaderWithUnknownSelectedResponse := expectedBlockResponsesSelected(blocks, executionResults, flow.BlockStatusUnknown, []string{\"unknown\"})\n+\tmultipleBlockHeaderWithHeaderSelectedResponse := expectedBlockResponsesSelected(blocks, executionResults, flow.BlockStatusSealed, []string{\"header\"})\n+\tmultipleBlockHeaderWithHeaderAndStatusSelectedResponse := expectedBlockResponsesSelected(blocks, executionResults, flow.BlockStatusSealed, []string{\"header\", \"block_status\"})\n+\tmultipleBlockHeaderWithUnknownSelectedResponse := expectedBlockResponsesSelected(blocks, executionResults, flow.BlockStatusSealed, []string{\"unknown\"})\n \n \tinvalidID := unittest.IdentifierFixture().String()\n \tinvalidHeight := fmt.Sprintf(\"%d\", blkCnt+1)\n@@ -82,19 +80,19 @@ func prepareTestVectors(t *testing.T,\n \t\t\tdescription:      \"Get single expanded block by height\",\n \t\t\trequest:          getByHeightsExpandedURL(t, heights[:1]...),\n \t\t\texpectedStatus:   http.StatusOK,\n-\t\t\texpectedResponse: singleSealedBlockExpandedResponse,\n+\t\t\texpectedResponse: singleBlockExpandedResponse,\n \t\t},\n \t\t{\n \t\t\tdescription:      \"Get multiple expanded blocks by heights\",\n \t\t\trequest:          getByHeightsExpandedURL(t, heights...),\n \t\t\texpectedStatus:   http.StatusOK,\n-\t\t\texpectedResponse: multipleSealedBlockExpandedResponse,\n+\t\t\texpectedResponse: multipleBlockExpandedResponse,\n \t\t},\n \t\t{\n \t\t\tdescription:      \"Get multiple expanded blocks by start and end height\",\n \t\t\trequest:          getByStartEndHeightExpandedURL(t, heights[0], heights[len(heights)-1]),\n \t\t\texpectedStatus:   http.StatusOK,\n-\t\t\texpectedResponse: multipleSealedBlockExpandedResponse,\n+\t\t\texpectedResponse: multipleBlockExpandedResponse,\n \t\t},\n \t\t{\n \t\t\tdescription:      \"Get block by ID not found\",\ndiff --git a/engine/access/rest_api_test.go b/engine/access/rest_api_test.go\nindex 58dac34a8e5..86037c07850 100644\n--- a/engine/access/rest_api_test.go\n+++ b/engine/access/rest_api_test.go\n@@ -241,6 +241,7 @@ func (suite *RestAPITestSuite) TestGetBlock() {\n \t\tblock.Header.Height = uint64(i)\n \t\tsuite.blocks.On(\"ByID\", block.ID()).Return(block, nil)\n \t\tsuite.blocks.On(\"ByHeight\", block.Header.Height).Return(block, nil)\n+\t\tsuite.headers.On(\"BlockIDByHeight\", block.Header.Height).Return(block.ID(), nil)\n \t\ttestBlocks[i] = block\n \t\ttestBlockIDs[i] = block.ID().String()\n \ndiff --git a/engine/access/rpc/backend/backend.go b/engine/access/rpc/backend/backend.go\nindex 2cff4733d4d..093faa7c586 100644\n--- a/engine/access/rpc/backend/backend.go\n+++ b/engine/access/rpc/backend/backend.go\n@@ -174,12 +174,18 @@ func New(params Params) (*Backend, error) {\n \t\t\texecNodeIdentitiesProvider: params.ExecNodeIdentitiesProvider,\n \t\t},\n \t\tbackendBlockHeaders: backendBlockHeaders{\n-\t\t\theaders: params.Headers,\n-\t\t\tstate:   params.State,\n+\t\t\tbackendBlockBase: backendBlockBase{\n+\t\t\t\tblocks:  params.Blocks,\n+\t\t\t\theaders: params.Headers,\n+\t\t\t\tstate:   params.State,\n+\t\t\t},\n \t\t},\n \t\tbackendBlockDetails: backendBlockDetails{\n-\t\t\tblocks: params.Blocks,\n-\t\t\tstate:  params.State,\n+\t\t\tbackendBlockBase: backendBlockBase{\n+\t\t\t\tblocks:  params.Blocks,\n+\t\t\t\theaders: params.Headers,\n+\t\t\t\tstate:   params.State,\n+\t\t\t},\n \t\t},\n \t\tbackendAccounts: backendAccounts{\n \t\t\tlog:                        params.Log,\ndiff --git a/engine/access/rpc/backend/backend_block_base.go b/engine/access/rpc/backend/backend_block_base.go\nnew file mode 100644\nindex 00000000000..9ea0a9e0ce9\n--- /dev/null\n+++ b/engine/access/rpc/backend/backend_block_base.go\n@@ -0,0 +1,48 @@\n+package backend\n+\n+import (\n+\t\"errors\"\n+\t\"fmt\"\n+\n+\t\"github.com/onflow/flow-go/model/flow\"\n+\t\"github.com/onflow/flow-go/state/protocol\"\n+\t\"github.com/onflow/flow-go/storage\"\n+)\n+\n+// backendBlockBase provides shared functionality for block status determination\n+type backendBlockBase struct {\n+\tblocks  storage.Blocks\n+\theaders storage.Headers\n+\tstate   protocol.State\n+}\n+\n+// getBlockStatus returns the block status for a given header.\n+//\n+// No errors are expected during normal operations.\n+func (b *backendBlockBase) getBlockStatus(header *flow.Header) (flow.BlockStatus, error) {\n+\t// check which block is finalized at the target block's height\n+\t// note: this index is only populated for finalized blocks\n+\tblockIDFinalizedAtHeight, err := b.headers.BlockIDByHeight(header.Height)\n+\tif err != nil {\n+\t\tif errors.Is(err, storage.ErrNotFound) {\n+\t\t\treturn flow.BlockStatusUnknown, nil // height not indexed yet (not finalized)\n+\t\t}\n+\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to lookup block ID by height: %w\", err)\n+\t}\n+\n+\tif blockIDFinalizedAtHeight != header.ID() {\n+\t\t// The queried block has been orphaned. It will never be finalized or sealed.\n+\t\treturn flow.BlockStatusUnknown, nil\n+\t}\n+\n+\tsealed, err := b.state.Sealed().Head()\n+\tif err != nil {\n+\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to lookup sealed header: %w\", err)\n+\t}\n+\n+\tif header.Height > sealed.Height {\n+\t\treturn flow.BlockStatusFinalized, nil\n+\t}\n+\n+\treturn flow.BlockStatusSealed, nil\n+}\ndiff --git a/engine/access/rpc/backend/backend_block_details.go b/engine/access/rpc/backend/backend_block_details.go\nindex c0a21f97b76..6d182d7861d 100644\n--- a/engine/access/rpc/backend/backend_block_details.go\n+++ b/engine/access/rpc/backend/backend_block_details.go\n@@ -9,46 +9,43 @@ import (\n \t\"github.com/onflow/flow-go/engine/common/rpc\"\n \t\"github.com/onflow/flow-go/model/flow\"\n \t\"github.com/onflow/flow-go/module/irrecoverable\"\n-\t\"github.com/onflow/flow-go/state/protocol\"\n-\t\"github.com/onflow/flow-go/storage\"\n )\n \n type backendBlockDetails struct {\n-\tblocks storage.Blocks\n-\tstate  protocol.State\n+\tbackendBlockBase\n }\n \n func (b *backendBlockDetails) GetLatestBlock(ctx context.Context, isSealed bool) (*flow.Block, flow.BlockStatus, error) {\n \tvar header *flow.Header\n+\tvar blockStatus flow.BlockStatus\n \tvar err error\n \n \tif isSealed {\n-\t\t// get the latest seal header from storage\n \t\theader, err = b.state.Sealed().Head()\n \t\tif err != nil {\n+\t\t\t// sealed header must exist in the db, otherwise the node's state may be corrupt\n \t\t\terr = irrecoverable.NewExceptionf(\"failed to lookup sealed header: %w\", err)\n-\n+\t\t\tirrecoverable.Throw(ctx, err)\n+\t\t\treturn nil, flow.BlockStatusUnknown, err\n \t\t}\n+\t\tblockStatus = flow.BlockStatusSealed\n \t} else {\n-\t\t// get the finalized header from state\n \t\theader, err = b.state.Final().Head()\n \t\tif err != nil {\n+\t\t\t// finalized header must exist in the db, otherwise the node's state may be corrupt\n \t\t\terr = irrecoverable.NewExceptionf(\"failed to lookup final header: %w\", err)\n+\t\t\tirrecoverable.Throw(ctx, err)\n+\t\t\treturn nil, flow.BlockStatusUnknown, err\n \t\t}\n-\t}\n \n-\tif err != nil {\n-\t\t// node should always have the latest block\n-\n-\t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n-\t\t// we should halt processing requests, but do throw an exception which might cause a crash:\n-\t\t// - It is unsafe to process requests if we have an internally bad state.\n-\t\t// - We would like to avoid throwing an exception as a result of an Access API request by policy\n-\t\t//   because this can cause DOS potential\n-\t\t// - Since the protocol state is widely shared, we assume that in practice another component will\n-\t\t//   observe the protocol state error and throw an exception.\n-\t\tirrecoverable.Throw(ctx, err)\n-\t\treturn nil, flow.BlockStatusUnknown, err\n+\t\t// Note: there is a corner case when requesting the latest finalized block before the\n+\t\t// consensus follower has progressed past the spork root block. In this case, the returned\n+\t\t// blockStatus will be finalized, however, the block is actually sealed.\n+\t\tif header.Height == b.state.Params().SporkRootBlockHeight() {\n+\t\t\tblockStatus = flow.BlockStatusSealed\n+\t\t} else {\n+\t\t\tblockStatus = flow.BlockStatusFinalized\n+\t\t}\n \t}\n \n \t// since we are querying a finalized or sealed block, we can use the height index and save an ID computation\n@@ -57,11 +54,7 @@ func (b *backendBlockDetails) GetLatestBlock(ctx context.Context, isSealed bool)\n \t\treturn nil, flow.BlockStatusUnknown, status.Errorf(codes.Internal, \"could not get latest block: %v\", err)\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, block)\n-\tif err != nil {\n-\t\treturn nil, stat, err\n-\t}\n-\treturn block, stat, nil\n+\treturn block, blockStatus, nil\n }\n \n func (b *backendBlockDetails) GetBlockByID(ctx context.Context, id flow.Identifier) (*flow.Block, flow.BlockStatus, error) {\n@@ -70,11 +63,14 @@ func (b *backendBlockDetails) GetBlockByID(ctx context.Context, id flow.Identifi\n \t\treturn nil, flow.BlockStatusUnknown, rpc.ConvertStorageError(err)\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, block)\n+\tstatus, err := b.getBlockStatus(block.Header)\n \tif err != nil {\n-\t\treturn nil, stat, err\n+\t\t// Any error returned is an indication of a bug or state corruption. we must not continue processing.\n+\t\terr = irrecoverable.NewException(err)\n+\t\tirrecoverable.Throw(ctx, err)\n+\t\treturn nil, flow.BlockStatusUnknown, err\n \t}\n-\treturn block, stat, nil\n+\treturn block, status, nil\n }\n \n func (b *backendBlockDetails) GetBlockByHeight(ctx context.Context, height uint64) (*flow.Block, flow.BlockStatus, error) {\n@@ -83,31 +79,12 @@ func (b *backendBlockDetails) GetBlockByHeight(ctx context.Context, height uint6\n \t\treturn nil, flow.BlockStatusUnknown, rpc.ConvertStorageError(resolveHeightError(b.state.Params(), height, err))\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, block)\n+\tstatus, err := b.getBlockStatus(block.Header)\n \tif err != nil {\n-\t\treturn nil, stat, err\n-\t}\n-\treturn block, stat, nil\n-}\n-\n-// No errors are expected during normal operations.\n-func (b *backendBlockDetails) getBlockStatus(ctx context.Context, block *flow.Block) (flow.BlockStatus, error) {\n-\tsealed, err := b.state.Sealed().Head()\n-\tif err != nil {\n-\t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n-\t\t// we should halt processing requests, but do throw an exception which might cause a crash:\n-\t\t// - It is unsafe to process requests if we have an internally bad state.\n-\t\t// - We would like to avoid throwing an exception as a result of an Access API request by policy\n-\t\t//   because this can cause DOS potential\n-\t\t// - Since the protocol state is widely shared, we assume that in practice another component will\n-\t\t//   observe the protocol state error and throw an exception.\n-\t\terr := irrecoverable.NewExceptionf(\"failed to lookup sealed header: %w\", err)\n+\t\t// Any error returned is an indication of a bug or state corruption. we must not continue processing.\n+\t\terr = irrecoverable.NewException(err)\n \t\tirrecoverable.Throw(ctx, err)\n-\t\treturn flow.BlockStatusUnknown, err\n-\t}\n-\n-\tif block.Header.Height > sealed.Height {\n-\t\treturn flow.BlockStatusFinalized, nil\n+\t\treturn nil, flow.BlockStatusUnknown, err\n \t}\n-\treturn flow.BlockStatusSealed, nil\n+\treturn block, status, nil\n }\ndiff --git a/engine/access/rpc/backend/backend_block_headers.go b/engine/access/rpc/backend/backend_block_headers.go\nindex d77bdc57819..1f7eccf0bcb 100644\n--- a/engine/access/rpc/backend/backend_block_headers.go\n+++ b/engine/access/rpc/backend/backend_block_headers.go\n@@ -6,51 +6,40 @@ import (\n \t\"github.com/onflow/flow-go/engine/common/rpc\"\n \t\"github.com/onflow/flow-go/model/flow\"\n \t\"github.com/onflow/flow-go/module/irrecoverable\"\n-\t\"github.com/onflow/flow-go/state/protocol\"\n-\t\"github.com/onflow/flow-go/storage\"\n )\n \n type backendBlockHeaders struct {\n-\theaders storage.Headers\n-\tstate   protocol.State\n+\tbackendBlockBase\n }\n \n func (b *backendBlockHeaders) GetLatestBlockHeader(ctx context.Context, isSealed bool) (*flow.Header, flow.BlockStatus, error) {\n-\tvar header *flow.Header\n-\tvar err error\n-\n \tif isSealed {\n-\t\t// get the latest seal header from storage\n-\t\theader, err = b.state.Sealed().Head()\n+\t\theader, err := b.state.Sealed().Head()\n \t\tif err != nil {\n+\t\t\t// sealed header must exist in the db, otherwise the node's state may be corrupt\n \t\t\terr = irrecoverable.NewExceptionf(\"failed to lookup sealed header: %w\", err)\n+\t\t\tirrecoverable.Throw(ctx, err)\n+\t\t\treturn nil, flow.BlockStatusUnknown, err\n \t\t}\n-\t} else {\n-\t\t// get the finalized header from state\n-\t\theader, err = b.state.Final().Head()\n-\t\tif err != nil {\n-\t\t\terr = irrecoverable.NewExceptionf(\"failed to lookup final header: %w\", err)\n-\t\t}\n+\t\treturn header, flow.BlockStatusSealed, nil\n \t}\n \n+\theader, err := b.state.Final().Head()\n \tif err != nil {\n-\t\t// node should always have the latest block\n-\t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n-\t\t// we should halt processing requests, but do throw an exception which might cause a crash:\n-\t\t// - It is unsafe to process requests if we have an internally bad state.\n-\t\t// - We would like to avoid throwing an exception as a result of an Access API request by policy\n-\t\t//   because this can cause DOS potential\n-\t\t// - Since the protocol state is widely shared, we assume that in practice another component will\n-\t\t//   observe the protocol state error and throw an exception.\n+\t\t// finalized header must exist in the db, otherwise the node's state may be corrupt\n+\t\terr = irrecoverable.NewExceptionf(\"failed to lookup final header: %w\", err)\n \t\tirrecoverable.Throw(ctx, err)\n \t\treturn nil, flow.BlockStatusUnknown, err\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, header)\n-\tif err != nil {\n-\t\treturn nil, stat, err\n+\t// Note: there is a corner case when requesting the latest finalized block before the\n+\t// consensus follower has progressed past the spork root block. In this case, the returned\n+\t// blockStatus will be finalized, however, the block is actually sealed.\n+\tif header.Height == b.state.Params().SporkRootBlockHeight() {\n+\t\treturn header, flow.BlockStatusSealed, nil\n+\t} else {\n+\t\treturn header, flow.BlockStatusFinalized, nil\n \t}\n-\treturn header, stat, nil\n }\n \n func (b *backendBlockHeaders) GetBlockHeaderByID(ctx context.Context, id flow.Identifier) (*flow.Header, flow.BlockStatus, error) {\n@@ -59,11 +48,14 @@ func (b *backendBlockHeaders) GetBlockHeaderByID(ctx context.Context, id flow.Id\n \t\treturn nil, flow.BlockStatusUnknown, rpc.ConvertStorageError(err)\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, header)\n+\tstatus, err := b.getBlockStatus(header)\n \tif err != nil {\n-\t\treturn nil, stat, err\n+\t\t// Any error returned is an indication of a bug or state corruption. we must not continue processing.\n+\t\terr = irrecoverable.NewException(err)\n+\t\tirrecoverable.Throw(ctx, err)\n+\t\treturn nil, flow.BlockStatusUnknown, err\n \t}\n-\treturn header, stat, nil\n+\treturn header, status, nil\n }\n \n func (b *backendBlockHeaders) GetBlockHeaderByHeight(ctx context.Context, height uint64) (*flow.Header, flow.BlockStatus, error) {\n@@ -72,31 +64,12 @@ func (b *backendBlockHeaders) GetBlockHeaderByHeight(ctx context.Context, height\n \t\treturn nil, flow.BlockStatusUnknown, rpc.ConvertStorageError(resolveHeightError(b.state.Params(), height, err))\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, header)\n+\tstatus, err := b.getBlockStatus(header)\n \tif err != nil {\n-\t\treturn nil, stat, err\n-\t}\n-\treturn header, stat, nil\n-}\n-\n-// No errors are expected during normal operations.\n-func (b *backendBlockHeaders) getBlockStatus(ctx context.Context, header *flow.Header) (flow.BlockStatus, error) {\n-\tsealed, err := b.state.Sealed().Head()\n-\tif err != nil {\n-\t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n-\t\t// we should halt processing requests, but do throw an exception which might cause a crash:\n-\t\t// - It is unsafe to process requests if we have an internally bad State.\n-\t\t// - We would like to avoid throwing an exception as a result of an Access API request by policy\n-\t\t//   because this can cause DOS potential\n-\t\t// - Since the protocol state is widely shared, we assume that in practice another component will\n-\t\t//   observe the protocol state error and throw an exception.\n-\t\terr := irrecoverable.NewExceptionf(\"failed to lookup sealed header: %w\", err)\n+\t\t// Any error returned is an indication of a bug or state corruption. we must not continue processing.\n+\t\terr = irrecoverable.NewException(err)\n \t\tirrecoverable.Throw(ctx, err)\n-\t\treturn flow.BlockStatusUnknown, err\n-\t}\n-\n-\tif header.Height > sealed.Height {\n-\t\treturn flow.BlockStatusFinalized, nil\n+\t\treturn nil, flow.BlockStatusUnknown, err\n \t}\n-\treturn flow.BlockStatusSealed, nil\n+\treturn header, status, nil\n }\ndiff --git a/engine/access/rpc/backend/backend_test.go b/engine/access/rpc/backend/backend_test.go\nindex d8abac49b58..facdad657a4 100644\n--- a/engine/access/rpc/backend/backend_test.go\n+++ b/engine/access/rpc/backend/backend_test.go\n@@ -169,8 +169,6 @@ func (suite *Suite) TestGetLatestFinalizedBlockHeader() {\n \tblock := unittest.BlockHeaderFixture()\n \tsuite.state.On(\"Final\").Return(suite.snapshot, nil).Maybe()\n \tsuite.snapshot.On(\"Head\").Return(block, nil).Once()\n-\tsuite.state.On(\"Sealed\").Return(suite.snapshot, nil)\n-\tsuite.snapshot.On(\"Head\").Return(block, nil).Once()\n \n \tparams := suite.defaultBackendParams()\n \n@@ -185,7 +183,7 @@ func (suite *Suite) TestGetLatestFinalizedBlockHeader() {\n \tsuite.Require().Equal(block.ID(), header.ID())\n \tsuite.Require().Equal(block.Height, header.Height)\n \tsuite.Require().Equal(block.ParentID, header.ParentID)\n-\tsuite.Require().Equal(stat, flow.BlockStatusSealed)\n+\tsuite.Require().Equal(stat, flow.BlockStatusFinalized)\n \n \tsuite.assertAllExpectations()\n }\n@@ -818,7 +816,6 @@ func (suite *Suite) TestGetLatestSealedBlockHeader() {\n \tsuite.Run(\"GetLatestSealedBlockHeader - happy path\", func() {\n \t\tblock := unittest.BlockHeaderFixture()\n \t\tsuite.snapshot.On(\"Head\").Return(block, nil).Once()\n-\t\tsuite.snapshot.On(\"Head\").Return(block, nil).Once()\n \n \t\t// query the handler for the latest sealed block\n \t\theader, stat, err := backend.GetLatestBlockHeader(context.Background(), true)\n@@ -1407,14 +1404,6 @@ func (suite *Suite) TestGetLatestFinalizedBlock() {\n \t\t\tOn(\"Head\").\n \t\t\tReturn(header, nil).Once()\n \n-\t\theaderClone := *header\n-\t\theaderClone.Height = 0\n-\n-\t\tsuite.snapshot.\n-\t\t\tOn(\"Head\").\n-\t\t\tReturn(&headerClone, nil).\n-\t\t\tOnce()\n-\n \t\tsuite.blocks.\n \t\t\tOn(\"ByHeight\", header.Height).\n \t\t\tReturn(&expected, nil)\ndiff --git a/integration/tests/access/cohort4/access_test.go b/integration/tests/access/cohort4/access_test.go\nindex 22f2e9d4942..5f059783f2c 100644\n--- a/integration/tests/access/cohort4/access_test.go\n+++ b/integration/tests/access/cohort4/access_test.go\n@@ -6,10 +6,6 @@ import (\n \t\"testing\"\n \t\"time\"\n \n-\t\"github.com/onflow/flow-go/consensus/hotstuff/committees\"\n-\t\"github.com/onflow/flow-go/consensus/hotstuff/signature\"\n-\t\"github.com/onflow/flow-go/engine/common/rpc/convert\"\n-\n \t\"github.com/rs/zerolog\"\n \t\"github.com/stretchr/testify/assert\"\n \t\"github.com/stretchr/testify/require\"\n@@ -19,6 +15,9 @@ import (\n \n \taccessproto \"github.com/onflow/flow/protobuf/go/flow/access\"\n \n+\t\"github.com/onflow/flow-go/consensus/hotstuff/committees\"\n+\t\"github.com/onflow/flow-go/consensus/hotstuff/signature\"\n+\t\"github.com/onflow/flow-go/engine/common/rpc/convert\"\n \t\"github.com/onflow/flow-go/integration/testnet\"\n \t\"github.com/onflow/flow-go/model/flow\"\n \t\"github.com/onflow/flow-go/utils/unittest\"\n@@ -56,28 +55,14 @@ func (s *AccessSuite) SetupTest() {\n \n \tnodeConfigs := []testnet.NodeConfig{\n \t\ttestnet.NewNodeConfig(flow.RoleAccess, testnet.WithLogLevel(zerolog.InfoLevel)),\n-\t}\n-\n-\t// need one dummy execution node (unused ghost)\n-\texeConfig := testnet.NewNodeConfig(flow.RoleExecution, testnet.WithLogLevel(zerolog.FatalLevel), testnet.AsGhost())\n-\tnodeConfigs = append(nodeConfigs, exeConfig)\n-\n-\t// need one dummy verification node (unused ghost)\n-\tverConfig := testnet.NewNodeConfig(flow.RoleVerification, testnet.WithLogLevel(zerolog.FatalLevel), testnet.AsGhost())\n-\tnodeConfigs = append(nodeConfigs, verConfig)\n-\n-\t// need one controllable collection node (unused ghost)\n-\tcollConfig := testnet.NewNodeConfig(flow.RoleCollection, testnet.WithLogLevel(zerolog.FatalLevel), testnet.AsGhost())\n-\tnodeConfigs = append(nodeConfigs, collConfig)\n-\n-\t// need three consensus nodes (unused ghost)\n-\tfor n := 0; n < 3; n++ {\n-\t\tconID := unittest.IdentifierFixture()\n-\t\tnodeConfig := testnet.NewNodeConfig(flow.RoleConsensus,\n-\t\t\ttestnet.WithLogLevel(zerolog.FatalLevel),\n-\t\t\ttestnet.WithID(conID),\n-\t\t\ttestnet.AsGhost())\n-\t\tnodeConfigs = append(nodeConfigs, nodeConfig)\n+\t\ttestnet.NewNodeConfig(flow.RoleCollection, testnet.WithLogLevel(zerolog.FatalLevel)),\n+\t\ttestnet.NewNodeConfig(flow.RoleCollection, testnet.WithLogLevel(zerolog.FatalLevel)),\n+\t\ttestnet.NewNodeConfig(flow.RoleExecution, testnet.WithLogLevel(zerolog.FatalLevel)),\n+\t\ttestnet.NewNodeConfig(flow.RoleExecution, testnet.WithLogLevel(zerolog.FatalLevel)),\n+\t\ttestnet.NewNodeConfig(flow.RoleConsensus, testnet.WithLogLevel(zerolog.FatalLevel)),\n+\t\ttestnet.NewNodeConfig(flow.RoleConsensus, testnet.WithLogLevel(zerolog.FatalLevel)),\n+\t\ttestnet.NewNodeConfig(flow.RoleConsensus, testnet.WithLogLevel(zerolog.FatalLevel)),\n+\t\ttestnet.NewNodeConfig(flow.RoleVerification, testnet.WithLogLevel(zerolog.FatalLevel)),\n \t}\n \n \tconf := testnet.NewNetworkConfig(\"access_api_test\", nodeConfigs)\n@@ -90,8 +75,14 @@ func (s *AccessSuite) SetupTest() {\n \ts.net.Start(s.ctx)\n }\n \n-func (s *AccessSuite) TestAPIsAvailable() {\n+func (s *AccessSuite) TestAllTheThings() {\n+\ts.runTestAPIsAvailable()\n \n+\t// run this test last because it stops the container\n+\ts.runTestSignerIndicesDecoding()\n+}\n+\n+func (s *AccessSuite) runTestAPIsAvailable() {\n \ts.T().Run(\"TestHTTPProxyPortOpen\", func(t *testing.T) {\n \t\thttpProxyAddress := s.net.ContainerByName(testnet.PrimaryAN).Addr(testnet.GRPCWebPort)\n \n@@ -106,22 +97,22 @@ func (s *AccessSuite) TestAPIsAvailable() {\n \t\tdefer cancel()\n \n \t\tgrpcAddress := s.net.ContainerByName(testnet.PrimaryAN).Addr(testnet.GRPCPort)\n-\t\tconn, err := grpc.DialContext(ctx, grpcAddress, grpc.WithTransportCredentials(insecure.NewCredentials()))\n+\t\tconn, err := grpc.NewClient(grpcAddress, grpc.WithTransportCredentials(insecure.NewCredentials()))\n \t\trequire.NoError(t, err, \"failed to connect to access node\")\n \t\tdefer conn.Close()\n \n \t\tclient := accessproto.NewAccessAPIClient(conn)\n \n-\t\t_, err = client.Ping(s.ctx, &accessproto.PingRequest{})\n+\t\t_, err = client.Ping(ctx, &accessproto.PingRequest{})\n \t\tassert.NoError(t, err, \"failed to ping access node\")\n \t})\n }\n \n-// TestSignerIndicesDecoding tests that access node uses signer indices' decoder to correctly parse encoded data in blocks.\n+// runTestSignerIndicesDecoding tests that access node uses signer indices' decoder to correctly parse encoded data in blocks.\n // This test receives blocks from consensus follower and then requests same blocks from access API and checks if returned data\n // matches.\n-func (s *AccessSuite) TestSignerIndicesDecoding() {\n-\n+// CAUTION: must be run last if running multiple tests using the same network since it stops the containers.\n+func (s *AccessSuite) runTestSignerIndicesDecoding() {\n \tcontainer := s.net.ContainerByName(testnet.PrimaryAN)\n \n \tctx, cancel := context.WithCancel(s.ctx)\n@@ -129,28 +120,32 @@ func (s *AccessSuite) TestSignerIndicesDecoding() {\n \n \t// create access API\n \tgrpcAddress := container.Addr(testnet.GRPCPort)\n-\tconn, err := grpc.DialContext(ctx, grpcAddress, grpc.WithTransportCredentials(insecure.NewCredentials()))\n+\tconn, err := grpc.NewClient(grpcAddress, grpc.WithTransportCredentials(insecure.NewCredentials()))\n \trequire.NoError(s.T(), err, \"failed to connect to access node\")\n \tdefer conn.Close()\n \n \tclient := accessproto.NewAccessAPIClient(conn)\n \n-\t// query latest finalized block\n-\tlatestFinalizedBlock, err := MakeApiRequest(client.GetLatestBlockHeader, ctx, &accessproto.GetLatestBlockHeaderRequest{\n-\t\tIsSealed: false,\n-\t})\n-\trequire.NoError(s.T(), err)\n-\n+\t// query latest finalized block. wait until at least two blocks have been finalized.\n+\t// otherwise, we may get the root block which does not have any voter indices or its\n+\t// immediate child who's parent voter indices are empty.\n+\tvar latestFinalizedBlock *accessproto.BlockHeaderResponse\n+\trequire.Eventually(s.T(), func() bool {\n+\t\tlatestFinalizedBlock, err = MakeApiRequest(client.GetLatestBlockHeader, ctx, &accessproto.GetLatestBlockHeaderRequest{\n+\t\t\tIsSealed: false,\n+\t\t})\n+\t\trequire.NoError(s.T(), err)\n+\t\treturn latestFinalizedBlock.GetBlock().Height > 1\n+\t}, 30*time.Second, 100*time.Millisecond)\n+\n+\t// verify we get the same block when querying by ID and height\n \tblockByID, err := MakeApiRequest(client.GetBlockHeaderByID, ctx, &accessproto.GetBlockHeaderByIDRequest{Id: latestFinalizedBlock.Block.Id})\n \trequire.NoError(s.T(), err)\n-\n \trequire.Equal(s.T(), latestFinalizedBlock, blockByID, \"expect to receive same block by ID\")\n \n-\tblockByHeight, err := MakeApiRequest(client.GetBlockHeaderByHeight, ctx,\n-\t\t&accessproto.GetBlockHeaderByHeightRequest{Height: latestFinalizedBlock.Block.Height})\n+\tblockByHeight, err := MakeApiRequest(client.GetBlockHeaderByHeight, ctx, &accessproto.GetBlockHeaderByHeightRequest{Height: latestFinalizedBlock.Block.Height})\n \trequire.NoError(s.T(), err)\n-\n-\trequire.Equal(s.T(), blockByID, blockByHeight, \"expect to receive same block by height\")\n+\trequire.Equal(s.T(), latestFinalizedBlock, blockByHeight, \"expect to receive same block by height\")\n \n \t// stop container, so we can access it's state and perform assertions\n \terr = s.net.StopContainerByName(ctx, testnet.PrimaryAN)\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 7601,
+  "pr_url": "https://github.com/onflow/flow-go/pull/7601",
+  "repo": "onflow/flow-go",
+  "reviews": [
+    {
+      "body": "instead of using this second layer of methods, let's move this logic into a base struct `backendBlockBase`\r\n```\r\ntype backendBlockBase struct {\r\n\tblocks  storage.Blocks\r\n\theaders storage.Headers\r\n\tstate   protocol.State\r\n}\r\n```\r\n\r\nthen have the headers and details modules embed it to access the functionality.",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:18:51Z",
+      "diff_hunk": "@@ -90,24 +91,8 @@ func (b *backendBlockDetails) GetBlockByHeight(ctx context.Context, height uint6\n \treturn block, stat, nil\n }\n \n+//\n // No errors are expected during normal operations.\n func (b *backendBlockDetails) getBlockStatus(ctx context.Context, block *flow.Block) (flow.BlockStatus, error) {\n-\tsealed, err := b.state.Sealed().Head()\n-\tif err != nil {\n-\t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n-\t\t// we should halt processing requests, but do throw an exception which might cause a crash:\n-\t\t// - It is unsafe to process requests if we have an internally bad state.\n-\t\t// - We would like to avoid throwing an exception as a result of an Access API request by policy\n-\t\t//   because this can cause DOS potential\n-\t\t// - Since the protocol state is widely shared, we assume that in practice another component will\n-\t\t//   observe the protocol state error and throw an exception.\n-\t\terr := irrecoverable.NewExceptionf(\"failed to lookup sealed header: %w\", err)\n-\t\tirrecoverable.Throw(ctx, err)\n-\t\treturn flow.BlockStatusUnknown, err\n-\t}\n-\n-\tif block.Header.Height > sealed.Height {\n-\t\treturn flow.BlockStatusFinalized, nil\n-\t}\n-\treturn flow.BlockStatusSealed, nil\n+\treturn determineBlockStatus(ctx, block.ID(), block.Header.Height, b.state, b.headers)",
+      "evidence_id": "REVIEW_01",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_details.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "```suggestion\r\n\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to lookup block ID by height: %w\", err)\r\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:19:29Z",
+      "diff_hunk": "@@ -386,8 +387,34 @@ func (b *Backend) GetNetworkParameters(_ context.Context) accessmodel.NetworkPar\n // - height: The queried block height.\n // - genericErr: The initial error returned when the block is not found.\n //\n-// Expected errors during normal operation:\n-// - storage.ErrNotFound - Indicates that the queried block does not exist in the local database.\n+//\n+// Expected errors during normal operations:\n+func determineBlockStatus(ctx context.Context, blockID flow.Identifier, blockHeight uint64, state protocol.State, headers storage.Headers) (flow.BlockStatus, error) {\n+\tblockIDFinalizedAtHeight, err := headers.BlockIDByHeight(blockHeight)\n+\tif err != nil {\n+\t\tif errors.Is(err, storage.ErrNotFound) {\n+\t\t\treturn flow.BlockStatusUnknown, nil\n+\t\t}\n+\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to lookup finalized block ID by height %d: %w\", blockHeight, err)",
+      "evidence_id": "REVIEW_02",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "```suggestion\r\n\t// since the block is finalized, we can use simple height comparisons to determine the status\r\n\tsealed, err := state.Sealed().Head()\r\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:20:23Z",
+      "diff_hunk": "@@ -386,8 +387,34 @@ func (b *Backend) GetNetworkParameters(_ context.Context) accessmodel.NetworkPar\n // - height: The queried block height.\n // - genericErr: The initial error returned when the block is not found.\n //\n-// Expected errors during normal operation:\n-// - storage.ErrNotFound - Indicates that the queried block does not exist in the local database.\n+//\n+// Expected errors during normal operations:\n+func determineBlockStatus(ctx context.Context, blockID flow.Identifier, blockHeight uint64, state protocol.State, headers storage.Headers) (flow.BlockStatus, error) {\n+\tblockIDFinalizedAtHeight, err := headers.BlockIDByHeight(blockHeight)\n+\tif err != nil {\n+\t\tif errors.Is(err, storage.ErrNotFound) {\n+\t\t\treturn flow.BlockStatusUnknown, nil\n+\t\t}\n+\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to lookup finalized block ID by height %d: %w\", blockHeight, err)\n+\t}\n+\n+\tif blockIDFinalizedAtHeight != blockID {\n+\t\t// A different block than what was queried has been finalized at this height.\n+\t\treturn flow.BlockStatusUnknown, nil\n+\t}\n+\n+\tsealed, err := state.Sealed().Head()",
+      "evidence_id": "REVIEW_03",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "```suggestion\r\n\t// check which block is finalized at the target block's height\r\n\t// note: this index is only populated for finalized blocks\r\n\tblockIDFinalizedAtHeight, err := headers.BlockIDByHeight(blockHeight)\r\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:20:55Z",
+      "diff_hunk": "@@ -386,8 +387,34 @@ func (b *Backend) GetNetworkParameters(_ context.Context) accessmodel.NetworkPar\n // - height: The queried block height.\n // - genericErr: The initial error returned when the block is not found.\n //\n-// Expected errors during normal operation:\n-// - storage.ErrNotFound - Indicates that the queried block does not exist in the local database.\n+//\n+// Expected errors during normal operations:\n+func determineBlockStatus(ctx context.Context, blockID flow.Identifier, blockHeight uint64, state protocol.State, headers storage.Headers) (flow.BlockStatus, error) {\n+\tblockIDFinalizedAtHeight, err := headers.BlockIDByHeight(blockHeight)",
+      "evidence_id": "REVIEW_04",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "```suggestion\r\n\t\t\treturn flow.BlockStatusUnknown, nil // height indexed yet (not finalized)\r\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:21:34Z",
+      "diff_hunk": "@@ -386,8 +387,34 @@ func (b *Backend) GetNetworkParameters(_ context.Context) accessmodel.NetworkPar\n // - height: The queried block height.\n // - genericErr: The initial error returned when the block is not found.\n //\n-// Expected errors during normal operation:\n-// - storage.ErrNotFound - Indicates that the queried block does not exist in the local database.\n+//\n+// Expected errors during normal operations:\n+func determineBlockStatus(ctx context.Context, blockID flow.Identifier, blockHeight uint64, state protocol.State, headers storage.Headers) (flow.BlockStatus, error) {\n+\tblockIDFinalizedAtHeight, err := headers.BlockIDByHeight(blockHeight)\n+\tif err != nil {\n+\t\tif errors.Is(err, storage.ErrNotFound) {\n+\t\t\treturn flow.BlockStatusUnknown, nil",
+      "evidence_id": "REVIEW_05",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "this order maintains logical sequence of block status\r\n```suggestion\r\n\tif blockHeight > sealed.Height {\r\n\t\treturn flow.BlockStatusFinalized, nil\r\n\t}\r\n\r\n\treturn flow.BlockStatusSealed, nil\r\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:22:27Z",
+      "diff_hunk": "@@ -386,8 +387,34 @@ func (b *Backend) GetNetworkParameters(_ context.Context) accessmodel.NetworkPar\n // - height: The queried block height.\n // - genericErr: The initial error returned when the block is not found.\n //\n-// Expected errors during normal operation:\n-// - storage.ErrNotFound - Indicates that the queried block does not exist in the local database.\n+//\n+// Expected errors during normal operations:\n+func determineBlockStatus(ctx context.Context, blockID flow.Identifier, blockHeight uint64, state protocol.State, headers storage.Headers) (flow.BlockStatus, error) {\n+\tblockIDFinalizedAtHeight, err := headers.BlockIDByHeight(blockHeight)\n+\tif err != nil {\n+\t\tif errors.Is(err, storage.ErrNotFound) {\n+\t\t\treturn flow.BlockStatusUnknown, nil\n+\t\t}\n+\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to lookup finalized block ID by height %d: %w\", blockHeight, err)\n+\t}\n+\n+\tif blockIDFinalizedAtHeight != blockID {\n+\t\t// A different block than what was queried has been finalized at this height.\n+\t\treturn flow.BlockStatusUnknown, nil\n+\t}\n+\n+\tsealed, err := state.Sealed().Head()\n+\tif err != nil {\n+\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to get sealed head: %w\", err)\n+\t}\n+\n+\tif blockHeight <= sealed.Height {\n+\t\treturn flow.BlockStatusSealed, nil\n+\t}\n+\n+\treturn flow.BlockStatusFinalized, nil",
+      "evidence_id": "REVIEW_06",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_07",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-07-18T03:24:15Z",
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "let's use the same method as the previous instances.\r\n```suggestion\r\nfunc (b *backendBlockBase) getBlockStatus(ctx context.Context, header *flow.Header) (flow.BlockStatus, error) {\r\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:32:00Z",
+      "diff_hunk": "@@ -386,8 +392,41 @@ func (b *Backend) GetNetworkParameters(_ context.Context) accessmodel.NetworkPar\n // - height: The queried block height.\n // - genericErr: The initial error returned when the block is not found.\n //\n-// Expected errors during normal operation:\n-// - storage.ErrNotFound - Indicates that the queried block does not exist in the local database.\n+// backendBlockBase provides shared functionality for block status determination\n+type backendBlockBase struct {\n+\tblocks  storage.Blocks\n+\theaders storage.Headers\n+\tstate   protocol.State\n+}\n+\n+//\n+// Expected errors during normal operations:\n+func (b *backendBlockBase) determineBlockStatus(ctx context.Context, blockID flow.Identifier, blockHeight uint64) (flow.BlockStatus, error) {",
+      "evidence_id": "REVIEW_08",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "then you can remove this entirely",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:32:15Z",
+      "diff_hunk": "@@ -79,24 +78,8 @@ func (b *backendBlockHeaders) GetBlockHeaderByHeight(ctx context.Context, height\n \treturn header, stat, nil\n }\n \n+//\n // No errors are expected during normal operations.\n func (b *backendBlockHeaders) getBlockStatus(ctx context.Context, header *flow.Header) (flow.BlockStatus, error) {",
+      "evidence_id": "REVIEW_09",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_headers.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "and remove this. you'll just need to change the calls to only pass the header",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:32:42Z",
+      "diff_hunk": "@@ -90,24 +89,8 @@ func (b *backendBlockDetails) GetBlockByHeight(ctx context.Context, height uint6\n \treturn block, stat, nil\n }\n \n+//\n // No errors are expected during normal operations.\n func (b *backendBlockDetails) getBlockStatus(ctx context.Context, block *flow.Block) (flow.BlockStatus, error) {",
+      "evidence_id": "REVIEW_10",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_details.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "please put this struct and the method in their own file `backend_block_base.go`",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:33:15Z",
+      "diff_hunk": "@@ -386,8 +392,41 @@ func (b *Backend) GetNetworkParameters(_ context.Context) accessmodel.NetworkPar\n // - height: The queried block height.\n // - genericErr: The initial error returned when the block is not found.\n //\n-// Expected errors during normal operation:\n-// - storage.ErrNotFound - Indicates that the queried block does not exist in the local database.\n+// backendBlockBase provides shared functionality for block status determination\n+type backendBlockBase struct {\n+\tblocks  storage.Blocks\n+\theaders storage.Headers\n+\tstate   protocol.State\n+}",
+      "evidence_id": "REVIEW_11",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "in addition to these change, any code that calls getBlockStatus must handle any errors returned as irrecoverable errors.\r\n\r\nplease also update all unit and integration tests that are impacted by these changes. start with the following:\r\n* `./engine/access/rpc/backend`\r\n* `./engine/access/rest/http/routes`\r\n* `engine/access/handle_irrecoverable_state_test.go`\r\n",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_12",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-07-18T03:36:14Z",
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "this is still needed.",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:42:47Z",
+      "diff_hunk": "@@ -386,8 +392,6 @@ func (b *Backend) GetNetworkParameters(_ context.Context) accessmodel.NetworkPar\n // - height: The queried block height.\n // - genericErr: The initial error returned when the block is not found.\n //\n-// Expected errors during normal operation:\n-// - storage.ErrNotFound - Indicates that the queried block does not exist in the local database.",
+      "evidence_id": "REVIEW_13",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "instead of handling the irrecoverable error here, let's have the caller do it.\r\n```suggestion\r\n```\r\n\r\nthe logic will basically be the same\r\n```golang\r\nstatus, err := b.getBlockStatus(block.Header)\r\nif err != nil {\r\n\t// Any error returned is an indication of a bug or state corruption. we must not continue processing.\r\n\tirrecoverable.Throw(ctx, err)\r\n\treturn nil, flow.BlockStatusUnknown, irrecoverable.NewException(err)\r\n}\r\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:44:28Z",
+      "diff_hunk": "@@ -0,0 +1,56 @@\n+package backend\n+\n+import (\n+\t\"context\"\n+\t\"errors\"\n+\t\"fmt\"\n+\n+\t\"github.com/onflow/flow-go/model/flow\"\n+\t\"github.com/onflow/flow-go/module/irrecoverable\"\n+\t\"github.com/onflow/flow-go/state/protocol\"\n+\t\"github.com/onflow/flow-go/storage\"\n+)\n+\n+// backendBlockBase provides shared functionality for block status determination\n+type backendBlockBase struct {\n+\tblocks  storage.Blocks\n+\theaders storage.Headers\n+\tstate   protocol.State\n+}\n+\n+//\n+// Expected errors during normal operations:\n+func (b *backendBlockBase) getBlockStatus(ctx context.Context, header *flow.Header) (flow.BlockStatus, error) {\n+\tblockIDFinalizedAtHeight, err := b.headers.BlockIDByHeight(header.Height)\n+\tif err != nil {\n+\t\tif errors.Is(err, storage.ErrNotFound) {\n+\t\t\treturn flow.BlockStatusUnknown, nil // height not indexed yet (not finalized)\n+\t\t}\n+\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to lookup block ID by height: %w\", err)\n+\t}\n+\n+\tif blockIDFinalizedAtHeight != header.ID() {\n+\t\t// A different block than what was queried has been finalized at this height.\n+\t\treturn flow.BlockStatusUnknown, nil\n+\t}\n+\n+\tsealed, err := b.state.Sealed().Head()\n+\tif err != nil {\n+\t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n+\t\t// we should halt processing requests, but do throw an exception which might cause a crash:\n+\t\t// - It is unsafe to process requests if we have an internally bad State.\n+\t\t// - We would like to avoid throwing an exception as a result of an Access API request by policy\n+\t\t//   because this can cause DOS potential\n+\t\t// - Since the protocol state is widely shared, we assume that in practice another component will\n+\t\t//   observe the protocol state error and throw an exception.\n+\t\terr := irrecoverable.NewExceptionf(\"failed to get sealed head: %w\", err)\n+\t\tirrecoverable.Throw(ctx, err)",
+      "evidence_id": "REVIEW_14",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_base.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "once you move the irrecoverable handling to the caller, you can also remove the context\r\n```suggestion\r\nfunc (b *backendBlockBase) getBlockStatus(header *flow.Header) (flow.BlockStatus, error) {\r\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:44:51Z",
+      "diff_hunk": "@@ -0,0 +1,56 @@\n+package backend\n+\n+import (\n+\t\"context\"\n+\t\"errors\"\n+\t\"fmt\"\n+\n+\t\"github.com/onflow/flow-go/model/flow\"\n+\t\"github.com/onflow/flow-go/module/irrecoverable\"\n+\t\"github.com/onflow/flow-go/state/protocol\"\n+\t\"github.com/onflow/flow-go/storage\"\n+)\n+\n+// backendBlockBase provides shared functionality for block status determination\n+type backendBlockBase struct {\n+\tblocks  storage.Blocks\n+\theaders storage.Headers\n+\tstate   protocol.State\n+}\n+\n+//\n+// Expected errors during normal operations:\n+func (b *backendBlockBase) getBlockStatus(ctx context.Context, header *flow.Header) (flow.BlockStatus, error) {",
+      "evidence_id": "REVIEW_15",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_base.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "```suggestion\r\n\t// check which block is finalized at the target block's height\r\n\t// note: this index is only populated for finalized blocks\r\n\tblockIDFinalizedAtHeight, err := b.headers.BlockIDByHeight(header.Height)\r\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:46:28Z",
+      "diff_hunk": "@@ -0,0 +1,56 @@\n+package backend\n+\n+import (\n+\t\"context\"\n+\t\"errors\"\n+\t\"fmt\"\n+\n+\t\"github.com/onflow/flow-go/model/flow\"\n+\t\"github.com/onflow/flow-go/module/irrecoverable\"\n+\t\"github.com/onflow/flow-go/state/protocol\"\n+\t\"github.com/onflow/flow-go/storage\"\n+)\n+\n+// backendBlockBase provides shared functionality for block status determination\n+type backendBlockBase struct {\n+\tblocks  storage.Blocks\n+\theaders storage.Headers\n+\tstate   protocol.State\n+}\n+\n+//\n+// Expected errors during normal operations:\n+func (b *backendBlockBase) getBlockStatus(ctx context.Context, header *flow.Header) (flow.BlockStatus, error) {\n+\tblockIDFinalizedAtHeight, err := b.headers.BlockIDByHeight(header.Height)",
+      "evidence_id": "REVIEW_16",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_base.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "```suggestion\r\n\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to lookup sealed header: %w\", err)\r\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T03:46:53Z",
+      "diff_hunk": "@@ -0,0 +1,56 @@\n+package backend\n+\n+import (\n+\t\"context\"\n+\t\"errors\"\n+\t\"fmt\"\n+\n+\t\"github.com/onflow/flow-go/model/flow\"\n+\t\"github.com/onflow/flow-go/module/irrecoverable\"\n+\t\"github.com/onflow/flow-go/state/protocol\"\n+\t\"github.com/onflow/flow-go/storage\"\n+)\n+\n+// backendBlockBase provides shared functionality for block status determination\n+type backendBlockBase struct {\n+\tblocks  storage.Blocks\n+\theaders storage.Headers\n+\tstate   protocol.State\n+}\n+\n+//\n+// Expected errors during normal operations:\n+func (b *backendBlockBase) getBlockStatus(ctx context.Context, header *flow.Header) (flow.BlockStatus, error) {\n+\tblockIDFinalizedAtHeight, err := b.headers.BlockIDByHeight(header.Height)\n+\tif err != nil {\n+\t\tif errors.Is(err, storage.ErrNotFound) {\n+\t\t\treturn flow.BlockStatusUnknown, nil // height not indexed yet (not finalized)\n+\t\t}\n+\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to lookup block ID by height: %w\", err)\n+\t}\n+\n+\tif blockIDFinalizedAtHeight != header.ID() {\n+\t\t// A different block than what was queried has been finalized at this height.\n+\t\treturn flow.BlockStatusUnknown, nil\n+\t}\n+\n+\tsealed, err := b.state.Sealed().Head()\n+\tif err != nil {\n+\t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n+\t\t// we should halt processing requests, but do throw an exception which might cause a crash:\n+\t\t// - It is unsafe to process requests if we have an internally bad State.\n+\t\t// - We would like to avoid throwing an exception as a result of an Access API request by policy\n+\t\t//   because this can cause DOS potential\n+\t\t// - Since the protocol state is widely shared, we assume that in practice another component will\n+\t\t//   observe the protocol state error and throw an exception.\n+\t\terr := irrecoverable.NewExceptionf(\"failed to get sealed head: %w\", err)\n+\t\tirrecoverable.Throw(ctx, err)\n+\t\treturn flow.BlockStatusUnknown, err",
+      "evidence_id": "REVIEW_17",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_base.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "the original error message was clearer. let's keep that here and in other cases.",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T12:27:53Z",
+      "diff_hunk": "@@ -59,7 +59,7 @@ func (b *BackfillTxErrorMessagesCommand) Validator(request *admin.CommandRequest\n \n \tsealed, err := b.state.Sealed().Head()\n \tif err != nil {\n-\t\treturn fmt.Errorf(\"failed to lookup sealed header: %w\", err)",
+      "evidence_id": "REVIEW_18",
+      "kind": "inline_review_comment",
+      "path": "admin/commands/storage/backfill_tx_error_messages.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "this looks like a duplicate test now.",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T12:28:30Z",
+      "diff_hunk": "@@ -36,17 +36,17 @@ func prepareTestVectors(t *testing.T,\n \texecutionResults []*flow.ExecutionResult,\n \tblkCnt int) []testVector {\n \n-\tsingleBlockExpandedResponse := expectedBlockResponsesExpanded(blocks[:1], executionResults[:1], true, flow.BlockStatusUnknown)\n+\tsingleBlockExpandedResponse := expectedBlockResponsesExpanded(blocks[:1], executionResults[:1], true, flow.BlockStatusSealed)\n \tsingleSealedBlockExpandedResponse := expectedBlockResponsesExpanded(blocks[:1], executionResults[:1], true, flow.BlockStatusSealed)",
+      "evidence_id": "REVIEW_19",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rest/http/routes/blocks_test.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "same here",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T12:28:40Z",
+      "diff_hunk": "@@ -36,17 +36,17 @@ func prepareTestVectors(t *testing.T,\n \texecutionResults []*flow.ExecutionResult,\n \tblkCnt int) []testVector {\n \n-\tsingleBlockExpandedResponse := expectedBlockResponsesExpanded(blocks[:1], executionResults[:1], true, flow.BlockStatusUnknown)\n+\tsingleBlockExpandedResponse := expectedBlockResponsesExpanded(blocks[:1], executionResults[:1], true, flow.BlockStatusSealed)\n \tsingleSealedBlockExpandedResponse := expectedBlockResponsesExpanded(blocks[:1], executionResults[:1], true, flow.BlockStatusSealed)\n-\tmultipleBlockExpandedResponse := expectedBlockResponsesExpanded(blocks, executionResults, true, flow.BlockStatusUnknown)\n+\tmultipleBlockExpandedResponse := expectedBlockResponsesExpanded(blocks, executionResults, true, flow.BlockStatusSealed)\n \tmultipleSealedBlockExpandedResponse := expectedBlockResponsesExpanded(blocks, executionResults, true, flow.BlockStatusSealed)",
+      "evidence_id": "REVIEW_20",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rest/http/routes/blocks_test.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "let's update these to use the full word for clarity\r\n```suggestion\r\n\tstatus, err := b.getBlockStatus(ctx, block.Header)\r\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T12:29:59Z",
+      "diff_hunk": "@@ -57,7 +54,7 @@ func (b *backendBlockDetails) GetLatestBlock(ctx context.Context, isSealed bool)\n \t\treturn nil, flow.BlockStatusUnknown, status.Errorf(codes.Internal, \"could not get latest block: %v\", err)\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, block)\n+\tstat, err := b.getBlockStatus(ctx, block.Header)",
+      "evidence_id": "REVIEW_21",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_details.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "let's use the original. avoid making unnecessary changes unless they meaningfully improve clarity or correctness",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T12:30:41Z",
+      "diff_hunk": "@@ -23,7 +20,7 @@ func (b *backendBlockHeaders) GetLatestBlockHeader(ctx context.Context, isSealed\n \t\t// get the latest seal header from storage\n \t\theader, err = b.state.Sealed().Head()\n \t\tif err != nil {\n-\t\t\terr = irrecoverable.NewExceptionf(\"failed to lookup sealed header: %w\", err)\n+\t\t\terr = irrecoverable.NewExceptionf(\"failed to get sealed head: %w\", err)",
+      "evidence_id": "REVIEW_22",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_headers.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "looking at CI, there are also test failures in `engine/access/rest_api_test.go`",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_23",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-07-18T12:33:41Z",
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "please revert this change as well",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T13:01:17Z",
+      "diff_hunk": "@@ -150,7 +150,7 @@ func (b *BaseTrackerImpl) GetStartHeightFromLatest(ctx context.Context) (uint64,\n \tif err != nil {\n \t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n \t\t// we should halt processing requests\n-\t\terr := irrecoverable.NewExceptionf(\"failed to lookup sealed header: %w\", err)\n+\t\terr := irrecoverable.NewExceptionf(\"failed to get sealed head: %w\", err)",
+      "evidence_id": "REVIEW_24",
+      "kind": "inline_review_comment",
+      "path": "engine/access/subscription/tracker/base_tracker.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "```suggestion\n\t\t// Any error returned is an indication of a bug or state corruption. we must not continue processing.\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T13:03:30Z",
+      "diff_hunk": "@@ -57,11 +54,20 @@ func (b *backendBlockDetails) GetLatestBlock(ctx context.Context, isSealed bool)\n \t\treturn nil, flow.BlockStatusUnknown, status.Errorf(codes.Internal, \"could not get latest block: %v\", err)\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, block)\n+\tstatus, err := b.getBlockStatus(block.Header)\n \tif err != nil {\n-\t\treturn nil, stat, err\n+\t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n+\t\t// we should halt processing requests, but do throw an exception which might cause a crash:\n+\t\t// - It is unsafe to process requests if we have an internally bad state.\n+\t\t// - We would like to avoid throwing an exception as a result of an Access API request by policy\n+\t\t//   because this can cause DOS potential\n+\t\t// - Since the protocol state is widely shared, we assume that in practice another component will\n+\t\t//   observe the protocol state error and throw an exception.",
+      "evidence_id": "REVIEW_25",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_details.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "```suggestion\n\t\t// Any error returned is an indication of a bug or state corruption. we must not continue processing.\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T13:03:42Z",
+      "diff_hunk": "@@ -70,11 +76,20 @@ func (b *backendBlockDetails) GetBlockByID(ctx context.Context, id flow.Identifi\n \t\treturn nil, flow.BlockStatusUnknown, rpc.ConvertStorageError(err)\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, block)\n+\tstatus, err := b.getBlockStatus(block.Header)\n \tif err != nil {\n-\t\treturn nil, stat, err\n+\t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n+\t\t// we should halt processing requests, but do throw an exception which might cause a crash:\n+\t\t// - It is unsafe to process requests if we have an internally bad state.\n+\t\t// - We would like to avoid throwing an exception as a result of an Access API request by policy\n+\t\t//   because this can cause DOS potential\n+\t\t// - Since the protocol state is widely shared, we assume that in practice another component will\n+\t\t//   observe the protocol state error and throw an exception.",
+      "evidence_id": "REVIEW_26",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_details.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "please also adjust this section to use\n```golang\n// Any error returned is an indication of a bug or state corruption. we must not continue processing.\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T13:05:00Z",
+      "diff_hunk": "@@ -83,16 +98,7 @@ func (b *backendBlockDetails) GetBlockByHeight(ctx context.Context, height uint6\n \t\treturn nil, flow.BlockStatusUnknown, rpc.ConvertStorageError(resolveHeightError(b.state.Params(), height, err))\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, block)\n-\tif err != nil {\n-\t\treturn nil, stat, err\n-\t}\n-\treturn block, stat, nil\n-}\n-\n-// No errors are expected during normal operations.\n-func (b *backendBlockDetails) getBlockStatus(ctx context.Context, block *flow.Block) (flow.BlockStatus, error) {\n-\tsealed, err := b.state.Sealed().Head()\n+\tstatus, err := b.getBlockStatus(block.Header)\n \tif err != nil {\n \t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,",
+      "evidence_id": "REVIEW_27",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_details.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "```suggestion\n\t\t// Any error returned is an indication of a bug or state corruption. we must not continue processing.\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T13:05:11Z",
+      "diff_hunk": "@@ -46,11 +43,20 @@ func (b *backendBlockHeaders) GetLatestBlockHeader(ctx context.Context, isSealed\n \t\treturn nil, flow.BlockStatusUnknown, err\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, header)\n+\tstatus, err := b.getBlockStatus(header)\n \tif err != nil {\n-\t\treturn nil, stat, err\n+\t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n+\t\t// we should halt processing requests, but do throw an exception which might cause a crash:\n+\t\t// - It is unsafe to process requests if we have an internally bad state.\n+\t\t// - We would like to avoid throwing an exception as a result of an Access API request by policy\n+\t\t//   because this can cause DOS potential\n+\t\t// - Since the protocol state is widely shared, we assume that in practice another component will\n+\t\t//   observe the protocol state error and throw an exception.",
+      "evidence_id": "REVIEW_28",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_headers.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "```suggestion\n\t\t// Any error returned is an indication of a bug or state corruption. we must not continue processing.\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T13:05:20Z",
+      "diff_hunk": "@@ -59,11 +65,20 @@ func (b *backendBlockHeaders) GetBlockHeaderByID(ctx context.Context, id flow.Id\n \t\treturn nil, flow.BlockStatusUnknown, rpc.ConvertStorageError(err)\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, header)\n+\tstatus, err := b.getBlockStatus(header)\n \tif err != nil {\n-\t\treturn nil, stat, err\n+\t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n+\t\t// we should halt processing requests, but do throw an exception which might cause a crash:\n+\t\t// - It is unsafe to process requests if we have an internally bad state.\n+\t\t// - We would like to avoid throwing an exception as a result of an Access API request by policy\n+\t\t//   because this can cause DOS potential\n+\t\t// - Since the protocol state is widely shared, we assume that in practice another component will\n+\t\t//   observe the protocol state error and throw an exception.",
+      "evidence_id": "REVIEW_29",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_headers.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "and also update this section to use\n```golang\n// Any error returned is an indication of a bug or state corruption. we must not continue processing.\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T13:05:39Z",
+      "diff_hunk": "@@ -72,31 +87,18 @@ func (b *backendBlockHeaders) GetBlockHeaderByHeight(ctx context.Context, height\n \t\treturn nil, flow.BlockStatusUnknown, rpc.ConvertStorageError(resolveHeightError(b.state.Params(), height, err))\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, header)\n-\tif err != nil {\n-\t\treturn nil, stat, err\n-\t}\n-\treturn header, stat, nil\n-}\n-\n-// No errors are expected during normal operations.\n-func (b *backendBlockHeaders) getBlockStatus(ctx context.Context, header *flow.Header) (flow.BlockStatus, error) {\n-\tsealed, err := b.state.Sealed().Head()\n+\tstatus, err := b.getBlockStatus(header)\n \tif err != nil {\n \t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,",
+      "evidence_id": "REVIEW_30",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_headers.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_31",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-07-18T13:07:01Z",
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "the error wrapping should go here since this is where we have the context that the issue was a missing sealed header. code that calls `getBlockStatus` can't know that since there are multiple code paths that can return errors within this function\n```suggestion\n\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to lookup sealed header: %w\", err)\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T13:43:49Z",
+      "diff_hunk": "@@ -0,0 +1,47 @@\n+package backend\n+\n+import (\n+\t\"errors\"\n+\t\"fmt\"\n+\n+\t\"github.com/onflow/flow-go/model/flow\"\n+\t\"github.com/onflow/flow-go/state/protocol\"\n+\t\"github.com/onflow/flow-go/storage\"\n+)\n+\n+// backendBlockBase provides shared functionality for block status determination\n+type backendBlockBase struct {\n+\tblocks  storage.Blocks\n+\theaders storage.Headers\n+\tstate   protocol.State\n+}\n+\n+// Expected errors during normal operations:\n+// - storage.ErrNotFound - Indicates that the queried block height is not finalized yet.\n+func (b *backendBlockBase) getBlockStatus(header *flow.Header) (flow.BlockStatus, error) {\n+\t// check which block is finalized at the target block's height\n+\t// note: this index is only populated for finalized blocks\n+\tblockIDFinalizedAtHeight, err := b.headers.BlockIDByHeight(header.Height)\n+\tif err != nil {\n+\t\tif errors.Is(err, storage.ErrNotFound) {\n+\t\t\treturn flow.BlockStatusUnknown, nil // height not indexed yet (not finalized)\n+\t\t}\n+\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to lookup block ID by height: %w\", err)\n+\t}\n+\n+\tif blockIDFinalizedAtHeight != header.ID() {\n+\t\t// A different block than what was queried has been finalized at this height.\n+\t\treturn flow.BlockStatusUnknown, nil\n+\t}\n+\n+\tsealed, err := b.state.Sealed().Head()\n+\tif err != nil {\n+\t\treturn flow.BlockStatusUnknown, err",
+      "evidence_id": "REVIEW_32",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_base.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "when adding godocs, use the rules defined in `.cursor/rules/godocs.md`\n```suggestion\n// getBlockStatus returns the block status for a given header.\n//\n// Normal operations should not return an error.\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T13:45:23Z",
+      "diff_hunk": "@@ -0,0 +1,47 @@\n+package backend\n+\n+import (\n+\t\"errors\"\n+\t\"fmt\"\n+\n+\t\"github.com/onflow/flow-go/model/flow\"\n+\t\"github.com/onflow/flow-go/state/protocol\"\n+\t\"github.com/onflow/flow-go/storage\"\n+)\n+\n+// backendBlockBase provides shared functionality for block status determination\n+type backendBlockBase struct {\n+\tblocks  storage.Blocks\n+\theaders storage.Headers\n+\tstate   protocol.State\n+}\n+\n+// Expected errors during normal operations:\n+// - storage.ErrNotFound - Indicates that the queried block height is not finalized yet.",
+      "evidence_id": "REVIEW_33",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_base.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "at this point, we do not know that the error was because we failed to lookup the sealed header since `getBlockStatus` can return errors on multiple code paths.\n\nsame comment for other calls to `getBlockStatus`\n```suggestion\n\t\tirrecoverable.Throw(ctx, err)\n\t\treturn nil, flow.BlockStatusUnknown, irrecoverable.NewException(err)\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T13:46:30Z",
+      "diff_hunk": "@@ -57,11 +47,13 @@ func (b *backendBlockDetails) GetLatestBlock(ctx context.Context, isSealed bool)\n \t\treturn nil, flow.BlockStatusUnknown, status.Errorf(codes.Internal, \"could not get latest block: %v\", err)\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, block)\n+\tstatus, err := b.getBlockStatus(block.Header)\n \tif err != nil {\n-\t\treturn nil, stat, err\n+\t\terr := irrecoverable.NewExceptionf(\"failed to lookup sealed header: %w\", err)\n+\t\tirrecoverable.Throw(ctx, err)\n+\t\treturn nil, flow.BlockStatusUnknown, err",
+      "evidence_id": "REVIEW_34",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_details.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_35",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-07-18T13:47:20Z",
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "for some reason we always returned unknown when getting blocks by ID in the rest API",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T17:31:05Z",
+      "diff_hunk": "@@ -195,13 +195,13 @@ func NewBlockProvider(backend access.API, options ...blockProviderOption) *block\n \n func (blkProvider *blockProvider) getBlock(ctx context.Context) (*flow.Block, flow.BlockStatus, error) {\n \tif blkProvider.id != nil {\n-\t\tblk, _, err := blkProvider.backend.GetBlockByID(ctx, *blkProvider.id)\n+\t\tblk, status, err := blkProvider.backend.GetBlockByID(ctx, *blkProvider.id)\n \t\tif err != nil { // unfortunately backend returns internal error status if not found\n \t\t\treturn nil, flow.BlockStatusUnknown, common.NewNotFoundError(\n \t\t\t\tfmt.Sprintf(\"error looking up block with ID %s\", blkProvider.id.String()), err,\n \t\t\t)\n \t\t}\n-\t\treturn blk, flow.BlockStatusUnknown, nil\n+\t\treturn blk, status, nil",
+      "evidence_id": "REVIEW_36",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rest/http/routes/blocks.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_37",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-07-18T17:31:05Z",
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "both the blocks and headers implementation did not check that the block was finalized before using this height based check for status. this means that conflicting unfinalized blocks are incorrectly labeled finalized/sealed.",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-18T17:32:37Z",
+      "diff_hunk": "@@ -83,31 +71,12 @@ func (b *backendBlockDetails) GetBlockByHeight(ctx context.Context, height uint6\n \t\treturn nil, flow.BlockStatusUnknown, rpc.ConvertStorageError(resolveHeightError(b.state.Params(), height, err))\n \t}\n \n-\tstat, err := b.getBlockStatus(ctx, block)\n+\tstatus, err := b.getBlockStatus(block.Header)\n \tif err != nil {\n-\t\treturn nil, stat, err\n-\t}\n-\treturn block, stat, nil\n-}\n-\n-// No errors are expected during normal operations.\n-func (b *backendBlockDetails) getBlockStatus(ctx context.Context, block *flow.Block) (flow.BlockStatus, error) {\n-\tsealed, err := b.state.Sealed().Head()\n-\tif err != nil {\n-\t\t// In the RPC engine, if we encounter an error from the protocol state indicating state corruption,\n-\t\t// we should halt processing requests, but do throw an exception which might cause a crash:\n-\t\t// - It is unsafe to process requests if we have an internally bad state.\n-\t\t// - We would like to avoid throwing an exception as a result of an Access API request by policy\n-\t\t//   because this can cause DOS potential\n-\t\t// - Since the protocol state is widely shared, we assume that in practice another component will\n-\t\t//   observe the protocol state error and throw an exception.\n-\t\terr := irrecoverable.NewExceptionf(\"failed to lookup sealed header: %w\", err)\n+\t\t// Any error returned is an indication of a bug or state corruption. we must not continue processing.\n+\t\terr = irrecoverable.NewException(err)\n \t\tirrecoverable.Throw(ctx, err)\n-\t\treturn flow.BlockStatusUnknown, err\n-\t}\n-\n-\tif block.Header.Height > sealed.Height {",
+      "evidence_id": "REVIEW_38",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_details.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_39",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-07-18T17:32:37Z",
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "this test was passing by coincidence because it always got the root block. updated to use a real network so blocks were produced, and waiting to check a block that actually has signers",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-22T20:34:06Z",
+      "diff_hunk": "@@ -106,51 +97,55 @@ func (s *AccessSuite) TestAPIsAvailable() {\n \t\tdefer cancel()\n \n \t\tgrpcAddress := s.net.ContainerByName(testnet.PrimaryAN).Addr(testnet.GRPCPort)\n-\t\tconn, err := grpc.DialContext(ctx, grpcAddress, grpc.WithTransportCredentials(insecure.NewCredentials()))\n+\t\tconn, err := grpc.NewClient(grpcAddress, grpc.WithTransportCredentials(insecure.NewCredentials()))\n \t\trequire.NoError(t, err, \"failed to connect to access node\")\n \t\tdefer conn.Close()\n \n \t\tclient := accessproto.NewAccessAPIClient(conn)\n \n-\t\t_, err = client.Ping(s.ctx, &accessproto.PingRequest{})\n+\t\t_, err = client.Ping(ctx, &accessproto.PingRequest{})\n \t\tassert.NoError(t, err, \"failed to ping access node\")\n \t})\n }\n \n-// TestSignerIndicesDecoding tests that access node uses signer indices' decoder to correctly parse encoded data in blocks.\n+// runTestSignerIndicesDecoding tests that access node uses signer indices' decoder to correctly parse encoded data in blocks.\n // This test receives blocks from consensus follower and then requests same blocks from access API and checks if returned data\n // matches.\n-func (s *AccessSuite) TestSignerIndicesDecoding() {\n-\n+// CAUTION: must be run last if running multiple tests using the same network since it stops the containers.\n+func (s *AccessSuite) runTestSignerIndicesDecoding() {\n \tcontainer := s.net.ContainerByName(testnet.PrimaryAN)\n \n \tctx, cancel := context.WithCancel(s.ctx)\n \tdefer cancel()\n \n \t// create access API\n \tgrpcAddress := container.Addr(testnet.GRPCPort)\n-\tconn, err := grpc.DialContext(ctx, grpcAddress, grpc.WithTransportCredentials(insecure.NewCredentials()))\n+\tconn, err := grpc.NewClient(grpcAddress, grpc.WithTransportCredentials(insecure.NewCredentials()))\n \trequire.NoError(s.T(), err, \"failed to connect to access node\")\n \tdefer conn.Close()\n \n \tclient := accessproto.NewAccessAPIClient(conn)\n \n-\t// query latest finalized block\n-\tlatestFinalizedBlock, err := MakeApiRequest(client.GetLatestBlockHeader, ctx, &accessproto.GetLatestBlockHeaderRequest{\n-\t\tIsSealed: false,\n-\t})\n-\trequire.NoError(s.T(), err)\n-\n+\t// query latest finalized block. wait until at least two blocks have been finalized.",
+      "evidence_id": "REVIEW_40",
+      "kind": "inline_review_comment",
+      "path": "integration/tests/access/cohort4/access_test.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_41",
+      "kind": "review",
+      "path": null,
+      "state": "COMMENTED",
+      "submitted_at": "2025-07-22T20:34:07Z",
+      "user": "peterargue",
+      "user_type": "User"
+    },
+    {
+      "body": "```suggestion\r\n\t\t// The queried block has been orphaned. It will never be finalized or sealed.\r\n```",
+      "commit_id": "08d71e7dc14688eb0d9053fd4d332f8c88df2cdd",
+      "created_at": "2025-07-22T22:47:19Z",
+      "diff_hunk": "@@ -0,0 +1,48 @@\n+package backend\n+\n+import (\n+\t\"errors\"\n+\t\"fmt\"\n+\n+\t\"github.com/onflow/flow-go/model/flow\"\n+\t\"github.com/onflow/flow-go/state/protocol\"\n+\t\"github.com/onflow/flow-go/storage\"\n+)\n+\n+// backendBlockBase provides shared functionality for block status determination\n+type backendBlockBase struct {\n+\tblocks  storage.Blocks\n+\theaders storage.Headers\n+\tstate   protocol.State\n+}\n+\n+// getBlockStatus returns the block status for a given header.\n+//\n+// No errors are expected during normal operations.\n+func (b *backendBlockBase) getBlockStatus(header *flow.Header) (flow.BlockStatus, error) {\n+\t// check which block is finalized at the target block's height\n+\t// note: this index is only populated for finalized blocks\n+\tblockIDFinalizedAtHeight, err := b.headers.BlockIDByHeight(header.Height)\n+\tif err != nil {\n+\t\tif errors.Is(err, storage.ErrNotFound) {\n+\t\t\treturn flow.BlockStatusUnknown, nil // height not indexed yet (not finalized)\n+\t\t}\n+\t\treturn flow.BlockStatusUnknown, fmt.Errorf(\"failed to lookup block ID by height: %w\", err)\n+\t}\n+\n+\tif blockIDFinalizedAtHeight != header.ID() {\n+\t\t// A different block than what was queried has been finalized at this height.",
+      "evidence_id": "REVIEW_42",
+      "kind": "inline_review_comment",
+      "path": "engine/access/rpc/backend/backend_block_base.go",
+      "state": null,
+      "submitted_at": null,
+      "user": "jordanschalm",
+      "user_type": "User"
+    },
+    {
+      "body": null,
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_43",
+      "kind": "review",
+      "path": null,
+      "state": "APPROVED",
+      "submitted_at": "2025-07-22T22:59:49Z",
+      "user": "jordanschalm",
+      "user_type": "User"
+    },
+    {
+      "body": "Looks good to me!",
+      "commit_id": null,
+      "created_at": null,
+      "diff_hunk": null,
+      "evidence_id": "REVIEW_44",
+      "kind": "review",
+      "path": null,
+      "state": "APPROVED",
+      "submitted_at": "2025-07-23T12:05:01Z",
+      "user": "Guitarheroua",
+      "user_type": "User"
+    }
+  ],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-18T03:13:58Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-07-18T03:13:59Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_02",
+      "message": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add '(aside)' to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n"
+    },
+    {
+      "actor": "peterargue",
+      "commit_id": null,
+      "created_at": "2025-07-18T03:15:11Z",
+      "event": "mentioned",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "peterargue",
+      "commit_id": null,
+      "created_at": "2025-07-18T03:15:11Z",
+      "event": "subscribed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "codecov-commenter",
+      "commit_id": null,
+      "created_at": "2025-07-18T03:17:40Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_05",
+      "message": "## [Codecov](https://app.codecov.io/gh/onflow/flow-go/pull/7601?dropdown=coverage&src=pr&el=h1&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow) Report\nAttention: Patch coverage is `32.09877%` with `55 lines` in your changes missing coverage. Please review.\n| [Files with missing lines](https://app.codecov.io/gh/onflow/flow-go/pull/7601?dropdown=coverage&src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow) | Patch % | Lines |\n|---|---|---|\n| [engine/access/rpc/backend/backend\\_block\\_base.go](https://app.codecov.io/gh/onflow/flow-go/pull/7601?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow#diff-ZW5naW5lL2FjY2Vzcy9ycGMvYmFja2VuZC9iYWNrZW5kX2Jsb2NrX2Jhc2UuZ28=) | 0.00% | [21 Missing :warning: ](https://app.codecov.io/gh/onflow/flow-go/pull/7601?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow) |\n| [engine/access/rpc/backend/backend\\_block\\_details.go](https://app.codecov.io/gh/onflow/flow-go/pull/7601?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow#diff-ZW5naW5lL2FjY2Vzcy9ycGMvYmFja2VuZC9iYWNrZW5kX2Jsb2NrX2RldGFpbHMuZ28=) | 28.00% | [16 Missing and 2 partials :warning: ](https://app.codecov.io/gh/onflow/flow-go/pull/7601?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow) |\n| [engine/access/rpc/backend/backend\\_block\\_headers.go](https://app.codecov.io/gh/onflow/flow-go/pull/7601?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow#diff-ZW5naW5lL2FjY2Vzcy9ycGMvYmFja2VuZC9iYWNrZW5kX2Jsb2NrX2hlYWRlcnMuZ28=) | 30.43% | [14 Missing and 2 partials :warning: ](https://app.codecov.io/gh/onflow/flow-go/pull/7601?src=pr&el=tree&utm_medium=referral&utm_source=github&utm_content=comment&utm_campaign=pr+comments&utm_term=onflow) |\n\n:loudspeaker: Thoughts on this report? [Let us know!](https://github.com/codecov/feedback/issues/255)"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "0fea27ab41815a9efc6486e16dae7c011297709d",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_06",
+      "message": "Fix incorrect block status reporting in Access API\n\n- Add shared determineBlockStatus function that properly checks block finalization by comparing block IDs at the same height\n- Update GRPC backend block details and headers to use correct finalization logic instead of height-only comparison\n- Fix REST API to return actual block status instead of hardcoded BlockStatusUnknown\n- Addresses issue #7600 where unfinalized conflicting blocks were incorrectly reported as finalized/sealed\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "af1f25d60bbfdc062c6105bafb8c707f43046b64",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_07",
+      "message": "Refactor block status logic into backendBlockBase struct\n\n- Create backendBlockBase struct with shared determineBlockStatus method\n- Update backendBlockDetails and backendBlockHeaders to embed base struct\n- Apply PR feedback: improve error messages, add explanatory comments\n- Reorder finalization logic for better readability\n- Addresses GitHub PR comments from @peterargue on issue #7600\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "6c027a11d1132e327db8c7e6f083ce7f05223d0a",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_08",
+      "message": "Remove unused imports from backend files\n\n- Remove unused protocol and storage imports from backend_block_details.go\n- Remove unused protocol and storage imports from backend_block_headers.go\n- These imports are no longer needed after refactoring to use backendBlockBase\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "950b017d2f01dfc235fb912317d2d0c9f1d598a7",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_09",
+      "message": "Remove unused imports from backend files\n\n- Remove unused protocol and storage imports from backend_block_details.go\n- Remove unused protocol and storage imports from backend_block_headers.go\n- These imports are no longer needed after refactoring to use backendBlockBase\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "2af1cdb31aa5748e81a0f1f3c2418e6e84056fcd",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_10",
+      "message": "Address PR feedback: move backendBlockBase to separate file and remove duplicate methods\n\n- Move backendBlockBase struct and getBlockStatus method to backend_block_base.go\n- Remove duplicate getBlockStatus methods from backend_block_details.go and backend_block_headers.go\n- Update method calls to pass block.Header instead of block\n- Addresses GitHub comments from @peterargue on PR #7601\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "40224f020a34f11ff6165d0eee8dce452631bf6f",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_11",
+      "message": "Fix goimports formatting: remove empty comment line before resolveHeightError\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "94ab4c1dabe10ff7e4e76f1e0cdc187d78bc9801",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_12",
+      "message": "Fix goimports formatting: remove empty comment line in backend_block_base.go\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "27368c3cdf095d77683dac9b9ad77d2f438245d6",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_13",
+      "message": "Fix test mocks for new getBlockStatus method in TestGetLatestFinalizedBlock\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "a07d787449f8266a530db1dcfd4dbb7b6952f92c",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_14",
+      "message": "Fix TestGetLatestFinalizedBlockHeader test mocks for new getBlockStatus method\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "2c59e2f0ada16f1005800a89d5dcb041c1b6ace1",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_15",
+      "message": "Fix TestGetLatestSealedBlockHeader test mocks for new getBlockStatus method\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "cc53a2a0abdb8880ba36327e6dff71d3348c0f54",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_16",
+      "message": "Fix REST API test expectations to use BlockStatusSealed instead of BlockStatusUnknown\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "ce28444770190b4c5072c525736c28d838268a31",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_17",
+      "message": "Fix handle_irrecoverable_state_test.go: add missing mock for headers.BlockIDByHeight\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "c48eb8f59e8272ecd72b7bffd58eba4f821391a0",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_18",
+      "message": "Fix error message in test setup to match new backend_block_base implementation\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "f3d6fe8e54dfefbf170c812cd0066126b4746a55",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_19",
+      "message": "Align error messages with backend_block_base implementation\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "012f8afd44b684d2667c3bbf327e7ac3dd3e4f79",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_20",
+      "message": "Update error messages in backend_accounts.go to match backend_block_base\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "ce8b5f416243e9cd92d7a59740915a6f3b3a10c7",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_21",
+      "message": "Align all error messages to use 'failed to get sealed head' consistently\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "2553cd1fddf4f2c72aa5dafe635888c6d4887bce",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_22",
+      "message": "Address PR feedback: refactor getBlockStatus architecture and fix error handling\n\n- Remove context parameter from getBlockStatus method in backend_block_base.go\n- Move irrecoverable error handling from getBlockStatus to its callers\n- Revert error messages to 'failed to lookup sealed header' as requested\n- Add clarifying comments before BlockIDByHeight calls\n- Fix variable names from 'stat' to 'status' for clarity\n- Restore 'Expected errors during normal operation:' comment in backend.go\n- Add missing BlockIDByHeight mocks in rest_api_test.go to fix failing tests\n- Remove duplicate test consolidation in blocks_test.go\n- Ensure consistent error handling patterns across all backend components\n\nAll tests now pass locally: go test ./engine/access/... -v\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Peter Argue",
+      "commit_id": "c9418118b372004803f6face4fc5c3a3ea4ee249",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_23",
+      "message": "Apply suggestion from @peterargue"
+    },
+    {
+      "actor": "Peter Argue",
+      "commit_id": "d78cba162bf58b428fe09544df9e9795d3408bd9",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_24",
+      "message": "Apply suggestion from @peterargue"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "45f1900780a1b9c04a9452bbe5bc0811b24868aa",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_25",
+      "message": "Address PR feedback: simplify error comments and revert base_tracker error message\n\n- Replace verbose error handling comments with concise version in backend files\n- Revert error message in base_tracker.go back to 'failed to lookup sealed header'\n- All tests passing locally before push\n\nCo-Authored-By: peter.argue@flowfoundation.org <peter.argue@flowfoundation.org>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "7b30ada73fdf9a4673f14e32790ee61a7297f88c",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_26",
+      "message": "Merge branch 'devin/1752808438-fix-block-status-issue-7600' of https://git-manager.devin.ai/proxy/github.com/onflow/flow-go into devin/1752808440-fix-block-status-issue-7600"
+    },
+    {
+      "actor": null,
+      "commit_id": "0fea27ab41815a9efc6486e16dae7c011297709d",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_27",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "af1f25d60bbfdc062c6105bafb8c707f43046b64",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_28",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "ce8b5f416243e9cd92d7a59740915a6f3b3a10c7",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_29",
+      "message": null
+    },
+    {
+      "actor": null,
+      "commit_id": "d78cba162bf58b428fe09544df9e9795d3408bd9",
+      "created_at": null,
+      "event": "reviewed",
+      "evidence_id": "TIMELINE_30",
+      "message": null
+    }
+  ]
+}

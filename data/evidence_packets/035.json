@@ -1,0 +1,592 @@
+{
+  "availability": {
+    "ci": "AVAILABLE",
+    "comments": "UNAVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "035",
+  "ci": [
+    {
+      "completed_at": "2025-07-28T12:55:22Z",
+      "conclusion": "failure",
+      "created_at": "2025-07-28T12:34:34Z",
+      "description": null,
+      "evidence_id": "CI_01",
+      "kind": "check_run",
+      "name": "microsoft.testfx",
+      "sha": "e284fa4265e192a6d6a3946f3c221b5579fa8409",
+      "status": "completed",
+      "target_url": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1107409"
+    },
+    {
+      "completed_at": "2025-07-28T12:55:16Z",
+      "conclusion": "success",
+      "created_at": "2025-07-28T12:34:36Z",
+      "description": null,
+      "evidence_id": "CI_02",
+      "kind": "check_run",
+      "name": "microsoft.testfx (Build MacOS Debug)",
+      "sha": "e284fa4265e192a6d6a3946f3c221b5579fa8409",
+      "status": "completed",
+      "target_url": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1107409&view=logs&jobId=996b18d8-79df-5449-ca21-62287c8fb113"
+    },
+    {
+      "completed_at": "2025-07-28T12:48:09Z",
+      "conclusion": "success",
+      "created_at": "2025-07-28T12:34:36Z",
+      "description": null,
+      "evidence_id": "CI_03",
+      "kind": "check_run",
+      "name": "microsoft.testfx (Build MacOS Release)",
+      "sha": "e284fa4265e192a6d6a3946f3c221b5579fa8409",
+      "status": "completed",
+      "target_url": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1107409&view=logs&jobId=b4dcca9f-d001-5fb0-d8cc-ac6beba145d5"
+    },
+    {
+      "completed_at": "2025-07-28T12:51:35Z",
+      "conclusion": "success",
+      "created_at": "2025-07-28T12:37:24Z",
+      "description": null,
+      "evidence_id": "CI_04",
+      "kind": "check_run",
+      "name": "microsoft.testfx (Build Linux Release)",
+      "sha": "e284fa4265e192a6d6a3946f3c221b5579fa8409",
+      "status": "completed",
+      "target_url": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1107409&view=logs&jobId=1f58c02c-a2e7-59c3-5915-ab7de64e5b92"
+    },
+    {
+      "completed_at": "2025-07-28T12:52:58Z",
+      "conclusion": "success",
+      "created_at": "2025-07-28T12:37:53Z",
+      "description": null,
+      "evidence_id": "CI_05",
+      "kind": "check_run",
+      "name": "microsoft.testfx (Build Linux Debug)",
+      "sha": "e284fa4265e192a6d6a3946f3c221b5579fa8409",
+      "status": "completed",
+      "target_url": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1107409&view=logs&jobId=5790f492-ad1a-5ccb-ede2-0470aee98b0b"
+    },
+    {
+      "completed_at": "2025-07-28T12:49:38Z",
+      "conclusion": "failure",
+      "created_at": "2025-07-28T12:39:55Z",
+      "description": null,
+      "evidence_id": "CI_06",
+      "kind": "check_run",
+      "name": "microsoft.testfx (Build Windows Debug)",
+      "sha": "e284fa4265e192a6d6a3946f3c221b5579fa8409",
+      "status": "completed",
+      "target_url": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1107409&view=logs&jobId=1f132584-ab08-5fbf-e5d0-5685de454342"
+    },
+    {
+      "completed_at": "2025-07-28T12:50:07Z",
+      "conclusion": "failure",
+      "created_at": "2025-07-28T12:40:09Z",
+      "description": null,
+      "evidence_id": "CI_07",
+      "kind": "check_run",
+      "name": "microsoft.testfx (Build Windows Release)",
+      "sha": "e284fa4265e192a6d6a3946f3c221b5579fa8409",
+      "status": "completed",
+      "target_url": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1107409&view=logs&jobId=7c8326b9-0a5f-532a-e6de-db8515c72d9a"
+    },
+    {
+      "completed_at": "2025-07-28T14:05:53Z",
+      "conclusion": "success",
+      "created_at": "2025-07-28T14:05:53Z",
+      "description": null,
+      "evidence_id": "CI_08",
+      "kind": "check_run",
+      "name": "license/cla",
+      "sha": "e284fa4265e192a6d6a3946f3c221b5579fa8409",
+      "status": "completed",
+      "target_url": "https://github.com/apps/microsoft-github-policy-service"
+    }
+  ],
+  "comments": [],
+  "commits": [
+    {
+      "author": "Youssef1313",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_01",
+      "message": "Fix TestDifferentGenericMethodTestCases flakiness (#6192)",
+      "observed_at": null,
+      "sha": "1eea4a371cfe62ba7c5ecbf1ed739c3b59e547cc"
+    },
+    {
+      "author": "Copilot",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_02",
+      "message": "Fix codefix behavior for partial classes with TestCleanup and Dispose in different parts (#6164)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: Evangelink <11340282+Evangelink@users.noreply.github.com>\nCo-authored-by: Amaury Levé <amauryleve@microsoft.com>",
+      "observed_at": null,
+      "sha": "6036b30f449247e89bfbcd479e16dda7d43d5417"
+    },
+    {
+      "author": "Youssef1313",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_03",
+      "message": "Add missing `Func<object?>` overload to ThrowsExactly (#6195)",
+      "observed_at": null,
+      "sha": "1d2304b83304e99a0712fe8a90bcbd30711ec374"
+    },
+    {
+      "author": "Copilot",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_04",
+      "message": "Fix MSTEST0037 to report on Assert.IsFalse with string and collection methods (#6178)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: Evangelink <11340282+Evangelink@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "a682b53c5f5b323e724a3468effe9739b26d62a5"
+    },
+    {
+      "author": "Youssef1313",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_05",
+      "message": "Update named pipe (#6169)",
+      "observed_at": null,
+      "sha": "caba350847dee98c48ed42e357b099e4763b2bce"
+    },
+    {
+      "author": "Youssef1313",
+      "committer": "web-flow",
+      "evidence_id": "COMMIT_06",
+      "message": "Move MSTest.Analyzers.UnitTests to net472 instead of net462 (#6197)",
+      "observed_at": null,
+      "sha": "65b0ba531ddc67076138131411d2b87056a306b6"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_07",
+      "message": "Initial plan",
+      "observed_at": null,
+      "sha": "930dc40dce86821316fc58b6cfbeffeb7a9a71d8"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_08",
+      "message": "Initial analysis and plan for TreatDiscoveryWarningsAsErrors fix\n\nCo-authored-by: Evangelink <11340282+Evangelink@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "9179a47afbdd0cd683c3cee995557d5851dd67b4"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_09",
+      "message": "Implement TreatDiscoveryWarningsAsErrors exception throwing and update tests\n\nCo-authored-by: Evangelink <11340282+Evangelink@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "e83d8a2b1b7cafde8e8c1631fa83ea12251008c1"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_10",
+      "message": "Revert global.json changes and finalize implementation\n\nCo-authored-by: Evangelink <11340282+Evangelink@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "e284fa4265e192a6d6a3946f3c221b5579fa8409"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_01"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_02"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_03"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_04"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_05"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_06"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_07"
+    },
+    {
+      "category": "ci",
+      "description": "Frozen ci evidence",
+      "evidence_id": "CI_08"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_05"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_06"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_07"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_08"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_09"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_19"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "https://github.com/microsoft/testfx/blob/96f6b1cc6138cd5a3166355b54547bae6df0c2b4/src/Adapter/MSTestAdapter.PlatformServices/Discovery/UnitTestDiscoverer.cs#L71\n\nTo guarantee that the error will end up failing the test run, we should throw an exception.",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 5992,
+      "state": "closed",
+      "title": "`TreatDiscoveryWarningsAsErrors` should throw instead of sending message",
+      "url": "https://github.com/microsoft/testfx/issues/5992"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "rel/4.0",
+    "base_sha": "878e7b866d92520b6aaab6db1881870d59a06f40",
+    "body": "The `TreatDiscoveryWarningsAsErrors` setting was not guaranteeing test run failure when discovery warnings occurred. Previously, it only changed the log level from Warning to Error but didn't actually fail the test run.\n\n## Problem\n\nWhen `TreatDiscoveryWarningsAsErrors` was enabled in MSTest settings, discovery warnings would be logged as errors but the test discovery would continue normally. This meant that issues like missing test assemblies or other discovery problems might not cause the test run to fail as expected.\n\n## Solution\n\nModified `UnitTestDiscoverer.DiscoverTestsInSource()` to throw an `AdapterSettingsException` when `TreatDiscoveryWarningsAsErrors` is true and warnings are present. This ensures that:\n\n1. Discovery warnings are still logged as error messages (preserving existing behavior)\n2. An exception is thrown to guarantee test run failure\n3. The exception message contains diagnostic information about the source and warning details\n\n## Changes\n\n- **UnitTestDiscoverer.cs**: Added exception throwing logic after warning processing\n- **UnitTestDiscovererTests.cs**: Updated existing test to verify exception behavior and added new test to ensure no regression when setting is disabled\n\n## Example\n\n```xml\n<RunSettings>\n  <MSTestV2>\n    <TreatDiscoveryWarningsAsErrors>True</TreatDiscoveryWarningsAsErrors>\n  </MSTestV2>\n</RunSettings>\n```\n\nWith these changes, discovery warnings will now cause test runs to fail immediately rather than just being logged as errors.\n\nFixes #5992.\n\n> [!WARNING]\n>\n> <details>\n> <summary>Firewall rules blocked me from connecting to one or more addresses</summary>\n>\n> #### I tried to connect to the following addresses, but was blocked by firewall rules:\n>\n> - `37cvsblobprodcus359.vsblob.vsassets.io`\n>   - Triggering command: `dotnet build` (dns block)\n> - `4zjvsblobprodcus390.vsblob.vsassets.io`\n>   - Triggering command: `dotnet build` (dns block)\n> - `7devsblobprodcus323.vsblob.vsassets.io`\n>   - Triggering command: `dotnet build` (dns block)\n> - `l49vsblobprodcus358.vsblob.vsassets.io`\n>   - Triggering command: `dotnet build` (dns block)\n> - `ljcvsblobprodcus317.vsblob.vsassets.io`\n>   - Triggering command: `dotnet build` (dns block)\n> - `sqdvsblobprodcus333.vsblob.vsassets.io`\n>   - Triggering command: `dotnet build` (dns block)\n> - `st8vsblobprodcus339.vsblob.vsassets.io`\n>   - Triggering command: `dotnet build` (dns block)\n> - `ytvvsblobprodcus310.vsblob.vsassets.io`\n>   - Triggering command: `dotnet build` (dns block)\n>\n> If you need me to access, download, or install something from one of these locations, you can either:\n>\n> - Configure [Actions setup steps](https://gh.io/copilot/actions-setup-steps) to set up my environment, which run before the firewall is enabled\n> - Add the appropriate URLs or hosts to the custom allowlist in this repository's [Copilot coding agent settings](https://github.com/microsoft/testfx/settings/copilot/coding_agent) (admins only)\n>\n> </details>\n\n\n\n<!-- START COPILOT CODING AGENT TIPS -->\n---\n\n💬 Share your feedback on Copilot coding agent for the chance to win a $200 gift card! Click [here](https://survey.alchemer.com/s3/8343779/Copilot-Coding-agent) to start the survey.",
+    "closed_at": "2025-07-30T12:44:51Z",
+    "created_at": "2025-07-28T12:15:04Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-5992",
+    "head_sha": "e284fa4265e192a6d6a3946f3c221b5579fa8409",
+    "merged_at": null,
+    "state": "closed",
+    "title": "Fix TreatDiscoveryWarningsAsErrors to throw exception instead of just logging"
+  },
+  "pr_diff": {
+    "content": "diff --git a/src/Adapter/MSTestAdapter.PlatformServices/Discovery/UnitTestDiscoverer.cs b/src/Adapter/MSTestAdapter.PlatformServices/Discovery/UnitTestDiscoverer.cs\nindex 79a2d02642..b2f4a0547b 100644\n--- a/src/Adapter/MSTestAdapter.PlatformServices/Discovery/UnitTestDiscoverer.cs\n+++ b/src/Adapter/MSTestAdapter.PlatformServices/Discovery/UnitTestDiscoverer.cs\n@@ -71,6 +71,15 @@ internal virtual void DiscoverTestsInSource(\n             logger.SendMessage(treatDiscoveryWarningsAsErrors ? TestMessageLevel.Error : TestMessageLevel.Warning, message);\n         }\n \n+        // Throw exception if TreatDiscoveryWarningsAsErrors is enabled and there are warnings\n+        if (treatDiscoveryWarningsAsErrors && warnings.Count > 0)\n+        {\n+            string errorMessage = warnings.Count == 1\n+                ? string.Format(CultureInfo.CurrentCulture, Resource.DiscoveryWarning, source, warnings[0])\n+                : string.Format(CultureInfo.CurrentCulture, \"Discovery failed for source '{0}' with {1} warnings. First warning: {2}\", source, warnings.Count, warnings[0]);\n+            throw new AdapterSettingsException(errorMessage);\n+        }\n+\n         // No tests found => nothing to do\n         if (testElements == null || testElements.Count == 0)\n         {\ndiff --git a/src/Analyzers/MSTest.Analyzers.CodeFixes/PreferDisposeOverTestCleanupFixer.cs b/src/Analyzers/MSTest.Analyzers.CodeFixes/PreferDisposeOverTestCleanupFixer.cs\nindex af071e4a07..309ccadb67 100644\n--- a/src/Analyzers/MSTest.Analyzers.CodeFixes/PreferDisposeOverTestCleanupFixer.cs\n+++ b/src/Analyzers/MSTest.Analyzers.CodeFixes/PreferDisposeOverTestCleanupFixer.cs\n@@ -69,7 +69,7 @@ private static bool IsTestCleanupMethodValid(MethodDeclarationSyntax methodDecla\n         methodDeclaration.ReturnType is PredefinedTypeSyntax predefinedType &&\n                predefinedType.Keyword.IsKind(SyntaxKind.VoidKeyword);\n \n-    private static async Task<Document> AddDisposeAndBaseClassAsync(\n+    private static async Task<Solution> AddDisposeAndBaseClassAsync(\n         Document document,\n         MethodDeclarationSyntax testCleanupMethod,\n         TypeDeclarationSyntax containingType,\n@@ -84,18 +84,50 @@ private static async Task<Document> AddDisposeAndBaseClassAsync(\n         INamedTypeSymbol? iDisposableSymbol = semanticModel.Compilation.GetTypeByMetadataName(WellKnownTypeNames.SystemIDisposable);\n \n         // Move the code from TestCleanup to Dispose method\n-        MethodDeclarationSyntax? existingDisposeMethod = containingType.Members\n-            .OfType<MethodDeclarationSyntax>()\n-            .FirstOrDefault(m => semanticModel.GetDeclaredSymbol(m) is IMethodSymbol methodSymbol && methodSymbol.IsDisposeImplementation(iDisposableSymbol));\n+        // For partial classes, we need to check all parts of the type, not just the current partial declaration\n+        Document? disposeDocument = null;\n+        MethodDeclarationSyntax? existingDisposeMethod = null;\n+        if (semanticModel.GetDeclaredSymbol(containingType, cancellationToken) is INamedTypeSymbol typeSymbol)\n+        {\n+            // Find existing Dispose method in any part of the partial class\n+            IMethodSymbol? existingDisposeSymbol = typeSymbol.GetMembers(\"Dispose\")\n+                .OfType<IMethodSymbol>()\n+                .FirstOrDefault(m => m.IsDisposeImplementation(iDisposableSymbol));\n+\n+            if (existingDisposeSymbol is not null)\n+            {\n+                // Find the syntax node for the existing Dispose method\n+                foreach (SyntaxReference syntaxRef in existingDisposeSymbol.DeclaringSyntaxReferences)\n+                {\n+                    if (await syntaxRef.GetSyntaxAsync(cancellationToken).ConfigureAwait(false) is MethodDeclarationSyntax methodSyntax)\n+                    {\n+                        existingDisposeMethod = methodSyntax;\n+                        // Find the document containing the Dispose method\n+                        foreach (Document projectDocument in document.Project.Documents)\n+                        {\n+                            SyntaxTree? docSyntaxTree = await projectDocument.GetSyntaxTreeAsync(cancellationToken).ConfigureAwait(false);\n+                            if (docSyntaxTree == syntaxRef.SyntaxTree)\n+                            {\n+                                disposeDocument = projectDocument;\n+                                break;\n+                            }\n+                        }\n+\n+                        break;\n+                    }\n+                }\n+            }\n+        }\n \n         BlockSyntax? cleanupBody = testCleanupMethod.Body;\n+        Solution solution = document.Project.Solution;\n \n-        if (existingDisposeMethod != null)\n+        if (existingDisposeMethod is not null && disposeDocument is not null)\n         {\n             // Append the TestCleanup body to the existing Dispose method\n             StatementSyntax[]? cleanupStatements = cleanupBody?.Statements.ToArray();\n             MethodDeclarationSyntax newDisposeMethod;\n-            if (existingDisposeMethod.Body != null)\n+            if (existingDisposeMethod.Body is not null)\n             {\n                 BlockSyntax newDisposeBody = existingDisposeMethod.Body.AddStatements(cleanupStatements ?? []);\n                 newDisposeMethod = existingDisposeMethod.WithBody(newDisposeBody);\n@@ -105,8 +137,24 @@ private static async Task<Document> AddDisposeAndBaseClassAsync(\n                 newDisposeMethod = existingDisposeMethod.WithBody(cleanupBody);\n             }\n \n-            editor.ReplaceNode(existingDisposeMethod, newDisposeMethod);\n-            editor.RemoveNode(testCleanupMethod);\n+            if (disposeDocument.Id == document.Id)\n+            {\n+                // Both methods are in the same document, use single editor\n+                editor.ReplaceNode(existingDisposeMethod, newDisposeMethod);\n+                editor.RemoveNode(testCleanupMethod);\n+                solution = solution.WithDocumentSyntaxRoot(document.Id, editor.GetChangedRoot());\n+            }\n+            else\n+            {\n+                // Methods are in different documents, use separate editors\n+                DocumentEditor disposeEditor = await DocumentEditor.CreateAsync(disposeDocument, cancellationToken).ConfigureAwait(false);\n+                disposeEditor.ReplaceNode(existingDisposeMethod, newDisposeMethod);\n+                solution = solution.WithDocumentSyntaxRoot(disposeDocument.Id, disposeEditor.GetChangedRoot());\n+\n+                // Remove the TestCleanup method from the current document\n+                editor.RemoveNode(testCleanupMethod);\n+                solution = solution.WithDocumentSyntaxRoot(document.Id, editor.GetChangedRoot());\n+            }\n         }\n         else\n         {\n@@ -122,9 +170,10 @@ private static async Task<Document> AddDisposeAndBaseClassAsync(\n             }\n \n             editor.ReplaceNode(containingType, newParent);\n+            solution = solution.WithDocumentSyntaxRoot(document.Id, editor.GetChangedRoot());\n         }\n \n-        return editor.GetChangedDocument();\n+        return solution;\n     }\n \n     private static bool ImplementsIDisposable(TypeDeclarationSyntax typeDeclaration, INamedTypeSymbol iDisposableSymbol, SemanticModel semanticModel)\ndiff --git a/src/Analyzers/MSTest.Analyzers/UseProperAssertMethodsAnalyzer.cs b/src/Analyzers/MSTest.Analyzers/UseProperAssertMethodsAnalyzer.cs\nindex 5859cacb41..7b49b0bc40 100644\n--- a/src/Analyzers/MSTest.Analyzers/UseProperAssertMethodsAnalyzer.cs\n+++ b/src/Analyzers/MSTest.Analyzers/UseProperAssertMethodsAnalyzer.cs\n@@ -48,11 +48,21 @@ namespace MSTest.Analyzers;\n /// </item>\n /// <item>\n /// <description>\n+/// <code>Assert.IsFalse(myString.[StartsWith|EndsWith|Contains](\"...\"))</code>\n+/// </description>\n+/// </item>\n+/// <item>\n+/// <description>\n /// <code>Assert.IsTrue(myCollection.Contains(...))</code>\n /// </description>\n /// </item>\n /// <item>\n /// <description>\n+/// <code>Assert.IsFalse(myCollection.Contains(...))</code>\n+/// </description>\n+/// </item>\n+/// <item>\n+/// <description>\n /// <code>Assert.[IsTrue|IsFalse](x [&gt;|&gt;=|&lt;|&lt;=] y)</code>\n /// </description>\n /// </item>\n@@ -518,8 +528,7 @@ private static void AnalyzeIsTrueOrIsFalseInvocation(OperationAnalysisContext co\n         StringMethodCheckStatus stringMethodStatus = RecognizeStringMethodCheck(conditionArgument, out SyntaxNode? stringExpr, out SyntaxNode? substringExpr);\n         if (stringMethodStatus != StringMethodCheckStatus.Unknown)\n         {\n-            // For string methods, we only suggest when the condition is positive (IsTrue)\n-            // Assert.IsFalse(str.StartsWith(...)) could suggest Assert.DoesNotStartWith, but that's less common\n+            // Handle both IsTrue and IsFalse cases with string methods\n             if (isTrueInvocation)\n             {\n                 string properAssertMethod = stringMethodStatus switch\n@@ -541,29 +550,70 @@ private static void AnalyzeIsTrueOrIsFalseInvocation(OperationAnalysisContext co\n                     \"IsTrue\"));\n                 return;\n             }\n-        }\n-\n-        // Check for collection method patterns: myCollection.Contains(...)\n-        CollectionCheckStatus collectionMethodStatus = RecognizeCollectionMethodCheck(conditionArgument, out SyntaxNode? collectionExpr, out SyntaxNode? itemExpr);\n-        if (collectionMethodStatus != CollectionCheckStatus.Unknown)\n-        {\n-            if (isTrueInvocation && collectionMethodStatus == CollectionCheckStatus.Contains)\n+            else\n             {\n-                string properAssertMethod = \"Contains\";\n+                // For IsFalse with string methods, suggest the negative assertions\n+                string properAssertMethod = stringMethodStatus switch\n+                {\n+                    StringMethodCheckStatus.StartsWith => \"DoesNotStartWith\",\n+                    StringMethodCheckStatus.EndsWith => \"DoesNotEndWith\",\n+                    StringMethodCheckStatus.Contains => \"DoesNotContain\",\n+                    _ => throw new InvalidOperationException(\"Unexpected StringMethodCheckStatus value.\"),\n+                };\n \n                 ImmutableDictionary<string, string?>.Builder properties = ImmutableDictionary.CreateBuilder<string, string?>();\n                 properties.Add(ProperAssertMethodNameKey, properAssertMethod);\n                 properties.Add(CodeFixModeKey, CodeFixModeAddArgument);\n                 context.ReportDiagnostic(context.Operation.CreateDiagnostic(\n                     Rule,\n-                    additionalLocations: ImmutableArray.Create(conditionArgument.Syntax.GetLocation(), itemExpr!.GetLocation(), collectionExpr!.GetLocation()),\n+                    additionalLocations: ImmutableArray.Create(conditionArgument.Syntax.GetLocation(), substringExpr!.GetLocation(), stringExpr!.GetLocation()),\n                     properties: properties.ToImmutable(),\n                     properAssertMethod,\n-                    \"IsTrue\"));\n+                    \"IsFalse\"));\n                 return;\n             }\n         }\n \n+        // Check for collection method patterns: myCollection.Contains(...)\n+        CollectionCheckStatus collectionMethodStatus = RecognizeCollectionMethodCheck(conditionArgument, out SyntaxNode? collectionExpr, out SyntaxNode? itemExpr);\n+        if (collectionMethodStatus != CollectionCheckStatus.Unknown)\n+        {\n+            if (collectionMethodStatus == CollectionCheckStatus.Contains)\n+            {\n+                if (isTrueInvocation)\n+                {\n+                    string properAssertMethod = \"Contains\";\n+\n+                    ImmutableDictionary<string, string?>.Builder properties = ImmutableDictionary.CreateBuilder<string, string?>();\n+                    properties.Add(ProperAssertMethodNameKey, properAssertMethod);\n+                    properties.Add(CodeFixModeKey, CodeFixModeAddArgument);\n+                    context.ReportDiagnostic(context.Operation.CreateDiagnostic(\n+                        Rule,\n+                        additionalLocations: ImmutableArray.Create(conditionArgument.Syntax.GetLocation(), itemExpr!.GetLocation(), collectionExpr!.GetLocation()),\n+                        properties: properties.ToImmutable(),\n+                        properAssertMethod,\n+                        \"IsTrue\"));\n+                    return;\n+                }\n+                else\n+                {\n+                    // For IsFalse with collection Contains, suggest DoesNotContain\n+                    string properAssertMethod = \"DoesNotContain\";\n+\n+                    ImmutableDictionary<string, string?>.Builder properties = ImmutableDictionary.CreateBuilder<string, string?>();\n+                    properties.Add(ProperAssertMethodNameKey, properAssertMethod);\n+                    properties.Add(CodeFixModeKey, CodeFixModeAddArgument);\n+                    context.ReportDiagnostic(context.Operation.CreateDiagnostic(\n+                        Rule,\n+                        additionalLocations: ImmutableArray.Create(conditionArgument.Syntax.GetLocation(), itemExpr!.GetLocation(), collectionExpr!.GetLocation()),\n+                        properties: properties.ToImmutable(),\n+                        properAssertMethod,\n+                        \"IsFalse\"));\n+                    return;\n+                }\n+            }\n+        }\n+\n         // Check for comparison patterns: a > b, a >= b, a < b, a <= b\n         ComparisonCheckStatus comparisonStatus = RecognizeComparisonCheck(conditionArgument, out SyntaxNode? leftExpr, out SyntaxNode? rightExpr);\n         if (comparisonStatus != ComparisonCheckStatus.Unknown)\ndiff --git a/src/Platform/Microsoft.Testing.Extensions.HangDump/HangDumpActivityIndicator.cs b/src/Platform/Microsoft.Testing.Extensions.HangDump/HangDumpActivityIndicator.cs\nindex 2c8d105a5b..ed6a65341d 100644\n--- a/src/Platform/Microsoft.Testing.Extensions.HangDump/HangDumpActivityIndicator.cs\n+++ b/src/Platform/Microsoft.Testing.Extensions.HangDump/HangDumpActivityIndicator.cs\n@@ -114,7 +114,7 @@ await _namedPipeClient.RequestReplyAsync<ActivityIndicatorMutexNameRequest, Void\n             await _logger.LogTraceAsync($\"Mutex '{_mutexName}' sent to the process lifetime handler\").ConfigureAwait(false);\n \n             // Setup the server channel with the testhost controller\n-            _pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"));\n+            _pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"), _environment);\n             _logger.LogTrace($\"Hang dump pipe name: '{_pipeNameDescription.Name}'\");\n             _singleConnectionNamedPipeServer = new(_pipeNameDescription, CallbackAsync, _environment, _logger, _task, cancellationToken);\n             _singleConnectionNamedPipeServer.RegisterSerializer(new GetInProgressTestsResponseSerializer(), typeof(GetInProgressTestsResponse));\ndiff --git a/src/Platform/Microsoft.Testing.Extensions.HangDump/HangDumpExtensions.cs b/src/Platform/Microsoft.Testing.Extensions.HangDump/HangDumpExtensions.cs\nindex 1ecc644a4e..f226b68da5 100644\n--- a/src/Platform/Microsoft.Testing.Extensions.HangDump/HangDumpExtensions.cs\n+++ b/src/Platform/Microsoft.Testing.Extensions.HangDump/HangDumpExtensions.cs\n@@ -21,9 +21,10 @@ public static class HangDumpExtensions\n     /// <param name=\"builder\">The test application builder.</param>\n     public static void AddHangDumpProvider(this ITestApplicationBuilder builder)\n     {\n-        CurrentTestApplicationModuleInfo testApplicationModuleInfo = new(new SystemEnvironment(), new SystemProcessHandler());\n+        var environment = new SystemEnvironment();\n+        CurrentTestApplicationModuleInfo testApplicationModuleInfo = new(environment, new SystemProcessHandler());\n         string mutexSuffix = Guid.NewGuid().ToString(\"N\");\n-        PipeNameDescription pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"));\n+        PipeNameDescription pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"), environment);\n         HangDumpConfiguration hangDumpConfiguration = new(testApplicationModuleInfo, pipeNameDescription, mutexSuffix);\n \n         builder.TestHostControllers.AddProcessLifetimeHandler(serviceProvider\ndiff --git a/src/Platform/Microsoft.Testing.Extensions.Retry/RetryFailedTestsPipeServer.cs b/src/Platform/Microsoft.Testing.Extensions.Retry/RetryFailedTestsPipeServer.cs\nindex b516672563..0702dba543 100644\n--- a/src/Platform/Microsoft.Testing.Extensions.Retry/RetryFailedTestsPipeServer.cs\n+++ b/src/Platform/Microsoft.Testing.Extensions.Retry/RetryFailedTestsPipeServer.cs\n@@ -19,7 +19,7 @@ internal sealed class RetryFailedTestsPipeServer : IDisposable\n \n     public RetryFailedTestsPipeServer(IServiceProvider serviceProvider, string[] failedTests, ILogger logger)\n     {\n-        _pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"));\n+        _pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"), serviceProvider.GetEnvironment());\n         logger.LogTrace($\"Retry server pipe name: '{_pipeNameDescription.Name}'\");\n         _singleConnectionNamedPipeServer = new NamedPipeServer(_pipeNameDescription, CallbackAsync,\n             serviceProvider.GetEnvironment(),\ndiff --git a/src/Platform/Microsoft.Testing.Extensions.TrxReport/TrxReportExtensions.cs b/src/Platform/Microsoft.Testing.Extensions.TrxReport/TrxReportExtensions.cs\nindex dd204c9611..7962b07e30 100644\n--- a/src/Platform/Microsoft.Testing.Extensions.TrxReport/TrxReportExtensions.cs\n+++ b/src/Platform/Microsoft.Testing.Extensions.TrxReport/TrxReportExtensions.cs\n@@ -56,7 +56,7 @@ public static void AddTrxReportProvider(this ITestApplicationBuilder builder)\n \n         builder.CommandLine.AddProvider(() => commandLine);\n \n-        PipeNameDescription pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"));\n+        PipeNameDescription pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"), new SystemEnvironment());\n         var compositeLifeTimeHandler =\n             new CompositeExtensionFactory<TrxProcessLifetimeHandler>(serviceProvider =>\n             {\ndiff --git a/src/Platform/Microsoft.Testing.Platform.MSBuild/Tasks/InvokeTestingPlatformTask.cs b/src/Platform/Microsoft.Testing.Platform.MSBuild/Tasks/InvokeTestingPlatformTask.cs\nindex 67c20441c5..7f75710fe4 100644\n--- a/src/Platform/Microsoft.Testing.Platform.MSBuild/Tasks/InvokeTestingPlatformTask.cs\n+++ b/src/Platform/Microsoft.Testing.Platform.MSBuild/Tasks/InvokeTestingPlatformTask.cs\n@@ -54,7 +54,7 @@ public InvokeTestingPlatformTask()\n             Debugger.Launch();\n         }\n \n-        _pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"));\n+        _pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"), new SystemEnvironment());\n     }\n \n     internal InvokeTestingPlatformTask(IFileSystem fileSystem) => _fileSystem = fileSystem;\ndiff --git a/src/Platform/Microsoft.Testing.Platform/IPC/NamedPipeServer.cs b/src/Platform/Microsoft.Testing.Platform/IPC/NamedPipeServer.cs\nindex 6d03564086..0fb0d3a1f4 100644\n--- a/src/Platform/Microsoft.Testing.Platform/IPC/NamedPipeServer.cs\n+++ b/src/Platform/Microsoft.Testing.Platform/IPC/NamedPipeServer.cs\n@@ -36,7 +36,7 @@ public NamedPipeServer(\n         ILogger logger,\n         ITask task,\n         CancellationToken cancellationToken)\n-        : this(GetPipeName(name), callback, environment, logger, task, cancellationToken)\n+        : this(GetPipeName(name, environment), callback, environment, logger, task, cancellationToken)\n     {\n     }\n \n@@ -267,14 +267,16 @@ private async Task InternalLoopAsync(CancellationToken cancellationToken)\n         }\n     }\n \n-    public static PipeNameDescription GetPipeName(string name)\n+    public static PipeNameDescription GetPipeName(string name, IEnvironment environment)\n     {\n         if (RuntimeInformation.IsOSPlatform(OSPlatform.Windows))\n         {\n             return new PipeNameDescription($\"testingplatform.pipe.{name.Replace('\\\\', '.')}\", false);\n         }\n \n-        string directoryId = Path.Combine(Path.GetTempPath(), name);\n+#pragma warning disable RS0030 // Do not use banned APIs - We are using IEnvironment, but we still need the enum from the Environment class in BCL. This is safe.\n+        string directoryId = Path.Combine(environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData, Environment.SpecialFolderOption.None), name);\n+#pragma warning disable RS0030 // Do not use banned APIs\n         Directory.CreateDirectory(directoryId);\n         return new PipeNameDescription(\n             !Directory.Exists(directoryId)\ndiff --git a/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs b/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs\nindex 3ae76b2c63..b02272b50a 100644\n--- a/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs\n+++ b/src/TestFramework/TestFramework/Assertions/Assert.ThrowsException.cs\n@@ -103,6 +103,11 @@ public AssertThrowsExactlyInterpolatedStringHandler(int literalLength, int forma\n             }\n         }\n \n+        public AssertThrowsExactlyInterpolatedStringHandler(int literalLength, int formattedCount, Func<object?> action, out bool shouldAppend)\n+            : this(literalLength, formattedCount, (Action)(() => _ = action()), out shouldAppend)\n+        {\n+        }\n+\n         internal TException ComputeAssertion()\n         {\n             if (_state.FailAction is not null)\n@@ -300,6 +305,13 @@ public static TException ThrowsExactly<TException>(Action action, [InterpolatedS\n         where TException : Exception\n         => message.ComputeAssertion();\n \n+    /// <inheritdoc cref=\"ThrowsExactly{TException}(Action, string, object[])\" />\n+#pragma warning disable IDE0060 // Remove unused parameter - https://github.com/dotnet/roslyn/issues/76578\n+    public static TException ThrowsExactly<TException>(Func<object?> action, [InterpolatedStringHandlerArgument(nameof(action))] ref AssertThrowsExactlyInterpolatedStringHandler<TException> message)\n+#pragma warning restore IDE0060 // Remove unused parameter\n+        where TException : Exception\n+        => message.ComputeAssertion();\n+\n     /// <summary>\n     /// Tests whether the code specified by delegate <paramref name=\"action\"/> throws exact given exception\n     /// of type <typeparamref name=\"T\"/> (and not of derived type) and throws <c>AssertFailedException</c>\ndiff --git a/src/TestFramework/TestFramework/PublicAPI/PublicAPI.Unshipped.txt b/src/TestFramework/TestFramework/PublicAPI/PublicAPI.Unshipped.txt\nindex 71d9a68b4f..0abf8e4d29 100644\n--- a/src/TestFramework/TestFramework/PublicAPI/PublicAPI.Unshipped.txt\n+++ b/src/TestFramework/TestFramework/PublicAPI/PublicAPI.Unshipped.txt\n@@ -1,5 +1,6 @@\n #nullable enable\n Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AssertNonStrictThrowsInterpolatedStringHandler<TException>.AssertNonStrictThrowsInterpolatedStringHandler(int literalLength, int formattedCount, System.Func<object?>! action, out bool shouldAppend) -> void\n+Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AssertThrowsExactlyInterpolatedStringHandler<TException>.AssertThrowsExactlyInterpolatedStringHandler(int literalLength, int formattedCount, System.Func<object?>! action, out bool shouldAppend) -> void\n Microsoft.VisualStudio.TestTools.UnitTesting.CIConditionAttribute\n Microsoft.VisualStudio.TestTools.UnitTesting.CIConditionAttribute.CIConditionAttribute(Microsoft.VisualStudio.TestTools.UnitTesting.ConditionMode mode) -> void\n Microsoft.VisualStudio.TestTools.UnitTesting.ConditionBaseAttribute.Mode.get -> Microsoft.VisualStudio.TestTools.UnitTesting.ConditionMode\n@@ -36,6 +37,7 @@ static Microsoft.VisualStudio.TestTools.UnitTesting.Assert.MatchesRegex(System.T\n static Microsoft.VisualStudio.TestTools.UnitTesting.Assert.StartsWith(string? substring, string? value, string! message = \"\") -> void\n static Microsoft.VisualStudio.TestTools.UnitTesting.Assert.StartsWith(string? substring, string? value, System.StringComparison comparisonType, string! message = \"\") -> void\n static Microsoft.VisualStudio.TestTools.UnitTesting.Assert.Throws<TException>(System.Func<object?>! action, ref Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AssertNonStrictThrowsInterpolatedStringHandler<TException!> message) -> TException!\n+static Microsoft.VisualStudio.TestTools.UnitTesting.Assert.ThrowsExactly<TException>(System.Func<object?>! action, ref Microsoft.VisualStudio.TestTools.UnitTesting.Assert.AssertThrowsExactlyInterpolatedStringHandler<TException!> message) -> TException!\n static Microsoft.VisualStudio.TestTools.UnitTesting.CollectionAssert.Instance.get -> Microsoft.VisualStudio.TestTools.UnitTesting.CollectionAssert!\n static Microsoft.VisualStudio.TestTools.UnitTesting.StringAssert.Instance.get -> Microsoft.VisualStudio.TestTools.UnitTesting.StringAssert!\n *REMOVED*static Microsoft.VisualStudio.TestTools.UnitTesting.Assert.Contains<T>(System.Collections.Generic.IEnumerable<T>! collection, System.Func<T, bool>! predicate, string? message) -> void\ndiff --git a/test/IntegrationTests/MSTest.Acceptance.IntegrationTests/GenericTestMethodTests.cs b/test/IntegrationTests/MSTest.Acceptance.IntegrationTests/GenericTestMethodTests.cs\nindex 341830621f..99ee91910a 100644\n--- a/test/IntegrationTests/MSTest.Acceptance.IntegrationTests/GenericTestMethodTests.cs\n+++ b/test/IntegrationTests/MSTest.Acceptance.IntegrationTests/GenericTestMethodTests.cs\n@@ -20,55 +20,55 @@ public async Task TestDifferentGenericMethodTestCases()\n         testHostResult.AssertExitCodeIs(ExitCodes.AtLeastOneTestFailed);\n         testHostResult.AssertOutputMatchesRegex(\n             \"\"\"\n-            failed AMethodWithBadConstraints \\(0\\) \\(\\d+ms\\)\n+            failed AMethodWithBadConstraints \\(0\\) \\((\\d+s )?\\d+ms\\)\n               GenericArguments\\[0], 'System\\.Int32', on 'Void AMethodWithBadConstraints\\[T]\\(T\\)' violates the constraint of type 'T'\\.\n                 .+?\n-            failed NonParameterizedTestMethod \\(\\d+ms\\)\n+            failed NonParameterizedTestMethod \\((\\d+s )?\\d+ms\\)\n               The generic test method 'NonParameterizedTestMethod' doesn't have arguments, so the generic parameter cannot be inferred\\.\n                 .+?\n-            failed ParameterizedMethodSimple \\(1\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodSimple \\(1\\) \\((\\d+s )?\\d+ms\\)\n               Assert\\.Fail failed\\. Test method 'ParameterizedMethodSimple' did run with parameter '1' and type 'System\\.Byte'\\.\n                 .+?\n-            failed ParameterizedMethodSimple \\(2\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodSimple \\(2\\) \\((\\d+s )?\\d+ms\\)\n               Assert\\.Fail failed\\. Test method 'ParameterizedMethodSimple' did run with parameter '2' and type 'System\\.Int32'\\.\n                 .+?\n-            failed ParameterizedMethodSimple \\(\"Hello world\"\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodSimple \\(\"Hello world\"\\) \\((\\d+s )?\\d+ms\\)\n               Assert\\.Fail failed\\. Test method 'ParameterizedMethodSimple' did run with parameter 'Hello world' and type 'System\\.String'\\.\n                 .+?\n-            failed ParameterizedMethodSimple \\(null\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodSimple \\(null\\) \\((\\d+s )?\\d+ms\\)\n               Test method TestClass\\.ParameterizedMethodSimple threw exception: \n               System\\.InvalidOperationException: The type of the generic parameter 'T' could not be inferred\\.\n-            failed ParameterizedMethodTwoGenericParametersAndFourMethodParameters \\(1,\"Hello world\",2,3\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodTwoGenericParametersAndFourMethodParameters \\(1,\"Hello world\",2,3\\) \\((\\d+s )?\\d+ms\\)\n               Test method TestClass\\.ParameterizedMethodTwoGenericParametersAndFourMethodParameters threw exception: \n               System\\.InvalidOperationException: Found two conflicting types for generic parameter 'T2'\\. The conflicting types are 'System\\.Byte' and 'System\\.Int32'\\.\n-            failed ParameterizedMethodTwoGenericParametersAndFourMethodParameters \\(null,\"Hello world\",\"Hello again\",3\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodTwoGenericParametersAndFourMethodParameters \\(null,\"Hello world\",\"Hello again\",3\\) \\((\\d+s )?\\d+ms\\)\n               Assert\\.Fail failed\\. Test method 'ParameterizedMethodTwoGenericParametersAndFourMethodParameters' did run with parameters '<null>', 'Hello world', 'Hello again', '3' and generic types 'System\\.Int32', 'System\\.String'\\.\n                 .+?\n-            failed ParameterizedMethodTwoGenericParametersAndFourMethodParameters \\(\"Hello hello\",\"Hello world\",null,null\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodTwoGenericParametersAndFourMethodParameters \\(\"Hello hello\",\"Hello world\",null,null\\) \\((\\d+s )?\\d+ms\\)\n               Test method TestClass\\.ParameterizedMethodTwoGenericParametersAndFourMethodParameters threw exception: \n               System\\.InvalidOperationException: The type of the generic parameter 'T1' could not be inferred\\.\n-            failed ParameterizedMethodTwoGenericParametersAndFourMethodParameters \\(null,null,null,null\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodTwoGenericParametersAndFourMethodParameters \\(null,null,null,null\\) \\((\\d+s )?\\d+ms\\)\n               Test method TestClass\\.ParameterizedMethodTwoGenericParametersAndFourMethodParameters threw exception: \n               System\\.InvalidOperationException: The type of the generic parameter 'T1' could not be inferred\\.\n-            failed ParameterizedMethodSimpleParams \\(1\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodSimpleParams \\(1\\) \\((\\d+s )?\\d+ms\\)\n               Cannot create an instance of T\\[] because Type\\.ContainsGenericParameters is true\\.\n                 .+?\n-            failed ParameterizedMethodSimpleParams \\(1,2\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodSimpleParams \\(1,2\\) \\((\\d+s )?\\d+ms\\)\n               Cannot create an instance of T\\[] because Type\\.ContainsGenericParameters is true\\.\n                 .+?\n-            failed ParameterizedMethodSimpleParams \\(\"Hello world\"\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodSimpleParams \\(\"Hello world\"\\) \\((\\d+s )?\\d+ms\\)\n               Cannot create an instance of T\\[] because Type\\.ContainsGenericParameters is true\\.\n                 .+?\n-            failed ParameterizedMethodSimpleParams \\(null\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodSimpleParams \\(null\\) \\((\\d+s )?\\d+ms\\)\n               Cannot create an instance of T\\[] because Type\\.ContainsGenericParameters is true\\.\n                 .+?\n-            failed ParameterizedMethodSimpleParams \\(null,\"Hello world\"\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodSimpleParams \\(null,\"Hello world\"\\) \\((\\d+s )?\\d+ms\\)\n               Cannot create an instance of T\\[] because Type\\.ContainsGenericParameters is true\\.\n                 .+?\n-            failed ParameterizedMethodWithNestedGeneric \\(System\\.Collections\\.Generic\\.List`1\\[System.String],System\\.Collections\\.Generic\\.List`1\\[System.String]\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodWithNestedGeneric \\(System\\.Collections\\.Generic\\.List`1\\[System.String],System\\.Collections\\.Generic\\.List`1\\[System.String]\\) \\((\\d+s )?\\d+ms\\)\n               Assert\\.Fail failed\\. Test method 'ParameterizedMethodWithNestedGeneric' did run with first list \\[Hello, World] and second list \\[Unit, Testing]\n                 .+?\n-            failed ParameterizedMethodWithNestedGeneric \\(System\\.Collections\\.Generic\\.List`1\\[System.Int32],System\\.Collections\\.Generic\\.List`1\\[System.Int32]\\) \\(\\d+ms\\)\n+            failed ParameterizedMethodWithNestedGeneric \\(System\\.Collections\\.Generic\\.List`1\\[System.Int32],System\\.Collections\\.Generic\\.List`1\\[System.Int32]\\) \\((\\d+s )?\\d+ms\\)\n               Assert\\.Fail failed\\. Test method 'ParameterizedMethodWithNestedGeneric' did run with first list \\[0, 1] and second list \\[2, 3]\n                 .+?\n             \"\"\", RegexOptions.Singleline);\ndiff --git a/test/UnitTests/MSTest.Analyzers.UnitTests/MSTest.Analyzers.UnitTests.csproj b/test/UnitTests/MSTest.Analyzers.UnitTests/MSTest.Analyzers.UnitTests.csproj\nindex 555c1372a1..1bf57106ad 100644\n--- a/test/UnitTests/MSTest.Analyzers.UnitTests/MSTest.Analyzers.UnitTests.csproj\n+++ b/test/UnitTests/MSTest.Analyzers.UnitTests/MSTest.Analyzers.UnitTests.csproj\n@@ -1,7 +1,8 @@\n ﻿<Project Sdk=\"Microsoft.NET.Sdk\">\n \n   <PropertyGroup>\n-    <TargetFrameworks>net462;net6.0</TargetFrameworks>\n+    <!-- Don't use net462 as analyzer testing library brings Newtonsoft.Json 9.0.1 via NuGet.Packaging -->\n+    <TargetFrameworks>net472;net6.0</TargetFrameworks>\n     <TargetFrameworks Condition=\"'$(OS)' != 'Windows_NT'\">net6.0</TargetFrameworks>\n     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>\n     <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>\ndiff --git a/test/UnitTests/MSTest.Analyzers.UnitTests/PreferDisposeOverTestCleanupAnalyzerTests.cs b/test/UnitTests/MSTest.Analyzers.UnitTests/PreferDisposeOverTestCleanupAnalyzerTests.cs\nindex 1c6934bd3e..16a8b62191 100644\n--- a/test/UnitTests/MSTest.Analyzers.UnitTests/PreferDisposeOverTestCleanupAnalyzerTests.cs\n+++ b/test/UnitTests/MSTest.Analyzers.UnitTests/PreferDisposeOverTestCleanupAnalyzerTests.cs\n@@ -161,7 +161,7 @@ public void Dispose()\n     [TestMethod]\n     public async Task WhenTestClassHasTestCleanup_AndHasDisposeInAnotherPartial_Diagnostic()\n     {\n-        // This scenario is currently broken. The test is to document the current behavior\n+        // This scenario should now work correctly after fixing the codefix\n         string code = \"\"\"\n             using Microsoft.VisualStudio.TestTools.UnitTesting;\n             using System;\n@@ -194,21 +194,146 @@ public partial class MyTestClass : IDisposable\n                 public void Dispose()\n                 {\n                     int x = 1;\n+                    int y = 1;\n                 }\n             }\n             \n             [TestClass]\n-            public partial class MyTestClass : IDisposable\n+            public partial class MyTestClass\n             {\n-                public void {|CS0111:Dispose|}()\n-                {\n-                    int y = 1;\n-                }\n             }\n             \"\"\";\n         await VerifyCS.VerifyCodeFixAsync(code, fixedCode);\n     }\n \n+    [TestMethod]\n+    public async Task WhenTestClassHasTestCleanup_AndHasDisposeInAnotherPartialInDifferentFile_Diagnostic()\n+    {\n+        var test = new VerifyCS.Test\n+        {\n+            TestState =\n+            {\n+                Sources =\n+                {\n+                    @\"\n+using Microsoft.VisualStudio.TestTools.UnitTesting;\n+using System;\n+\n+public partial class MyTestClass : IDisposable\n+{\n+    public void Dispose()\n+    {\n+        int x = 1;\n+    }\n+}\",\n+                    @\"\n+using Microsoft.VisualStudio.TestTools.UnitTesting;\n+\n+[TestClass]\n+public partial class MyTestClass\n+{\n+    [TestCleanup]\n+    public void [|MyTestCleanup|]()\n+    {\n+        int y = 1;\n+    }\n+}\",\n+                },\n+            },\n+            FixedState =\n+            {\n+                Sources =\n+                {\n+                    @\"\n+using Microsoft.VisualStudio.TestTools.UnitTesting;\n+using System;\n+\n+public partial class MyTestClass : IDisposable\n+{\n+    public void Dispose()\n+    {\n+        int x = 1;\n+        int y = 1;\n+    }\n+}\",\n+                    @\"\n+using Microsoft.VisualStudio.TestTools.UnitTesting;\n+\n+[TestClass]\n+public partial class MyTestClass\n+{\n+}\",\n+                },\n+            },\n+        };\n+\n+        await test.RunAsync();\n+    }\n+\n+    [TestMethod]\n+    public async Task WhenTestClassHasTestCleanup_AndHasDisposeInAnotherPartialInDifferentFile_ReversedOrder_Diagnostic()\n+    {\n+        var test = new VerifyCS.Test\n+        {\n+            TestState =\n+            {\n+                Sources =\n+                {\n+                    @\"\n+using Microsoft.VisualStudio.TestTools.UnitTesting;\n+\n+[TestClass]\n+public partial class MyTestClass\n+{\n+    [TestCleanup]\n+    public void [|MyTestCleanup|]()\n+    {\n+        int y = 1;\n+    }\n+}\",\n+                    @\"\n+using Microsoft.VisualStudio.TestTools.UnitTesting;\n+using System;\n+\n+public partial class MyTestClass : IDisposable\n+{\n+    public void Dispose()\n+    {\n+        int x = 1;\n+    }\n+}\",\n+                },\n+            },\n+            FixedState =\n+            {\n+                Sources =\n+                {\n+                    @\"\n+using Microsoft.VisualStudio.TestTools.UnitTesting;\n+\n+[TestClass]\n+public partial class MyTestClass\n+{\n+}\",\n+                    @\"\n+using Microsoft.VisualStudio.TestTools.UnitTesting;\n+using System;\n+\n+public partial class MyTestClass : IDisposable\n+{\n+    public void Dispose()\n+    {\n+        int x = 1;\n+        int y = 1;\n+    }\n+}\",\n+                },\n+            },\n+        };\n+\n+        await test.RunAsync();\n+    }\n+\n     [TestMethod]\n     public async Task WhenTestClassHasTestCleanupTask_Diagnostic()\n     {\ndiff --git a/test/UnitTests/MSTest.Analyzers.UnitTests/UseProperAssertMethodsAnalyzerTests.cs b/test/UnitTests/MSTest.Analyzers.UnitTests/UseProperAssertMethodsAnalyzerTests.cs\nindex 991e03496a..53e6281640 100644\n--- a/test/UnitTests/MSTest.Analyzers.UnitTests/UseProperAssertMethodsAnalyzerTests.cs\n+++ b/test/UnitTests/MSTest.Analyzers.UnitTests/UseProperAssertMethodsAnalyzerTests.cs\n@@ -1445,12 +1445,31 @@ public class MyTestClass\n                 public void MyTestMethod()\n                 {\n                     string myString = \"Hello World\";\n-                    Assert.IsFalse(myString.StartsWith(\"Hello\"));\n+                    {|#0:Assert.IsFalse(myString.StartsWith(\"Hello\"))|};\n                 }\n             }\n             \"\"\";\n \n-        await VerifyCS.VerifyAnalyzerAsync(code);\n+        string fixedCode = \"\"\"\n+            using Microsoft.VisualStudio.TestTools.UnitTesting;\n+\n+            [TestClass]\n+            public class MyTestClass\n+            {\n+                [TestMethod]\n+                public void MyTestMethod()\n+                {\n+                    string myString = \"Hello World\";\n+                    Assert.DoesNotStartWith(\"Hello\", myString);\n+                }\n+            }\n+            \"\"\";\n+\n+        await VerifyCS.VerifyCodeFixAsync(\n+            code,\n+            // /0/Test0.cs(10,9): info MSTEST0037: Use 'Assert.DoesNotStartWith' instead of 'Assert.IsFalse'\n+            VerifyCS.DiagnosticIgnoringAdditionalLocations().WithLocation(0).WithArguments(\"DoesNotStartWith\", \"IsFalse\"),\n+            fixedCode);\n     }\n \n     [TestMethod]\n@@ -1466,12 +1485,31 @@ public class MyTestClass\n                 public void MyTestMethod()\n                 {\n                     string myString = \"Hello World\";\n-                    Assert.IsFalse(myString.EndsWith(\"World\"));\n+                    {|#0:Assert.IsFalse(myString.EndsWith(\"World\"))|};\n                 }\n             }\n             \"\"\";\n \n-        await VerifyCS.VerifyAnalyzerAsync(code);\n+        string fixedCode = \"\"\"\n+            using Microsoft.VisualStudio.TestTools.UnitTesting;\n+\n+            [TestClass]\n+            public class MyTestClass\n+            {\n+                [TestMethod]\n+                public void MyTestMethod()\n+                {\n+                    string myString = \"Hello World\";\n+                    Assert.DoesNotEndWith(\"World\", myString);\n+                }\n+            }\n+            \"\"\";\n+\n+        await VerifyCS.VerifyCodeFixAsync(\n+            code,\n+            // /0/Test0.cs(10,9): info MSTEST0037: Use 'Assert.DoesNotEndWith' instead of 'Assert.IsFalse'\n+            VerifyCS.DiagnosticIgnoringAdditionalLocations().WithLocation(0).WithArguments(\"DoesNotEndWith\", \"IsFalse\"),\n+            fixedCode);\n     }\n \n     [TestMethod]\n@@ -1487,12 +1525,31 @@ public class MyTestClass\n                 public void MyTestMethod()\n                 {\n                     string myString = \"Hello World\";\n-                    Assert.IsFalse(myString.Contains(\"test\"));\n+                    {|#0:Assert.IsFalse(myString.Contains(\"test\"))|};\n                 }\n             }\n             \"\"\";\n \n-        await VerifyCS.VerifyAnalyzerAsync(code);\n+        string fixedCode = \"\"\"\n+            using Microsoft.VisualStudio.TestTools.UnitTesting;\n+\n+            [TestClass]\n+            public class MyTestClass\n+            {\n+                [TestMethod]\n+                public void MyTestMethod()\n+                {\n+                    string myString = \"Hello World\";\n+                    Assert.DoesNotContain(\"test\", myString);\n+                }\n+            }\n+            \"\"\";\n+\n+        await VerifyCS.VerifyCodeFixAsync(\n+            code,\n+            // /0/Test0.cs(10,9): info MSTEST0037: Use 'Assert.DoesNotContain' instead of 'Assert.IsFalse'\n+            VerifyCS.DiagnosticIgnoringAdditionalLocations().WithLocation(0).WithArguments(\"DoesNotContain\", \"IsFalse\"),\n+            fixedCode);\n     }\n \n     #endregion\n@@ -1541,6 +1598,48 @@ await VerifyCS.VerifyCodeFixAsync(\n             fixedCode);\n     }\n \n+    [TestMethod]\n+    public async Task WhenAssertIsFalseWithCollectionContains()\n+    {\n+        string code = \"\"\"\n+            using Microsoft.VisualStudio.TestTools.UnitTesting;\n+            using System.Collections.Generic;\n+\n+            [TestClass]\n+            public class MyTestClass\n+            {\n+                [TestMethod]\n+                public void MyTestMethod()\n+                {\n+                    var list = new List<int> { 1, 2, 3 };\n+                    {|#0:Assert.IsFalse(list.Contains(4))|};\n+                }\n+            }\n+            \"\"\";\n+\n+        string fixedCode = \"\"\"\n+            using Microsoft.VisualStudio.TestTools.UnitTesting;\n+            using System.Collections.Generic;\n+\n+            [TestClass]\n+            public class MyTestClass\n+            {\n+                [TestMethod]\n+                public void MyTestMethod()\n+                {\n+                    var list = new List<int> { 1, 2, 3 };\n+                    Assert.DoesNotContain(4, list);\n+                }\n+            }\n+            \"\"\";\n+\n+        await VerifyCS.VerifyCodeFixAsync(\n+            code,\n+            // /0/Test0.cs(11,9): info MSTEST0037: Use 'Assert.DoesNotContain' instead of 'Assert.IsFalse'\n+            VerifyCS.DiagnosticIgnoringAdditionalLocations().WithLocation(0).WithArguments(\"DoesNotContain\", \"IsFalse\"),\n+            fixedCode);\n+    }\n+\n     #endregion\n \n     #region New test cases for comparisons\ndiff --git a/test/UnitTests/MSTestAdapter.PlatformServices.UnitTests/Discovery/UnitTestDiscovererTests.cs b/test/UnitTests/MSTestAdapter.PlatformServices.UnitTests/Discovery/UnitTestDiscovererTests.cs\nindex cd441bf364..82f5ebe2f3 100644\n--- a/test/UnitTests/MSTestAdapter.PlatformServices.UnitTests/Discovery/UnitTestDiscovererTests.cs\n+++ b/test/UnitTests/MSTestAdapter.PlatformServices.UnitTests/Discovery/UnitTestDiscovererTests.cs\n@@ -110,15 +110,68 @@ public void DiscoverTestsInSourceShouldSendBackHandleTreatAsError()\n \n         _mockRunSettings.Setup(rs => rs.SettingsXml).Returns(settingsXml);\n \n-        // Act\n+        // Act & Assert\n         MSTestSettings.PopulateSettings(_mockDiscoveryContext.Object, _mockMessageLogger.Object, null);\n \n-        _unitTestDiscoverer.DiscoverTestsInSource(Source, _mockMessageLogger.Object, _mockTestCaseDiscoverySink.Object, _mockDiscoveryContext.Object);\n-\n-        // Assert.\n+        bool exceptionThrown = false;\n+        try\n+        {\n+            _unitTestDiscoverer.DiscoverTestsInSource(Source, _mockMessageLogger.Object, _mockTestCaseDiscoverySink.Object, _mockDiscoveryContext.Object);\n+        }\n+        catch (AdapterSettingsException ex)\n+        {\n+            exceptionThrown = true;\n+            // Verify the exception message contains expected information\n+            if (!ex.Message.Contains(\"[MSTest][Discovery][DummyAssembly.dll]\"))\n+            {\n+                throw new InvalidOperationException(\"Exception message should contain source name\");\n+            }\n+            if (!ex.Message.Contains(\"File does not exist\"))\n+            {\n+                throw new InvalidOperationException(\"Exception message should contain warning details\");\n+            }\n+        }\n+        \n+        if (!exceptionThrown)\n+        {\n+            throw new InvalidOperationException(\"Expected AdapterSettingsException to be thrown\");\n+        }\n+        \n+        // Verify error message was still sent to logger\n         _mockMessageLogger.Verify(lm => lm.SendMessage(TestMessageLevel.Error, It.IsAny<string>()), Times.Once);\n     }\n \n+    public void DiscoverTestsInSourceShouldNotThrowWhenTreatDiscoveryWarningsAsErrorsIsFalse()\n+    {\n+        // Setup mocks.\n+        _testablePlatformServiceProvider.MockFileOperations.Setup(fo => fo.GetFullFilePath(Source))\n+            .Returns(Source);\n+        _testablePlatformServiceProvider.MockFileOperations.Setup(fo => fo.DoesFileExist(Source))\n+            .Returns(false);\n+\n+        string settingsXml =\n+            \"\"\"\n+            <?xml version=\"1.0\" encoding=\"utf-8\"?>\n+            <RunSettings>\n+              <MSTestV2>\n+                <TreatDiscoveryWarningsAsErrors>False</TreatDiscoveryWarningsAsErrors>\n+              </MSTestV2>\n+            </RunSettings>\n+            \"\"\";\n+\n+        _mockRunSettings.Setup(rs => rs.SettingsXml).Returns(settingsXml);\n+\n+        // Act & Assert\n+        MSTestSettings.PopulateSettings(_mockDiscoveryContext.Object, _mockMessageLogger.Object, null);\n+\n+        // Should not throw an exception\n+        _unitTestDiscoverer.DiscoverTestsInSource(Source, _mockMessageLogger.Object, _mockTestCaseDiscoverySink.Object, _mockDiscoveryContext.Object);\n+        \n+        // Verify warning message was sent to logger (not error)\n+        _mockMessageLogger.Verify(lm => lm.SendMessage(TestMessageLevel.Warning, It.IsAny<string>()), Times.Once);\n+        _mockMessageLogger.Verify(lm => lm.SendMessage(TestMessageLevel.Error, It.IsAny<string>()), Times.Never);\n+    }\n+\n     public void DiscoverTestsInSourceShouldSendBackTestCasesDiscovered()\n     {\n         // Setup mocks.\ndiff --git a/test/UnitTests/Microsoft.Testing.Platform.UnitTests/IPC/IPCTests.cs b/test/UnitTests/Microsoft.Testing.Platform.UnitTests/IPC/IPCTests.cs\nindex b8025f25bd..d8126aea94 100644\n--- a/test/UnitTests/Microsoft.Testing.Platform.UnitTests/IPC/IPCTests.cs\n+++ b/test/UnitTests/Microsoft.Testing.Platform.UnitTests/IPC/IPCTests.cs\n@@ -22,7 +22,7 @@ public IPCTests(TestContext testContext)\n     [TestMethod]\n     public async Task SingleConnectionNamedPipeServer_MultipleConnection_Fails()\n     {\n-        PipeNameDescription pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"));\n+        PipeNameDescription pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"), new SystemEnvironment());\n \n         List<NamedPipeServer> openedPipe = [];\n         List<Exception> exceptions = [];\n@@ -88,7 +88,7 @@ public async Task SingleConnectionNamedPipeServer_MultipleConnection_Fails()\n     public async Task SingleConnectionNamedPipeServer_RequestReplySerialization_Succeeded()\n     {\n         Queue<BaseMessage> receivedMessages = new();\n-        PipeNameDescription pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"));\n+        PipeNameDescription pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"), new SystemEnvironment());\n         NamedPipeClient namedPipeClient = new(pipeNameDescription.Name);\n         namedPipeClient.RegisterSerializer(new VoidResponseSerializer(), typeof(VoidResponse));\n         namedPipeClient.RegisterSerializer(new TextMessageSerializer(), typeof(TextMessage));\n@@ -172,7 +172,7 @@ public async Task SingleConnectionNamedPipeServer_RequestReplySerialization_Succ\n     [TestMethod]\n     public async Task ConnectionNamedPipeServer_MultipleConnection_Succeeds()\n     {\n-        PipeNameDescription pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"));\n+        PipeNameDescription pipeNameDescription = NamedPipeServer.GetPipeName(Guid.NewGuid().ToString(\"N\"), new SystemEnvironment());\n \n         List<NamedPipeServer> pipes = [];\n         for (int i = 0; i < 3; i++)\ndiff --git a/test/UnitTests/TestFramework.UnitTests/Assertions/AssertTests.ThrowsExceptionTests.cs b/test/UnitTests/TestFramework.UnitTests/Assertions/AssertTests.ThrowsExceptionTests.cs\nindex e409bae51c..6ce17da296 100644\n--- a/test/UnitTests/TestFramework.UnitTests/Assertions/AssertTests.ThrowsExceptionTests.cs\n+++ b/test/UnitTests/TestFramework.UnitTests/Assertions/AssertTests.ThrowsExceptionTests.cs\n@@ -214,6 +214,18 @@ public void Throws_WithInterpolation()\n         Verify(ex2 is not null);\n     }\n \n+    public void ThrowsExactly_WithInterpolation()\n+    {\n+        static string GetString() => throw new Exception();\n+\n+#pragma warning disable IDE0200 // Remove unnecessary lambda expression - intentionally testing overload resolution for this case.\n+        Exception ex = Assert.ThrowsExactly<Exception>(() => GetString(), $\"Hello {GetString()}\");\n+#pragma warning restore IDE0200 // Remove unnecessary lambda expression\n+        Exception ex2 = Assert.ThrowsExactly<Exception>(GetString, $\"Hello {GetString()}\");\n+        Verify(ex is not null);\n+        Verify(ex2 is not null);\n+    }\n+\n     public void ThrowsExactly_WhenExceptionIsDerivedFromExpectedType_ShouldThrow()\n     {\n         static void Action() => Assert.ThrowsExactly<ArgumentException>(() => throw new ArgumentNullException());\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 6202,
+  "pr_url": "https://github.com/microsoft/testfx/pull/6202",
+  "repo": "microsoft/testfx",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-28T12:15:05Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-28T12:15:05Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "Evangelink",
+      "commit_id": null,
+      "created_at": "2025-07-28T12:15:08Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-28T12:34:37Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-07-28T12:34:44Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "Evangelink",
+      "commit_id": null,
+      "created_at": "2025-07-28T12:34:45Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "Evangelink",
+      "commit_id": null,
+      "created_at": "2025-07-28T14:05:44Z",
+      "event": "base_ref_changed",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "Evangelink",
+      "commit_id": null,
+      "created_at": "2025-07-30T12:44:51Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "Evangelink",
+      "commit_id": null,
+      "created_at": "2025-07-30T12:44:56Z",
+      "event": "head_ref_deleted",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "Youssef Victor",
+      "commit_id": "1eea4a371cfe62ba7c5ecbf1ed739c3b59e547cc",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_10",
+      "message": "Fix TestDifferentGenericMethodTestCases flakiness (#6192)"
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": "6036b30f449247e89bfbcd479e16dda7d43d5417",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_11",
+      "message": "Fix codefix behavior for partial classes with TestCleanup and Dispose in different parts (#6164)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: Evangelink <11340282+Evangelink@users.noreply.github.com>\nCo-authored-by: Amaury Levé <amauryleve@microsoft.com>"
+    },
+    {
+      "actor": "Youssef Victor",
+      "commit_id": "1d2304b83304e99a0712fe8a90bcbd30711ec374",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_12",
+      "message": "Add missing `Func<object?>` overload to ThrowsExactly (#6195)"
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": "a682b53c5f5b323e724a3468effe9739b26d62a5",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_13",
+      "message": "Fix MSTEST0037 to report on Assert.IsFalse with string and collection methods (#6178)\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>\nCo-authored-by: Evangelink <11340282+Evangelink@users.noreply.github.com>"
+    },
+    {
+      "actor": "Youssef Victor",
+      "commit_id": "caba350847dee98c48ed42e357b099e4763b2bce",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_14",
+      "message": "Update named pipe (#6169)"
+    },
+    {
+      "actor": "Youssef Victor",
+      "commit_id": "65b0ba531ddc67076138131411d2b87056a306b6",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_15",
+      "message": "Move MSTest.Analyzers.UnitTests to net472 instead of net462 (#6197)"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "930dc40dce86821316fc58b6cfbeffeb7a9a71d8",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_16",
+      "message": "Initial plan"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "9179a47afbdd0cd683c3cee995557d5851dd67b4",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_17",
+      "message": "Initial analysis and plan for TreatDiscoveryWarningsAsErrors fix\n\nCo-authored-by: Evangelink <11340282+Evangelink@users.noreply.github.com>"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "e83d8a2b1b7cafde8e8c1631fa83ea12251008c1",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_18",
+      "message": "Implement TreatDiscoveryWarningsAsErrors exception throwing and update tests\n\nCo-authored-by: Evangelink <11340282+Evangelink@users.noreply.github.com>"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "e284fa4265e192a6d6a3946f3c221b5579fa8409",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_19",
+      "message": "Revert global.json changes and finalize implementation\n\nCo-authored-by: Evangelink <11340282+Evangelink@users.noreply.github.com>"
+    }
+  ]
+}

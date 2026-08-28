@@ -33,16 +33,16 @@ Packets exclude:
 
 Commit author/committer identity is retained only as technical attribution. Raw execution state `corrected` is exposed neutrally as `later`/`EXEC_LATER_LOG`; no field says whether it proves a failure.
 
-## Safe source boundary
+## Maintainer-only source boundary
 
-The builder reads a strict allowlist under the canonical AIDev project:
+The one-time builder used by the maintainer reads a strict allowlist under the canonical AIDev project:
 
 - `data/raw/*.parquet` for PR, issue, comment, review, commit, and timeline facts;
 - `data/cache/github/<repo>__<pr>/` for cached pull metadata, diffs, checks, and statuses;
 - `data/execution_logs/<repo>__<pr>/` for factual execution logs and reconstruction identifiers; and
 - `data/execution_tests/<repo>__<pr>/` for existing test source files.
 
-It does not read AIDev `analysis/`, `data/processed/`, `data/review/`, classification tables, or pilot reports. It never writes to the AIDev project and performs no network requests.
+It does not read AIDev `analysis/`, `data/processed/`, `data/review/`, classification tables, or pilot reports. It never writes to the AIDev project and performs no network requests. Reviewers receive the resulting committed packets and do not need access to any of these source paths.
 
 ## Freeze manifest
 

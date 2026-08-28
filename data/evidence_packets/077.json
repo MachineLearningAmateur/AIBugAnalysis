@@ -1,0 +1,245 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "UNAVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "UNAVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "077",
+  "ci": [],
+  "comments": [],
+  "commits": [
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_01",
+      "message": "Initial plan for issue",
+      "observed_at": null,
+      "sha": "2d0819a5cf583c5ed52a15dc828cccb11f3c8e69"
+    },
+    {
+      "author": "Copilot",
+      "committer": "Copilot",
+      "evidence_id": "COMMIT_02",
+      "message": "Add patch for CVE-2024-8612 to qemu package\n\nCo-authored-by: kgodara912 <193572699+kgodara912@users.noreply.github.com>",
+      "observed_at": null,
+      "sha": "be56ec001a058e6c26aca798db0b231c63459d47"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "3.0-dev",
+    "base_sha": "309f7af0e81a8f54948cbb05a52fdb31d2ba1362",
+    "body": "This PR adds a patch for CVE-2024-8612 to the qemu package. \n\n## Issue Description\n\nCVE-2024-8612 addresses a vulnerability in QEMU's bounce buffer implementation. When DMA memory cannot be directly accessed, QEMU previously provided only a single bounce buffer per AddressSpace and would fail DMA map requests while the buffer was already in use, causing DMA failures that resulted in hardware errors from the guest perspective.\n\n## Changes Made\n\n- Added the upstream patch from [QEMU project](https://gitlab.com/qemu-project/qemu/-/commit/637b0aa139565cb82a7b9269e62214f87082635c) which allocates DMA bounce buffers dynamically\n- Incremented package release from 16 to 17\n- Added appropriate changelog entry\n\n## Fix Summary\n\nThe patch:\n1. Allocates DMA bounce buffers dynamically instead of using a single buffer\n2. Limits the total bounce buffer allocation size for each AddressSpace \n3. Adds a new x-max-bounce-buffer-size parameter for PCI devices\n4. Properly handles multiple simultaneous DMA mapping requests\n\nThis change ensures that multiple DMA mappings can work correctly when RAM can't be mmap()-ed, preventing guest-visible hardware errors.\n\n## References\n\n- [CVE-2024-8612](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2024-8612)\n- [Upstream patch](https://gitlab.com/qemu-project/qemu/-/commit/637b0aa139565cb82a7b9269e62214f87082635c)\n\n> [!WARNING]\n>\n> <details>\n> <summary>Firewall rules blocked me from connecting to one or more addresses</summary>\n>\n> #### I tried to connect to the following addresses, but was blocked by firewall rules:\n>\n> - `gitlab.com`\n>   - Triggering command: `curl -s REDACTED -o /tmp/patches/CVE-2024-8612.patch ` (dns block)\n>   - Triggering command: `wget -q REDACTED -O /tmp/patches/CVE-2024-8612.patch ` (dns block)\n>\n> If you need me to access, download, or install something from one of these locations, you can either:\n>\n> - Configure [Actions setup steps](https://gh.io/copilot/actions-setup-steps) to set up my environment, which run before the firewall is enabled\n> - Add the appropriate URLs or hosts to my [firewall allow list](https://gh.io/copilot/firewall-config)\n>\n> </details>\n\n\n---\n\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+    "closed_at": "2025-07-23T12:39:35Z",
+    "created_at": "2025-05-22T04:55:38Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "copilot/fix-0716f748-d97e-4ba5-a3e1-e763a47d4329",
+    "head_sha": "be56ec001a058e6c26aca798db0b231c63459d47",
+    "merged_at": null,
+    "state": "closed",
+    "title": "Fix CVE-2024-8612 in qemu package on 3.0-dev branch"
+  },
+  "pr_diff": {
+    "content": "diff --git a/SPECS/qemu/CVE-2024-8612.patch b/SPECS/qemu/CVE-2024-8612.patch\nnew file mode 100644\nindex 00000000000..00ade61063d\n--- /dev/null\n+++ b/SPECS/qemu/CVE-2024-8612.patch\n@@ -0,0 +1,284 @@\n+From 637b0aa139565cb82a7b9269e62214f87082635c Mon Sep 17 00:00:00 2001\n+From: Mattias Nissler <mnissler@rivosinc.com>\n+Date: Mon, 19 Aug 2024 06:54:54 -0700\n+Subject: [PATCH] softmmu: Support concurrent bounce buffers\n+MIME-Version: 1.0\n+Content-Type: text/plain; charset=UTF-8\n+Content-Transfer-Encoding: 8bit\n+\n+When DMA memory can't be directly accessed, as is the case when\n+running the device model in a separate process without shareable DMA\n+file descriptors, bounce buffering is used.\n+\n+It is not uncommon for device models to request mapping of several DMA\n+regions at the same time. Examples include:\n+ * net devices, e.g. when transmitting a packet that is split across\n+   several TX descriptors (observed with igb)\n+ * USB host controllers, when handling a packet with multiple data TRBs\n+   (observed with xhci)\n+\n+Previously, qemu only provided a single bounce buffer per AddressSpace\n+and would fail DMA map requests while the buffer was already in use. In\n+turn, this would cause DMA failures that ultimately manifest as hardware\n+errors from the guest perspective.\n+\n+This change allocates DMA bounce buffers dynamically instead of\n+supporting only a single buffer. Thus, multiple DMA mappings work\n+correctly also when RAM can't be mmap()-ed.\n+\n+The total bounce buffer allocation size is limited individually for each\n+AddressSpace. The default limit is 4096 bytes, matching the previous\n+maximum buffer size. A new x-max-bounce-buffer-size parameter is\n+provided to configure the limit for PCI devices.\n+\n+Signed-off-by: Mattias Nissler <mnissler@rivosinc.com>\n+Reviewed-by: Philippe Mathieu-Daudé <philmd@linaro.org>\n+Acked-by: Peter Xu <peterx@redhat.com>\n+Link: https://lore.kernel.org/r/20240819135455.2957406-1-mnissler@rivosinc.com\n+Signed-off-by: Peter Xu <peterx@redhat.com>\n+---\n+ hw/pci/pci.c                |  8 ++++\n+ include/exec/memory.h       | 14 +++----\n+ include/hw/pci/pci_device.h |  3 ++\n+ system/memory.c             |  5 ++-\n+ system/physmem.c            | 82 ++++++++++++++++++++++++++-----------\n+ 5 files changed, 76 insertions(+), 36 deletions(-)\n+\n+diff --git a/hw/pci/pci.c b/hw/pci/pci.c\n+index fab86d056721b..d2caf3ee8b4b6 100644\n+--- a/hw/pci/pci.c\n++++ b/hw/pci/pci.c\n+@@ -85,6 +85,8 @@ static Property pci_props[] = {\n+                     QEMU_PCIE_ERR_UNC_MASK_BITNR, true),\n+     DEFINE_PROP_BIT(\"x-pcie-ari-nextfn-1\", PCIDevice, cap_present,\n+                     QEMU_PCIE_ARI_NEXTFN_1_BITNR, false),\n++    DEFINE_PROP_SIZE32(\"x-max-bounce-buffer-size\", PCIDevice,\n++                     max_bounce_buffer_size, DEFAULT_MAX_BOUNCE_BUFFER_SIZE),\n+     DEFINE_PROP_END_OF_LIST()\n+ };\n+ \n+@@ -1204,6 +1206,8 @@ static PCIDevice *do_pci_register_device(PCIDevice *pci_dev,\n+                        \"bus master container\", UINT64_MAX);\n+     address_space_init(&pci_dev->bus_master_as,\n+                        &pci_dev->bus_master_container_region, pci_dev->name);\n++    pci_dev->bus_master_as.max_bounce_buffer_size =\n++        pci_dev->max_bounce_buffer_size;\n+ \n+     if (phase_check(PHASE_MACHINE_READY)) {\n+         pci_init_bus_master(pci_dev);\n+@@ -2633,6 +2637,10 @@ static void pci_device_class_init(ObjectClass *klass, void *data)\n+     k->unrealize = pci_qdev_unrealize;\n+     k->bus_type = TYPE_PCI_BUS;\n+     device_class_set_props(k, pci_props);\n++    object_class_property_set_description(\n++        klass, \"x-max-bounce-buffer-size\",\n++        \"Maximum buffer size allocated for bounce buffers used for mapped \"\n++        \"access to indirect DMA memory\");\n+ }\n+ \n+ static void pci_device_class_base_init(ObjectClass *klass, void *data)\n+diff --git a/include/exec/memory.h b/include/exec/memory.h\n+index 296fd068c0b31..e5e865d1a980c 100644\n+--- a/include/exec/memory.h\n++++ b/include/exec/memory.h\n+@@ -1084,13 +1084,7 @@ typedef struct AddressSpaceMapClient {\n+     QLIST_ENTRY(AddressSpaceMapClient) link;\n+ } AddressSpaceMapClient;\n+ \n+-typedef struct {\n+-    MemoryRegion *mr;\n+-    void *buffer;\n+-    hwaddr addr;\n+-    hwaddr len;\n+-    bool in_use;\n+-} BounceBuffer;\n++#define DEFAULT_MAX_BOUNCE_BUFFER_SIZE (4096)\n+ \n+ /**\n+  * struct AddressSpace: describes a mapping of addresses to #MemoryRegion objects\n+@@ -1110,8 +1104,10 @@ struct AddressSpace {\n+     QTAILQ_HEAD(, MemoryListener) listeners;\n+     QTAILQ_ENTRY(AddressSpace) address_spaces_link;\n+ \n+-    /* Bounce buffer to use for this address space. */\n+-    BounceBuffer bounce;\n++    /* Maximum DMA bounce buffer size used for indirect memory map requests */\n++    size_t max_bounce_buffer_size;\n++    /* Total size of bounce buffers currently allocated, atomically accessed */\n++    size_t bounce_buffer_size;\n+     /* List of callbacks to invoke when buffers free up */\n+     QemuMutex map_client_list_lock;\n+     QLIST_HEAD(, AddressSpaceMapClient) map_client_list;\n+diff --git a/include/hw/pci/pci_device.h b/include/hw/pci/pci_device.h\n+index 15694f248948c..91df40f98973c 100644\n+--- a/include/hw/pci/pci_device.h\n++++ b/include/hw/pci/pci_device.h\n+@@ -167,6 +167,9 @@ struct PCIDevice {\n+     /* ID of standby device in net_failover pair */\n+     char *failover_pair_id;\n+     uint32_t acpi_index;\n++\n++    /* Maximum DMA bounce buffer size used for indirect memory map requests */\n++    uint32_t max_bounce_buffer_size;\n+ };\n+ \n+ static inline int pci_intx(PCIDevice *pci_dev)\n+diff --git a/system/memory.c b/system/memory.c\n+index 5e6eb459d5de0..f6f6fee6d8e4f 100644\n+--- a/system/memory.c\n++++ b/system/memory.c\n+@@ -3148,7 +3148,8 @@ void address_space_init(AddressSpace *as, MemoryRegion *root, const char *name)\n+     as->ioeventfds = NULL;\n+     QTAILQ_INIT(&as->listeners);\n+     QTAILQ_INSERT_TAIL(&address_spaces, as, address_spaces_link);\n+-    as->bounce.in_use = false;\n++    as->max_bounce_buffer_size = DEFAULT_MAX_BOUNCE_BUFFER_SIZE;\n++    as->bounce_buffer_size = 0;\n+     qemu_mutex_init(&as->map_client_list_lock);\n+     QLIST_INIT(&as->map_client_list);\n+     as->name = g_strdup(name ? name : \"anonymous\");\n+@@ -3158,7 +3159,7 @@ void address_space_init(AddressSpace *as, MemoryRegion *root, const char *name)\n+ \n+ static void do_address_space_destroy(AddressSpace *as)\n+ {\n+-    assert(!qatomic_read(&as->bounce.in_use));\n++    assert(qatomic_read(&as->bounce_buffer_size) == 0);\n+     assert(QLIST_EMPTY(&as->map_client_list));\n+     qemu_mutex_destroy(&as->map_client_list_lock);\n+ \n+diff --git a/system/physmem.c b/system/physmem.c\n+index 94600a33ec3d4..971bfa085517a 100644\n+--- a/system/physmem.c\n++++ b/system/physmem.c\n+@@ -3095,6 +3095,20 @@ void cpu_flush_icache_range(hwaddr start, hwaddr len)\n+                                      NULL, len, FLUSH_CACHE);\n+ }\n+ \n++/*\n++ * A magic value stored in the first 8 bytes of the bounce buffer struct. Used\n++ * to detect illegal pointers passed to address_space_unmap.\n++ */\n++#define BOUNCE_BUFFER_MAGIC 0xb4017ceb4ffe12ed\n++\n++typedef struct {\n++    uint64_t magic;\n++    MemoryRegion *mr;\n++    hwaddr addr;\n++    size_t len;\n++    uint8_t buffer[];\n++} BounceBuffer;\n++\n+ static void\n+ address_space_unregister_map_client_do(AddressSpaceMapClient *client)\n+ {\n+@@ -3120,9 +3134,9 @@ void address_space_register_map_client(AddressSpace *as, QEMUBH *bh)\n+     QEMU_LOCK_GUARD(&as->map_client_list_lock);\n+     client->bh = bh;\n+     QLIST_INSERT_HEAD(&as->map_client_list, client, link);\n+-    /* Write map_client_list before reading in_use.  */\n++    /* Write map_client_list before reading bounce_buffer_size. */\n+     smp_mb();\n+-    if (!qatomic_read(&as->bounce.in_use)) {\n++    if (qatomic_read(&as->bounce_buffer_size) < as->max_bounce_buffer_size) {\n+         address_space_notify_map_clients_locked(as);\n+     }\n+ }\n+@@ -3251,28 +3265,40 @@ void *address_space_map(AddressSpace *as,\n+     mr = flatview_translate(fv, addr, &xlat, &l, is_write, attrs);\n+ \n+     if (!memory_access_is_direct(mr, is_write)) {\n+-        if (qatomic_xchg(&as->bounce.in_use, true)) {\n++        size_t used = qatomic_read(&as->bounce_buffer_size);\n++        for (;;) {\n++            hwaddr alloc = MIN(as->max_bounce_buffer_size - used, l);\n++            size_t new_size = used + alloc;\n++            size_t actual =\n++                qatomic_cmpxchg(&as->bounce_buffer_size, used, new_size);\n++            if (actual == used) {\n++                l = alloc;\n++                break;\n++            }\n++            used = actual;\n++        }\n++\n++        if (l == 0) {\n+             *plen = 0;\n+             return NULL;\n+         }\n+-        /* Avoid unbounded allocations */\n+-        l = MIN(l, TARGET_PAGE_SIZE);\n+-        as->bounce.buffer = qemu_memalign(TARGET_PAGE_SIZE, l);\n+-        as->bounce.addr = addr;\n+-        as->bounce.len = l;\n+ \n++        BounceBuffer *bounce = g_malloc0(l + sizeof(BounceBuffer));\n++        bounce->magic = BOUNCE_BUFFER_MAGIC;\n+         memory_region_ref(mr);\n+-        as->bounce.mr = mr;\n++        bounce->mr = mr;\n++        bounce->addr = addr;\n++        bounce->len = l;\n++\n+         if (!is_write) {\n+             flatview_read(fv, addr, MEMTXATTRS_UNSPECIFIED,\n+-                          as->bounce.buffer, l);\n++                          bounce->buffer, l);\n+         }\n+ \n+         *plen = l;\n+-        return as->bounce.buffer;\n++        return bounce->buffer;\n+     }\n+ \n+-\n+     memory_region_ref(mr);\n+     *plen = flatview_extend_translation(fv, addr, len, mr, xlat,\n+                                         l, is_write, attrs);\n+@@ -3287,12 +3313,11 @@ void *address_space_map(AddressSpace *as,\n+ void address_space_unmap(AddressSpace *as, void *buffer, hwaddr len,\n+                          bool is_write, hwaddr access_len)\n+ {\n+-    if (buffer != as->bounce.buffer) {\n+-        MemoryRegion *mr;\n+-        ram_addr_t addr1;\n++    MemoryRegion *mr;\n++    ram_addr_t addr1;\n+ \n+-        mr = memory_region_from_host(buffer, &addr1);\n+-        assert(mr != NULL);\n++    mr = memory_region_from_host(buffer, &addr1);\n++    if (mr != NULL) {\n+         if (is_write) {\n+             invalidate_and_set_dirty(mr, addr1, access_len);\n+         }\n+@@ -3302,15 +3327,22 @@ void address_space_unmap(AddressSpace *as, void *buffer, hwaddr len,\n+         memory_region_unref(mr);\n+         return;\n+     }\n++\n++\n++    BounceBuffer *bounce = container_of(buffer, BounceBuffer, buffer);\n++    assert(bounce->magic == BOUNCE_BUFFER_MAGIC);\n++\n+     if (is_write) {\n+-        address_space_write(as, as->bounce.addr, MEMTXATTRS_UNSPECIFIED,\n+-                            as->bounce.buffer, access_len);\n+-    }\n+-    qemu_vfree(as->bounce.buffer);\n+-    as->bounce.buffer = NULL;\n+-    memory_region_unref(as->bounce.mr);\n+-    /* Clear in_use before reading map_client_list.  */\n+-    qatomic_set_mb(&as->bounce.in_use, false);\n++        address_space_write(as, bounce->addr, MEMTXATTRS_UNSPECIFIED,\n++                            bounce->buffer, access_len);\n++    }\n++\n++    qatomic_sub(&as->bounce_buffer_size, bounce->len);\n++    bounce->magic = ~BOUNCE_BUFFER_MAGIC;\n++    memory_region_unref(bounce->mr);\n++    g_free(bounce);\n++    /* Write bounce_buffer_size before reading map_client_list. */\n++    smp_mb();\n+     address_space_notify_map_clients(as);\n+ }\n+ \ndiff --git a/SPECS/qemu/qemu.spec b/SPECS/qemu/qemu.spec\nindex 1cdd37f8340..f3e489651f7 100644\n--- a/SPECS/qemu/qemu.spec\n+++ b/SPECS/qemu/qemu.spec\n@@ -428,7 +428,7 @@ Obsoletes: sgabios-bin <= 1:0.20180715git-10.fc38\n Summary: QEMU is a FAST! processor emulator\n Name: qemu\n Version: 8.2.0\n-Release: 16%{?dist}\n+Release: 17%{?dist}\n License: Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND FSFAP AND GPL-1.0-or-later AND GPL-2.0-only AND GPL-2.0-or-later AND GPL-2.0-or-later WITH GCC-exception-2.0 AND LGPL-2.0-only AND LGPL-2.0-or-later AND LGPL-2.1-only AND LGPL-2.1-or-later AND MIT AND LicenseRef-Fedora-Public-Domain AND CC-BY-3.0\n URL: http://www.qemu.org/\n \n@@ -449,6 +449,7 @@ Patch10:  CVE-2024-7730.patch\n Patch11:  CVE-2024-3567.patch\n Patch12:  CVE-2024-26327.patch\n Patch13:  CVE-2024-26328.patch\n+Patch14:  CVE-2024-8612.patch\n \n Source10: qemu-guest-agent.service\n Source11: 99-qemu-guest-agent.rules\n@@ -3432,6 +3433,9 @@ useradd -r -u 107 -g qemu -G kvm -d / -s /sbin/nologin \\\n \n \n %changelog\n+* Wed May 22 2024 Kshitiz Godara <kgodara@microsoft.com> - 8.2.0-17\n+- Added patch for CVE-2024-8612\n+\n * Tue May 13 2025 Kshitiz Godara <kgodara@microsoft.com> - 8.2.0-16\n - Added patch for CVE-2024-26327 CVE-2024-26328\n \n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 13855,
+  "pr_url": "https://github.com/microsoft/azurelinux/pull/13855",
+  "repo": "microsoft/azurelinux",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-22T04:55:39Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_01",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-22T04:55:39Z",
+      "event": "assigned",
+      "evidence_id": "TIMELINE_02",
+      "message": null
+    },
+    {
+      "actor": "kgodara912",
+      "commit_id": null,
+      "created_at": "2025-05-22T04:55:40Z",
+      "event": "copilot_work_started",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "microsoft-github-policy-service[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-22T04:56:08Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_04",
+      "message": null
+    },
+    {
+      "actor": "microsoft-github-policy-service[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-22T04:56:09Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_05",
+      "message": null
+    },
+    {
+      "actor": "microsoft-github-policy-service[bot]",
+      "commit_id": null,
+      "created_at": "2025-05-22T05:01:32Z",
+      "event": "labeled",
+      "evidence_id": "TIMELINE_06",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-22T05:03:05Z",
+      "event": "renamed",
+      "evidence_id": "TIMELINE_07",
+      "message": null
+    },
+    {
+      "actor": "Copilot",
+      "commit_id": null,
+      "created_at": "2025-05-22T05:03:05Z",
+      "event": "review_requested",
+      "evidence_id": "TIMELINE_08",
+      "message": null
+    },
+    {
+      "actor": "kgodara912",
+      "commit_id": null,
+      "created_at": "2025-05-22T05:03:11Z",
+      "event": "copilot_work_finished",
+      "evidence_id": "TIMELINE_09",
+      "message": null
+    },
+    {
+      "actor": "Kanishk-Bansal",
+      "commit_id": null,
+      "created_at": "2025-07-23T12:39:35Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_10",
+      "message": null
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "2d0819a5cf583c5ed52a15dc828cccb11f3c8e69",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_11",
+      "message": "Initial plan for issue"
+    },
+    {
+      "actor": "copilot-swe-agent[bot]",
+      "commit_id": "be56ec001a058e6c26aca798db0b231c63459d47",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_12",
+      "message": "Add patch for CVE-2024-8612 to qemu package\n\nCo-authored-by: kgodara912 <193572699+kgodara912@users.noreply.github.com>"
+    }
+  ]
+}

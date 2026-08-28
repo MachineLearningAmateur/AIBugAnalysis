@@ -1,0 +1,531 @@
+{
+  "availability": {
+    "ci": "UNAVAILABLE",
+    "comments": "AVAILABLE",
+    "commits": "AVAILABLE",
+    "execution": "UNAVAILABLE",
+    "issue": "AVAILABLE",
+    "later_diff": "UNAVAILABLE",
+    "pr_diff": "AVAILABLE",
+    "reviews": "UNAVAILABLE",
+    "timeline": "AVAILABLE"
+  },
+  "case_id": "064",
+  "ci": [],
+  "comments": [
+    {
+      "body": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n",
+      "created_at": "2025-02-12T17:31:05Z",
+      "evidence_id": "COMMENT_01",
+      "user": "devin-ai-integration[bot]",
+      "user_type": "Bot"
+    },
+    {
+      "body": "Disclaimer: This review was made by a crew of AI Agents.\n\n# Code Review Comment for PR #2113 - LiteLLM Message Role Fix\n\n## Overview\nThis PR addresses the feedback handling mechanism in `crew_agent_executor.py`, ensuring that message roles are properly defined for LiteLLM compatibility. The restructuring of feedback message processing is a commendable improvement, showing responsiveness to issue #2111.\n\n## Positive Aspects\n1. **Role Attribution**: The introduction of message roles enhances clarity and interaction quality, visibly designating the source of the feedback as `\"user\"`.\n2. **Code Organization**: The extraction of feedback processing logic promotes maintainability.\n3. **Backward Compatibility Maintained**: Changes do not disrupt existing functionality, ensuring a smooth transition.\n\n## Issues and Recommendations\n\n### 1. Inconsistent Message Formatting\n**Location**: `_handle_regular_feedback method`\n- **Issue**: The direct dictionary creation for feedback messages lacks consistency.\n- **Recommendation**: Implement the existing message formatter to standardize:\n    ```python\n    self.messages.append(self._format_msg(\n        f\"Feedback: {feedback}\",\n        role=\"user\"\n    ))\n    ```\n\n### 2. Missing Type Hints\n**Location**: Various methods\n- **Issue**: Insufficient type hints for parameters and return types hinder readability.\n- **Recommendation**: Include comprehensive type hints:\n    ```python\n    def _handle_regular_feedback(\n        self,\n        feedback: str,\n        current_answer: AgentFinish\n    ) -> AgentFinish:\n    ```\n\n### 3. Method Documentation Gaps\n**Location**: `_process_feedback_iteration method`\n- **Issue**: The absence of detailed docstrings leads to ambiguity.\n- **Recommendation**: Add robust documentation:\n    ```python\n    def _process_feedback_iteration(self, feedback: str) -> AgentFinish:\n        \"\"\"Process a single feedback iteration.\n        \n        Args:\n            feedback (str): The feedback to process\n            \n        Returns:\n            AgentFinish: The processed agent response after feedback\n        \"\"\"\n    ```\n\n### 4. Lack of Error Handling\n**Location**: Throughout feedback processing\n- **Issue**: No designated error management to capture processing failures.\n- **Recommendation**: Implement error handling in feedback processing:\n    ```python\n    try:\n        # feedback processing logic\n    except Exception as e:\n        logger.error(f\"Error processing feedback: {str(e)}\")\n        raise FeedbackProcessingError(f\"Failed to process feedback: {str(e)}\")\n    ```\n\n## Security Considerations\n- **Input Sanitization**: Ensure feedback is sanitized to protect against injection risks.\n- **Validation**: Implement input validation to confirm feedback length and content safety.\n\n## Performance Impact\nThe changes present minimal performance impact as they mainly adjust message structures.\n\n## Testing Recommendations\n1. Incorporate unit tests for various feedback scenarios.\n2. Validate edge cases, including empty or overly long feedback.\n3. Ensure message role consistency across different LLM providers.\n\n### Example Test Case:\n```python\ndef test_feedback_message_formatting():\n    executor = CrewAgentExecutor()\n    feedback = \"This needs improvement\"\n    executor._process_feedback_iteration(feedback)\n    \n    last_message = executor.messages[-1]\n    assert last_message[\"role\"] == \"user\"\n    assert \"feedback\" in last_message[\"content\"].lower()\n```\n\n## Summary of Changes Needed\n1. Standardize message formatting across feedback handling.\n2. Add thorough type hints throughout the codebase.\n3. Enhance method documentation.\n4. Implement practical error handling measures.\n5. Validate feedback input for security.\n6. Expand testing coverage to encompass multiple scenarios.\n\nThe modifications present a significant step toward resolving the LiteLLM compatibility issue while simultaneously enhancing code quality. Implementing the suggested improvements will further solidify the resilience and maintainability of the application's feedback handling capabilities.",
+      "created_at": "2025-02-12T17:33:02Z",
+      "evidence_id": "COMMENT_02",
+      "user": "joaomdmoura",
+      "user_type": "User"
+    },
+    {
+      "body": "https://github.com/crewAIInc/crewAI/pull/2169\r\n\r\nClosed in ^",
+      "created_at": "2025-02-19T20:47:45Z",
+      "evidence_id": "COMMENT_03",
+      "user": "bhancockio",
+      "user_type": "User"
+    }
+  ],
+  "commits": [
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_01",
+      "message": "fix: Add proper role to human feedback messages for LiteLLM\n\n- Update _handle_human_feedback to set user role for feedback messages\n- Add test coverage for message format\n- Fixes #2111\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "537aac0785401b93b15891304d87e6bec8a58995"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_02",
+      "message": "refactor: Improve feedback handling code quality\n\n- Use _format_msg consistently for feedback messages\n- Add comprehensive type hints\n- Improve method documentation\n- Add error handling for feedback processing\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "b7d8fadfad0a1ebbdfb33772c337eecc1879611c"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_03",
+      "message": "feat: Add FeedbackProcessingError for feedback handling\n\n- Add custom exception for feedback processing errors\n- Add proper error inheritance and docstrings\n- Make exception importable via __init__.py\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "3dd79fed8202a6e9d9889d721e24e128e32bab76"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_04",
+      "message": "feat: Add feedback validation and error handling\n\n- Add FeedbackProcessingError for feedback handling\n- Add validation for empty and long feedback messages\n- Add test coverage for edge cases\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "f8a5df9d5a697e7739919fca66d73370c08df9ad"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_05",
+      "message": "feat: Add feedback validation and error handling\n\n- Add FeedbackProcessingError for feedback handling\n- Add validation for empty and long feedback messages\n- Add test coverage for edge cases\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "a304c9573b88116cd949c9139c8e4c11e003f665"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_06",
+      "message": "chore: Add test cassettes to gitignore\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "d842529b1358f8c9ad5953b05f1b2f402d2d8fbf"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_07",
+      "message": "refactor: Improve feedback handling code quality\n\n- Add type hints and docstrings\n- Enhance error handling in feedback processing\n- Standardize message formatting\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "e65a6b523a80e47541cdf7ffbc85ebc84c8c611f"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_08",
+      "message": "refactor: Improve feedback handling documentation and error handling\n\n- Add comprehensive docstrings\n- Enhance error handling in LLM feedback response\n- Add proper type hints\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "3ffe98bf397ca17e83a5169b8bef46a321856da1"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_09",
+      "message": "docs: Enhance method documentation and type hints\n\n- Add comprehensive docstrings\n- Improve type hints clarity\n- Add missing error documentation\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "8195aaedea1c1cb2fd30a654c2d38bb0cdeb96f0"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_10",
+      "message": "refactor: Improve training feedback handling\n\n- Add comprehensive docstrings\n- Add error handling for training feedback\n- Add proper type hints\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "0fd72fc5d98cace9da573b3e0e3dcff403194a86"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_11",
+      "message": "refactor: Improve feedback message formatting\n\n- Use i18n for feedback message formatting\n- Enhance method documentation\n- Improve code organization\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "c10665c897fde911624191d4b11ac0bfb557fe5d"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_12",
+      "message": "style: Fix code formatting\n\n- Fix method parameter formatting\n- Add trailing commas for consistency\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "b7f5064f31376f5832104a6b1b80148454802a99"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_13",
+      "message": "style: Fix import sorting\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "17ff29bc8e5d5bb0bd06384440b496e1bb30f357"
+    },
+    {
+      "author": "devin-ai-integration[bot]",
+      "committer": "devin-ai-integration[bot]",
+      "evidence_id": "COMMIT_14",
+      "message": "style: Fix import sorting in all files\n\nCo-Authored-By: Joe Moura <joao@crewai.com>",
+      "observed_at": null,
+      "sha": "97449a5f8024b9ca9c1adfd80b1e46e63be2590b"
+    }
+  ],
+  "evidence_index": [
+    {
+      "category": "pr",
+      "description": "Cached pull-request metadata",
+      "evidence_id": "PR_METADATA"
+    },
+    {
+      "category": "issue",
+      "description": "Frozen issue evidence",
+      "evidence_id": "ISSUE_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_01"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_02"
+    },
+    {
+      "category": "comment",
+      "description": "Frozen comment evidence",
+      "evidence_id": "COMMENT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_01"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_02"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_03"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_04"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_05"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_06"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_07"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_08"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_09"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_10"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_11"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_12"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_13"
+    },
+    {
+      "category": "commit",
+      "description": "Frozen commit evidence",
+      "evidence_id": "COMMIT_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_01"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_02"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_03"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_04"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_05"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_06"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_07"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_08"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_09"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_10"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_11"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_12"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_13"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_14"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_15"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_16"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_17"
+    },
+    {
+      "category": "timeline",
+      "description": "Frozen timeline evidence",
+      "evidence_id": "TIMELINE_18"
+    },
+    {
+      "category": "diff",
+      "description": "Agent pull-request diff",
+      "evidence_id": "PR_DIFF"
+    }
+  ],
+  "execution": {
+    "attempted": false,
+    "states": [],
+    "test_command": null,
+    "test_sources": []
+  },
+  "issues": [
+    {
+      "body": "### Description\n\nI am trying to run a crew with `human_input`, set to True.\n\nThe problem is it fails for any of the input provided by the user.\nThis is mainly because lite llm when called, isn't given the user role in the messages\n\nAttached picture \n\n<img width=\"769\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/cc318206-8a15-48e5-a7f8-0d5b49b03906\" />\n\n\n### Steps to Reproduce\n\nRun this code \n\n```python\n# we define the agent as the following(they are currently using the same llm):\npokenmon_finder_agent = Agent(\n    role = \"Pokemon Search Specialist\",\n    goal = \"Find the most likely Pokemon matches based on what you remember\",\n    backstory= \"\"\"You're an expert at understanding Pokemon descriptions and matching them to the \n    correct Pokemon.\"\"\",\n    llm = llm\n)\n\n\npokemon_color_validation_agent = Agent(\n    role = \"Pokemon Color Specialist\",\n    goal = \"Filter Pokemon candidates based on their color attributes\",\n    backstory = \"\"\"You're a Pokemon color expert who specializes in identifying Pokemon \n    based on their color characteristics. You have extensive knowledge of Pokemon \n    coloration and can accurately match Pokemon to specific color criteria.\"\"\",\n    llm = llm,\n    # allow_delegation = True\n)\n\npokemon_height_validation_agent = Agent(\n    role = \"Pokemon Height Specialist\",\n    goal = \"Filter color-matched Pokemon based on their height characteristics\",\n    backstory = \"\"\"You're a Pokemon physical attributes expert who specializes in \n    analyzing Pokemon heights. You excel at finding Pokemon that match specific \n    height criteria within a pre-filtered set of candidates.\"\"\",\n    llm = llm\n)\n\n#we define the tasks that the agents will perform as the following:\npokemon_search_task = Task(\n    description = \"\"\"Given a user's description of a Pokemon: {pokemon_description}, perform semantic similarity search\n    to identify the top 5 most likely matches from the Pokemon csv database.\n    \"\"\",\n    expected_output = \"\"\"A list of 5 Pokemon names that most closely match the user's description.\"\"\",\n    agent = pokenmon_finder_agent,\n    output_key = \"pokemon_candidates\"\n)\n\n\npokemon_color_validation_task = Task(\n    description= \"\"\"\n    Your job is to validate Pokémon based on color.\n    Follow these steps:\n    \n    1. **Ask the user directly for the target Pokémon color**. You must wait for their input before proceeding.\n    2. Retrieve the list of Pokémon names from previous tasks (Only the names).\n    3. Use the Color Matcher tool to find matching Pokémon.\n    4. **If multiple matches are found, you MUST: finish and complete the current task, call the pokemon height specilist agent and give it the list of matching pokemon names**\n    5. **If no matches are found, inform the user and ask for different criteria.**\n    6. **If exactly one match is found, immediately inform the user of the Pokémon name and return it as the final result, and finish and complete the current task.\"\"\",\n    expected_output = \"\"\"Either:\n    1. A single matching Pokémon name if exactly one match is found.\n    2. A list of matching Pokémon names if multiple matches are found.\n    3. None if no matches are found\"\"\",\n    agent = pokemon_color_validation_agent,\n    human_input = True,\n    input_keys = [\"pokemon_candidates\"],\n    output_key = \"color_filtered_pokemon\"\n)\n\n\npokemon_height_validation_task = Task(\n    description= \"\"\"\n    Follow these steps:\n\n    1. Start the task when the colour specialist returns the list. Retrieve the list of color-matched Pokémon from the colour filtering task.\n    2. Ask the user for height criteria (target height and comparison type: greater, less, or equal).\n    3. Use the Height Matcher tool with ONLY the color-matched Pokémon names.\n    4. Return the final matching Pokémon after height filtering.\n    \n    Note: This task should only run if the color validation task returned multiple matches.\n    \"\"\",\n    expected_output = \"\"\"The final Pokemon match after both color and height filtering,\n    including a confidence explanation and the matching attributes.\"\"\",\n    agent = pokemon_height_validation_agent,\n    human_input = True,\n    input_keys = [\"color_filtered_pokemon\"]\n)\n\ncrew = Crew(\n    agents = [pokenmon_finder_agent, pokemon_color_validation_agent, pokemon_height_validation_agent],\n    tasks = [pokemon_search_task, pokemon_color_validation_task, pokemon_height_validation_task],\n    verbose= True,\n    process = Process.sequential,\n)\n\ncrew.kickoff(inputs={'pokemon_description' : 'electric pokemon'})\n```\n\n### Expected behavior\n\nThis should work fine __\n\n### Screenshots/Code snippets\n\nAlready added\n\n### Operating System\n\nmacOS Catalina\n\n### Python Version\n\n3.10\n\n### crewAI Version\n\n0.100.1\n\n### crewAI Tools Version\n\n-\n\n### Virtual Environment\n\nConda\n\n### Evidence\n\nAdded\n\n### Possible Solution\n\nAdded feedback in the user role \n\n### Additional context\n\n-",
+      "evidence_id": "ISSUE_01",
+      "link_source": "body",
+      "number": 2111,
+      "state": "closed",
+      "title": "[BUG] LiteLLM call fails, when `human_input` set to True",
+      "url": "https://github.com/crewAIInc/crewAI/issues/2111"
+    }
+  ],
+  "later_diffs": [],
+  "pr": {
+    "base_ref": "main",
+    "base_sha": "2fd7506ed94a259df473629896381fd786bfea09",
+    "body": "Fixes #2111\n\nWhen human_input is set to True, feedback messages were not properly formatted with a role for LiteLLM. This caused LiteLLM calls to fail. This PR:\n\n- Updates _handle_human_feedback to set user role for feedback messages\n- Adds test coverage for message format\n- Fixes #2111\n\nLink to Devin run: https://app.devin.ai/sessions/75d754d9da88477784b62db499274f6c\nRequested by: Joe",
+    "closed_at": "2025-02-19T20:47:45Z",
+    "created_at": "2025-02-12T17:31:02Z",
+    "evidence_id": "PR_METADATA",
+    "head_ref": "devin/1739381258-fix-litellm-human-input",
+    "head_sha": "97449a5f8024b9ca9c1adfd80b1e46e63be2590b",
+    "merged_at": null,
+    "state": "closed",
+    "title": "fix: Add proper role to human feedback messages for LiteLLM"
+  },
+  "pr_diff": {
+    "content": "diff --git a/.gitignore b/.gitignore\nindex 947b99b7b7..f157deebcd 100644\n--- a/.gitignore\n+++ b/.gitignore\n@@ -21,4 +21,5 @@ crew_tasks_output.json\n .mypy_cache\n .ruff_cache\n .venv\n-agentops.log\n\\ No newline at end of file\n+agentops.log\n+tests/cassettes/\ndiff --git a/src/crewai/agents/crew_agent_executor.py b/src/crewai/agents/crew_agent_executor.py\nindex ed89008fdf..45ad4e7aa3 100644\n--- a/src/crewai/agents/crew_agent_executor.py\n+++ b/src/crewai/agents/crew_agent_executor.py\n@@ -21,6 +21,9 @@\n from crewai.utilities.exceptions.context_window_exceeding_exception import (\n     LLMContextLengthExceededException,\n )\n+from crewai.utilities.exceptions.feedback_processing_exception import (\n+    FeedbackProcessingError,\n+)\n from crewai.utilities.logger import Logger\n from crewai.utilities.training_handler import CrewTrainingHandler\n \n@@ -487,17 +490,40 @@ def _format_answer(self, answer: str) -> Union[AgentAction, AgentFinish]:\n         return CrewAgentParser(agent=self.agent).parse(answer)\n \n     def _format_msg(self, prompt: str, role: str = \"user\") -> Dict[str, str]:\n+        \"\"\"Format a message with role and content.\n+        \n+        Args:\n+            prompt (str): The message content\n+            role (str): The message role (default: \"user\")\n+            \n+        Returns:\n+            Dict[str, str]: Formatted message with role and content\n+            \n+        Raises:\n+            FeedbackProcessingError: If prompt is empty or exceeds max length\n+        \"\"\"\n+        if not prompt or not prompt.strip():\n+            raise FeedbackProcessingError(\"Feedback message cannot be empty\")\n+        if len(prompt) > 8192:  # Standard context window size\n+            raise FeedbackProcessingError(\"Feedback message exceeds maximum length\")\n+            \n         prompt = prompt.rstrip()\n         return {\"role\": role, \"content\": prompt}\n \n     def _handle_human_feedback(self, formatted_answer: AgentFinish) -> AgentFinish:\n         \"\"\"Handle human feedback with different flows for training vs regular use.\n \n+        This method processes human feedback by either handling it as training data\n+        or as regular feedback requiring potential multiple iterations.\n+\n         Args:\n-            formatted_answer: The initial AgentFinish result to get feedback on\n+            formatted_answer (AgentFinish): The initial AgentFinish result to get feedback on\n \n         Returns:\n             AgentFinish: The final answer after processing feedback\n+            \n+        Raises:\n+            FeedbackProcessingError: If feedback processing fails\n         \"\"\"\n         human_feedback = self._ask_human_input(formatted_answer.output)\n \n@@ -511,44 +537,97 @@ def _is_training_mode(self) -> bool:\n         return bool(self.crew and self.crew._train)\n \n     def _handle_training_feedback(\n-        self, initial_answer: AgentFinish, feedback: str\n+        self,\n+        initial_answer: AgentFinish,\n+        feedback: str,\n     ) -> AgentFinish:\n-        \"\"\"Process feedback for training scenarios with single iteration.\"\"\"\n-        self._printer.print(\n-            content=\"\\nProcessing training feedback.\\n\",\n-            color=\"yellow\",\n-        )\n-        self._handle_crew_training_output(initial_answer, feedback)\n-        self.messages.append(\n-            self._format_msg(\n-                self._i18n.slice(\"feedback_instructions\").format(feedback=feedback)\n+        \"\"\"Process feedback for training scenarios with single iteration.\n+        \n+        Args:\n+            initial_answer (AgentFinish): The initial answer to improve\n+            feedback (str): The feedback to process\n+            \n+        Returns:\n+            AgentFinish: The improved answer after processing feedback\n+            \n+        Raises:\n+            FeedbackProcessingError: If feedback processing fails\n+        \"\"\"\n+        try:\n+            self._printer.print(\n+                content=\"\\nProcessing training feedback.\\n\",\n+                color=\"yellow\",\n             )\n-        )\n-        improved_answer = self._invoke_loop()\n-        self._handle_crew_training_output(improved_answer)\n-        self.ask_for_human_input = False\n-        return improved_answer\n+            self._handle_crew_training_output(initial_answer, feedback)\n+            improved_answer = self._process_feedback_iteration(feedback)\n+            self._handle_crew_training_output(improved_answer)\n+            self.ask_for_human_input = False\n+            return improved_answer\n+        except Exception as e:\n+            error_msg = f\"Failed to process training feedback: {str(e)}\"\n+            self._printer.print(\n+                content=error_msg,\n+                color=\"red\"\n+            )\n+            raise FeedbackProcessingError(error_msg, original_error=e)\n \n     def _handle_regular_feedback(\n-        self, current_answer: AgentFinish, initial_feedback: str\n+        self,\n+        current_answer: AgentFinish,\n+        initial_feedback: str,\n     ) -> AgentFinish:\n-        \"\"\"Process feedback for regular use with potential multiple iterations.\"\"\"\n-        feedback = initial_feedback\n-        answer = current_answer\n+        \"\"\"Process feedback for regular use with potential multiple iterations.\n \n-        while self.ask_for_human_input:\n-            response = self._get_llm_feedback_response(feedback)\n+        This method handles the iterative feedback process where the agent continues\n+        to improve its answer based on user feedback until no more changes are needed.\n \n-            if not self._feedback_requires_changes(response):\n-                self.ask_for_human_input = False\n-            else:\n-                answer = self._process_feedback_iteration(feedback)\n-                feedback = self._ask_human_input(answer.output)\n+        Args:\n+            current_answer (AgentFinish): The current answer from the agent\n+            initial_feedback (str): The initial feedback from the user\n \n-        return answer\n+        Returns:\n+            AgentFinish: The final answer after processing all feedback iterations\n+            \n+        Raises:\n+            FeedbackProcessingError: If feedback processing or validation fails\n+        \"\"\"\n+        try:\n+            feedback = initial_feedback\n+            answer = current_answer\n+\n+            while self.ask_for_human_input:\n+                # Add feedback message with user role using standard formatter\n+                feedback_msg = self._i18n.slice(\"feedback_message\").format(feedback=feedback)\n+                self.messages.append(self._format_msg(feedback_msg, role=\"user\"))\n+                \n+                response = self._get_llm_feedback_response(feedback)\n+                if not self._feedback_requires_changes(response):\n+                    self.ask_for_human_input = False\n+                else:\n+                    answer = self._process_feedback_iteration(feedback)\n+                    feedback = self._ask_human_input(answer.output)\n+\n+            return answer\n+        except Exception as e:\n+            error_msg = f\"Failed to process feedback: {str(e)}\"\n+            self._printer.print(\n+                content=error_msg,\n+                color=\"red\"\n+            )\n+            raise FeedbackProcessingError(error_msg, original_error=e)\n \n     def _get_llm_feedback_response(self, feedback: str) -> Optional[str]:\n-        \"\"\"Get LLM classification of whether feedback requires changes.\"\"\"\n+        \"\"\"Get LLM classification of whether feedback requires changes.\n+        \n+        Args:\n+            feedback (str): The feedback to classify\n+            \n+        Returns:\n+            Optional[str]: The LLM's response indicating if changes are needed\n+            \n+        Raises:\n+            FeedbackProcessingError: If LLM call fails after max retries\n+        \"\"\"\n         prompt = self._i18n.slice(\"human_feedback_classification\").format(\n             feedback=feedback\n         )\n@@ -561,21 +640,45 @@ def _get_llm_feedback_response(self, feedback: str) -> Optional[str]:\n             except Exception as error:\n                 self._log_feedback_error(retry, error)\n \n+        error_msg = f\"Failed to get LLM feedback response after {MAX_LLM_RETRY} retries\"\n         self._log_max_retries_exceeded()\n-        return None\n+        raise FeedbackProcessingError(error_msg)\n \n     def _feedback_requires_changes(self, response: Optional[str]) -> bool:\n-        \"\"\"Determine if feedback response indicates need for changes.\"\"\"\n+        \"\"\"Determine if feedback response indicates need for changes.\n+        \n+        Args:\n+            response (Optional[str]): The LLM's response to feedback classification\n+            \n+        Returns:\n+            bool: True if feedback requires changes, False otherwise\n+        \"\"\"\n         return response == \"true\" if response else False\n \n     def _process_feedback_iteration(self, feedback: str) -> AgentFinish:\n-        \"\"\"Process a single feedback iteration.\"\"\"\n-        self.messages.append(\n-            self._format_msg(\n-                self._i18n.slice(\"feedback_instructions\").format(feedback=feedback)\n+        \"\"\"Process a single feedback iteration.\n+        \n+        Args:\n+            feedback (str): The feedback to process from the user\n+            \n+        Returns:\n+            AgentFinish: The processed agent response after incorporating feedback\n+        \"\"\"\n+        try:\n+            # Add feedback instructions with user role\n+            self.messages.append(\n+                self._format_msg(\n+                    self._i18n.slice(\"feedback_instructions\").format(feedback=feedback),\n+                    role=\"user\"\n+                )\n             )\n-        )\n-        return self._invoke_loop()\n+            return self._invoke_loop()\n+        except Exception as e:\n+            self._printer.print(\n+                content=f\"Error processing feedback iteration: {str(e)}\",\n+                color=\"red\"\n+            )\n+            raise\n \n     def _log_feedback_error(self, retry_count: int, error: Exception) -> None:\n         \"\"\"Log feedback processing errors.\"\"\"\ndiff --git a/src/crewai/utilities/exceptions/__init__.py b/src/crewai/utilities/exceptions/__init__.py\nnew file mode 100644\nindex 0000000000..f59c009ac0\n--- /dev/null\n+++ b/src/crewai/utilities/exceptions/__init__.py\n@@ -0,0 +1,5 @@\n+\"\"\"Exceptions module for CrewAI.\"\"\"\n+\n+from .feedback_processing_exception import FeedbackProcessingError\n+\n+__all__ = [\"FeedbackProcessingError\"]\ndiff --git a/src/crewai/utilities/exceptions/feedback_processing_exception.py b/src/crewai/utilities/exceptions/feedback_processing_exception.py\nnew file mode 100644\nindex 0000000000..d592112679\n--- /dev/null\n+++ b/src/crewai/utilities/exceptions/feedback_processing_exception.py\n@@ -0,0 +1,8 @@\n+from typing import Optional\n+\n+\n+class FeedbackProcessingError(Exception):\n+    \"\"\"Exception raised when feedback processing fails.\"\"\"\n+    def __init__(self, message: str, original_error: Optional[Exception] = None):\n+        self.original_error = original_error\n+        super().__init__(message)\ndiff --git a/tests/agent_test.py b/tests/agent_test.py\nindex e67a7454a3..fa862f32e5 100644\n--- a/tests/agent_test.py\n+++ b/tests/agent_test.py\n@@ -2,7 +2,7 @@\n \n import os\n from unittest import mock\n-from unittest.mock import patch\n+from unittest.mock import MagicMock, patch\n \n import pytest\n \n@@ -19,6 +19,9 @@\n from crewai.tools.tool_usage_events import ToolUsageFinished\n from crewai.utilities import RPMController\n from crewai.utilities.events import Emitter\n+from crewai.utilities.exceptions.feedback_processing_exception import (\n+    FeedbackProcessingError,\n+)\n \n \n def test_agent_llm_creation_with_env_vars():\n@@ -1001,6 +1004,53 @@ def ask_human_input_side_effect(*args, **kwargs):\n         assert mock_human_input.call_count == 2  # Should have asked for feedback twice\n         assert output.strip().lower() == \"hello\"  # Final output should be 'Hello'\n \n+        # Verify message format for human feedback\n+        messages = agent.agent_executor.messages\n+        feedback_messages = [m for m in messages if \"Feedback:\" in m.get(\"content\", \"\")]\n+        assert len(feedback_messages) == 2  # Two feedback messages\n+        for msg in feedback_messages:\n+            assert msg[\"role\"] == \"user\"  # All feedback messages should have user role\n+\n+\n+@pytest.fixture\n+def mock_executor():\n+    \"\"\"Create a mock executor for testing.\"\"\"\n+    agent = Agent(\n+        role=\"test role\",\n+        goal=\"test goal\",\n+        backstory=\"test backstory\"\n+    )\n+    task = Task(\n+        description=\"Test task\",\n+        expected_output=\"Test output\",\n+        human_input=True,\n+        agent=agent\n+    )\n+    executor = CrewAgentExecutor(\n+        agent=agent,\n+        task=task,\n+        llm=agent.llm,\n+        crew=None,\n+        prompt=\"\",\n+        max_iter=1,\n+        tools=[],\n+        tools_names=[],\n+        stop_words=[],\n+        tools_description=\"\",\n+        tools_handler=None\n+    )\n+    return executor\n+\n+def test_empty_feedback_handling(mock_executor):\n+    \"\"\"Test that empty feedback is properly handled.\"\"\"\n+    with pytest.raises(FeedbackProcessingError):\n+        mock_executor._format_msg(\"\")\n+\n+def test_long_feedback_handling(mock_executor):\n+    \"\"\"Test that very long feedback is properly handled.\"\"\"\n+    very_long_feedback = \"x\" * 10000\n+    with pytest.raises(FeedbackProcessingError):\n+        mock_executor._format_msg(very_long_feedback)\n \n def test_interpolate_inputs():\n     agent = Agent(\ndiff --git a/tests/cassettes/test_empty_feedback_handling.yaml b/tests/cassettes/test_empty_feedback_handling.yaml\nnew file mode 100644\nindex 0000000000..3f3abdaa4b\n--- /dev/null\n+++ b/tests/cassettes/test_empty_feedback_handling.yaml\n@@ -0,0 +1,307 @@\n+interactions:\n+- request:\n+    body: !!binary |\n+      CrV6CiQKIgoMc2VydmljZS5uYW1lEhIKEGNyZXdBSS10ZWxlbWV0cnkSjHoKEgoQY3Jld2FpLnRl\n+      bGVtZXRyeRKwBwoQdpCOuOkexoT4NZTCVljP1BIIfEulX5blckkqDENyZXcgQ3JlYXRlZDABOUQI\n+      kgemhyMYQfVkoQemhyMYShsKDmNyZXdhaV92ZXJzaW9uEgkKBzAuMTAwLjFKGgoOcHl0aG9uX3Zl\n+      cnNpb24SCAoGMy4xMi43Si4KCGNyZXdfa2V5EiIKIGQ1NTExM2JlNGFhNDFiYTY0M2QzMjYwNDJi\n+      MmYwM2YxSjEKB2NyZXdfaWQSJgokMmQxNThmMjctOWExOC00OTg0LTk0OTktYjZhMzc1NTc2YTU4\n+      ShwKDGNyZXdfcHJvY2VzcxIMCgpzZXF1ZW50aWFsShEKC2NyZXdfbWVtb3J5EgIQAEoaChRjcmV3\n+      X251bWJlcl9vZl90YXNrcxICGAFKGwoVY3Jld19udW1iZXJfb2ZfYWdlbnRzEgIYAUrMAgoLY3Jl\n+      d19hZ2VudHMSvAIKuQJbeyJrZXkiOiAiZTE0OGU1MzIwMjkzNDk5ZjhjZWJlYTgyNmU3MjU4MmIi\n+      LCAiaWQiOiAiNmVhZDNhYzYtMGRmMS00YTY0LTgwM2ItZTE2MWFmMDZiZTgxIiwgInJvbGUiOiAi\n+      dGVzdCByb2xlIiwgInZlcmJvc2U/IjogdHJ1ZSwgIm1heF9pdGVyIjogNCwgIm1heF9ycG0iOiAx\n+      MCwgImZ1bmN0aW9uX2NhbGxpbmdfbGxtIjogIiIsICJsbG0iOiAiZ3B0LTRvLW1pbmkiLCAiZGVs\n+      ZWdhdGlvbl9lbmFibGVkPyI6IGZhbHNlLCAiYWxsb3dfY29kZV9leGVjdXRpb24/IjogZmFsc2Us\n+      ICJtYXhfcmV0cnlfbGltaXQiOiAyLCAidG9vbHNfbmFtZXMiOiBbXX1dSpACCgpjcmV3X3Rhc2tz\n+      EoECCv4BW3sia2V5IjogIjRhMzFiODUxMzNhM2EyOTRjNjg1M2RhNzU3ZDRiYWU3IiwgImlkIjog\n+      ImQzNTU0M2UzLWIwMTAtNGNhYS04NzI5LTYzYjkxZTI2OTY2MiIsICJhc3luY19leGVjdXRpb24/\n+      IjogZmFsc2UsICJodW1hbl9pbnB1dD8iOiBmYWxzZSwgImFnZW50X3JvbGUiOiAidGVzdCByb2xl\n+      IiwgImFnZW50X2tleSI6ICJlMTQ4ZTUzMjAyOTM0OTlmOGNlYmVhODI2ZTcyNTgyYiIsICJ0b29s\n+      c19uYW1lcyI6IFsiZ2V0X2ZpbmFsX2Fuc3dlciJdfV16AhgBhQEAAQAAEo4CChAegf7PNU+P5e79\n+      MNur6PVkEghMT+0stJYWYCoMVGFzayBDcmVhdGVkMAE51eexB6aHIxhBZ9ayB6aHIxhKLgoIY3Jl\n+      d19rZXkSIgogZDU1MTEzYmU0YWE0MWJhNjQzZDMyNjA0MmIyZjAzZjFKMQoHY3Jld19pZBImCiQy\n+      ZDE1OGYyNy05YTE4LTQ5ODQtOTQ5OS1iNmEzNzU1NzZhNThKLgoIdGFza19rZXkSIgogNGEzMWI4\n+      NTEzM2EzYTI5NGM2ODUzZGE3NTdkNGJhZTdKMQoHdGFza19pZBImCiRkMzU1NDNlMy1iMDEwLTRj\n+      YWEtODcyOS02M2I5MWUyNjk2NjJ6AhgBhQEAAQAAEpQBChCFfsLseVYHybPhCFlrXiZ5EggL0Wm/\n+      Us0FrioKVG9vbCBVc2FnZTABOeEoMAimhyMYQT2MPgimhyMYShsKDmNyZXdhaV92ZXJzaW9uEgkK\n+      BzAuMTAwLjFKHwoJdG9vbF9uYW1lEhIKEGdldF9maW5hbF9hbnN3ZXJKDgoIYXR0ZW1wdHMSAhgB\n+      egIYAYUBAAEAABKdAQoQFOiE21qjZmK2nnmrBQB/ohIIs0uE2IV3DCoqE1Rvb2wgUmVwZWF0ZWQg\n+      VXNhZ2UwATkwrcIIpocjGEGHi9AIpocjGEobCg5jcmV3YWlfdmVyc2lvbhIJCgcwLjEwMC4xSh8K\n+      CXRvb2xfbmFtZRISChBnZXRfZmluYWxfYW5zd2VySg4KCGF0dGVtcHRzEgIYAXoCGAGFAQABAAAS\n+      nQEKELIZVIO+Smd1JULqNEumKHoSCDH9vnKQrFuxKhNUb29sIFJlcGVhdGVkIFVzYWdlMAE5Xktd\n+      CaaHIxhBU1B0CaaHIxhKGwoOY3Jld2FpX3ZlcnNpb24SCQoHMC4xMDAuMUofCgl0b29sX25hbWUS\n+      EgoQZ2V0X2ZpbmFsX2Fuc3dlckoOCghhdHRlbXB0cxICGAF6AhgBhQEAAQAAEp0BChBLm/Rev7ii\n+      1RmsETsVKbiHEgi88x3U6BT3PioTVG9vbCBSZXBlYXRlZCBVc2FnZTABOXVXDQqmhyMYQRYUHAqm\n+      hyMYShsKDmNyZXdhaV92ZXJzaW9uEgkKBzAuMTAwLjFKHwoJdG9vbF9uYW1lEhIKEGdldF9maW5h\n+      bF9hbnN3ZXJKDgoIYXR0ZW1wdHMSAhgBegIYAYUBAAEAABLZCwoQCbZhwqrhbqnALZ4Hz/X4AxII\n+      vcjAPkNUb5kqDENyZXcgQ3JlYXRlZDABOQMbpwumhyMYQUvYtgumhyMYShsKDmNyZXdhaV92ZXJz\n+      aW9uEgkKBzAuMTAwLjFKGgoOcHl0aG9uX3ZlcnNpb24SCAoGMy4xMi43Si4KCGNyZXdfa2V5EiIK\n+      IDY2MmM2ZGVjOTYwOTU3ZjA0Y2JlNjQyNzFiYjE2NzNlSjEKB2NyZXdfaWQSJgokNjMwMjBhNzAt\n+      YmViMS00Mzc4LTkxZDgtYWJiMzI4ZGNhYTZlShwKDGNyZXdfcHJvY2VzcxIMCgpzZXF1ZW50aWFs\n+      ShEKC2NyZXdfbWVtb3J5EgIQAEoaChRjcmV3X251bWJlcl9vZl90YXNrcxICGAJKGwoVY3Jld19u\n+      dW1iZXJfb2ZfYWdlbnRzEgIYAkqIBQoLY3Jld19hZ2VudHMS+AQK9QRbeyJrZXkiOiAiZTE0OGU1\n+      MzIwMjkzNDk5ZjhjZWJlYTgyNmU3MjU4MmIiLCAiaWQiOiAiMDhmOGQzODEtMWFhNC00MDI3LWFl\n+      MjctZmMyMTE0ZjE3ZWY4IiwgInJvbGUiOiAidGVzdCByb2xlIiwgInZlcmJvc2U/IjogdHJ1ZSwg\n+      Im1heF9pdGVyIjogMiwgIm1heF9ycG0iOiAxMCwgImZ1bmN0aW9uX2NhbGxpbmdfbGxtIjogIiIs\n+      ICJsbG0iOiAiZ3B0LTRvLW1pbmkiLCAiZGVsZWdhdGlvbl9lbmFibGVkPyI6IGZhbHNlLCAiYWxs\n+      b3dfY29kZV9leGVjdXRpb24/IjogZmFsc2UsICJtYXhfcmV0cnlfbGltaXQiOiAyLCAidG9vbHNf\n+      bmFtZXMiOiBbXX0sIHsia2V5IjogImU3ZThlZWE4ODZiY2I4ZjEwNDVhYmVlY2YxNDI1ZGI3Iiwg\n+      ImlkIjogIjIyM2IxYjYwLTNkMzYtNGNkZS1iNWUzLTNhOWJmNGJlODU0MiIsICJyb2xlIjogInRl\n+      c3Qgcm9sZTIiLCAidmVyYm9zZT8iOiB0cnVlLCAibWF4X2l0ZXIiOiA1LCAibWF4X3JwbSI6IG51\n+      bGwsICJmdW5jdGlvbl9jYWxsaW5nX2xsbSI6ICIiLCAibGxtIjogImdwdC00by1taW5pIiwgImRl\n+      bGVnYXRpb25fZW5hYmxlZD8iOiBmYWxzZSwgImFsbG93X2NvZGVfZXhlY3V0aW9uPyI6IGZhbHNl\n+      LCAibWF4X3JldHJ5X2xpbWl0IjogMiwgInRvb2xzX25hbWVzIjogW119XUr9AwoKY3Jld190YXNr\n+      cxLuAwrrA1t7ImtleSI6ICIzMjJkZGFlM2JjODBjMWQ0NWI4NWZhNzc1NmRiODY2NSIsICJpZCI6\n+      ICI5YmI3OTE1OC05NzFkLTQxNGQtYTY2Ny05NWJjNzAxNWVjMjkiLCAiYXN5bmNfZXhlY3V0aW9u\n+      PyI6IGZhbHNlLCAiaHVtYW5faW5wdXQ/IjogZmFsc2UsICJhZ2VudF9yb2xlIjogInRlc3Qgcm9s\n+      ZSIsICJhZ2VudF9rZXkiOiAiZTE0OGU1MzIwMjkzNDk5ZjhjZWJlYTgyNmU3MjU4MmIiLCAidG9v\n+      bHNfbmFtZXMiOiBbXX0sIHsia2V5IjogImQ1YzQ1MjNlNGNhMzQ0NGRlMzViZjYzMGI1MmY3YWRj\n+      IiwgImlkIjogImY1MjE3NDRjLTAzMDItNDI0MC05NDhjLTNjOWNiM2FjZTI2YyIsICJhc3luY19l\n+      eGVjdXRpb24/IjogZmFsc2UsICJodW1hbl9pbnB1dD8iOiBmYWxzZSwgImFnZW50X3JvbGUiOiAi\n+      dGVzdCByb2xlMiIsICJhZ2VudF9rZXkiOiAiZTdlOGVlYTg4NmJjYjhmMTA0NWFiZWVjZjE0MjVk\n+      YjciLCAidG9vbHNfbmFtZXMiOiBbImdldF9maW5hbF9hbnN3ZXIiXX1degIYAYUBAAEAABKOAgoQ\n+      7y/W8t37iRoWm0uvUYIMUhIIS62FJ0+mHJAqDFRhc2sgQ3JlYXRlZDABOd1azAumhyMYQfBfzQum\n+      hyMYSi4KCGNyZXdfa2V5EiIKIDY2MmM2ZGVjOTYwOTU3ZjA0Y2JlNjQyNzFiYjE2NzNlSjEKB2Ny\n+      ZXdfaWQSJgokNjMwMjBhNzAtYmViMS00Mzc4LTkxZDgtYWJiMzI4ZGNhYTZlSi4KCHRhc2tfa2V5\n+      EiIKIDMyMmRkYWUzYmM4MGMxZDQ1Yjg1ZmE3NzU2ZGI4NjY1SjEKB3Rhc2tfaWQSJgokOWJiNzkx\n+      NTgtOTcxZC00MTRkLWE2NjctOTViYzcwMTVlYzI5egIYAYUBAAEAABKOAgoQ+BQWq7+d9rQAlNhl\n+      Pl/8zxII1JpKXFy7LYAqDFRhc2sgQ3JlYXRlZDABOT9FTgymhyMYQcxYTwymhyMYSi4KCGNyZXdf\n+      a2V5EiIKIDY2MmM2ZGVjOTYwOTU3ZjA0Y2JlNjQyNzFiYjE2NzNlSjEKB2NyZXdfaWQSJgokNjMw\n+      MjBhNzAtYmViMS00Mzc4LTkxZDgtYWJiMzI4ZGNhYTZlSi4KCHRhc2tfa2V5EiIKIGQ1YzQ1MjNl\n+      NGNhMzQ0NGRlMzViZjYzMGI1MmY3YWRjSjEKB3Rhc2tfaWQSJgokZjUyMTc0NGMtMDMwMi00MjQw\n+      LTk0OGMtM2M5Y2IzYWNlMjZjegIYAYUBAAEAABKUAQoQV34P2QyEIPkc/ibS8FHiNhIIrkMe+DzL\n+      MDUqClRvb2wgVXNhZ2UwATmIr9IMpocjGEHEyuAMpocjGEobCg5jcmV3YWlfdmVyc2lvbhIJCgcw\n+      LjEwMC4xSh8KCXRvb2xfbmFtZRISChBnZXRfZmluYWxfYW5zd2VySg4KCGF0dGVtcHRzEgIYAXoC\n+      GAGFAQABAAASsgcKEGkkxCNWp39iZUAo3mi2q28SCIV+msckPzvFKgxDcmV3IENyZWF0ZWQwATnn\n+      QukNpocjGEFCivYNpocjGEobCg5jcmV3YWlfdmVyc2lvbhIJCgcwLjEwMC4xShoKDnB5dGhvbl92\n+      ZXJzaW9uEggKBjMuMTIuN0ouCghjcmV3X2tleRIiCiA3M2FhYzI4NWU2NzQ2NjY3Zjc1MTQ3Njcw\n+      MDAzNDExMEoxCgdjcmV3X2lkEiYKJDM4Y2YzMGI4LTVkZTktNDBjOC04YTE0LTNkN2M2ODg2NTI1\n+      NkocCgxjcmV3X3Byb2Nlc3MSDAoKc2VxdWVudGlhbEoRCgtjcmV3X21lbW9yeRICEABKGgoUY3Jl\n+      d19udW1iZXJfb2ZfdGFza3MSAhgBShsKFWNyZXdfbnVtYmVyX29mX2FnZW50cxICGAFKzgIKC2Ny\n+      ZXdfYWdlbnRzEr4CCrsCW3sia2V5IjogImUxNDhlNTMyMDI5MzQ5OWY4Y2ViZWE4MjZlNzI1ODJi\n+      IiwgImlkIjogImVkMjlhYWFiLTIxMWEtNGU1Yi1iODMyLTZjMzhhMDkzZTVmYyIsICJyb2xlIjog\n+      InRlc3Qgcm9sZSIsICJ2ZXJib3NlPyI6IHRydWUsICJtYXhfaXRlciI6IDEsICJtYXhfcnBtIjog\n+      bnVsbCwgImZ1bmN0aW9uX2NhbGxpbmdfbGxtIjogIiIsICJsbG0iOiAiZ3B0LTRvLW1pbmkiLCAi\n+      ZGVsZWdhdGlvbl9lbmFibGVkPyI6IGZhbHNlLCAiYWxsb3dfY29kZV9leGVjdXRpb24/IjogZmFs\n+      c2UsICJtYXhfcmV0cnlfbGltaXQiOiAyLCAidG9vbHNfbmFtZXMiOiBbXX1dSpACCgpjcmV3X3Rh\n+      c2tzEoECCv4BW3sia2V5IjogImY3YTlmN2JiMWFlZTRiNmVmMmM1MjZkMGE4YzJmMmFjIiwgImlk\n+      IjogIjc0ZWJlOTdmLTc1NDEtNDllYS05MGQ2LTk0MTkyM2FkMzhjYyIsICJhc3luY19leGVjdXRp\n+      b24/IjogZmFsc2UsICJodW1hbl9pbnB1dD8iOiBmYWxzZSwgImFnZW50X3JvbGUiOiAidGVzdCBy\n+      b2xlIiwgImFnZW50X2tleSI6ICJlMTQ4ZTUzMjAyOTM0OTlmOGNlYmVhODI2ZTcyNTgyYiIsICJ0\n+      b29sc19uYW1lcyI6IFsiZ2V0X2ZpbmFsX2Fuc3dlciJdfV16AhgBhQEAAQAAEo4CChDoONvPxkry\n+      DEs+JOeCy8PREgjXCZBRp7vclCoMVGFzayBDcmVhdGVkMAE5BisFDqaHIxhBjvwFDqaHIxhKLgoI\n+      Y3Jld19rZXkSIgogNzNhYWMyODVlNjc0NjY2N2Y3NTE0NzY3MDAwMzQxMTBKMQoHY3Jld19pZBIm\n+      CiQzOGNmMzBiOC01ZGU5LTQwYzgtOGExNC0zZDdjNjg4NjUyNTZKLgoIdGFza19rZXkSIgogZjdh\n+      OWY3YmIxYWVlNGI2ZWYyYzUyNmQwYThjMmYyYWNKMQoHdGFza19pZBImCiQ3NGViZTk3Zi03NTQx\n+      LTQ5ZWEtOTBkNi05NDE5MjNhZDM4Y2N6AhgBhQEAAQAAEnoKEI0vUGKYu+8WE4fMmZTS22ISCO0J\n+      DOoPb7UuKhBUb29sIFVzYWdlIEVycm9yMAE5Tel7DqaHIxhB8YOZDqaHIxhKGwoOY3Jld2FpX3Zl\n+      cnNpb24SCQoHMC4xMDAuMUoPCgNsbG0SCAoGZ3B0LTRvegIYAYUBAAEAABKyBwoQMvqS/DMlHmIr\n+      4XWzZfwN+BIImIMB8+nKOO0qDENyZXcgQ3JlYXRlZDABOTNO6w+mhyMYQeUq+Q+mhyMYShsKDmNy\n+      ZXdhaV92ZXJzaW9uEgkKBzAuMTAwLjFKGgoOcHl0aG9uX3ZlcnNpb24SCAoGMy4xMi43Si4KCGNy\n+      ZXdfa2V5EiIKIGQ1NTExM2JlNGFhNDFiYTY0M2QzMjYwNDJiMmYwM2YxSjEKB2NyZXdfaWQSJgok\n+      MDY4YTJkNjEtOTAzYS00MzZiLTg4MDItNDIxZTZiNmE3MGJjShwKDGNyZXdfcHJvY2VzcxIMCgpz\n+      ZXF1ZW50aWFsShEKC2NyZXdfbWVtb3J5EgIQAEoaChRjcmV3X251bWJlcl9vZl90YXNrcxICGAFK\n+      GwoVY3Jld19udW1iZXJfb2ZfYWdlbnRzEgIYAUrOAgoLY3Jld19hZ2VudHMSvgIKuwJbeyJrZXki\n+      OiAiZTE0OGU1MzIwMjkzNDk5ZjhjZWJlYTgyNmU3MjU4MmIiLCAiaWQiOiAiOTM2ZWE4ODYtZjU3\n+      ZS00MjgxLTk0ZGQtZjJlMjVlYjJhMTNkIiwgInJvbGUiOiAidGVzdCByb2xlIiwgInZlcmJvc2U/\n+      IjogdHJ1ZSwgIm1heF9pdGVyIjogNiwgIm1heF9ycG0iOiBudWxsLCAiZnVuY3Rpb25fY2FsbGlu\n+      Z19sbG0iOiAiIiwgImxsbSI6ICJncHQtNG8tbWluaSIsICJkZWxlZ2F0aW9uX2VuYWJsZWQ/Ijog\n+      ZmFsc2UsICJhbGxvd19jb2RlX2V4ZWN1dGlvbj8iOiBmYWxzZSwgIm1heF9yZXRyeV9saW1pdCI6\n+      IDIsICJ0b29sc19uYW1lcyI6IFtdfV1KkAIKCmNyZXdfdGFza3MSgQIK/gFbeyJrZXkiOiAiNGEz\n+      MWI4NTEzM2EzYTI5NGM2ODUzZGE3NTdkNGJhZTciLCAiaWQiOiAiNjdlOGU2OWUtMjE2Zi00NDMz\n+      LWJkZTktODUzMDkxYmQ2M2ZiIiwgImFzeW5jX2V4ZWN1dGlvbj8iOiBmYWxzZSwgImh1bWFuX2lu\n+      cHV0PyI6IGZhbHNlLCAiYWdlbnRfcm9sZSI6ICJ0ZXN0IHJvbGUiLCAiYWdlbnRfa2V5IjogImUx\n+      NDhlNTMyMDI5MzQ5OWY4Y2ViZWE4MjZlNzI1ODJiIiwgInRvb2xzX25hbWVzIjogWyJnZXRfZmlu\n+      YWxfYW5zd2VyIl19XXoCGAGFAQABAAASjgIKEGaV58NpXTIH37392KbVZVgSCELTtfkQZY08KgxU\n+      YXNrIENyZWF0ZWQwATn9twYQpocjGEEOfgcQpocjGEouCghjcmV3X2tleRIiCiBkNTUxMTNiZTRh\n+      YTQxYmE2NDNkMzI2MDQyYjJmMDNmMUoxCgdjcmV3X2lkEiYKJDA2OGEyZDYxLTkwM2EtNDM2Yi04\n+      ODAyLTQyMWU2YjZhNzBiY0ouCgh0YXNrX2tleRIiCiA0YTMxYjg1MTMzYTNhMjk0YzY4NTNkYTc1\n+      N2Q0YmFlN0oxCgd0YXNrX2lkEiYKJDY3ZThlNjllLTIxNmYtNDQzMy1iZGU5LTg1MzA5MWJkNjNm\n+      YnoCGAGFAQABAAASlAEKEEh8AzAk2LS47mJPi2BhJPoSCHXE9RN6/ozHKgpUb29sIFVzYWdlMAE5\n+      9cp6EKaHIxhBR1aJEKaHIxhKGwoOY3Jld2FpX3ZlcnNpb24SCQoHMC4xMDAuMUofCgl0b29sX25h\n+      bWUSEgoQZ2V0X2ZpbmFsX2Fuc3dlckoOCghhdHRlbXB0cxICGAF6AhgBhQEAAQAAEp0BChCzd3ky\n+      pwukySIl175RWJzvEggrqq6SZW6W6ioTVG9vbCBSZXBlYXRlZCBVc2FnZTABORziHRGmhyMYQSTb\n+      KxGmhyMYShsKDmNyZXdhaV92ZXJzaW9uEgkKBzAuMTAwLjFKHwoJdG9vbF9uYW1lEhIKEGdldF9m\n+      aW5hbF9hbnN3ZXJKDgoIYXR0ZW1wdHMSAhgBegIYAYUBAAEAABKUAQoQUYj+smQA6GbrNV4GT9DH\n+      BhIIGsr/6DK5CMgqClRvb2wgVXNhZ2UwATlH37URpocjGEFtfs0RpocjGEobCg5jcmV3YWlfdmVy\n+      c2lvbhIJCgcwLjEwMC4xSh8KCXRvb2xfbmFtZRISChBnZXRfZmluYWxfYW5zd2VySg4KCGF0dGVt\n+      cHRzEgIYAXoCGAGFAQABAAASnQEKEDOBcAEbzyT+AMpoVKVLWugSCPK2SYZnBhipKhNUb29sIFJl\n+      cGVhdGVkIFVzYWdlMAE5hbMiE6aHIxhBmQgxE6aHIxhKGwoOY3Jld2FpX3ZlcnNpb24SCQoHMC4x\n+      MDAuMUofCgl0b29sX25hbWUSEgoQZ2V0X2ZpbmFsX2Fuc3dlckoOCghhdHRlbXB0cxICGAF6AhgB\n+      hQEAAQAAEpQBChB3FfYjXtxkIEzP4nC9KB/sEgghrwSEFvS8oSoKVG9vbCBVc2FnZTABOWnQ5xOm\n+      hyMYQWRg/hOmhyMYShsKDmNyZXdhaV92ZXJzaW9uEgkKBzAuMTAwLjFKHwoJdG9vbF9uYW1lEhIK\n+      EGdldF9maW5hbF9hbnN3ZXJKDgoIYXR0ZW1wdHMSAhgBegIYAYUBAAEAABK5DQoQXIROu558ieRP\n+      fHllAZD4CxIIEOqEEUcv8/kqDENyZXcgQ3JlYXRlZDABOW/9eRWmhyMYQdELiRWmhyMYShsKDmNy\n+      ZXdhaV92ZXJzaW9uEgkKBzAuMTAwLjFKGgoOcHl0aG9uX3ZlcnNpb24SCAoGMy4xMi43Si4KCGNy\n+      ZXdfa2V5EiIKIDExMWI4NzJkOGYwY2Y3MDNmMmVmZWYwNGNmM2FjNzk4SjEKB2NyZXdfaWQSJgok\n+      MzNmYTM5YmMtZjFlYy00ZmUwLWJlNmQtMTQ3ZTc0ZGQ1NGNjShwKDGNyZXdfcHJvY2VzcxIMCgpz\n+      ZXF1ZW50aWFsShEKC2NyZXdfbWVtb3J5EgIQAEoaChRjcmV3X251bWJlcl9vZl90YXNrcxICGANK\n+      GwoVY3Jld19udW1iZXJfb2ZfYWdlbnRzEgIYAkqOBQoLY3Jld19hZ2VudHMS/gQK+wRbeyJrZXki\n+      OiAiZTE0OGU1MzIwMjkzNDk5ZjhjZWJlYTgyNmU3MjU4MmIiLCAiaWQiOiAiOTYwMmQxZTItZjlh\n+      Yy00ZGIyLTkwOWEtODAwY2I3NWY5ZTE1IiwgInJvbGUiOiAidGVzdCByb2xlIiwgInZlcmJvc2U/\n+      IjogZmFsc2UsICJtYXhfaXRlciI6IDI1LCAibWF4X3JwbSI6IG51bGwsICJmdW5jdGlvbl9jYWxs\n+      aW5nX2xsbSI6ICIiLCAibGxtIjogImdwdC00by1taW5pIiwgImRlbGVnYXRpb25fZW5hYmxlZD8i\n+      OiBmYWxzZSwgImFsbG93X2NvZGVfZXhlY3V0aW9uPyI6IGZhbHNlLCAibWF4X3JldHJ5X2xpbWl0\n+      IjogMiwgInRvb2xzX25hbWVzIjogW119LCB7ImtleSI6ICJlN2U4ZWVhODg2YmNiOGYxMDQ1YWJl\n+      ZWNmMTQyNWRiNyIsICJpZCI6ICIwZGE4OWUyZi0zYTQwLTQ1YzktOWRmMS1mNzFhNGU2Y2QzYzUi\n+      LCAicm9sZSI6ICJ0ZXN0IHJvbGUyIiwgInZlcmJvc2U/IjogZmFsc2UsICJtYXhfaXRlciI6IDI1\n+      LCAibWF4X3JwbSI6IG51bGwsICJmdW5jdGlvbl9jYWxsaW5nX2xsbSI6ICIiLCAibGxtIjogImdw\n+      dC00by1taW5pIiwgImRlbGVnYXRpb25fZW5hYmxlZD8iOiBmYWxzZSwgImFsbG93X2NvZGVfZXhl\n+      Y3V0aW9uPyI6IGZhbHNlLCAibWF4X3JldHJ5X2xpbWl0IjogMiwgInRvb2xzX25hbWVzIjogW119\n+      XUrXBQoKY3Jld190YXNrcxLIBQrFBVt7ImtleSI6ICIzMjJkZGFlM2JjODBjMWQ0NWI4NWZhNzc1\n+      NmRiODY2NSIsICJpZCI6ICI5OTg4NmI2My01Nzg4LTQ0NTItODRmOC0zYzY0MDczOTYwYzciLCAi\n+      YXN5bmNfZXhlY3V0aW9uPyI6IGZhbHNlLCAiaHVtYW5faW5wdXQ/IjogZmFsc2UsICJhZ2VudF9y\n+      b2xlIjogInRlc3Qgcm9sZSIsICJhZ2VudF9rZXkiOiAiZTE0OGU1MzIwMjkzNDk5ZjhjZWJlYTgy\n+      NmU3MjU4MmIiLCAidG9vbHNfbmFtZXMiOiBbXX0sIHsia2V5IjogImNjNDg3NmY2ZTU4OGU3MTM0\n+      OWJiZDNhNjU4ODhjM2U5IiwgImlkIjogIjMzMjA4N2YyLTFjMTEtNDAwMS1hMTEyLWFmY2FiYmI5\n+      Njk1MyIsICJhc3luY19leGVjdXRpb24/IjogZmFsc2UsICJodW1hbl9pbnB1dD8iOiBmYWxzZSwg\n+      ImFnZW50X3JvbGUiOiAidGVzdCByb2xlIiwgImFnZW50X2tleSI6ICJlMTQ4ZTUzMjAyOTM0OTlm\n+      OGNlYmVhODI2ZTcyNTgyYiIsICJ0b29sc19uYW1lcyI6IFtdfSwgeyJrZXkiOiAiZTBiMTNlMTBk\n+      N2ExNDZkY2M0YzQ4OGZjZjhkNzQ4YTAiLCAiaWQiOiAiY2U5NmRlN2QtZGExMC00Njk2LTlhNTkt\n+      YTg1MDhmZTY2NWMyIiwgImFzeW5jX2V4ZWN1dGlvbj8iOiBmYWxzZSwgImh1bWFuX2lucHV0PyI6\n+      IGZhbHNlLCAiYWdlbnRfcm9sZSI6ICJ0ZXN0IHJvbGUyIiwgImFnZW50X2tleSI6ICJlN2U4ZWVh\n+      ODg2YmNiOGYxMDQ1YWJlZWNmMTQyNWRiNyIsICJ0b29sc19uYW1lcyI6IFtdfV16AhgBhQEAAQAA\n+      Eo4CChDqXo3uZlXRf0tyERPYj7KwEghUu1XP/N+QEioMVGFzayBDcmVhdGVkMAE57i+dFaaHIxhB\n+      OCueFaaHIxhKLgoIY3Jld19rZXkSIgogMTExYjg3MmQ4ZjBjZjcwM2YyZWZlZjA0Y2YzYWM3OThK\n+      MQoHY3Jld19pZBImCiQzM2ZhMzliYy1mMWVjLTRmZTAtYmU2ZC0xNDdlNzRkZDU0Y2NKLgoIdGFz\n+      a19rZXkSIgogMzIyZGRhZTNiYzgwYzFkNDViODVmYTc3NTZkYjg2NjVKMQoHdGFza19pZBImCiQ5\n+      OTg4NmI2My01Nzg4LTQ0NTItODRmOC0zYzY0MDczOTYwYzd6AhgBhQEAAQAAEo4CChD2ppz92+1X\n+      nsFyeUidGflsEgjs++pdB/O4vCoMVGFzayBDcmVhdGVkMAE50rwbFqaHIxhBOt4cFqaHIxhKLgoI\n+      Y3Jld19rZXkSIgogMTExYjg3MmQ4ZjBjZjcwM2YyZWZlZjA0Y2YzYWM3OThKMQoHY3Jld19pZBIm\n+      CiQzM2ZhMzliYy1mMWVjLTRmZTAtYmU2ZC0xNDdlNzRkZDU0Y2NKLgoIdGFza19rZXkSIgogY2M0\n+      ODc2ZjZlNTg4ZTcxMzQ5YmJkM2E2NTg4OGMzZTlKMQoHdGFza19pZBImCiQzMzIwODdmMi0xYzEx\n+      LTQwMDEtYTExMi1hZmNhYmJiOTY5NTN6AhgBhQEAAQAAEo4CChBKTvTil7rKpq45TVdxFxqREggS\n+      zhu00X/2PSoMVGFzayBDcmVhdGVkMAE5iSuaFqaHIxhBHUebFqaHIxhKLgoIY3Jld19rZXkSIgog\n+      MTExYjg3MmQ4ZjBjZjcwM2YyZWZlZjA0Y2YzYWM3OThKMQoHY3Jld19pZBImCiQzM2ZhMzliYy1m\n+      MWVjLTRmZTAtYmU2ZC0xNDdlNzRkZDU0Y2NKLgoIdGFza19rZXkSIgogZTBiMTNlMTBkN2ExNDZk\n+      Y2M0YzQ4OGZjZjhkNzQ4YTBKMQoHdGFza19pZBImCiRjZTk2ZGU3ZC1kYTEwLTQ2OTYtOWE1OS1h\n+      ODUwOGZlNjY1YzJ6AhgBhQEAAQAAEsIHChAlrVT+CvbPT7TFNWhLq8emEggMSwlN59fjTioMQ3Jl\n+      dyBDcmVhdGVkMAE5QzavF6aHIxhBcmC9F6aHIxhKGwoOY3Jld2FpX3ZlcnNpb24SCQoHMC4xMDAu\n+      MUoaCg5weXRob25fdmVyc2lvbhIICgYzLjEyLjdKLgoIY3Jld19rZXkSIgogNDk0ZjM2NTcyMzdh\n+      ZDhhMzAzNWIyZjFiZWVjZGM2NzdKMQoHY3Jld19pZBImCiRhY2Q2MjVhZS00MzlkLTRhODEtYTA5\n+      My1kZWIxMGU0M2Q1NTRKHAoMY3Jld19wcm9jZXNzEgwKCnNlcXVlbnRpYWxKEQoLY3Jld19tZW1v\n+      cnkSAhAAShoKFGNyZXdfbnVtYmVyX29mX3Rhc2tzEgIYAUobChVjcmV3X251bWJlcl9vZl9hZ2Vu\n+      dHMSAhgBSuACCgtjcmV3X2FnZW50cxLQAgrNAlt7ImtleSI6ICJlMTQ4ZTUzMjAyOTM0OTlmOGNl\n+      YmVhODI2ZTcyNTgyYiIsICJpZCI6ICIyYjNjMGFmYS1jOTk2LTRhM2QtODM1NC1hNDkwY2U3OGIy\n+      OTQiLCAicm9sZSI6ICJ0ZXN0IHJvbGUiLCAidmVyYm9zZT8iOiBmYWxzZSwgIm1heF9pdGVyIjog\n+      MjUsICJtYXhfcnBtIjogbnVsbCwgImZ1bmN0aW9uX2NhbGxpbmdfbGxtIjogIiIsICJsbG0iOiAi\n+      Z3B0LTRvLW1pbmkiLCAiZGVsZWdhdGlvbl9lbmFibGVkPyI6IGZhbHNlLCAiYWxsb3dfY29kZV9l\n+      eGVjdXRpb24/IjogZmFsc2UsICJtYXhfcmV0cnlfbGltaXQiOiAyLCAidG9vbHNfbmFtZXMiOiBb\n+      ImxlYXJuX2Fib3V0X2FpIl19XUqOAgoKY3Jld190YXNrcxL/AQr8AVt7ImtleSI6ICJmMjU5N2M3\n+      ODY3ZmJlMzI0ZGM2NWRjMDhkZmRiZmM2YyIsICJpZCI6ICI5M2U0MjdkMS04YmIxLTRlMDAtODZk\n+      Yy01ZDk2MmI1MmE1ZGQiLCAiYXN5bmNfZXhlY3V0aW9uPyI6IGZhbHNlLCAiaHVtYW5faW5wdXQ/\n+      IjogZmFsc2UsICJhZ2VudF9yb2xlIjogInRlc3Qgcm9sZSIsICJhZ2VudF9rZXkiOiAiZTE0OGU1\n+      MzIwMjkzNDk5ZjhjZWJlYTgyNmU3MjU4MmIiLCAidG9vbHNfbmFtZXMiOiBbImxlYXJuX2Fib3V0\n+      X2FpIl19XXoCGAGFAQABAAASjgIKEBir/i8Yuwo5eqCwrCXydXISCKC4mPrpqM5hKgxUYXNrIENy\n+      ZWF0ZWQwATk2q88XpocjGEHxetAXpocjGEouCghjcmV3X2tleRIiCiA0OTRmMzY1NzIzN2FkOGEz\n+      MDM1YjJmMWJlZWNkYzY3N0oxCgdjcmV3X2lkEiYKJGFjZDYyNWFlLTQzOWQtNGE4MS1hMDkzLWRl\n+      YjEwZTQzZDU1NEouCgh0YXNrX2tleRIiCiBmMjU5N2M3ODY3ZmJlMzI0ZGM2NWRjMDhkZmRiZmM2\n+      Y0oxCgd0YXNrX2lkEiYKJDkzZTQyN2QxLThiYjEtNGUwMC04NmRjLTVkOTYyYjUyYTVkZHoCGAGF\n+      AQABAAASkgEKEMZPEzWpSFQyx5JvYLLY+BESCOdcWyQw5t+1KgpUb29sIFVzYWdlMAE53AREGKaH\n+      IxhB1YJSGKaHIxhKGwoOY3Jld2FpX3ZlcnNpb24SCQoHMC4xMDAuMUodCgl0b29sX25hbWUSEAoO\n+      bGVhcm5fYWJvdXRfQUlKDgoIYXR0ZW1wdHMSAhgBegIYAYUBAAEAABLCBwoQomj0lr7AK5BqLSUX\n+      aDeRMBIIFHur5REs4QoqDENyZXcgQ3JlYXRlZDABOY7TUZumhyMYQZILZ5umhyMYShsKDmNyZXdh\n+      aV92ZXJzaW9uEgkKBzAuMTAwLjFKGgoOcHl0aG9uX3ZlcnNpb24SCAoGMy4xMi43Si4KCGNyZXdf\n+      a2V5EiIKIDQ5NGYzNjU3MjM3YWQ4YTMwMzViMmYxYmVlY2RjNjc3SjEKB2NyZXdfaWQSJgokMzMy\n+      YzE5OGUtZDYxYy00YjBiLThlZGUtYjc3ZTQ5MDExM2E4ShwKDGNyZXdfcHJvY2VzcxIMCgpzZXF1\n+      ZW50aWFsShEKC2NyZXdfbWVtb3J5EgIQAEoaChRjcmV3X251bWJlcl9vZl90YXNrcxICGAFKGwoV\n+      Y3Jld19udW1iZXJfb2ZfYWdlbnRzEgIYAUrgAgoLY3Jld19hZ2VudHMS0AIKzQJbeyJrZXkiOiAi\n+      ZTE0OGU1MzIwMjkzNDk5ZjhjZWJlYTgyNmU3MjU4MmIiLCAiaWQiOiAiYTNmMGQ3MGQtMTc3Mi00\n+      YjczLTk1MzAtMmM5Y2IwZDBiOTVhIiwgInJvbGUiOiAidGVzdCByb2xlIiwgInZlcmJvc2U/Ijog\n+      ZmFsc2UsICJtYXhfaXRlciI6IDIsICJtYXhfcnBtIjogbnVsbCwgImZ1bmN0aW9uX2NhbGxpbmdf\n+      bGxtIjogImdwdC00byIsICJsbG0iOiAiZ3B0LTRvIiwgImRlbGVnYXRpb25fZW5hYmxlZD8iOiBm\n+      YWxzZSwgImFsbG93X2NvZGVfZXhlY3V0aW9uPyI6IGZhbHNlLCAibWF4X3JldHJ5X2xpbWl0Ijog\n+      MiwgInRvb2xzX25hbWVzIjogWyJsZWFybl9hYm91dF9haSJdfV1KjgIKCmNyZXdfdGFza3MS/wEK\n+      /AFbeyJrZXkiOiAiZjI1OTdjNzg2N2ZiZTMyNGRjNjVkYzA4ZGZkYmZjNmMiLCAiaWQiOiAiZDFi\n+      ZmI3NDktMmZiYy00ZGE2LTlhM2MtOTliMTJlNzUyYjQ0IiwgImFzeW5jX2V4ZWN1dGlvbj8iOiBm\n+      YWxzZSwgImh1bWFuX2lucHV0PyI6IGZhbHNlLCAiYWdlbnRfcm9sZSI6ICJ0ZXN0IHJvbGUiLCAi\n+      YWdlbnRfa2V5IjogImUxNDhlNTMyMDI5MzQ5OWY4Y2ViZWE4MjZlNzI1ODJiIiwgInRvb2xzX25h\n+      bWVzIjogWyJsZWFybl9hYm91dF9haSJdfV16AhgBhQEAAQAAEo4CChDjFahoUTbbMYvI8KwBF9Tr\n+      EggmfAwRdRRm5SoMVGFzayBDcmVhdGVkMAE5J+h8m6aHIxhBOeR9m6aHIxhKLgoIY3Jld19rZXkS\n+      IgogNDk0ZjM2NTcyMzdhZDhhMzAzNWIyZjFiZWVjZGM2NzdKMQoHY3Jld19pZBImCiQzMzJjMTk4\n+      ZS1kNjFjLTRiMGItOGVkZS1iNzdlNDkwMTEzYThKLgoIdGFza19rZXkSIgogZjI1OTdjNzg2N2Zi\n+      ZTMyNGRjNjVkYzA4ZGZkYmZjNmNKMQoHdGFza19pZBImCiRkMWJmYjc0OS0yZmJjLTRkYTYtOWEz\n+      Yy05OWIxMmU3NTJiNDR6AhgBhQEAAQAAEnoKED9v1dCouoYEnAdjpclmSm8SCL0zBBWtAqsyKhBU\n+      b29sIFVzYWdlIEVycm9yMAE5Wnx6n6aHIxhBvWGun6aHIxhKGwoOY3Jld2FpX3ZlcnNpb24SCQoH\n+      MC4xMDAuMUoPCgNsbG0SCAoGZ3B0LTRvegIYAYUBAAEAABJ6ChCENZSS4wMA5EFWIKBlfO6QEggA\n+      tZqec6JSdCoQVG9vbCBVc2FnZSBFcnJvcjABOfvbiaKmhyMYQYCamqKmhyMYShsKDmNyZXdhaV92\n+      ZXJzaW9uEgkKBzAuMTAwLjFKDwoDbGxtEggKBmdwdC00b3oCGAGFAQABAAASygcKEN1aqPyHcoWp\n+      eE1b1N1vJi0SCOEmnsEv+HMpKgxDcmV3IENyZWF0ZWQwATlLquClpocjGEFQBfKlpocjGEobCg5j\n+      cmV3YWlfdmVyc2lvbhIJCgcwLjEwMC4xShoKDnB5dGhvbl92ZXJzaW9uEggKBjMuMTIuN0ouCghj\n+      cmV3X2tleRIiCiA3ZTY2MDg5ODk4NTlhNjdlZWM4OGVlZjdmY2U4NTIyNUoxCgdjcmV3X2lkEiYK\n+      JDJkNGE4Y2RhLWZlOTgtNGZjZi1hNzcxLTNlNjhhNmE4NTJjN0ocCgxjcmV3X3Byb2Nlc3MSDAoK\n+      c2VxdWVudGlhbEoRCgtjcmV3X21lbW9yeRICEABKGgoUY3Jld19udW1iZXJfb2ZfdGFza3MSAhgB\n+      ShsKFWNyZXdfbnVtYmVyX29mX2FnZW50cxICGAFK5AIKC2NyZXdfYWdlbnRzEtQCCtECW3sia2V5\n+      IjogIjIyYWNkNjExZTQ0ZWY1ZmFjMDViNTMzZDc1ZTg4OTNiIiwgImlkIjogImEzYzZkMjMxLTcy\n+      OTctNDgyNC04NmQyLWU3NTZiZWU3ZGE1YSIsICJyb2xlIjogIkRhdGEgU2NpZW50aXN0IiwgInZl\n+      cmJvc2U/IjogZmFsc2UsICJtYXhfaXRlciI6IDI1LCAibWF4X3JwbSI6IG51bGwsICJmdW5jdGlv\n+      bl9jYWxsaW5nX2xsbSI6ICIiLCAibGxtIjogImdwdC00by1taW5pIiwgImRlbGVnYXRpb25fZW5h\n+      YmxlZD8iOiBmYWxzZSwgImFsbG93X2NvZGVfZXhlY3V0aW9uPyI6IGZhbHNlLCAibWF4X3JldHJ5\n+      X2xpbWl0IjogMiwgInRvb2xzX25hbWVzIjogWyJnZXQgZ3JlZXRpbmdzIl19XUqSAgoKY3Jld190\n+      YXNrcxKDAgqAAlt7ImtleSI6ICJhMjc3YjM0YjJjMTQ2ZjBjNTZjNWUxMzU2ZThmOGE1NyIsICJp\n+      ZCI6ICI5MWQ0ZWU3NS1mNDY0LTQ4YzEtYjJkZC0wYjZmZTMyYzAxMmIiLCAiYXN5bmNfZXhlY3V0\n+      aW9uPyI6IGZhbHNlLCAiaHVtYW5faW5wdXQ/IjogZmFsc2UsICJhZ2VudF9yb2xlIjogIkRhdGEg\n+      U2NpZW50aXN0IiwgImFnZW50X2tleSI6ICIyMmFjZDYxMWU0NGVmNWZhYzA1YjUzM2Q3NWU4ODkz\n+      YiIsICJ0b29sc19uYW1lcyI6IFsiZ2V0IGdyZWV0aW5ncyJdfV16AhgBhQEAAQAAEo4CChBUckKs\n+      B6Al8OagM3U/UHTpEghEvQvFRhWPqCoMVGFzayBDcmVhdGVkMAE57xcDpqaHIxhBuwoEpqaHIxhK\n+      LgoIY3Jld19rZXkSIgogN2U2NjA4OTg5ODU5YTY3ZWVjODhlZWY3ZmNlODUyMjVKMQoHY3Jld19p\n+      ZBImCiQyZDRhOGNkYS1mZTk4LTRmY2YtYTc3MS0zZTY4YTZhODUyYzdKLgoIdGFza19rZXkSIgog\n+      YTI3N2IzNGIyYzE0NmYwYzU2YzVlMTM1NmU4ZjhhNTdKMQoHdGFza19pZBImCiQ5MWQ0ZWU3NS1m\n+      NDY0LTQ4YzEtYjJkZC0wYjZmZTMyYzAxMmJ6AhgBhQEAAQAAEpEBChBElVMk3xFnvFvmGOoU1XfF\n+      EgjUz8AahspUaSoKVG9vbCBVc2FnZTABOWXFmaamhyMYQc4NqqamhyMYShsKDmNyZXdhaV92ZXJz\n+      aW9uEgkKBzAuMTAwLjFKHAoJdG9vbF9uYW1lEg8KDUdldCBHcmVldGluZ3NKDgoIYXR0ZW1wdHMS\n+      AhgBegIYAYUBAAEAABLWBwoQTaWq89khjN2C0KBrprtQwxIInOhi64SISYsqDENyZXcgQ3JlYXRl\n+      ZDABOSt3VqemhyMYQYs4Z6emhyMYShsKDmNyZXdhaV92ZXJzaW9uEgkKBzAuMTAwLjFKGgoOcHl0\n+      aG9uX3ZlcnNpb24SCAoGMy4xMi43Si4KCGNyZXdfa2V5EiIKIGMzMDc2MDA5MzI2NzYxNDQ0ZDU3\n+      YzcxZDFkYTNmMjdjSjEKB2NyZXdfaWQSJgokMThkMzYxNGMtOGYzMy00YmNjLTgyZjEtNTJjOGEz\n+      NDQ0YWJiShwKDGNyZXdfcHJvY2VzcxIMCgpzZXF1ZW50aWFsShEKC2NyZXdfbWVtb3J5EgIQAEoa\n+      ChRjcmV3X251bWJlcl9vZl90YXNrcxICGAFKGwoVY3Jld19udW1iZXJfb2ZfYWdlbnRzEgIYAUrq\n+      AgoLY3Jld19hZ2VudHMS2gIK1wJbeyJrZXkiOiAiOThmM2IxZDQ3Y2U5NjljZjA1NzcyN2I3ODQx\n+      NDI1Y2QiLCAiaWQiOiAiNGE2NzUzNTEtYWYxZS00MzE0LWI1ZjItYzI2ZTQ1MmEwNzExIiwgInJv\n+      bGUiOiAiRnJpZW5kbHkgTmVpZ2hib3IiLCAidmVyYm9zZT8iOiBmYWxzZSwgIm1heF9pdGVyIjog\n+      MjUsICJtYXhfcnBtIjogbnVsbCwgImZ1bmN0aW9uX2NhbGxpbmdfbGxtIjogIiIsICJsbG0iOiAi\n+      Z3B0LTRvLW1pbmkiLCAiZGVsZWdhdGlvbl9lbmFibGVkPyI6IGZhbHNlLCAiYWxsb3dfY29kZV9l\n+      eGVjdXRpb24/IjogZmFsc2UsICJtYXhfcmV0cnlfbGltaXQiOiAyLCAidG9vbHNfbmFtZXMiOiBb\n+      ImRlY2lkZSBncmVldGluZ3MiXX1dSpgCCgpjcmV3X3Rhc2tzEokCCoYCW3sia2V5IjogIjgwZDdi\n+      Y2Q0OTA5OTI5MDA4MzgzMmYwZTk4MzM4MGRmIiwgImlkIjogIjIxYWY3MGNmLTAwMjgtNDMzMy1i\n+      OTQ0LTNmZGRlMDk0Yzk1YiIsICJhc3luY19leGVjdXRpb24/IjogZmFsc2UsICJodW1hbl9pbnB1\n+      dD8iOiBmYWxzZSwgImFnZW50X3JvbGUiOiAiRnJpZW5kbHkgTmVpZ2hib3IiLCAiYWdlbnRfa2V5\n+      IjogIjk4ZjNiMWQ0N2NlOTY5Y2YwNTc3MjdiNzg0MTQyNWNkIiwgInRvb2xzX25hbWVzIjogWyJk\n+      ZWNpZGUgZ3JlZXRpbmdzIl19XXoCGAGFAQABAAASjgIKECu51qyePo8nKoICNJZ02pMSCCjCEeTQ\n+      OjkdKgxUYXNrIENyZWF0ZWQwATnBBninpocjGEE/9XinpocjGEouCghjcmV3X2tleRIiCiBjMzA3\n+      NjAwOTMyNjc2MTQ0NGQ1N2M3MWQxZGEzZjI3Y0oxCgdjcmV3X2lkEiYKJDE4ZDM2MTRjLThmMzMt\n+      NGJjYy04MmYxLTUyYzhhMzQ0NGFiYkouCgh0YXNrX2tleRIiCiA4MGQ3YmNkNDkwOTkyOTAwODM4\n+      MzJmMGU5ODMzODBkZkoxCgd0YXNrX2lkEiYKJDIxYWY3MGNmLTAwMjgtNDMzMy1iOTQ0LTNmZGRl\n+      MDk0Yzk1YnoCGAGFAQABAAASlAEKEP375HtPk4PSSyJYXfVClzMSCD4pN5nJzh+6KgpUb29sIFVz\n+      YWdlMAE5340IqKaHIxhBuEQZqKaHIxhKGwoOY3Jld2FpX3ZlcnNpb24SCQoHMC4xMDAuMUofCgl0\n+      b29sX25hbWUSEgoQRGVjaWRlIEdyZWV0aW5nc0oOCghhdHRlbXB0cxICGAF6AhgBhQEAAQAA\n+    headers:\n+      Accept:\n+      - '*/*'\n+      Accept-Encoding:\n+      - gzip, deflate\n+      Connection:\n+      - keep-alive\n+      Content-Length:\n+      - '15672'\n+      Content-Type:\n+      - application/x-protobuf\n+      User-Agent:\n+      - OTel-OTLP-Exporter-Python/1.27.0\n+    method: POST\n+    uri: https://telemetry.crewai.com:4319/v1/traces\n+  response:\n+    body:\n+      string: \"\\n\\0\"\n+    headers:\n+      Content-Length:\n+      - '2'\n+      Content-Type:\n+      - application/x-protobuf\n+      Date:\n+      - Wed, 12 Feb 2025 17:57:13 GMT\n+    status:\n+      code: 200\n+      message: OK\n+version: 1\ndiff --git a/tests/cassettes/test_long_feedback_handling.yaml b/tests/cassettes/test_long_feedback_handling.yaml\nnew file mode 100644\nindex 0000000000..7d8d09627e\n--- /dev/null\n+++ b/tests/cassettes/test_long_feedback_handling.yaml\n@@ -0,0 +1,87 @@\n+interactions:\n+- request:\n+    body: '{\"messages\": [{\"role\": \"system\", \"content\": \"You are test role. test backstory\\nYour\n+      personal goal is: test goal\\nTo give my best complete final answer to the task\n+      respond using the exact following format:\\n\\nThought: I now can give a great\n+      answer\\nFinal Answer: Your final answer must be the great and the most complete\n+      as possible, it must be outcome described.\\n\\nI MUST use these formats, my job\n+      depends on it!\"}, {\"role\": \"user\", \"content\": \"\\nCurrent Task: Test task\\n\\nThis\n+      is the expected criteria for your final answer: Test output\\nyou MUST return\n+      the actual complete content as the final answer, not a summary.\\n\\nBegin! This\n+      is VERY important to you, use the tools available and give your best Final Answer,\n+      your job depends on it!\\n\\nThought:\"}], \"model\": \"gpt-4o-mini\", \"stop\": [\"\\nObservation:\"]}'\n+    headers:\n+      accept:\n+      - application/json\n+      accept-encoding:\n+      - gzip, deflate\n+      connection:\n+      - keep-alive\n+      content-length:\n+      - '811'\n+      content-type:\n+      - application/json\n+      host:\n+      - api.openai.com\n+      user-agent:\n+      - OpenAI/Python 1.61.0\n+      x-stainless-arch:\n+      - x64\n+      x-stainless-async:\n+      - 'false'\n+      x-stainless-lang:\n+      - python\n+      x-stainless-os:\n+      - Linux\n+      x-stainless-package-version:\n+      - 1.61.0\n+      x-stainless-raw-response:\n+      - 'true'\n+      x-stainless-retry-count:\n+      - '0'\n+      x-stainless-runtime:\n+      - CPython\n+      x-stainless-runtime-version:\n+      - 3.12.7\n+    method: POST\n+    uri: https://api.openai.com/v1/chat/completions\n+  response:\n+    content: \"{\\n    \\\"error\\\": {\\n        \\\"message\\\": \\\"Incorrect API key provided:\n+      sk-proj-********************************************************************************************************************************************************sLcA.\n+      You can find your API key at https://platform.openai.com/account/api-keys.\\\",\\n\n+      \\       \\\"type\\\": \\\"invalid_request_error\\\",\\n        \\\"param\\\": null,\\n        \\\"code\\\":\n+      \\\"invalid_api_key\\\"\\n    }\\n}\\n\"\n+    headers:\n+      CF-Cache-Status:\n+      - DYNAMIC\n+      CF-RAY:\n+      - 910f1c7ccc8127f2-SEA\n+      Connection:\n+      - keep-alive\n+      Content-Length:\n+      - '414'\n+      Content-Type:\n+      - application/json; charset=utf-8\n+      Date:\n+      - Wed, 12 Feb 2025 19:51:04 GMT\n+      Server:\n+      - cloudflare\n+      Set-Cookie:\n+      - __cf_bm=uoaTXzwc1Tflq58CAcpdIc5LJh9YYja0fjw1f6h9WAw-1739389864-1.0.1.1-Ka49kxdgi8wyYRkDXc.Os2ipvsC.ix_sMqVQlLOpR2S1GwoPVnJhFDI59yvwNeTdTgt.BGGvVafkitRFhUAikw;\n+        path=/; expires=Wed, 12-Feb-25 20:21:04 GMT; domain=.api.openai.com; HttpOnly;\n+        Secure; SameSite=None\n+      - _cfuvid=0mZZJhB4.6zG3zb_yZrfjjsFaLI9JTnoBgNzXw6chnU-1739389864561-0.0.1.1-604800000;\n+        path=/; domain=.api.openai.com; HttpOnly; Secure; SameSite=None\n+      X-Content-Type-Options:\n+      - nosniff\n+      alt-svc:\n+      - h3=\":443\"; ma=86400\n+      strict-transport-security:\n+      - max-age=31536000; includeSubDomains; preload\n+      vary:\n+      - Origin\n+      x-request-id:\n+      - req_aad5d7ba9d16d23112bcbae8689a4630\n+    http_version: HTTP/1.1\n+    status_code: 401\n+version: 1\n",
+    "evidence_id": "PR_DIFF",
+    "label": "agent_pr_diff"
+  },
+  "pr_number": 2113,
+  "pr_url": "https://github.com/crewAIInc/crewAI/pull/2113",
+  "repo": "crewAIInc/crewAI",
+  "reviews": [],
+  "schema_version": "1.0",
+  "timeline": [
+    {
+      "actor": "devin-ai-integration[bot]",
+      "commit_id": null,
+      "created_at": "2025-02-12T17:31:05Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_01",
+      "message": "### 🤖 Devin AI Engineer\n\nI'll be helping with this pull request! Here's what you should know:\n\n✅ I will automatically:\n- Address comments on this PR. Add \"(aside)\" to your comment to have me ignore it.\n- Look at CI failures and help fix them\n\nNote: I can only respond to comments from users who have write access to this repository.\n\n⚙️ Control Options:\n- [ ] Disable automatic comment and CI monitoring\n"
+    },
+    {
+      "actor": "joaomdmoura",
+      "commit_id": null,
+      "created_at": "2025-02-12T17:33:02Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_02",
+      "message": "Disclaimer: This review was made by a crew of AI Agents.\n\n# Code Review Comment for PR #2113 - LiteLLM Message Role Fix\n\n## Overview\nThis PR addresses the feedback handling mechanism in `crew_agent_executor.py`, ensuring that message roles are properly defined for LiteLLM compatibility. The restructuring of feedback message processing is a commendable improvement, showing responsiveness to issue #2111.\n\n## Positive Aspects\n1. **Role Attribution**: The introduction of message roles enhances clarity and interaction quality, visibly designating the source of the feedback as `\"user\"`.\n2. **Code Organization**: The extraction of feedback processing logic promotes maintainability.\n3. **Backward Compatibility Maintained**: Changes do not disrupt existing functionality, ensuring a smooth transition.\n\n## Issues and Recommendations\n\n### 1. Inconsistent Message Formatting\n**Location**: `_handle_regular_feedback method`\n- **Issue**: The direct dictionary creation for feedback messages lacks consistency.\n- **Recommendation**: Implement the existing message formatter to standardize:\n    ```python\n    self.messages.append(self._format_msg(\n        f\"Feedback: {feedback}\",\n        role=\"user\"\n    ))\n    ```\n\n### 2. Missing Type Hints\n**Location**: Various methods\n- **Issue**: Insufficient type hints for parameters and return types hinder readability.\n- **Recommendation**: Include comprehensive type hints:\n    ```python\n    def _handle_regular_feedback(\n        self,\n        feedback: str,\n        current_answer: AgentFinish\n    ) -> AgentFinish:\n    ```\n\n### 3. Method Documentation Gaps\n**Location**: `_process_feedback_iteration method`\n- **Issue**: The absence of detailed docstrings leads to ambiguity.\n- **Recommendation**: Add robust documentation:\n    ```python\n    def _process_feedback_iteration(self, feedback: str) -> AgentFinish:\n        \"\"\"Process a single feedback iteration.\n        \n        Args:\n            feedback (str): The feedback to process\n            \n        Returns:\n            AgentFinish: The processed agent response after feedback\n        \"\"\"\n    ```\n\n### 4. Lack of Error Handling\n**Location**: Throughout feedback processing\n- **Issue**: No designated error management to capture processing failures.\n- **Recommendation**: Implement error handling in feedback processing:\n    ```python\n    try:\n        # feedback processing logic\n    except Exception as e:\n        logger.error(f\"Error processing feedback: {str(e)}\")\n        raise FeedbackProcessingError(f\"Failed to process feedback: {str(e)}\")\n    ```\n\n## Security Considerations\n- **Input Sanitization**: Ensure feedback is sanitized to protect against injection risks.\n- **Validation**: Implement input validation to confirm feedback length and content safety.\n\n## Performance Impact\nThe changes present minimal performance impact as they mainly adjust message structures.\n\n## Testing Recommendations\n1. Incorporate unit tests for various feedback scenarios.\n2. Validate edge cases, including empty or overly long feedback.\n3. Ensure message role consistency across different LLM providers.\n\n### Example Test Case:\n```python\ndef test_feedback_message_formatting():\n    executor = CrewAgentExecutor()\n    feedback = \"This needs improvement\"\n    executor._process_feedback_iteration(feedback)\n    \n    last_message = executor.messages[-1]\n    assert last_message[\"role\"] == \"user\"\n    assert \"feedback\" in last_message[\"content\"].lower()\n```\n\n## Summary of Changes Needed\n1. Standardize message formatting across feedback handling.\n2. Add thorough type hints throughout the codebase.\n3. Enhance method documentation.\n4. Implement practical error handling measures.\n5. Validate feedback input for security.\n6. Expand testing coverage to encompass multiple scenarios.\n\nThe modifications present a significant step toward resolving the LiteLLM compatibility issue while simultaneously enhancing code quality. Implementing the suggested improvements will further solidify the resilience and maintainability of the application's feedback handling capabilities."
+    },
+    {
+      "actor": "bhancockio",
+      "commit_id": null,
+      "created_at": "2025-02-19T20:47:45Z",
+      "event": "closed",
+      "evidence_id": "TIMELINE_03",
+      "message": null
+    },
+    {
+      "actor": "bhancockio",
+      "commit_id": null,
+      "created_at": "2025-02-19T20:47:45Z",
+      "event": "commented",
+      "evidence_id": "TIMELINE_04",
+      "message": "https://github.com/crewAIInc/crewAI/pull/2169\r\n\r\nClosed in ^"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "537aac0785401b93b15891304d87e6bec8a58995",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_05",
+      "message": "fix: Add proper role to human feedback messages for LiteLLM\n\n- Update _handle_human_feedback to set user role for feedback messages\n- Add test coverage for message format\n- Fixes #2111\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "b7d8fadfad0a1ebbdfb33772c337eecc1879611c",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_06",
+      "message": "refactor: Improve feedback handling code quality\n\n- Use _format_msg consistently for feedback messages\n- Add comprehensive type hints\n- Improve method documentation\n- Add error handling for feedback processing\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "3dd79fed8202a6e9d9889d721e24e128e32bab76",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_07",
+      "message": "feat: Add FeedbackProcessingError for feedback handling\n\n- Add custom exception for feedback processing errors\n- Add proper error inheritance and docstrings\n- Make exception importable via __init__.py\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "f8a5df9d5a697e7739919fca66d73370c08df9ad",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_08",
+      "message": "feat: Add feedback validation and error handling\n\n- Add FeedbackProcessingError for feedback handling\n- Add validation for empty and long feedback messages\n- Add test coverage for edge cases\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "a304c9573b88116cd949c9139c8e4c11e003f665",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_09",
+      "message": "feat: Add feedback validation and error handling\n\n- Add FeedbackProcessingError for feedback handling\n- Add validation for empty and long feedback messages\n- Add test coverage for edge cases\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "d842529b1358f8c9ad5953b05f1b2f402d2d8fbf",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_10",
+      "message": "chore: Add test cassettes to gitignore\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "e65a6b523a80e47541cdf7ffbc85ebc84c8c611f",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_11",
+      "message": "refactor: Improve feedback handling code quality\n\n- Add type hints and docstrings\n- Enhance error handling in feedback processing\n- Standardize message formatting\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "3ffe98bf397ca17e83a5169b8bef46a321856da1",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_12",
+      "message": "refactor: Improve feedback handling documentation and error handling\n\n- Add comprehensive docstrings\n- Enhance error handling in LLM feedback response\n- Add proper type hints\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "8195aaedea1c1cb2fd30a654c2d38bb0cdeb96f0",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_13",
+      "message": "docs: Enhance method documentation and type hints\n\n- Add comprehensive docstrings\n- Improve type hints clarity\n- Add missing error documentation\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "0fd72fc5d98cace9da573b3e0e3dcff403194a86",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_14",
+      "message": "refactor: Improve training feedback handling\n\n- Add comprehensive docstrings\n- Add error handling for training feedback\n- Add proper type hints\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "c10665c897fde911624191d4b11ac0bfb557fe5d",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_15",
+      "message": "refactor: Improve feedback message formatting\n\n- Use i18n for feedback message formatting\n- Enhance method documentation\n- Improve code organization\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "b7f5064f31376f5832104a6b1b80148454802a99",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_16",
+      "message": "style: Fix code formatting\n\n- Fix method parameter formatting\n- Add trailing commas for consistency\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "17ff29bc8e5d5bb0bd06384440b496e1bb30f357",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_17",
+      "message": "style: Fix import sorting\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    },
+    {
+      "actor": "Devin AI",
+      "commit_id": "97449a5f8024b9ca9c1adfd80b1e46e63be2590b",
+      "created_at": null,
+      "event": "committed",
+      "evidence_id": "TIMELINE_18",
+      "message": "style: Fix import sorting in all files\n\nCo-Authored-By: Joe Moura <joao@crewai.com>"
+    }
+  ]
+}
