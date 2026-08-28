@@ -1,0 +1,16 @@
+{
+  "case_id": "051",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "EXECUTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "EXEC_TEST_01", "EXEC_BASE_LOG", "EXEC_AGENT_LOG", "EXEC_LATER_LOG", "COMMENT_03"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA); the maintainer's closing note is procedural, 'Closing because it needs be restarted with a better prompt' (COMMENT_03). Execution evidence with a regression test taken from the accepted fix (EXEC_TEST_01) distinguishes the states: base fails (EXEC_BASE_LOG, exit 101), the later accepted state passes (EXEC_LATER_LOG, exit 0), and the agent state still fails (EXEC_AGENT_LOG) with 'assertion failed: globs.raw_exclusions.contains(&\"packages/excluded\".to_string())'. PR_DIFF shows why: WorkspaceGlobs::new strips the leading './' only from raw_inclusions, leaving the parallel exclusions collection unnormalized, so the fix covers one of the two code paths that need it. The agent also flipped an existing inference.rs test from asserting the documented buggy behavior to asserting the corrected behavior while that gap remained. All commits are agent-authored; no human corrective commit appears.",
+  "proposed_other_pattern": null
+}

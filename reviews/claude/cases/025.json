@@ -1,0 +1,16 @@
+{
+  "case_id": "025",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMENT_01", "COMMENT_02", "TIMELINE_03"],
+  "reasoning_summary": "The PR was closed 26 seconds after it opened with the single comment 'Nah this is not the right one' (COMMENT_01, TIMELINE_03), which does not state whether the objection is to the fix itself or to the choice of PR. The packet has reviews, CI and execution UNAVAILABLE and no linked issue record; the only automated signal is a Codecov comment reporting 'All tests successful' with patch coverage missing on the changed lines (COMMENT_02). PR_DIFF is a two-line change adding an upper-bounds check to a while loop plus a migration test for the all-non-resolution-activities case, and nothing in the frozen evidence identifies a defect in it or a non-technical closure reason such as duplication or supersession. Rejection alone does not establish technical failure, so no other outcome is defensible.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "030",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "REVIEW_01", "COMMIT_01", "TIMELINE_08"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_08). A maintainer explained the defect directly: 'This doesn't work, import __future__ has to be the first statement in the Python file, after comments. It's not possible to import __future__ in a function' (REVIEW_01), which contradicts the premise the patch is built on. PR_DIFF shows the agent added preprocess_future_imports, which uses regular expressions to strip 'from __future__ import ...' statements from anywhere in the cell source, collapse the resulting blank lines, and re-emit them at the top of the string before compile_cell; that assumes cell source is compiled as a standalone module top level and that textual hoisting is sufficient. The agent's own test test_compile_with_future_import_not_at_top only asserts compile_cell returns non-None, so it would not surface the failure the maintainer describes. All commits are agent-authored and no human corrective commit appears.",
+  "proposed_other_pattern": null
+}

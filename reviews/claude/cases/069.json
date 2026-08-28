@@ -1,0 +1,16 @@
+{
+  "case_id": "069",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "COMMIT_01", "COMMENT_01", "TIMELINE_04", "TIMELINE_08", "TIMELINE_09"],
+  "reasoning_summary": "The agent never produced an implementation. Both runs ended in copilot_work_finished_failure one second after starting (TIMELINE_04, TIMELINE_08), the maintainer prompted 'try again' in between (COMMENT_01), and the PR was then closed (TIMELINE_09). The only commit is 'Initial plan for issue' (COMMIT_01) and the packet records pr_diff, reviews, CI and execution as UNAVAILABLE, with the PR body still at the boilerplate 'Thanks for assigning this issue to me. I'm starting to work on it' (PR_METADATA). An agent-session failure with no produced implementation is a non-technical rejection reason, and no code state exists that could carry a technical defect.",
+  "proposed_other_pattern": null
+}

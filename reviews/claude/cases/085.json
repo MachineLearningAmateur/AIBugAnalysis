@@ -1,0 +1,16 @@
+{
+  "case_id": "085",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMIT_01"],
+  "reasoning_summary": "The PR merged eleven seconds after it opened (PR_METADATA records merged_at) with a single agent-authored commit (COMMIT_01) and no reviews, comments, CI records, or execution artifacts in the packet, so no substantive human correction of the agent implementation is observed. PR_DIFF adds a module-level threading.Lock and takes it around registry mutation in _register, around the health-loop read/update, and around the list_agents, capability_agents, list_capabilities and get_agent accessors; the health loop deliberately defers the re-entrant _register call for quarantine until after the lock is released, so the change does not self-deadlock. This classification does not claim the change was proven correct: PR_METADATA's own Testing section records 'pytest -q (fails: 77 errors)' and a pre-commit run that failed to finish, and nothing in the packet establishes whether those failures relate to this change.",
+  "proposed_other_pattern": null
+}

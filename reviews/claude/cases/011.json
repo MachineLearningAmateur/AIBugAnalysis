@@ -1,0 +1,16 @@
+{
+  "case_id": "011",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "COMMENT_03", "TIMELINE_03", "TIMELINE_04"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_03) with an explicit superseded reason recorded on the thread: 'Closing in favor of #1829 which contains the same changes with improved organization and all checks passing' (COMMENT_03, TIMELINE_04). Superseded work is a non-technical rejection reason under the rubric. The only human review on the thread (COMMENT_02) is an AI-generated review that raises optional suggestions and identifies no defect. The one human-authored commit is a docstring addition, which does not qualify as a substantive correction, and the frozen evidence contains no CI, execution, or maintainer statement establishing an implementation defect.",
+  "proposed_other_pattern": null
+}

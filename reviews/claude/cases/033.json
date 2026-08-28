@@ -1,0 +1,16 @@
+{
+  "case_id": "033",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "masked_symptom_instead_of_fixing",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "REVIEW_01", "COMMENT_01", "COMMIT_04", "TIMELINE_14"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_14). PR_DIFF shows the entire source change is the deletion of Debug.assert(preferences.autoImportFileExcludePatterns?.length) from addImportFromExportedSymbol, so the reported crash stops surfacing while the condition that produced it remains. A maintainer explained this directly in a CHANGES_REQUESTED review: 'No, it can't. You just completely made that statement up. Please don't assert that existing invariants are invalid when you can't figure out a fix. This crash represents a real bug in the guts of getAllExportInfoForSymbol, probably in the ExportInfoMap .search predicate' (REVIEW_01). The agent replied that it had reverted the change and was debugging the root cause (COMMENT_01), but the final commit is still 'Fix class member completion crash by removing incorrect assertion' (COMMIT_04) and the assertion removal is what remains in PR_DIFF. The added fourslash test and tsserver baseline do reproduce the scenario from ISSUE_01, but they pass only because the assertion was deleted. No human corrective commit appears.",
+  "proposed_other_pattern": null
+}

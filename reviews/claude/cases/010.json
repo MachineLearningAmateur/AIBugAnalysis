@@ -1,0 +1,16 @@
+{
+  "case_id": "010",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "TIMELINE_07"],
+  "reasoning_summary": "PR closed unmerged by the maintainer with no stated reason (PR_METADATA, TIMELINE_07). The packet records comments, reviews, CI and execution as UNAVAILABLE, so there is no maintainer explanation, no named check failure, and no corrective commit. The only substantive artifact is PR_DIFF, a four-line guard added inside set_ssl_ctx; ISSUE_01 asked for null checks on the create_ioa_engine return value at the two call sites, and the guard leaves those callers continuing with a NULL engine, but nothing in the frozen evidence establishes that this was the reason for closure or that a defect was observed. Rejection alone does not establish technical failure, and the available evidence is insufficient to defensibly assign a non-UNCLEAR outcome.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "098",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMIT_01", "CI_01", "TIMELINE_02"],
+  "reasoning_summary": "The PR merged (PR_METADATA records merged_at; TIMELINE_02 records the merge) with a single agent-authored commit (COMMIT_01) and no comments, reviews, execution artifacts, or later human commits in the packet, so no substantive human correction is observed. Both recorded checks passed (CI_01 and the second check are non-failing). PR_DIFF adds one assertion in findPackagesGlobs requiring the packages property to be defined in pnpm-workspace.yaml before destructuring it, which matches the PR's stated purpose. This classification does not assert the change was proven correct; no test accompanies it.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "040",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMENT_02", "TIMELINE_10", "TIMELINE_11"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_10), but two minutes after closing the maintainer posted a positive assessment of the work and moved on to a new request: 'Esta genial. Ya que estamos, habria que arreglar que no se estan guardando las preguntas leidas...' (COMMENT_02, TIMELINE_11). No defect is stated and no CI, review, or execution evidence is available. PR_DIFF is a small, consistent removal matching what ISSUE_01 asked for: the AgendaSection import and usage in src/pages/index.astro and the AGENDA entries in both the desktop menu (src/components/Menu.astro) and the mobile header (src/sections/Header.astro). The closure therefore rests on something other than an implementation defect, though the exact reason is not recorded.",
+  "proposed_other_pattern": null
+}

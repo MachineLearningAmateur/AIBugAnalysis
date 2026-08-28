@@ -1,0 +1,16 @@
+{
+  "case_id": "060",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "COMMIT_01", "TIMELINE_04", "TIMELINE_07"],
+  "reasoning_summary": "The maintainer closed the PR 49 seconds after it opened (PR_METADATA, TIMELINE_04), roughly fourteen minutes before the agent's run finished (TIMELINE_07), so no implementation was evaluated. The head commit is the agent's single 'Initial plan for issue' commit (COMMIT_01) and the packet records pr_diff, comments, reviews, CI and execution as UNAVAILABLE, so there is no code state in this PR that could carry a technical defect. Abandoning an agent run before it produces reviewable work is a non-technical rejection reason. PR_METADATA, written after closure, describes a whitespace change that would re-indent two object initializer properties from 20 spaces to 8, but no commit implementing it exists in the frozen evidence, so it cannot be assessed as a defect.",
+  "proposed_other_pattern": null
+}

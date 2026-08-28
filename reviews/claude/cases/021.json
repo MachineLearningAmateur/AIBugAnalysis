@@ -1,0 +1,16 @@
+{
+  "case_id": "021",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "REVIEW_01", "REVIEW_11", "REVIEW_12", "REVIEW_13", "REVIEW_14", "REVIEW_23", "COMMENT_03", "COMMENT_04", "COMMIT_04"],
+  "reasoning_summary": "PR closed unmerged with 'Closing as copilot went off track' (COMMENT_04). The maintainer twice requested changes (REVIEW_14, REVIEW_23) with specific defects: esp8266_restore_from_flash was left in the esphome block instead of being moved as restore_from_flash into the new esp8266 block (REVIEW_01), board_flash_mode likewise (REVIEW_11), missing blank line after new esp8266 blocks (REVIEW_12), and missing default board (REVIEW_13), concluding 'All files need to be checked for esp8266_restore_from_flash and board_flash_mode and make sure there is a newline after all the new esp8266 blocks created' (REVIEW_23). The agent reported all files fixed (COMMENT_03, COMMIT_04), but the final PR_DIFF still shows the migration applied inconsistently across the 148 files: in C168-IP64-Outdoor-Plug restore_from_flash was relocated into the wifi block, in Brilliant-Smart-CCT-Globe-GU10 it was left inside the esphome block, BlitzWolf-BW-SHP8 is left with an empty esphome mapping, and Arlec-Grid-Connect gains a stray blank line that ISSUE_01 explicitly forbade. The only passing checks are Netlify docs deploy previews (CI_01-CI_04), which do not validate ESPHome configuration semantics.",
+  "proposed_other_pattern": null
+}

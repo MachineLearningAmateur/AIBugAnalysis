@@ -1,0 +1,16 @@
+{
+  "case_id": "017",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "vacuous_verification",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "LLM_INFERRED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMENT_02", "COMMENT_05", "COMMIT_02", "TIMELINE_17"],
+  "reasoning_summary": "PR closed unmerged by the maintainer with 'This doesn't look entirely right, we tried' (COMMENT_05, TIMELINE_17). The agent reported the fix as 'removing the conflicting dependency on ResizetizeCollectItems for Android and Tizen' (COMMENT_02), but PR_DIFF removes nothing: it adds a PropertyGroup that appends ProcessMauiAssets and ProcessMauiSplashScreens to the existing $(ProcessMauiFontsDependsOnTargets) value, so the dependency the agent says it removed is still present. The added FontTargetDependencyTests read the .targets file as text and assert that the agent's own newly inserted override block does not contain the literal string 'ResizetizeCollectItems'; these assertions pass by construction and exercise no build behavior, so they cannot establish that fonts are copied on the first build as described in ISSUE_01. The PR is still titled [WIP] and its own checklist leaves 'Fix the target dependency order' and 'Validate the fix with testing' unchecked (PR_METADATA). No human corrective commit appears.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "070",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMENT_01", "COMMENT_02", "COMMIT_04"],
+  "reasoning_summary": "PR closed unmerged with an explicit supersession reason from the maintainer: 'Dropping this in favor of - #12558' (COMMENT_02, PR_METADATA). Superseded work is a non-technical rejection reason under the rubric. No review, CI, or execution evidence is present and no defect is stated anywhere in the packet; the only other human message is the contributor asking for review (COMMENT_01). PR_DIFF adds a newline-first branch to SplitPlainTextLines plus three new test methods (COMMIT_04). Worth noting as a limitation rather than a demonstrated defect: the new branch applies only when the total token count is within maxTokensPerLine, so text containing newlines that exceeds the limit still falls back to the previous hierarchical behavior the PR describes as counterintuitive.",
+  "proposed_other_pattern": null
+}

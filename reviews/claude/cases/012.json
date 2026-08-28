@@ -1,0 +1,16 @@
+{
+  "case_id": "012",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "EXECUTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "EXEC_TEST_01", "EXEC_BASE_LOG", "EXEC_AGENT_LOG", "EXEC_LATER_LOG", "TIMELINE_03"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_03). Execution evidence distinguishes the states directly with a test that matches the reported issue (context=[] must yield an empty context, EXEC_TEST_01): the base state fails (EXEC_BASE_LOG, exit 1), the agent state still fails with the same assertion, context='test raw output' instead of '' (EXEC_AGENT_LOG, exit 1), and the later state passes (EXEC_LATER_LOG, exit 0). The patch is therefore a no-op with respect to the reported defect. The cause is an explicit false premise about Python semantics stated in PR_METADATA, 'an empty list is a truthy value', which is incorrect; the resulting change from `if task.context` to `if task.context and len(task.context) > 0` (PR_DIFF) is logically equivalent to the original. The agent's added test in PR_DIFF also asserts that an empty-context task receives the aggregated previous task outputs, which is the behavior the issue asked to remove, so its claimed verification could not detect the failure.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "073",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMIT_02", "COMMIT_03"],
+  "reasoning_summary": "PR closed unmerged about a day after opening with no human comment or review recorded; the packet lists reviews, CI, execution and any linked issue as UNAVAILABLE, so there is no maintainer explanation, check failure, or corrective commit (PR_METADATA). PR_DIFF implements a plausible fallback in packages/audio-server/src/server.ts and the plugin: when Deepgram returns an empty transcript with a detected language, and specifically when that detection is English with confidence below 0.85, it retries five Chinese locale variants and then Vietnamese (COMMIT_02), and adds a README, .env.example and two test scripts (COMMIT_03). The approach is narrow, firing only for low-confidence English detections and only for the two hardcoded language families, and PR_METADATA's claim that it was tested with a Chinese audio file cannot be checked against anything in the packet, but nothing in the frozen evidence establishes that the change failed or identifies a non-technical closure reason.",
+  "proposed_other_pattern": null
+}

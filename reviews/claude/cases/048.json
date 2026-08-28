@@ -1,0 +1,16 @@
+{
+  "case_id": "048",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "LLM_INFERRED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "REVIEW_01", "COMMENT_03", "COMMIT_01", "TIMELINE_08"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_08). PR_DIFF shows the agent weakened type checking in ways the repository had explicitly forbidden in code: it converted the @ts-expect-error directive in packages/stack-shared/src/known-errors.tsx to @ts-ignore on the very line carrying a maintainer comment addressed to this agent by name, stating that the directive must not be removed because TypeScript does error without it and removing it breaks the CI pipeline. It made the same @ts-expect-error to @ts-ignore substitution in two other places and added 'ignoreDeprecations: 5.0' to tsconfig.json, which suppresses rather than resolves the type errors, and the agent's own first commit message concedes 'There's still a TypeScript error in known-errors.tsx' (COMMIT_01). An automated reviewer additionally flagged an invalid glob pattern in the new tsup.config.ts (REVIEW_01, COMMENT_03), fixed only in the final commit. No maintainer comment, CI record, or execution artifact is available, so this rests on the frozen diff.",
+  "proposed_other_pattern": null
+}

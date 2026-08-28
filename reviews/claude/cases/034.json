@@ -1,0 +1,16 @@
+{
+  "case_id": "034",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "LLM_INFERRED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMENT_01", "COMMENT_03", "COMMENT_09", "COMMIT_05"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA). ISSUE_01 reports truncation across the app, with repro steps through the 'Expand menu' and 'Home' navigation buttons, but the agent changed three example pages, treating the Expander example component as 'specifically mentioned in issue' (PR_METADATA, PR_DIFF). The maintainer's own messages point at different components: she asks about changes to ControlItem.tsx and ComponentListPage.tsx (COMMENT_03) and later describes implementing the fix herself in ControlItem.tsx, ComponentListPage.tsx and TouchableOpacityExamplePage.tsx, scaling the 360x90 navigation tiles (COMMENT_09), files the agent never touched. PR_DIFF also shows a defect in what the agent did change: the displayed sample-code strings (example1jsx and siblings) now interpolate scaled numbers, so the gallery would show 'collapsedHeight={100}' instead of the canonical 50 to a user at 200% text scale, corrupting the documentation this app exists to display. The maintainer twice asked for narrower changes (COMMENT_01, COMMENT_07) and the agent's final commit swapped the hook for direct PixelRatio calls (COMMIT_05). No maintainer statement of a defect and no CI or execution evidence is available, so this rests on the frozen diff.",
+  "proposed_other_pattern": null
+}

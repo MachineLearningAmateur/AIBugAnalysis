@@ -1,0 +1,16 @@
+{
+  "case_id": "092",
+  "outcome_classification": "MERGED_AFTER_HUMAN_CORRECTION",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "YES",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMIT_01", "COMMIT_02", "COMMIT_04", "REVIEW_01", "COMMENT_01"],
+  "reasoning_summary": "The PR merged (PR_METADATA records merged_at) but the substantive work is human-authored: the agent's only commit is 'Initial plan for issue' (COMMIT_01), while the three commits that produce the merged change, all titled 'Update ConfigureLocalWorkload.targets' (COMMIT_02 through COMMIT_04), are by the maintainer jonathanpeppers, who then approved the PR himself (REVIEW_01). The maintainer twice instructed the agent to summarize rather than change anything (COMMENT_01, COMMENT_02). The merged PR_DIFF gates the Linux-only extends override on '$(GITHUB_ACTIONS)' == 'true' and relabels the comment as 'Copilot on Linux can fail to install...', which is not the solution PR_METADATA describes; the body claims the Linux extends element was updated 'to include the necessary non-AOT runtime dependencies' and reports local verification of that change. Because no agent implementation appears in the commit list, no failure pattern or scope can be defensibly assigned to the agent's code state.",
+  "proposed_other_pattern": null
+}

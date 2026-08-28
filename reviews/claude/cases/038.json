@@ -1,0 +1,16 @@
+{
+  "case_id": "038",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "YES",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMENT_01", "COMMENT_05", "COMMENT_07", "COMMENT_09", "COMMENT_11", "COMMIT_10", "COMMIT_11"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA). The maintainer documented a sequence of concrete defects in the agent implementation: a TypeScript compile error in the test file, 'error TS1128: Declaration or statement expected' (COMMENT_01); the feature not working, 'it is not providing the resolved path for the symlink in the details field' (COMMENT_05); a layering violation, 'we cannot access fs.promises.realpath from terminalCompletionService due to layering issues... follow layering restriction rules of the codebase' (COMMENT_07); a forbidden construct, 'do not use dynamic import in fileservice' (COMMENT_09); and a regression from the next attempt, 'That broke things - it needs to be on file service bc dynamic import is not acceptable' (COMMENT_11). PR_DIFF shows the final shape the agent reached, a new FileSymlinkResolution provider capability threaded through IFileService, files.ts, the disk provider and its client. The maintainer then took over with substantive human commits 'get it to work' (COMMIT_10) and 'get tests passing, make them thorough' (COMMIT_11), the latter indicating the agent's tests were inadequate. The PR was nonetheless closed without merging.",
+  "proposed_other_pattern": null
+}

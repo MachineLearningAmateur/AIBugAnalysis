@@ -1,0 +1,16 @@
+{
+  "case_id": "006",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "disproportionate_or_duplicative_solution",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "REVIEW_01", "REVIEW_02", "COMMENT_05", "COMMIT_01", "COMMIT_04", "TIMELINE_14"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_14). A reviewer stated the scope mismatch and a failing test directly: 'The task was to remove type errors - why are we doing so much here , plus we have a failing test' (REVIEW_01). PR_DIFF confirms the scale: instead of fixing type errors, the agent added a new CachedCalendarService, a new in-memory calendar-cache store, a new getCachedCalendar utility, and rewired getCalendarsEvents and handleNewBooking (COMMIT_01). A second reviewer attributed the test failure to the newly added code in getCalendarsEvents.ts (REVIEW_02). The maintainer closed with 'failing tests + does not solve the original issue' (COMMENT_05). The tests the agent added target its own new CachedCalendarService (COMMIT_04) rather than the requested type-error fix. All commits are agent-authored; no human corrective commit appears.",
+  "proposed_other_pattern": null
+}

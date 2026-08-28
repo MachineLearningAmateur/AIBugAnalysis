@@ -1,0 +1,16 @@
+{
+  "case_id": "087",
+  "outcome_classification": "MERGED_AFTER_HUMAN_CORRECTION",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NO",
+  "human_correction": "YES",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "REVIEW_01", "REVIEW_02", "COMMIT_03", "COMMIT_04", "COMMIT_05"],
+  "reasoning_summary": "The PR merged (PR_METADATA records merged_at) after the maintainer pushed two commits of his own on top of the agent's work: 'Move WindowsDeviceToVolumeMapTests from Platform to Utilities directory' (COMMIT_04) and 'Create and use WindowsFactAttribute to limit tests to only run on' Windows (COMMIT_05). The second is a substantive correction: the tests the agent added (COMMIT_03) exercise kernel32 P/Invokes with no platform gate, which would run on this repository's non-Windows test runs, and the maintainer had to introduce the attribute and apply it. The maintainer had also asked the agent to remove an unrelated project-file change it had introduced, 'Please remove this line from the change' (REVIEW_01), which the agent then reverted. The tests themselves only assert that initialization does not throw and print the discovered mappings, as REVIEW_02 requested, so they do not reproduce the 1025-character buffer condition described in ISSUE_01. The core P/Invoke change from StringBuilder to char[] buffers was accepted without correction.",
+  "proposed_other_pattern": null
+}

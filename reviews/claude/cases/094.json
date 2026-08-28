@@ -1,0 +1,16 @@
+{
+  "case_id": "094",
+  "outcome_classification": "MERGED_AFTER_HUMAN_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "broke_existing_contract_or_behavior",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "YES",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "REVIEW_01", "REVIEW_02", "COMMIT_05", "COMMIT_06", "COMMIT_09", "COMMIT_12"],
+  "reasoning_summary": "The PR merged (PR_METADATA records merged_at) after four agent commits were followed by eight human commits from two maintainers. Several are substantive corrections of the agent's changes rather than formatting or merges: 'Restore resizeHandles' (COMMIT_06) undoes the agent's own 'Hidden corner handle circles' change described in PR_METADATA, and drfarrell's 'improved styling of menu and right-click functionality' (COMMIT_05), 'Use Cursor by default' (COMMIT_09) and 'Handle mouse enter and leave' (COMMIT_12) rework the menu behavior the agent had added. An automated reviewer had also flagged that the agent disabled drag functionality without an alternative (REVIEW_01) and that useState and useEffect were placed inside updateMenuItems in violation of React hooks rules (REVIEW_02). PR_DIFF confirms the merged state includes an early return in MoveManager.start when chat is waiting, plus the human rework. The failure is therefore a removal or suppression of existing editor behavior that maintainers had to restore.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "016",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "unverified_trial_and_error",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "REVIEW_15", "REVIEW_16", "COMMENT_22", "COMMENT_23", "COMMENT_25", "COMMIT_06", "COMMIT_07"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA). Build failures are recorded against every agent commit including the final head 0f54140, for the named jobs 'Build packages' and 'Detect API changes' (COMMENT_23, COMMENT_25). Maintainer reviews explain the defects directly: a missing '#nullable enable' caused the build to fail (REVIEW_15), and then bgen's generated trampoline could not handle the nullable out parameter, quoting 'error CS0037: Cannot convert null to NativeHandle because it is a non-nullable value type' (REVIEW_16). The chronology shows successive speculative changes with the build failing throughout: adding unnecessary ARSessionExtensions and GeoLocationForPoint classes that the reviewer asked to be reverted (REVIEW_01, REVIEW_02), blank-line churn, adding '#nullable enable' (COMMIT_06), and finally removing both the directive and the nullable annotation, reverting 'out NSError? error' to 'out NSError error' (COMMIT_07, COMMENT_22), which abandons the change ISSUE_01 requested while the build still failed. All commits are agent-authored; no human corrective commit appears.",
+  "proposed_other_pattern": null
+}

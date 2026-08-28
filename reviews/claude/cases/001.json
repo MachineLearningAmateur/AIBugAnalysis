@@ -1,0 +1,16 @@
+{
+  "case_id": "001",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "REVIEW_34", "REVIEW_48", "REVIEW_54", "COMMENT_01", "COMMENT_05"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA). The issue asked only to change the ServerBusy exit condition (ISSUE_01), but the agent added a new abstract member to the public abstract ServiceBusRetryPolicy type and updated both API surface files (PR_DIFF). The maintainer closed the PR stating 'This implementation introduces a breaking change' and that he would redo the approach by hand (COMMENT_05), which is an explicit maintainer explanation of a defect in the resulting code state against the repository's public API compatibility constraint. Process defects are also documented: the maintainer twice reported compilation errors attributable to the patch (REVIEW_34; REVIEW_54 states TimeSpan cannot be multiplied by an integer), while the agent reported its build/verification commands were firewall-blocked (COMMENT_01). REVIEW_48 shows the visibility change was discussed in review. No human corrective commit appears in the frozen evidence.",
+  "proposed_other_pattern": null
+}

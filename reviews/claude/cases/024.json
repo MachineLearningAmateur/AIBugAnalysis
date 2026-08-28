@@ -1,0 +1,16 @@
+{
+  "case_id": "024",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "REVIEW_01", "COMMENT_02", "COMMENT_03", "COMMIT_02", "TIMELINE_03"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_03). The maintainer explicitly stated the defect: 'this PR is not doing what it says is doing, it just changes the rng seed which is unimportant for the most part' (COMMENT_02), and separately objected that the agent hand-rolled shuffling logic that the repository already provides via its shuffle method (REVIEW_01). PR_DIFF supports this: the pre-existing loop already iterated over multiple non-connected gateways sequentially awaiting each join_ring_request, so the stated root cause in PR_METADATA that the function 'doesn't have a proper mechanism to try connecting to another gateway immediately' is an incorrect premise about the existing code; the net change is an inlined shuffle, extra logging, an early break on success and a 100ms sleep. The chronology also shows a compile-driven detour, replacing ThreadRng with a SystemTime-based shuffle for Send compatibility (COMMIT_02) before reverting to the standard method. Closure was recorded as 'Superseded by #1586' (COMMENT_03), but the technical defect was stated by the maintainer beforehand. No human corrective commit appears in this PR.",
+  "proposed_other_pattern": null
+}

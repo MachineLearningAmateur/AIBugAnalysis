@@ -1,0 +1,16 @@
+{
+  "case_id": "004",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "CI_07", "CI_10", "CI_14", "CI_27", "CI_29", "COMMENT_08", "TIMELINE_18", "TIMELINE_20"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_20). Multiple named CI checks failed on the PR head sha: build (CI_07), lint (CI_10), test-react-latest dom 2/2 (CI_14), test lib/es module es 2/2 (CI_27), and test-node (CI_29). The maintainer flagged this directly to the agent with '@copilot ci failed' (COMMENT_08) and the agent's follow-up run ended in copilot_work_finished_failure (TIMELINE_18). PR_DIFF shows the agent added a new demo file components/layout/demo/test-style-isolation.tsx whose import 'from ../components' does not resolve from that directory in this repository layout, and both added files end without a newline, which is consistent with the build and lint failures. The only non-agent commits are three merges of master by the maintainer, which do not constitute a substantive human correction.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "009",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "unverified_trial_and_error",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMENT_01", "COMMENT_03", "COMMENT_05", "COMMIT_04", "COMMIT_06", "COMMIT_08", "COMMIT_10"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA). The maintainer reported the build still failing three separate times, the last with a concrete error and a link to the failing job: 'build still fails with the following error message: The recent package changes indicate a reboot is necessary' (COMMENT_01, COMMENT_03, COMMENT_05), a failure attributable to the agent's workflow changes. The chronology shows repeated speculative substitutions of CI actions without validating the hypothesis: gha-setup-vsdevenv (COMMIT_04), then ilammy/msvc-dev-cmd (COMMIT_06), then Chocolatey Visual Studio Build Tools installation (COMMIT_08), then removal of those installs and a return to the earlier gha-setup-vsdevenv approach (COMMIT_10), which is where PR_DIFF ends. PR_METADATA also records that the agent's own `dotnet restore VSIX.sln` was firewall-blocked, so the changes were never validated against a real build. All commits are agent-authored; no human corrective commit appears.",
+  "proposed_other_pattern": null
+}

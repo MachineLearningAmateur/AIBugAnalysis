@@ -1,0 +1,16 @@
+{
+  "case_id": "056",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMIT_03", "COMMENT_03", "CI_07", "CI_10", "TIMELINE_05", "TIMELINE_08"],
+  "reasoning_summary": "The agent session terminated in failure before the work was finished: the timeline records copilot_work_finished_failure (TIMELINE_05) and the last agent commit is titled 'Changes before error encountered' (COMMIT_03). The PR is still marked [WIP] and its own plan leaves 'Add tuiHintDirection input', 'Forward the direction input', 'Create/update tests' and 'Build and validate changes' unchecked (PR_METADATA), and PR_DIFF is dominated by unrelated package-lock version bumps. The maintainer closed it without any technical assessment, commenting only '@copilot I see you later' (COMMENT_03, TIMELINE_08). A workflow or agent-session failure is a non-technical rejection reason under the rubric. Note the contrary signal: checks on the head sha record 'Tests result' (CI_07) and 'Build demo' (CI_10) as failures, which reflect the abandoned partial state rather than an evaluated implementation, and no maintainer or log evidence attributes them to a specific defect.",
+  "proposed_other_pattern": null
+}

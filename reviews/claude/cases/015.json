@@ -1,0 +1,16 @@
+{
+  "case_id": "015",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "masked_symptom_instead_of_fixing",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "REVIEW_12", "REVIEW_13", "COMMENT_01", "TIMELINE_17"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_17). A maintainer gave an explicit technical explanation of the defect in REVIEW_12 (attached to CHANGES_REQUESTED, REVIEW_13): 'This test looked correct to me as it was before. session.EventStream.CopyTo isn't supposed to complete until the runtime closes the stream, which it shouldn't do until the session ends... If the runtime stops the trace prior to us calling Stop() that would be a runtime bug where the test is supposed to fail', and recommended re-enabling the test without changing the method body and gathering diagnostics instead. PR_DIFF shows the agent reordered session.Stop()/WakeupTracee and added a catch (TimeoutException) branch that logs and proceeds when the stream task does not complete, which suppresses the failing condition the test exists to surface rather than correcting the underlying cause. The maintainer closed with 'We need to come up with a different fix' (COMMENT_01). PR_METADATA records that the agent's build commands were firewall-blocked, so the change was not validated by running the test. All commits are agent-authored; no human corrective commit appears.",
+  "proposed_other_pattern": null
+}

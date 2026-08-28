@@ -1,0 +1,16 @@
+{
+  "case_id": "074",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "masked_symptom_instead_of_fixing",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "REVIEW_01", "REVIEW_03", "COMMENT_01", "COMMIT_02", "COMMIT_03"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA). The agent's initial implementation deleted the stale-mount cleanup branch from cmd/mount.go so that any detected mount fails immediately (COMMIT_02, described as 'only 2 lines added and 26 lines removed' in PR_METADATA), bypassing the code path where the real bug lived rather than fixing it. The maintainer explained the defect: 'This code shall not be removed, if there are bugs in this logic fix it. Basically we want to check whether the existing mount has an active process associated with it or not... then cleanup shall run otherwise it shall just fail saying its already mounted' (REVIEW_01). The agent then restored the original logic and instead fixed path normalization and command-format detection in common.IsMountActive (REVIEW_03, COMMIT_03), which is what the final PR_DIFF contains; no reviewer objected to that revised change, and the agent's own test runs were firewall-blocked (COMMENT_01). No human corrective commit appears.",
+  "proposed_other_pattern": null
+}

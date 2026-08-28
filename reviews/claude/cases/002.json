@@ -1,0 +1,16 @@
+{
+  "case_id": "002",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "unverified_trial_and_error",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMENT_03", "COMMENT_04", "COMMENT_05", "COMMIT_03", "COMMIT_04", "COMMIT_05", "TIMELINE_06"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_06). The maintainer reported failing tests three times and finally named the specific failing test added by the agent: 'still failing User Deletion > should properly handle the on_user_delete trigger' (COMMENT_03, COMMENT_04, COMMENT_05), a named test failure attributable to the patch. The chronology shows three successive agent-authored test tweaks (COMMIT_03 add missing utils file, COMMIT_04 insert test data, COMMIT_05 maybeSingle instead of single) that did not resolve the failure. PR_DIFF also shows the added test does not exercise the reported behavior: its own comments state 'We can't actually delete from auth.users in a test' and it instead deletes from public.users, so it does not validate deletion from the auth table described in ISSUE_01. No human corrective commit appears; the only non-agent commits are an autofix formatting commit and a merge commit.",
+  "proposed_other_pattern": null
+}

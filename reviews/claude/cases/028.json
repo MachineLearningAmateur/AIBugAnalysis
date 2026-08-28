@@ -1,0 +1,16 @@
+{
+  "case_id": "028",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "REVIEW_01", "COMMENT_06", "COMMIT_07", "COMMIT_11", "COMMIT_21", "COMMIT_23"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA). CI feedback recorded against the final head commit 977b2c6d reports frontend-ci failing at 'Run pnpm test:turbo' with the @liam-hq/cli build erroring because src/cli/erdCommand/runPreprocess.ts still imports detectFormat, parse and supportedFormatSchema which are no longer exported from @liam-hq/db-structure/parser, and runPreprocess.test.ts failing as a consequence (COMMENT_06, with job link and logs). That is exports removed in one package without propagating the change to their consumers. A reviewer also flagged that the agent had replaced an import of SchemaOverride with a locally redeclared duplicate type, 'This should be reverted to import' (REVIEW_01), which the agent then reverted (COMMIT_11). The chronology shows 23 agent commits including self-corrections such as 'restore required type exports' (COMMIT_07) and scope creep into unrelated parser refactoring 'to reduce cognitive complexity' (COMMIT_21, COMMIT_23). No human corrective commit appears.",
+  "proposed_other_pattern": null
+}

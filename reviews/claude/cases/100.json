@@ -1,0 +1,16 @@
+{
+  "case_id": "100",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMIT_01", "TIMELINE_04"],
+  "reasoning_summary": "The PR merged (PR_METADATA records merged_at; TIMELINE_04 records the merge) with a single agent-generated commit (COMMIT_01) and no reviews, CI records, execution artifacts, or later human commits in the packet, so no substantive human correction is observed. PR_DIFF is a documentation-only change across README.md, docs/Installation.md, docs/OpenVPN.md and docs/Providers.md, correcting spellings such as 'Zittal' to 'Zitadel' and 'Digitalocean' to 'DigitalOcean', fixing grammar, and updating the Azure admin reference, which matches the PR title and body.",
+  "proposed_other_pattern": null
+}

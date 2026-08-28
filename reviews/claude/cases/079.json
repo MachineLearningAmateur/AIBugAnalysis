@@ -1,0 +1,16 @@
+{
+  "case_id": "079",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "LLM_INFERRED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMENT_02"],
+  "reasoning_summary": "PR closed unmerged with no human review; the only feedback is an AI-generated review offering style suggestions (COMMENT_02), and the packet has CI and execution UNAVAILABLE, so this rests on the frozen diff. PR_DIFF touches exactly three new files: src/crewai/patches/__init__.py, src/crewai/patches/litellm_patch.py and tests/patches/test_litellm_patch.py. Nothing in the existing CrewAI package imports the patches module or calls apply_patches(), so the monkey patch that is supposed to replace litellm's ollama_pt is never applied at runtime and the IndexError described in ISSUE_01 would still occur for users; the added test exercises the patch function directly and therefore passes regardless. The approach also copies roughly 186 lines reimplementing litellm's internal ollama_pt into this repository, which would silently override the installed dependency's behavior for all Ollama users if it were wired in. No human corrective commit appears.",
+  "proposed_other_pattern": null
+}

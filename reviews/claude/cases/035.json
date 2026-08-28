@@ -1,0 +1,16 @@
+{
+  "case_id": "035",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "CI_01", "CI_06", "CI_07", "COMMIT_09", "TIMELINE_07", "TIMELINE_08"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_08). Checks on the head commit e284fa42 record 'microsoft.testfx (Build Windows Debug)' and 'microsoft.testfx (Build Windows Release)' as failures along with the rolled-up 'microsoft.testfx' check (CI_06, CI_07, CI_01), while the Linux and macOS build legs passed (CI_02 to CI_05), so the failure is specific to this branch's Windows build rather than a general infrastructure outage. The agent-authored change is the throw added to UnitTestDiscoverer.DiscoverTestsInSource plus its unit-test updates (COMMIT_09, PR_DIFF); it introduces a hardcoded, non-localized English message string alongside the Resource-based message used for the single-warning case, which departs from the surrounding convention, but the packet contains no CI logs, so the precise cause of the Windows failure cannot be established and no failure pattern is defensibly assignable. Note that the PR_DIFF also contains files from unrelated merged PRs because the maintainer changed the base ref to rel/4.0 after the checks ran (TIMELINE_07); those files are not attributable to the agent. No human corrective commit to the agent's change appears.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "023",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "vacuous_verification",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMENT_03", "COMMIT_02", "TIMELINE_07"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_07). The requester stated the implementation failed: 'doesnt solve the issue yet' (COMMENT_03), posted minutes after the second agent commit (COMMIT_02) and followed by closure with no further work. PR_METADATA claims under Testing that the agent 'Verified correct placeholder positioning for Arabic text' and 'Verified Arabic text input functionality in preview mode', which are exactly the two behaviors the requester reports as still broken, so the claimed verification did not establish the fix. PR_DIFF shows the change is limited to adding dir=\"auto\" attributes on four container elements and the shared Input component, with no test added and no CI or execution evidence in the packet; the only automated review comment is a nitpick about redundant nested attributes (REVIEW_01). No human corrective commit appears.",
+  "proposed_other_pattern": null
+}

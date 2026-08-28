@@ -1,0 +1,16 @@
+{
+  "case_id": "084",
+  "outcome_classification": "MERGED_AFTER_HUMAN_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "EXECUTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "REVIEW_12", "REVIEW_23", "REVIEW_38", "COMMIT_26", "COMMIT_27", "COMMIT_30", "EXEC_BASE_LOG", "EXEC_AGENT_LOG", "EXEC_LATER_LOG"],
+  "reasoning_summary": "The PR merged (PR_METADATA records merged_at) after substantive human corrective commits by the maintainer: 'adjust comments and simplify code' (COMMIT_26), 'fix unittests' (COMMIT_27), two signer-indices test fixes, and 'fix corner case in block status for root block' (COMMIT_30), preceded by two 'Apply suggestion' commits. Execution evidence confirms the agent state was defective: running the accepted version of TestGetLatestFinalizedBlockHeader fails at base (EXEC_BASE_LOG) and in the agent state (EXEC_AGENT_LOG) and passes only in the later corrected state (EXEC_LATER_LOG). The defect is one of propagation: the refactor of block-status logic into backendBlockBase required updating every caller's error handling and the impacted tests, which the reviewer had to spell out, 'any code that calls getBlockStatus must handle any errors returned as irrecoverable errors. please also update all unit and integration tests that are impacted by these changes' (REVIEW_12), and later, 'looking at CI, there are also test failures in engine/access/rest_api_test.go' (REVIEW_23). The agent produced roughly ten successive commits chasing individual test mocks and error strings before the maintainer finished the work himself.",
+  "proposed_other_pattern": null
+}

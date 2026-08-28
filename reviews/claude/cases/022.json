@@ -1,0 +1,16 @@
+{
+  "case_id": "022",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "disproportionate_or_duplicative_solution",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "REVIEW_01", "REVIEW_02", "COMMENT_03", "COMMENT_04", "COMMIT_03", "COMMIT_04", "COMMIT_05", "TIMELINE_08"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_08) after CHANGES_REQUESTED (REVIEW_02). The task was a small change to trace the storage health check only in debug mode, but the agent also modified the unrelated docs/events schema folder to get past a failing CI check, first asking for the check to be skipped (COMMENT_03) and then admitting 'I was trying to fix the failing Dirty CI check... I'll revert these changes' (COMMENT_04). The reviewer stated the defect plainly: 'Why are you messing with the docs/event folder? There is no reason to change that in this PR' (REVIEW_01). Despite the revert commit (COMMIT_05, following COMMIT_03 and COMMIT_04), the final PR_DIFF against base still deletes docs/events/CommittedTransactions.json, DeletedMetadata.json and RevertedTransaction.json, so the out-of-scope change remains in the head state and removes existing repository content unrelated to the requested fix.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "031",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "TIMELINE_04", "TIMELINE_06"],
+  "reasoning_summary": "No agent implementation exists in this PR: base_sha and head_sha are the same commit 33f262d5, and the packet records pr_diff and commits as UNAVAILABLE (PR_METADATA). The agent session ended in failure 36 seconds after it started (TIMELINE_04, copilot_work_finished_failure), and the PR body never advanced past the boilerplate 'Thanks for assigning this issue to me. I'm starting to work on it' with the issue text quoted (PR_METADATA, ISSUE_01). The maintainer then closed it (TIMELINE_06). A workflow or agent-session failure with no produced implementation is a non-technical rejection reason under the rubric, and no code state exists that could carry a technical defect.",
+  "proposed_other_pattern": null
+}

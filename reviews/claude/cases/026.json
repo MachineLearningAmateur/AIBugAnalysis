@@ -1,0 +1,16 @@
+{
+  "case_id": "026",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "disproportionate_or_duplicative_solution",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "LLM_INFERRED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMIT_03", "COMMIT_04", "COMMIT_05", "COMMIT_06", "TIMELINE_09"],
+  "reasoning_summary": "PR closed unmerged with no human comment (PR_METADATA, TIMELINE_09). For a re-render performance issue the agent added an entire duplicate preview implementation, invoice-preview-isolated.tsx, described in its own words as 'a radical solution that completely bypasses React's rendering system' (PR_METADATA, COMMIT_03), and that added code is where the defects sit: it assigns window.updateInvoicePreview and mutable module-level globals at module scope inside a Next.js 'use client' component, which is evaluated during server rendering where window is undefined; it rebuilds the preview by writing innerHTML strings and setting an iframe src outside React; and it wraps the component in React.memo with a comparator that unconditionally returns true. The component body itself only ever renders PDFLoading, so the agent's stated verification, 'render count remains at 0' (PR_METADATA), would hold even if the preview never displayed a PDF. The scope then drifted further into unrelated PostHog and environment-variable handling to get a deployment to build (COMMIT_04, COMMIT_05, COMMIT_06). No maintainer statement, CI record, or execution artifact is available, so this rests on the frozen diff.",
+  "proposed_other_pattern": null
+}

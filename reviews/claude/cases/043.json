@@ -1,0 +1,16 @@
+{
+  "case_id": "043",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMENT_01", "COMMENT_02", "TIMELINE_02"],
+  "reasoning_summary": "PR closed roughly two minutes after opening (PR_METADATA, TIMELINE_02). The recorded closure reason is a blanket decision about the tool rather than an explanation of a defect: 'slop aaah code' (COMMENT_01) and 'never use cursor agent in this repo again (till they fix it atleast)' (COMMENT_02). The packet has no linked issue, no reviews, no CI and no execution evidence, so nothing establishes an implementation defect. PR_DIFF removes the per-zoom scaling of scrubber.left and scrubber.width from the three zoom handlers; its own rationale is internally inconsistent, with PR_METADATA saying scrubbers 'represent time-based positions' while COMMIT_01 says 'Scrubber positions should remain fixed in pixel coordinates', but the surrounding rendering code is not in the packet, so whether the removal is correct cannot be determined. Rejection alone does not establish technical failure.",
+  "proposed_other_pattern": null
+}

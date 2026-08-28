@@ -1,0 +1,16 @@
+{
+  "case_id": "019",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "vacuous_verification",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "REVIEW_01", "REVIEW_03", "REVIEW_05", "REVIEW_07", "COMMENT_05", "COMMIT_03"],
+  "reasoning_summary": "Asked for a test that validates the status-code forwarding (REVIEW_01), the agent added VersionNegitioationError_WithStatusCode and reported it 'to validate the status code forwarding behavior' (REVIEW_03, COMMIT_03). A maintainer explained the defect explicitly: 'The test VersionNegitioationError_WithStatusCode does not exercise this scenario since the scenario does not exist in practice... at that point we don't have a response with a status code, so there is nothing to forward' (REVIEW_05); another reviewer flagged the test's completely empty catch block as wrong (REVIEW_07). PR_DIFF confirms the test asserts only HttpRequestError.VersionNegotiationError and its own comments concede that status-code forwarding is not validated, while PR_METADATA claims 'Manual verification confirms status codes are properly forwarded' even though the agent's test commands were firewall-blocked. The PR was ultimately auto-closed for 30 days of inactivity (COMMENT_05), and the three production one-line changes were never faulted, so the established defect is confined to the verification the agent supplied.",
+  "proposed_other_pattern": null
+}

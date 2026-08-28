@@ -1,0 +1,16 @@
+{
+  "case_id": "065",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMENT_02"],
+  "reasoning_summary": "PR closed unmerged with the maintainer stating the contribution belongs elsewhere: 'Plz PR to eliza-plugins org repo instead of here plz.' (COMMENT_02, PR_METADATA). Wrong repository is an explicit non-technical rejection reason under the rubric. No human review, CI record, or execution artifact is present, and the only automated comment reports that reviews are disabled for the repository (COMMENT_01), so nothing establishes a defect. PR_DIFF is a mechanical change across eleven test files replacing 'as any' casts on entityId and roomId with placeholder strings cast to a five-segment template literal type, plus one call-signature update in llmHelpers.ts; the placeholder values are not valid UUIDs, but no evidence in the packet shows this caused a failure or influenced the closure.",
+  "proposed_other_pattern": null
+}

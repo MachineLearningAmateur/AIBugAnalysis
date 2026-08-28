@@ -1,0 +1,16 @@
+{
+  "case_id": "029",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMENT_04", "TIMELINE_09"],
+  "reasoning_summary": "PR closed unmerged by its own author about an hour after opening, with no comment or review explaining why (PR_METADATA, TIMELINE_09); the packet has reviews, CI and execution UNAVAILABLE and there is no linked issue. PR_DIFF is a single line changing the Storybook package's vercel.json buildCommand. The only failure signal is CI feedback reporting a Playwright visual regression test, tests/vrt/vrt.test.ts 'top', failing on a screenshot comparison (COMMENT_04); nothing in the frozen evidence connects that browser rendering test to a Vercel build-command change in frontend/internal-packages/storybook, so it cannot be defensibly attributed to the patch. Rejection alone does not establish technical failure, and no non-technical closure reason is recorded either.",
+  "proposed_other_pattern": null
+}

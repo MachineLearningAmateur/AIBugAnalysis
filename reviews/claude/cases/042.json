@@ -1,0 +1,16 @@
+{
+  "case_id": "042",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMENT_02", "CI_06", "COMMIT_01", "TIMELINE_07"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_07). The maintainer reported that the patch does not fix the reported behavior and located the real cause elsewhere in the pipeline: 'It still generates URLs with hyphens rather than the actual file path. You need to trace the origin of where the url is being passed from... You're accessing the url too late in the URL-building process' (COMMENT_02). PR_DIFF confirms the change is confined to a new get_github_path helper and the docpage footer, and it still falls back to the hyphenated set_path when one is supplied, so the underscore-to-hyphen transformation upstream is untouched. PR_METADATA itself records that the agent could not verify the change, 'Unable to test locally: Had issues getting the Reflex development server to run properly', and no test was added. The unit-tests (ubuntu-latest, 3.11) check is also recorded as failing on the head commit (CI_06). The only non-agent commit is a merge of main, which does not constitute a substantive human correction.",
+  "proposed_other_pattern": null
+}

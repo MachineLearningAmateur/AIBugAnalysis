@@ -1,0 +1,16 @@
+{
+  "case_id": "063",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "broke_existing_contract_or_behavior",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMENT_01", "EXEC_BASE_LOG", "EXEC_AGENT_LOG", "EXEC_LATER_LOG", "TIMELINE_09", "TIMELINE_11"],
+  "reasoning_summary": "The agent's patch does fix the reported behavior: an issue-aligned reproduction fails at base with 'invalid regex: unrecognized escape sequence' (EXEC_BASE_LOG) and passes in both the agent state (EXEC_AGENT_LOG) and the later accepted state (EXEC_LATER_LOG). The failure is a regression it introduced elsewhere. The maintainer asked 'Could you please try to fix the regex_escaping_test test?' (COMMENT_01), a named existing test failing on the branch, and PR_DIFF shows two changes that would cause it: str_to_regex is switched from st.borrow().escaped_string to st.borrow().string, changing how every other escape sequence reaches the regex engine including the '\\/' case asserted in regex_escape_tests, and the shared helper fn basic_test_no_rt is deleted from tests/tests.rs while the newly added single_quote_escape_test calls it. The agent's follow-up run then ended in copilot_work_finished_failure (TIMELINE_09) and the PR was closed unmerged three days later (TIMELINE_11). No human corrective commit appears.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "041",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMENT_01", "COMMENT_04", "COMMENT_05", "COMMIT_04", "COMMIT_06"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA). The maintainer twice enumerated repository-specific rules the agent's implementation violated: 'don't create new test files, like you did with MjPhiIssueTest. Instead, put your new test into the existing MjIssueTest.java file. Also, don't put empty lines or comments into method bodies' (COMMENT_01), then 'We demand all CI workflow to pass before code changes may be reviewed. We strictly prohibit blank lines inside method bodies... We strictly prohibit comments inside method and function bodies... We use single nouns for variable names... single verbs for method names... We keep unit tests in file that one-to-one map feature files' (COMMENT_05). Two agent commits were spent solely on these violations (COMMIT_04, COMMIT_06). The agent also reported it could not get a clean build, attributing compilation errors to pre-existing issues (COMMENT_04), while its own test runs were firewall-blocked (PR_METADATA). PR_DIFF shows the functional change is a special case, adding 'and not(starts-with($n, \"j$\"))' to the alias branch of eo:specials in to-phi.xsl and to-salty-phi.xsl, keyed on the Java name prefix rather than on the attribute-name versus reference distinction described in ISSUE_01. No human corrective commit appears.",
+  "proposed_other_pattern": null
+}

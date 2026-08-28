@@ -1,0 +1,16 @@
+{
+  "case_id": "020",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "REVIEW_01", "REVIEW_02", "COMMIT_03", "COMMIT_04", "TIMELINE_05"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_05). An automated reviewer identified a concrete defect in the agent's newly added packages/cli/tests/windows-test-helper.ps1 and explained the mechanism: the script calls Receive-Job into $result and then reads the exit code from $job.ChildJobs[0].Output, which holds stdout/stderr and is unreliable after Receive-Job has consumed it, so test failures can be misreported as successes (REVIEW_01, and REVIEW_02 repeating it against the final head sha). PR_DIFF corroborates the code exactly: the job script block returns $LASTEXITCODE, then '$result = Receive-Job -Job $job' is followed by '$exitCode = $job.ChildJobs[0].Output | Select-Object -Last 1' and '$result' is never used. The defect rests on an incorrect assumption about PowerShell job output semantics and is present in the final state (COMMIT_03, COMMIT_04). No human reviewer commented and no corrective commit appears; CI and execution evidence are UNAVAILABLE.",
+  "proposed_other_pattern": null
+}

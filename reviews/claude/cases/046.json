@@ -1,0 +1,16 @@
+{
+  "case_id": "046",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "REVIEW_15", "COMMENT_04", "COMMENT_05", "COMMENT_09", "COMMIT_01"],
+  "reasoning_summary": "PR closed unmerged at the same moment the maintainer wrote 'the cookie hint is valid, I would not follow the approach here anymore' (COMMENT_09, PR_METADATA). The 'cookie hint' is the defect raised on the thread: the agent's solution writes affiliate and campaign codes to browser cookies (PR_DIFF, COMMIT_01) without integrating them into Shopware's cookie consent tool, so 'you need an integration in the cookie consent tool to make sure its gdpr ready, when you use cookies instead session' (COMMENT_04), and the cookie-first approach also loses tracking where consent is not granted, which the existing session mechanism handled (COMMENT_05). A second reviewer separately flagged that removing session storage in 6.8 needs a feature flag separating old and new handling (REVIEW_15). ISSUE_01 asked only that the codes always be applied; the cookie mechanism was the agent's own design choice, and it conflicts with the repository's established consent handling. No human corrective commit appears; all 15 commits are agent-authored.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "096",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMIT_01", "COMMENT_01", "COMMENT_02", "TIMELINE_03"],
+  "reasoning_summary": "The PR merged (PR_METADATA records merged_at; TIMELINE_03 records the merge) with a single agent-generated commit (COMMIT_01) and no later human commits, so no substantive human correction is observed. The maintainer asked for tests to prove the regression was real and fixed (COMMENT_01) and then merged without them, writing 'It's important we get this in since previous was WIP so I'll merge, would appreciate if you could open a new one for the tests' (COMMENT_02). PR_DIFF swaps the argument order in restriction_service.is_allowed calls in providers/gemini.py so the canonical resolved_name is passed as model_name and the user input as original_name, with explanatory comments added. This classification does not assert the change was proven correct; by the maintainer's own account no test validates it.",
+  "proposed_other_pattern": null
+}

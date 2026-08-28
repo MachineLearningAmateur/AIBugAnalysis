@@ -1,0 +1,16 @@
+{
+  "case_id": "037",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "REVIEW_01", "COMMENT_01", "COMMENT_03", "COMMIT_03", "COMMIT_04", "TIMELINE_23"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_23). The maintainer corrected the premise the patch rests on: 'edits.set actually just adds the edit to the array of edits, which are then applied in workspace.applyEdit, so it was already batching up the edits and sending them all at once', and pointed at the main-thread notebookTextModel as the likely location of the real defect (REVIEW_01). PR_METADATA had claimed the per-cell edit.set calls meant 'only the last cell's metadata update was actually applied', and PR_DIFF implements exactly that batching change plus un-skipping an existing clear-outputs test. In between, the agent added exponential-backoff retry logic for version mismatches (COMMIT_03), which the maintainer rejected outright, 'retries are not going to work. Once the version has a mismatch, the application has to reload' (COMMENT_03), and the agent reverted it (COMMIT_04). The maintainer's earlier request to 'nail down how the version ID is mismatched' (COMMENT_01) was never met. All commits are agent-authored; no human corrective commit appears.",
+  "proposed_other_pattern": null
+}

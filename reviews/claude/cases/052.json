@@ -1,0 +1,16 @@
+{
+  "case_id": "052",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "COMMIT_01", "TIMELINE_04"],
+  "reasoning_summary": "The PR was closed by the maintainer under five minutes after it opened (PR_METADATA, TIMELINE_04) while still titled [WIP], with the body containing only the agent's boilerplate 'Thanks for asking me to work on this. I will get started on it' followed by the original task description. The commit list is available and contains a single commit, 'Initial plan' (COMMIT_01), and the packet records pr_diff, comments, reviews, CI and execution as UNAVAILABLE, so no implementation exists that could carry a technical defect. Abandoning an agent run before any implementation is produced is a non-technical rejection reason under the rubric.",
+  "proposed_other_pattern": null
+}

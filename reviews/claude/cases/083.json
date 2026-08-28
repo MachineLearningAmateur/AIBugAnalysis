@@ -1,0 +1,16 @@
+{
+  "case_id": "083",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMIT_01", "TIMELINE_02"],
+  "reasoning_summary": "The PR was merged about a minute after it opened (PR_METADATA records merged_at, TIMELINE_02 records the close by the maintainer). The branch contains a single agent-authored commit (COMMIT_01) covering all three changes in PR_DIFF: restructuring the authenticate decorator's unauthorized handling, adding TikTok refresh-token handling with a retry, and reaction-count updates. There are no reviews, no CI records, no execution artifacts, and no later human commits in the packet, so no substantive human correction of the agent implementation is observed. This classification asserts only that no correction appears in the frozen evidence, not that the changes were verified correct; note for context that the merged diff introduces '(session as any)' casts and substitutes an empty string for a missing activeOrganizationId, neither of which was reviewed.",
+  "proposed_other_pattern": null
+}

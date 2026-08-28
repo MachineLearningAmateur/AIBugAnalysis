@@ -1,0 +1,16 @@
+{
+  "case_id": "089",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "REVIEW_01", "COMMIT_03"],
+  "reasoning_summary": "The PR merged the same day it opened (PR_METADATA records merged_at) with an approving human review and no requested changes (REVIEW_01). All three commits are agent-authored, the last being 'Improve CSS comment regex fix with GUID-based markers and consistent naming' (COMMIT_03), and the packet contains no later human commits, CI records, or execution artifacts, so no substantive human correction is observed. PR_DIFF changes CssParser's comment handling to protect legitimate double slashes with unique markers before the comment regex runs and restore them afterwards, and adds tests covering protocol-agnostic URLs in -premailer- attributes, url() functions, quoted strings and data URLs, which correspond to the reported problem. This classification does not assert the change was proven correct.",
+  "proposed_other_pattern": null
+}

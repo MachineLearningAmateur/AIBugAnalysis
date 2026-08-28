@@ -1,0 +1,16 @@
+{
+  "case_id": "091",
+  "outcome_classification": "MERGED_AFTER_HUMAN_CORRECTION",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "LOW",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "YES",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "REVIEW_01", "REVIEW_02", "REVIEW_03", "COMMIT_08", "COMMIT_09", "COMMIT_10", "CI_02"],
+  "reasoning_summary": "The PR merged (PR_METADATA records merged_at). An automated review at 13:25 flagged concrete problems in the agent-generated code: 'Remove debug print statements before production deployment' for System.out.println calls in ReportsTransfer.java (REVIEW_01), a catch-all exception handler that could mask issues (REVIEW_02), and an explanatory comment carrying AI attribution plus a missing uniqueness constraint (REVIEW_03). Three GitHub web-UI commits titled 'Update src/main/java/...' (COMMIT_08, COMMIT_09, COMMIT_10) then landed before the 13:37 merge, applying those corrections; notably PR_METADATA had already claimed 'Remove debug logging from production code'. Attribution is limited: every commit on the branch carries the same human author, so the agent/human boundary is inferred from the commit titles and their timing relative to the review rather than from authorship metadata. The recorded checks, validate-jdbc-data-sources and validate-compilation, passed (CI_02).",
+  "proposed_other_pattern": null
+}

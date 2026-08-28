@@ -1,0 +1,16 @@
+{
+  "case_id": "044",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "EXECUTION_VERIFIED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "EXEC_TEST_01", "EXEC_BASE_LOG", "EXEC_AGENT_LOG", "EXEC_LATER_LOG", "COMMENT_01"],
+  "reasoning_summary": "PR closed unmerged; the maintainer wrote 'Thanks @copilot -- went a different way, but your input was helpful' (COMMENT_01). Execution evidence uses a regression test taken from the accepted implementation of the same issue (EXEC_TEST_01): the base state accepts 'UPDATE baz INDEXED BY id SET x = 1' inside a trigger body and fails the test (EXEC_BASE_LOG), the later accepted state passes (EXEC_LATER_LOG), and the agent state still fails (EXEC_AGENT_LOG) with 'expected SET, found INDEXED' instead of 'expected unqualified table name, found INDEXED'. That diagnostic shows the agent's rule never fires for this input: PR_DIFF's validateUnqualifiedTableName only checks for a following DOT, AS, or identifier, so the INDEXED BY and NOT INDEXED forms of SQLite's qualified-table-name grammar are not covered and the statement is only rejected incidentally when the parser later demands SET; the corresponding DELETE path has no such following keyword. The agent's added tests in PR_DIFF cover only the alias and schema-prefix cases its code handles. The change also raises bare fmt.Errorf values without the line:column positions this parser's other errors carry. Note the agent state does reject this particular input, so the established defect is partial coverage rather than complete failure.",
+  "proposed_other_pattern": null
+}

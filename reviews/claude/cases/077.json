@@ -1,0 +1,16 @@
+{
+  "case_id": "077",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "OTHER_TECHNICAL_PATTERN",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "LLM_INFERRED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMIT_02", "TIMELINE_10"],
+  "reasoning_summary": "PR closed unmerged two months after opening, with no comment, review, CI, or execution evidence in the packet (PR_METADATA, TIMELINE_10). Two defects are visible in the frozen diff. First, PR_METADATA states the change 'Added the upstream patch from QEMU project' with a gitlab.com commit link, while the same body records that both the curl and wget fetches of that patch were blocked by firewall rules; the 284-line SPECS/qemu/CVE-2024-8612.patch in PR_DIFF was therefore produced without retrieving the upstream source, which is not a safe way to introduce a security patch and cannot be verified from the packet. Second, the added spec changelog entry is dated 'Wed May 22 2024' for release 8.2.0-17 and sits directly above the existing 'Tue May 13 2025' entry for 8.2.0-16, so the RPM changelog is a year out of date and no longer in descending chronological order. No human corrective commit appears.",
+  "proposed_other_pattern": "Upstream security patch content reproduced without retrieving the source after the fetch was blocked, leaving provenance unverifiable"
+}

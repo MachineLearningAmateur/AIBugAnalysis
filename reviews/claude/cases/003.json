@@ -1,0 +1,16 @@
+{
+  "case_id": "003",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "masked_symptom_instead_of_fixing",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMENT_01", "COMMENT_08", "COMMENT_09", "COMMIT_04", "REVIEW_09", "REVIEW_10"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA). The agent replaced the existing requests.get metadata fetch with a `gh` CLI subprocess call (PR_DIFF). Reviewer mwbayley requested changes after testing and reported that the check does not complete in the enterprise repo, quoting the concrete error 'FileNotFoundError: [Errno 2] No such file or directory: gh' (REVIEW_09), a defect attributable to the agent's implementation choice. The agent's response was to catch FileNotFoundError and return None so the check would 'degrade gracefully' and fall back to master version 0.0.0 (COMMENT_08, COMMIT_04), suppressing the crash rather than correcting the missing-dependency cause. The reviewer explicitly rejected this: 'this is incorrect. FileNotFoundError in this case cannot be handled or ignored. We need to pull the repo successfully or fail the check' (REVIEW_10), and the agent conceded (COMMENT_09). The task origin is recorded in COMMENT_01; no linked issue record is available. All commits are agent-authored and no human corrective commit appears.",
+  "proposed_other_pattern": null
+}

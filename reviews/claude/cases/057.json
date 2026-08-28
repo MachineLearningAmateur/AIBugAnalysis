@@ -1,0 +1,16 @@
+{
+  "case_id": "057",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMENT_01", "COMMENT_03", "TIMELINE_14"],
+  "reasoning_summary": "PR closed unmerged three days after the agent's final commit, with no comment or review explaining why (PR_METADATA, TIMELINE_14). The packet records CI, reviews and execution as UNAVAILABLE, so no check failure, maintainer explanation, or corrective commit exists. The only human messages are prompts to retry after agent sessions stalled, 'looks like your session timed out. Try again.' (COMMENT_01) and 'try one more time' (COMMENT_02), and the last session did complete and produce a change (COMMENT_03). PR_DIFF rewrites GetException in TestHostTraceListener to skip System.Diagnostics frames and hand-build a stack-trace string, which drops parameter signatures and the System.Diagnostics.TraceInternal.Fail frame shown in the issue's expected output, and no test was added; the PR also remained [WIP] with its description never updated past boilerplate. None of that is confirmed by any external evidence, and no non-technical closure reason is recorded either, so no other outcome is defensible.",
+  "proposed_other_pattern": null
+}

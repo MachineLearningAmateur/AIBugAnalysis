@@ -1,0 +1,16 @@
+{
+  "case_id": "014",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "COMMENT_04", "COMMENT_06", "COMMENT_07", "COMMIT_04"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA). The decisive reason recorded on the thread is that the reported duplication was intended behavior, not a bug: 'This is intentional behavior. The dashboard follow's standard ASP.NET Core behavior of listing endpoints it is listening on. Then the dashboard adds an extra link at the end that includes the token' (COMMENT_06). The agent then reverted its own change (COMMENT_07, COMMIT_04), so the final head state contains no functional change. That is a rejection of the requested work rather than evidence of an implementation defect. A reviewer had earlier raised a hedged concern that removing the message would lose output in the tokenless dashboard mode ('seems wrong at first glance... unless something has changed recently?', COMMENT_04), which the agent addressed, but that concern was never confirmed and was superseded by the intentional-behavior determination. The packet lists pr_diff, CI and execution as UNAVAILABLE, so no defect is independently established.",
+  "proposed_other_pattern": null
+}

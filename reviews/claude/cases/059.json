@@ -1,0 +1,16 @@
+{
+  "case_id": "059",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMENT_01", "COMMIT_03", "TIMELINE_05"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_05). The maintainer explained the defect: the reported navigation bar lives in a different repository that the agent could not read, so 'the fact that it proposed a fix is a point against it' (COMMENT_01). PR_DIFF confirms the agent changed the wrong component: every edit is in web/public/styles/admin/main-layout.css, the admin interface stylesheet, adding media queries that hide .side-nav and constrain admin form inputs, none of which touches the public website navbar with the missing Directory link and overflowing search bar shown in ISSUE_01. PR_METADATA also marks 'Test the changes on mobile screen sizes' and 'Verify that both issues... are resolved' as completed, verification the agent could not have performed against code it had no access to. All commits are agent-authored and no human corrective commit appears.",
+  "proposed_other_pattern": null
+}

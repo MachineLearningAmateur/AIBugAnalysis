@@ -1,0 +1,16 @@
+{
+  "case_id": "066",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "COMMIT_01", "TIMELINE_04", "TIMELINE_07"],
+  "reasoning_summary": "The PR was closed 51 seconds after it opened (PR_METADATA, TIMELINE_04), about thirteen minutes before the agent's run finished (TIMELINE_07), so no implementation was ever evaluated. The head commit is the agent's single 'Initial plan' commit (COMMIT_01) and the packet records pr_diff, comments, reviews, CI and execution as UNAVAILABLE, leaving no code state that could carry a technical defect. The PR also targets another agent branch (copilot/fix-250272) rather than main. Abandoning an agent run before it produces reviewable work is a non-technical rejection reason; the change described in PR_METADATA, written after closure, has no corresponding commit in the frozen evidence.",
+  "proposed_other_pattern": null
+}

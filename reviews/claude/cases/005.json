@@ -1,0 +1,16 @@
+{
+  "case_id": "005",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "unverified_trial_and_error",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "UNCLEAR",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMENT_04", "COMMENT_05", "COMMIT_07", "COMMIT_11", "COMMIT_15", "COMMIT_16", "COMMIT_23", "TIMELINE_12"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_12). The maintainer reported the defect was not fixed, quoting the concrete runtime error still present: 'Hydration failed because the server rendered HTML didn't match the client' (COMMENT_04), and closed with 'this still has failing type errors, closing' (COMMENT_05). The commit chronology shows 20+ speculative agent commits repeatedly trying different hydration hypotheses (COMMIT_11 skeleton during SSR, COMMIT_15 replace client-side skeleton with static server-side skeleton, COMMIT_16 add client-side rendering protection, COMMIT_23 Link API changes) including an explicit self-revert stating the prior approach 'doesn't help fix double rendering' (COMMIT_07), without establishing the underlying cause. PR_DIFF shows the change grew to a large refactor of loading, skeleton, slider and app-card components. Two human commits titled only 'fix' appear mid-stream, so whether a substantive human correction occurred cannot be determined from the frozen evidence.",
+  "proposed_other_pattern": null
+}

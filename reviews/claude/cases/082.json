@@ -1,0 +1,16 @@
+{
+  "case_id": "082",
+  "outcome_classification": "MERGED_AFTER_HUMAN_CORRECTION",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMIT_04", "COMMIT_10", "REVIEW_01", "REVIEW_33", "EXEC_BASE_LOG", "EXEC_AGENT_LOG", "EXEC_LATER_LOG"],
+  "reasoning_summary": "The PR merged (PR_METADATA records merged_at). The head commit is human-authored: after nine agent commits, the maintainer harupy pushed 'Fix conftest errors' (COMMIT_10), a substantive change rather than formatting or a merge. PR_METADATA describes the agent's work as changes to .github/policy.rego plus the pre-commit file pattern, yet the merged PR_DIFF also pins actions/checkout to a full SHA and relocates the permissions block into the job in .github/workflows/mlflow-3.yaml and tracing.yaml, which is exactly the collateral required once the agent widened the conftest pattern to '^\\.github/(workflows|actions)/.*\\.ya?ml$' (COMMIT_04) without updating the files that then violated the policy. Execution evidence confirms the core policy fix itself works: an unpinned composite action passes at base (EXEC_BASE_LOG) and is correctly denied in the agent and later states (EXEC_AGENT_LOG, EXEC_LATER_LOG). Reviewer feedback was mostly refactoring and naming requests (REVIEW_01, REVIEW_33) rather than defect explanations, so the attribution of the specific hunks to COMMIT_10 is inferred from the commit title and the diff contents.",
+  "proposed_other_pattern": null
+}

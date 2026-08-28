@@ -1,0 +1,16 @@
+{
+  "case_id": "049",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "ISSUE_01", "PR_DIFF", "COMMENT_01", "COMMENT_02", "COMMENT_03", "COMMENT_04", "COMMIT_04", "TIMELINE_23"],
+  "reasoning_summary": "PR closed unmerged (PR_METADATA, TIMELINE_23). The maintainer stated the diagnosis was wrong and named the actual stage: 'the provided fix not works, the axis labels are gets removed from visible list before comes to drawing. labels are get ignored at the time of interval calculation' (COMMENT_01), contradicting the drawing-position root cause asserted in PR_METADATA. After the agent moved to the interval calculation and again claimed to have found the root cause (COMMENT_02), the maintainer reported 'Still the issue not fixed. can you explore more area understanding the chart source' (COMMENT_03), and the agent claimed a root cause a third time (COMMENT_04, COMMIT_04) before the PR was closed. The final PR_DIFF divides availableSize by Android.Content.Res.Resources.System.DisplayMetrics.Density inside CalculateActualInterval and a newly overridden CalculateVisibleInterval, using the system-wide density rather than the view's, and PR_METADATA still describes the earlier positioning fix rather than what the diff contains. The agent had no way to run on the affected XXHDPI devices, and no human corrective commit appears.",
+  "proposed_other_pattern": null
+}

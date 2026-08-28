@@ -1,0 +1,16 @@
+{
+  "case_id": "076",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "disproportionate_or_duplicative_solution",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "LLM_INFERRED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMIT_01"],
+  "reasoning_summary": "PR closed unmerged a week after opening with no human comment, review, CI, or execution evidence in the packet, so this rests on the frozen diff (PR_METADATA). PR_DIFF adds a new frontend/apps/docs/sentry.client.config.ts that calls Sentry.init with a replay integration while the existing instrumentation-client.ts, which the same diff also edits, already calls Sentry.init for the client, leaving two client-side initializations in the app. It further commits debug scaffolding into the docs application itself: an app/test-sentry page whose buttons deliberately throw, and an app/api/test-sentry-error route that unconditionally throws on GET. The stated root cause in PR_METADATA, that an ASSET_PREFIX problem 'was preventing Next.js from initializing properly, which blocked Sentry from loading', is not supported by anything in the diff, and the assetPrefix change also alters non-production behavior from '' to undefined. No human corrective commit appears.",
+  "proposed_other_pattern": null
+}

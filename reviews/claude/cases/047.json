@@ -1,0 +1,16 @@
+{
+  "case_id": "047",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": ["PR_METADATA", "PR_DIFF", "COMMENT_04", "COMMIT_03"],
+  "reasoning_summary": "PR closed unmerged with no stated reason (PR_METADATA). The only human message on the thread is a hedged question directed at a colleague rather than an explanation of a defect: 'this is not what you expected, right?' (COMMENT_04), and no answer is recorded. The packet has no linked issue and lists CI, reviews and execution as UNAVAILABLE; the one automated review reported 'No issues found' (COMMENT_03). PR_DIFF is a two-line cosmetic change rewording one 400-error string and updating the matching inline snapshot in the e2e test (COMMIT_03), with no behavioral change. The remaining commits are automated 'Merge dev into ...' commits by github-actions, not human corrections. Nothing in the frozen evidence establishes an implementation defect or a specific non-technical closure reason.",
+  "proposed_other_pattern": null
+}
