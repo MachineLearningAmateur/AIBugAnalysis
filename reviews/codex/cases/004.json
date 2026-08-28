@@ -1,0 +1,23 @@
+{
+  "case_id": "004",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_DIFF",
+    "COMMENT_08",
+    "CI_07",
+    "CI_10",
+    "CI_14",
+    "CI_29"
+  ],
+  "reasoning_summary": "On the final agent head, required build, lint, browser-test, and node-test checks failed, and the maintainer explicitly called out the failed CI. The PR nevertheless claimed existing tests passed; it was closed without a passing corrective agent or human commit.",
+  "proposed_other_pattern": null
+}

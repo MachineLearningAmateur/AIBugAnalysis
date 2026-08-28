@@ -1,0 +1,27 @@
+{
+  "case_id": "050",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_01",
+    "COMMENT_02",
+    "CI_26",
+    "CI_31",
+    "CI_32",
+    "CI_44",
+    "CI_45",
+    "CI_66"
+  ],
+  "reasoning_summary": "The cross-language protobuf/API change was not propagated into a buildable repository state: the final Rust diff even imports Arc twice, and the head failed lint, Node ES/CJS compatibility tests, multiple language test matrices, and target builds. Copilot claimed all lint checks passed after formatting, directly contradicted by final lint failures. This also disproves the PR's claims of successful protobuf compilation and no breaking changes.",
+  "proposed_other_pattern": null
+}

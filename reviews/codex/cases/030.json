@@ -1,0 +1,21 @@
+{
+  "case_id": "030",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "REVIEW_01",
+    "TIMELINE_08"
+  ],
+  "reasoning_summary": "The patch assumed that textually moving a future import to the top of a cell made it valid in marimo's generated execution context. Review explained that a future import cannot occur inside a function and that the proposed preprocessing therefore does not work; the added tests only invoke compile_cell and do not exercise the later generated context that triggers the issue. The PR was closed unmerged.",
+  "proposed_other_pattern": null
+}

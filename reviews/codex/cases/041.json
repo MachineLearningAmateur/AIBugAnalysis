@@ -1,0 +1,23 @@
+{
+  "case_id": "041",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_DIFF",
+    "COMMENT_01",
+    "COMMENT_03",
+    "COMMENT_04",
+    "COMMENT_05",
+    "COMMENT_06"
+  ],
+  "reasoning_summary": "The maintainer repeatedly required all CI workflows to pass and specified exact test-placement and style rules. The agent dismissed build failures as pre-existing, repeatedly moved tests among different files, and the frozen final diff still adds a large MjPhiTest block despite the instruction to place the issue test in MjIssueTest and the later claim that tests were moved to XmirTest. The PR closed without review acceptance.",
+  "proposed_other_pattern": null
+}

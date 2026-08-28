@@ -1,0 +1,21 @@
+{
+  "case_id": "013",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NO",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "REVIEW_01",
+    "REVIEW_02",
+    "REVIEW_03",
+    "PR_DIFF"
+  ],
+  "reasoning_summary": "Human review requested unconditional lifecycle-hook registration, security-check ordering, and verification with nested describes. The final agent diff appears to incorporate the requested structural changes, but the packet has no execution, CI, approval, or closure explanation showing whether the final result was technically defective or rejected for another reason.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "028",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "REVIEW_01",
+    "COMMENT_06",
+    "COMMIT_07",
+    "COMMIT_11",
+    "COMMIT_20"
+  ],
+  "reasoning_summary": "The cleanup treated exports reported by knip as safely unused even though workspace consumers required them. A maintainer requested restoration of one import, multiple restoration/fix commits followed, and final CI still failed because detectFormat, parse, and supportedFormatSchema were no longer exported for the CLI. This directly contradicts the claimed pnpm knip and lint verification.",
+  "proposed_other_pattern": null
+}

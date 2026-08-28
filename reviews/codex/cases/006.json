@@ -1,0 +1,21 @@
+{
+  "case_id": "006",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "disproportionate_or_duplicative_solution",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_DIFF",
+    "REVIEW_01",
+    "REVIEW_02",
+    "COMMENT_05"
+  ],
+  "reasoning_summary": "Reviewers found that a type-error task had expanded into a large new cache service and booking-flow rewrite, identified the getCalendarsEvents change as a likely test-failure source, and closed the PR because tests failed and the original issue was not solved. This directly contradicts the PR's testing claim.",
+  "proposed_other_pattern": null
+}

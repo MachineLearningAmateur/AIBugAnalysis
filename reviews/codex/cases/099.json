@@ -1,0 +1,22 @@
+{
+  "case_id": "099",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "COMMIT_01",
+    "COMMIT_02",
+    "COMMENT_04",
+    "REVIEW_01"
+  ],
+  "reasoning_summary": "The date-range interaction logic and same-boundary follow-up were both agent-authored. E2E results were published, the PR was approved, and it merged without any subsequent substantive human-authored correction.",
+  "proposed_other_pattern": null
+}

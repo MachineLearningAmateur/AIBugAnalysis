@@ -1,0 +1,26 @@
+{
+  "case_id": "094",
+  "outcome_classification": "MERGED_AFTER_HUMAN_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "broke_existing_contract_or_behavior",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "COMMIT_01",
+    "REVIEW_01",
+    "REVIEW_02",
+    "REVIEW_03",
+    "COMMIT_04",
+    "COMMIT_05",
+    "COMMIT_06",
+    "COMMIT_12",
+    "PR_METADATA"
+  ],
+  "reasoning_summary": "The initial agent change disabled resize-handle dragging and placed React hooks inside a helper, prompting concrete review corrections. Although the agent addressed some feedback, maintainers subsequently restored ResizeHandles and made additional styling, right-click, default-IDE, and mouse-enter/leave fixes before merge. The accepted UI therefore required substantial human correction of broken behavior and incomplete interaction handling.",
+  "proposed_other_pattern": null
+}

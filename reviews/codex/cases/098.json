@@ -1,0 +1,20 @@
+{
+  "case_id": "098",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMIT_01"
+  ],
+  "reasoning_summary": "The pnpm workspace packages assertion merged in the single Cursor-authored implementation commit. No later corrective commit or substantive human code change appears in the frozen packet.",
+  "proposed_other_pattern": null
+}

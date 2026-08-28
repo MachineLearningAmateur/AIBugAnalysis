@@ -1,0 +1,22 @@
+{
+  "case_id": "033",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "REVIEW_01",
+    "COMMENT_01",
+    "COMMIT_04"
+  ],
+  "reasoning_summary": "The patch removed a deliberate invariant assertion and treated a null export lookup as legitimate. The maintainer explicitly rejected that premise, explaining that the null result exposed a real ExportInfoMap search bug and that silently returning only hid it. Although the agent said it reverted the approach, the final diff and final commit still contain the assertion-removal implementation while the PR claims the crash was fixed and fully tested.",
+  "proposed_other_pattern": null
+}

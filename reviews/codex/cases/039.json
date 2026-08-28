@@ -1,0 +1,21 @@
+{
+  "case_id": "039",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "masked_symptom_instead_of_fixing",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_01"
+  ],
+  "reasoning_summary": "The patch adds a heuristic that hides sticky scroll whenever less than 25% of the viewport lies above the detected command. That suppresses the visible symptom after clear without explaining why stale command content is detected. The maintainer explicitly stated that it does not fix the root cause, and no committed automated test supports the PR's claimed scenario validation.",
+  "proposed_other_pattern": null
+}

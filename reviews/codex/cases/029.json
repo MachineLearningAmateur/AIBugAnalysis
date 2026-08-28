@@ -1,0 +1,22 @@
+{
+  "case_id": "029",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NO",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_02",
+    "COMMENT_04",
+    "TIMELINE_09"
+  ],
+  "reasoning_summary": "The relevant Vercel evidence shows the Storybook deployment ready after the build-command change. A separate application visual-regression test failed by a very small screenshot difference, but the packet does not tie that failure to this Storybook configuration edit. The PR was closed unmerged without a human explanation, so neither technical failure nor a nontechnical rejection is established.",
+  "proposed_other_pattern": null
+}

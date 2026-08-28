@@ -1,0 +1,20 @@
+{
+  "case_id": "047",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_04"
+  ],
+  "reasoning_summary": "The patch only rewords an existing validation error and updates its snapshot. A reviewer questioned whether this was the requested result, but the packet contains no original issue, response, or concrete explanation of the intended message. The PR closed unmerged, so the available evidence is insufficient to establish either a technical defect or a specific nontechnical reason.",
+  "proposed_other_pattern": null
+}

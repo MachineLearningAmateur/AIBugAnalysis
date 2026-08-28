@@ -1,0 +1,20 @@
+{
+  "case_id": "077",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMIT_02"
+  ],
+  "reasoning_summary": "The PR adds an identified upstream QEMU security patch and package-release bump, but closed without an issue snapshot, review, CI, execution result, or stated reason. The frozen evidence does not show whether the backport was unsuitable, superseded, or rejected for another cause.",
+  "proposed_other_pattern": null
+}

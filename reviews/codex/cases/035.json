@@ -1,0 +1,25 @@
+{
+  "case_id": "035",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "wrong_baseline_or_branch",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "TIMELINE_07",
+    "CI_01",
+    "CI_06",
+    "CI_07",
+    "COMMIT_01",
+    "COMMIT_06"
+  ],
+  "reasoning_summary": "The PR's base was changed to rel/4.0 after the agent finished, exposing that the work had been prepared against the wrong baseline. The resulting final diff includes numerous unrelated main-branch changes and commits predating the agent's plan, far beyond the two-file discovery-warning task. Final aggregate and both Windows CI jobs failed, and the PR closed unmerged.",
+  "proposed_other_pattern": null
+}

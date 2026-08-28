@@ -1,0 +1,21 @@
+{
+  "case_id": "025",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_01",
+    "TIMELINE_03"
+  ],
+  "reasoning_summary": "The patch addressed an index bound and added a synthetic case, but the maintainer immediately stated that this was not the right fix and closed the PR. The packet contains no issue-aligned execution evidence establishing that the proposed case reproduced the reported migration/data failure, despite the PR claiming the upgrade problem was resolved.",
+  "proposed_other_pattern": null
+}

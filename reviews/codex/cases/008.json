@@ -1,0 +1,21 @@
+{
+  "case_id": "008",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "wrong_baseline_or_branch",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_DIFF",
+    "COMMENT_01",
+    "COMMENT_03"
+  ],
+  "reasoning_summary": "The issue called for updating generated mocks on v0.38.x-celestia, but the PR contains a roughly 600k-character diff spanning broad unrelated repository and feature-history changes. The maintainer twice instructed the agent to recreate and redo the work from the current v0.38.x-celestia base, contradicting the claimed focused cosmetic fix.",
+  "proposed_other_pattern": null
+}

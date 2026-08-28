@@ -1,0 +1,25 @@
+{
+  "case_id": "038",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_DIFF",
+    "COMMENT_01",
+    "COMMENT_05",
+    "COMMENT_07",
+    "COMMENT_09",
+    "COMMENT_11",
+    "COMMIT_10",
+    "COMMIT_11"
+  ],
+  "reasoning_summary": "The agent first committed a syntactically invalid test, then repeatedly placed Node realpath access across forbidden layers or used a prohibited dynamic import. The maintainer explicitly said successive approaches violated layering and that one revision broke the feature. Two final human commits were required to get the implementation working and make the tests thorough, directly establishing substantive correction of the agent state.",
+  "proposed_other_pattern": null
+}

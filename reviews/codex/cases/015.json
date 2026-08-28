@@ -1,0 +1,21 @@
+{
+  "case_id": "015",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_DIFF",
+    "REVIEW_12",
+    "REVIEW_13",
+    "COMMENT_01"
+  ],
+  "reasoning_summary": "Maintainer review explained that EventStream.CopyTo should remain active until session.Stop and that an early target exit signals a runtime, environment, or existing tracee-test problem rather than the claimed wakeup/Stop ordering race. The changes-requested review recommended re-enabling without this body rewrite, and the PR was closed because a different fix was needed.",
+  "proposed_other_pattern": null
+}

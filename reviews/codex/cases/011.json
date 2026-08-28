@@ -1,0 +1,18 @@
+{
+  "case_id": "011",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "COMMENT_03"
+  ],
+  "reasoning_summary": "The recorded closure explanation says this PR was closed in favor of PR #1829, which contained the same core changes with improved organization and passing checks. That is a supersession decision and does not itself establish a technical defect in this PR.",
+  "proposed_other_pattern": null
+}

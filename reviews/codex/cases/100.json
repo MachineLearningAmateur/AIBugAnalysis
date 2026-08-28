@@ -1,0 +1,21 @@
+{
+  "case_id": "100",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMIT_01",
+    "COMMENT_01"
+  ],
+  "reasoning_summary": "The installation and provider documentation corrections merged in the sole recorded commit. CI coverage reporting was successful, and no later human-authored corrective change is present in the packet.",
+  "proposed_other_pattern": null
+}

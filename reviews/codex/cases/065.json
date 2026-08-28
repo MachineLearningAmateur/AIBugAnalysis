@@ -1,0 +1,20 @@
+{
+  "case_id": "065",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_02"
+  ],
+  "reasoning_summary": "The maintainer directed the Quickswap changes to the separate eliza-plugins organization repository. Wrong-repository scope is a nontechnical rejection reason; the PR's claim to resolve all compiler errors in this repository is consequently overstated, but no in-scope implementation defect is established.",
+  "proposed_other_pattern": null
+}

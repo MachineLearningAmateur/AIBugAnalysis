@@ -1,0 +1,21 @@
+{
+  "case_id": "080",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMIT_02"
+  ],
+  "reasoning_summary": "The patch introduces a movement threshold and a unit test for the reported Android touch-interception problem, but the PR closed without review, CI, device execution, or an explanation. The packet therefore cannot establish whether the threshold failed in practice or whether the unmerged outcome was nontechnical.",
+  "proposed_other_pattern": null
+}

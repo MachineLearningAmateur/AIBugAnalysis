@@ -1,0 +1,21 @@
+{
+  "case_id": "023",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_03",
+    "TIMELINE_07"
+  ],
+  "reasoning_summary": "The PR claimed the added dir=auto attributes fixed both Arabic placeholder positioning and Arabic input in preview mode, but the maintainer explicitly reported that it did not solve the issue and then closed the unmerged PR. No issue-aligned execution evidence is present to support the PR's stated verification.",
+  "proposed_other_pattern": null
+}

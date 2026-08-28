@@ -1,0 +1,20 @@
+{
+  "case_id": "058",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_DIFF",
+    "COMMENT_01"
+  ],
+  "reasoning_summary": "The one-line delimiter change matches the issue's reported successful comma configuration. The only human explanation is that this was a test PR, and no technical objection or failing verification is present, making the unmerged closure procedural rather than evidence of a defective fix.",
+  "proposed_other_pattern": null
+}

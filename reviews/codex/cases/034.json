@@ -1,0 +1,25 @@
+{
+  "case_id": "034",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "BOTH",
+  "verification_level": "LLM_INFERRED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NO",
+  "human_correction": "YES",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_01",
+    "COMMENT_03",
+    "COMMENT_05",
+    "COMMENT_07",
+    "COMMENT_09"
+  ],
+  "reasoning_summary": "The reported truncation concerned primary application navigation and was said to reproduce throughout the app, while the final patch only scales dimensions in three NewArch example pages. The human repeatedly redirected scope and minimality and identified ControlItem and ComponentListPage as the relevant navigation layout, neither of which appears in the final diff. The committed documentation also instructs use of a hook that the final commit removed, and no claimed snapshot test is present.",
+  "proposed_other_pattern": null
+}

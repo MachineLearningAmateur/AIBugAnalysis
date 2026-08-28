@@ -1,0 +1,20 @@
+{
+  "case_id": "075",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMIT_01"
+  ],
+  "reasoning_summary": "The two-stage regex change includes focused tests and closed unmerged, but the packet provides no issue snapshot, review, CI, execution evidence, or closure explanation. The visible implementation does not by itself establish a concrete failure or a specific nontechnical rejection reason.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "022",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_DIFF",
+    "REVIEW_01",
+    "REVIEW_02",
+    "COMMENT_03",
+    "COMMENT_04"
+  ],
+  "reasoning_summary": "The trace-filter task's final diff deletes multiple unrelated committed event-schema files. Review explicitly rejected changes under docs/events, and the agent acknowledged those changes were an attempt to make the Dirty CI check pass rather than part of the requested fix, despite later claiming to have reverted them.",
+  "proposed_other_pattern": null
+}

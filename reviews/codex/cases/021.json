@@ -1,0 +1,24 @@
+{
+  "case_id": "021",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_DIFF",
+    "REVIEW_01",
+    "REVIEW_11",
+    "REVIEW_13",
+    "REVIEW_23",
+    "COMMENT_04"
+  ],
+  "reasoning_summary": "The bulk migration did not consistently move ESP8266-specific options, add missing default boards, or preserve required spacing across all affected configurations; the diff also rewrites unrelated YAML despite the issue's explicit minimal-change constraint. The maintainer requested a repository-wide recheck and then closed the PR because Copilot went off track.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "037",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "YES",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "REVIEW_01",
+    "COMMENT_01",
+    "COMMENT_02",
+    "COMMENT_03",
+    "COMMENT_04"
+  ],
+  "reasoning_summary": "The proposed batching fix was based on the false belief that repeated WorkspaceEdit.set calls overwrite earlier edits; the maintainer explained that they already append and are applied together. The agent then added retries, which the maintainer said cannot repair a persistent version mismatch, reverted them, and returned to the original invalid batching explanation instead of tracing the divergent main-thread and extension-host version IDs.",
+  "proposed_other_pattern": null
+}

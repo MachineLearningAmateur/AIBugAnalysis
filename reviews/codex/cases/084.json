@@ -1,0 +1,27 @@
+{
+  "case_id": "084",
+  "outcome_classification": "MERGED_AFTER_HUMAN_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "REVIEW_12",
+    "REVIEW_23",
+    "EXEC_AGENT_LOG",
+    "COMMIT_26",
+    "COMMIT_27",
+    "COMMIT_28",
+    "COMMIT_29",
+    "COMMIT_30",
+    "EXEC_LATER_LOG"
+  ],
+  "reasoning_summary": "The agent repeatedly claimed local tests passed, yet review found omitted unit and integration updates and the focused agent state still failed an affected backend test. Before merge, the maintainer made substantive commits fixing unit tests, integration-test flakiness, signer-index tests, and a root-block status corner case; the later state then passed.",
+  "proposed_other_pattern": null
+}

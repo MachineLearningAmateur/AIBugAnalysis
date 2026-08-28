@@ -1,0 +1,19 @@
+{
+  "case_id": "010",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "UNCLEAR",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF"
+  ],
+  "reasoning_summary": "The PR was closed without merging, but the frozen packet contains no review explanation, CI result, execution evidence, later diff, or stated closure reason. The small null guard is not enough by itself to establish either technical failure or a nontechnical rejection.",
+  "proposed_other_pattern": null
+}

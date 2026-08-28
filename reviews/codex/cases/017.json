@@ -1,0 +1,20 @@
+{
+  "case_id": "017",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "LLM_INFERRED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_DIFF",
+    "COMMENT_02",
+    "COMMENT_05"
+  ],
+  "reasoning_summary": "The purported Android/Tizen override expands $(ProcessMauiFontsDependsOnTargets) into itself and appends two targets, so it retains rather than removes the existing ResizetizeCollectItems dependency. The added tests inspect target-file text instead of reproducing a clean first build, while the maintainer closed the PR as not looking right after the agent claimed comprehensive validation.",
+  "proposed_other_pattern": null
+}

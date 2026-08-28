@@ -1,0 +1,21 @@
+{
+  "case_id": "059",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_01"
+  ],
+  "reasoning_summary": "The maintainer explicitly explained that the requested website was in a different repository and counted the agent's local CSS proposal against it. Wrong-repository scope is a nontechnical rejection reason; although the PR overstated that the intended website was tested and fixed, the packet does not establish a defect in an in-scope implementation.",
+  "proposed_other_pattern": null
+}

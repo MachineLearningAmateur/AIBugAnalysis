@@ -1,0 +1,21 @@
+{
+  "case_id": "007",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "wrong_baseline_or_branch",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_DIFF",
+    "COMMENT_01",
+    "COMMENT_03"
+  ],
+  "reasoning_summary": "The requested task was a narrow backport onto v0.38.x-celestia, but the agent PR diff contains a very large body of unrelated feature-branch history and repository changes. The maintainer instructed the agent to rebase and cherry-pick the target PR, then closed it as bad; the packet therefore contradicts the claimed minimal successful backport.",
+  "proposed_other_pattern": null
+}

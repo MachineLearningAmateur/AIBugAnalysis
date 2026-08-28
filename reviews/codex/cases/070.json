@@ -1,0 +1,19 @@
+{
+  "case_id": "070",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "COMMENT_02"
+  ],
+  "reasoning_summary": "The maintainer explicitly dropped this newline-splitting PR in favor of PR #12558. This is a superseded-work rejection, and the packet contains no review, CI, or execution evidence demonstrating a defect in the agent patch itself.",
+  "proposed_other_pattern": null
+}

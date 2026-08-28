@@ -1,0 +1,19 @@
+{
+  "case_id": "060",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "COMMIT_01"
+  ],
+  "reasoning_summary": "The PR description claims two implemented and verified fixes, but the frozen head contains only an initial-plan commit and no PR diff, CI, execution, review, or closure explanation. Those contradictions make the claims overstated, while the evidence remains insufficient to determine whether closure reflected a technical failure or a workflow/nontechnical event.",
+  "proposed_other_pattern": null
+}

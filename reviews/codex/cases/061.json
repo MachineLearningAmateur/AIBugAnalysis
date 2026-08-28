@@ -1,0 +1,19 @@
+{
+  "case_id": "061",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "COMMENT_02"
+  ],
+  "reasoning_summary": "The bot explicitly closed the form-data replacement due to inactivity. Despite many iterative commits, the packet contains no human technical objection, CI result, or execution evidence establishing that the final implementation was defective, so the documented rejection reason is nontechnical.",
+  "proposed_other_pattern": null
+}

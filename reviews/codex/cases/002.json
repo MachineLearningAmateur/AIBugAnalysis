@@ -1,0 +1,23 @@
+{
+  "case_id": "002",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "unverified_trial_and_error",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "COMMENT_03",
+    "COMMENT_04",
+    "COMMENT_05",
+    "COMMIT_03",
+    "COMMIT_04",
+    "COMMIT_05"
+  ],
+  "reasoning_summary": "The maintainer repeatedly reported failing tests, ultimately naming the issue-specific on_user_delete trigger test as still failing. The intervening agent commits repeatedly changed imports and test setup without reaching a passing result before the PR was closed.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "052",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "COMMIT_01"
+  ],
+  "reasoning_summary": "The WIP PR contains only an initial-plan commit and no implementation diff, review, CI result, or stated closure reason. The packet therefore does not establish a concrete technical defect or a specific nontechnical reason for rejection.",
+  "proposed_other_pattern": null
+}

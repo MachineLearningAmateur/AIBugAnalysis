@@ -1,0 +1,24 @@
+{
+  "case_id": "087",
+  "outcome_classification": "MERGED_AFTER_HUMAN_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "REVIEW_02",
+    "COMMIT_03",
+    "COMMIT_04",
+    "COMMIT_05",
+    "REVIEW_14",
+    "PR_METADATA"
+  ],
+  "reasoning_summary": "The agent produced the buffer fix and added tests after review, but the maintainer then moved the test into the repository's Utilities location and added a WindowsFact attribute so the Windows-only test would not run on unsupported platforms. Those human-authored test-structure and platform-gating corrections preceded approval and merge.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "048",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "unverified_trial_and_error",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_DIFF",
+    "COMMENT_01",
+    "REVIEW_01",
+    "COMMIT_01",
+    "COMMIT_02",
+    "COMMIT_04",
+    "COMMIT_05",
+    "COMMIT_06"
+  ],
+  "reasoning_summary": "The CJS migration went through repeated build, content-decoding, exports, import.meta, and compatibility changes while the first commit explicitly acknowledged an unresolved TypeScript error. The backend deployment remained failed, and review found an invalid entry glob before a final corrective attempt. No successful package build or CJS consumer verification is present before the PR closed.",
+  "proposed_other_pattern": null
+}

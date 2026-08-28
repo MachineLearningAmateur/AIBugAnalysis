@@ -1,0 +1,26 @@
+{
+  "case_id": "049",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "unverified_trial_and_error",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_METADATA",
+    "COMMENT_01",
+    "COMMENT_02",
+    "COMMENT_03",
+    "COMMENT_04",
+    "COMMIT_02",
+    "COMMIT_03",
+    "COMMIT_04"
+  ],
+  "reasoning_summary": "The first patch changed draw positioning even though labels had already been removed before drawing. After the maintainer identified interval calculation, a second claimed root-cause fix was also reported not to work. The agent then made a third density-normalization attempt without device or automated reproduction evidence, while the PR description continued to claim validation across densities. The PR closed without confirmation that the final attempt fixed the issue.",
+  "proposed_other_pattern": null
+}

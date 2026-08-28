@@ -1,0 +1,22 @@
+{
+  "case_id": "082",
+  "outcome_classification": "MERGED_AFTER_HUMAN_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "EXEC_AGENT_LOG",
+    "COMMIT_09",
+    "COMMIT_10",
+    "PR_METADATA"
+  ],
+  "reasoning_summary": "The agent implementation correctly made the policy reject an unpinned composite action, but its final agent commit was followed by maintainer-authored COMMIT_10 fixing conftest errors, including additional affected workflow files, before merge. The policy change therefore needed substantive propagation and correction beyond the agent state.",
+  "proposed_other_pattern": null
+}

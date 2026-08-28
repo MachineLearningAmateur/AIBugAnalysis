@@ -1,0 +1,21 @@
+{
+  "case_id": "042",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_02",
+    "TIMELINE_07"
+  ],
+  "reasoning_summary": "The patch derived a second path from the already selected page component, but the maintainer verified that links still contained hyphens and explained that the original file path had already been lost earlier in the URL-building flow. The PR itself acknowledged that end-to-end link testing was not performed, yet claimed the broken links were fixed; it closed unmerged without a follow-up implementation.",
+  "proposed_other_pattern": null
+}

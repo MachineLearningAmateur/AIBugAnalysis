@@ -1,0 +1,25 @@
+{
+  "case_id": "091",
+  "outcome_classification": "MERGED_AFTER_HUMAN_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "COMMIT_05",
+    "REVIEW_01",
+    "REVIEW_02",
+    "REVIEW_03",
+    "COMMIT_08",
+    "COMMIT_09",
+    "COMMIT_10"
+  ],
+  "reasoning_summary": "The Claude-attributed DTO boolean fix was followed by review findings about production debug output, swallowed query exceptions, and one-to-one mapping constraints. The maintainer then authored three substantive follow-up commits applying those corrections before merge, so the accepted state was not the agent contribution alone.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,21 @@
+{
+  "case_id": "055",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_01"
+  ],
+  "reasoning_summary": "The maintainer closed the PR with the explicit reason that the reported behavior was not an issue. No review or execution evidence identifies a defect in the sorting change or its added regression test, so the closure does not establish a technical failure in the implementation.",
+  "proposed_other_pattern": null
+}

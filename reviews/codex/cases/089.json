@@ -1,0 +1,21 @@
+{
+  "case_id": "089",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "REVIEW_01",
+    "COMMIT_03"
+  ],
+  "reasoning_summary": "The CSS double-slash preservation change, expanded tests, and marker refinement were all agent-authored and the final result was approved and merged. The packet shows no later human-authored corrective code.",
+  "proposed_other_pattern": null
+}

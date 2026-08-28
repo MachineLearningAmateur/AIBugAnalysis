@@ -1,0 +1,24 @@
+{
+  "case_id": "045",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_METADATA",
+    "COMMENT_02",
+    "COMMENT_03",
+    "COMMIT_05",
+    "COMMIT_07",
+    "COMMIT_08"
+  ],
+  "reasoning_summary": "The maintainer ran the issue test and reported that the proposed filtering change did not fix it. Copilot confirmed that the test still failed and that lookup was not finding the extension method at all, so the root cause was deeper than its filtering and later parameter-count attempts. This contradicts earlier commits and the PR description claiming a complete, verified fix.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "044",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "EXECUTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_DIFF",
+    "COMMENT_01",
+    "EXEC_AGENT_LOG",
+    "EXEC_LATER_LOG",
+    "EXEC_TEST_01"
+  ],
+  "reasoning_summary": "The agent duplicated large DELETE and UPDATE parsers to reject aliases and schema prefixes but did not implement the full trigger-only unqualified-table grammar. An issue-derived regression for UPDATE ... INDEXED BY fails on the agent state with the wrong generic SET diagnostic and passes on the later accepted implementation. The maintainer confirmed a different approach was used.",
+  "proposed_other_pattern": null
+}

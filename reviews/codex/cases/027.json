@@ -1,0 +1,20 @@
+{
+  "case_id": "027",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_04"
+  ],
+  "reasoning_summary": "The claimed root cause was missing handle IDs, yet the final code explicitly removes those IDs and spreads all remaining React Flow edge props onto the SVG edge instead. Issue-adjacent E2E and visual-regression checks then failed, including the relationship cardinality marker assertion, contradicting the claim that relation rendering was verified in all modes.",
+  "proposed_other_pattern": null
+}

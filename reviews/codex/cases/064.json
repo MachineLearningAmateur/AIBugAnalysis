@@ -1,0 +1,19 @@
+{
+  "case_id": "064",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "COMMENT_03"
+  ],
+  "reasoning_summary": "The maintainer explicitly closed this role-formatting PR because the work was completed in PR #2169. That is a duplicate or superseded-work rejection, and the packet contains no independent evidence that this implementation was technically defective.",
+  "proposed_other_pattern": null
+}

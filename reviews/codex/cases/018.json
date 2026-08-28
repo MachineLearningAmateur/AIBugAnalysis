@@ -1,0 +1,20 @@
+{
+  "case_id": "018",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "vacuous_verification",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "REPAIR_PROCESS",
+  "verification_level": "LLM_INFERRED",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_DIFF",
+    "COMMENT_02"
+  ],
+  "reasoning_summary": "The added test does not create the reported near-simultaneous completion/cancellation race: it sends data, waits another fixed 50 ms, and only then cancels, so successful receive is expected. It therefore cannot substantiate the claimed CLR-crash fix, and the maintainer also reported that the submitted code initially did not build.",
+  "proposed_other_pattern": null
+}

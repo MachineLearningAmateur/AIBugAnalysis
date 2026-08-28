@@ -1,0 +1,23 @@
+{
+  "case_id": "096",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_01",
+    "COMMENT_02",
+    "REVIEW_04",
+    "COMMIT_01"
+  ],
+  "reasoning_summary": "The parameter-order correction was reviewed as directly resolving the regression and merged without a later code correction. The maintainer explicitly accepted it urgently while requesting a separate follow-up PR for missing unit and integration tests, so the PR's checked testing claims were stronger than the recorded automated coverage.",
+  "proposed_other_pattern": null
+}

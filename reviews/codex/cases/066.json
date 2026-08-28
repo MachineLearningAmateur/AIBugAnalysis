@@ -1,0 +1,19 @@
+{
+  "case_id": "066",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "COMMIT_01"
+  ],
+  "reasoning_summary": "The PR describes a complete title-formatting implementation and tests, but the frozen head contains only an initial-plan commit and no diff, review, CI, execution, issue snapshot, or stated closure reason. The completion claims are overstated, while the cause of rejection cannot be classified from the available evidence.",
+  "proposed_other_pattern": null
+}

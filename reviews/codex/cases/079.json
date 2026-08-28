@@ -1,0 +1,21 @@
+{
+  "case_id": "079",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_02"
+  ],
+  "reasoning_summary": "The PR implements and tests a CrewAI monkey patch for a LiteLLM bounds error, and the available automated review offers only maintainability suggestions. It closed with no human verdict, CI result, execution evidence, or closure explanation, so there is insufficient evidence of either a concrete technical defect or a nontechnical rejection reason.",
+  "proposed_other_pattern": null
+}

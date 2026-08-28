@@ -1,0 +1,21 @@
+{
+  "case_id": "073",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMIT_02",
+    "COMMIT_03"
+  ],
+  "reasoning_summary": "The language-fallback implementation closed unmerged without an issue snapshot, human review, CI result, execution evidence, or closure reason. Deployment of an unrelated landing project does not validate Chinese or Vietnamese transcription, so the packet cannot distinguish a defective fix from a nontechnical closure.",
+  "proposed_other_pattern": null
+}

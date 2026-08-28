@@ -1,0 +1,21 @@
+{
+  "case_id": "014",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "broke_existing_contract_or_behavior",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "COMMENT_04",
+    "COMMENT_06",
+    "COMMENT_07",
+    "COMMIT_04"
+  ],
+  "reasoning_summary": "Reviewers explained that removing the endpoint log would lose required output for tokenless dashboards and that listing the listening endpoint plus a tokenized login link is intentional ASP.NET Core behavior. The agent acknowledged this and fully reverted its changes, contradicting the PR's premise that the first message was erroneous duplication.",
+  "proposed_other_pattern": null
+}

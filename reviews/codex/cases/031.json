@@ -1,0 +1,21 @@
+{
+  "case_id": "031",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "TIMELINE_04",
+    "TIMELINE_06",
+    "TIMELINE_07"
+  ],
+  "reasoning_summary": "The coding-agent workflow explicitly finished with failure before producing a commit or PR diff. The PR remained at the base SHA, was closed, and its head was force-pushed to that same base state. Successful checks therefore validate the unchanged repository state, not an agent implementation; this is a workflow/session failure rather than evidence of a defective patch.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,21 @@
+{
+  "case_id": "016",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "REVIEW_16",
+    "COMMENT_20",
+    "COMMENT_23",
+    "COMMENT_25"
+  ],
+  "reasoning_summary": "Maintainer review showed that bgen cannot generate valid trampoline code for the proposed nullable out NSError without an out-of-scope generator change. Required package-build and API-change jobs continued to fail, including on the final agent commit, contradicting the PR's claim that the delegate fix and tests were complete.",
+  "proposed_other_pattern": null
+}

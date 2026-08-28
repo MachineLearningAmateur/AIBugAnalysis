@@ -1,0 +1,21 @@
+{
+  "case_id": "083",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NO",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMIT_01",
+    "COMMENT_01"
+  ],
+  "reasoning_summary": "The authentication, TikTok refresh, and reaction-update changes merged as a single Cursor-authored commit with no subsequent corrective code commit. Both Vercel previews failed, so the broad verification state is unclear, but the frozen history shows no observed human correction before merge.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "005",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "unverified_trial_and_error",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "UNCLEAR",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "COMMENT_04",
+    "COMMENT_05",
+    "COMMIT_03",
+    "COMMIT_04",
+    "COMMIT_07",
+    "COMMIT_11",
+    "COMMIT_16",
+    "COMMIT_19"
+  ],
+  "reasoning_summary": "After numerous speculative hydration changes, including client-only rendering variants and a revert, the maintainer reported that hydration errors remained and were still rendered on the client. The maintainer then closed the PR because type errors also still failed, contradicting the PR's claims that both classes of error were fixed.",
+  "proposed_other_pattern": null
+}

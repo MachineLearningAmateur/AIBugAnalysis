@@ -1,0 +1,22 @@
+{
+  "case_id": "040",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_DIFF",
+    "COMMENT_01",
+    "COMMENT_02",
+    "TIMELINE_10"
+  ],
+  "reasoning_summary": "The final diff removes the Agenda section and both desktop and mobile navigation links exactly as requested, and the preview deployment succeeded. The maintainer called the result great and then asked about a separate localStorage/read-state bug. The PR was closed unmerged, but the frozen evidence gives no technical rejection of the submitted change.",
+  "proposed_other_pattern": null
+}

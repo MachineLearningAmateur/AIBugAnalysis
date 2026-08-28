@@ -1,0 +1,19 @@
+{
+  "case_id": "001",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "broke_existing_contract_or_behavior",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_DIFF",
+    "COMMENT_05"
+  ],
+  "reasoning_summary": "The final agent diff adds a public abstract member to ServiceBusRetryPolicy, and the maintainer explicitly closed the experiment because the implementation introduced a breaking change. No merged human correction is present in the packet.",
+  "proposed_other_pattern": null
+}

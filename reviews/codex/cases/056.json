@@ -1,0 +1,24 @@
+{
+  "case_id": "056",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "unverified_trial_and_error",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "COMMIT_03",
+    "COMMENT_02",
+    "CI_03",
+    "CI_07",
+    "CI_10",
+    "CI_11"
+  ],
+  "reasoning_summary": "The WIP stopped at a commit labeled changes before an error, with its own implementation, test, and validation checklist still incomplete. The final head failed the demo build, prerender, aggregate test result, and Firebase checks. This is a partially attempted repair left in a failing, unvalidated state rather than a completed fix.",
+  "proposed_other_pattern": null
+}

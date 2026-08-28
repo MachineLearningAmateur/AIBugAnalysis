@@ -1,0 +1,21 @@
+{
+  "case_id": "012",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "EXECUTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "UNCLEAR",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_DIFF",
+    "EXEC_TEST_01",
+    "EXEC_AGENT_LOG",
+    "EXEC_LATER_LOG"
+  ],
+  "reasoning_summary": "The patch is based on the false statement that an empty Python list is truthy and leaves context=[] on the fallback path that aggregates prior task output. The issue-aligned regression test fails on the agent state because it receives 'test raw output' instead of an empty context, while the later state passes the same test.",
+  "proposed_other_pattern": null
+}

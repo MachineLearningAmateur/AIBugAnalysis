@@ -1,0 +1,21 @@
+{
+  "case_id": "051",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "EXECUTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "EXEC_TEST_01",
+    "EXEC_AGENT_LOG",
+    "EXEC_LATER_LOG"
+  ],
+  "reasoning_summary": "The agent normalized leading ./ only incompletely: the issue-derived regression still found ./packages/excluded in raw exclusions and failed on the agent state. The same focused test passed in the later corrected state. This directly contradicts the PR's claim that leading-dot workspace globs were normalized and the existing suite passed.",
+  "proposed_other_pattern": null
+}

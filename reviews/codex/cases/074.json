@@ -1,0 +1,23 @@
+{
+  "case_id": "074",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_METADATA",
+    "COMMIT_02",
+    "REVIEW_01",
+    "REVIEW_03",
+    "COMMIT_03"
+  ],
+  "reasoning_summary": "The initial repair removed required stale-mount cleanup and treated every existing mount identically. Maintainer review explained that only active mounts must fail and directed preservation of dangling-mount cleanup; the agent then restored that behavior and moved the fix into IsMountActive path and process detection. The original diagnosis and PR-level solution were therefore substantively wrong.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,21 @@
+{
+  "case_id": "093",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMIT_01",
+    "COMMENT_01"
+  ],
+  "reasoning_summary": "The tooltip contrast and icon-hover adjustments merged in the single Cursor-authored commit, and the Vercel preview deployed successfully. No subsequent corrective commit or substantive human code change is present.",
+  "proposed_other_pattern": null
+}

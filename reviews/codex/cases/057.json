@@ -1,0 +1,22 @@
+{
+  "case_id": "057",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_01",
+    "COMMENT_03"
+  ],
+  "reasoning_summary": "After an initial timed-out session, the retry produced a stack-frame reconstruction change, but dependency firewall blocks prevented the claimed tests and the packet has no CI, review, execution, or stated final closure reason. The visible patch alone is insufficient to establish either correctness, a concrete defect, or a nontechnical rejection reason.",
+  "proposed_other_pattern": null
+}

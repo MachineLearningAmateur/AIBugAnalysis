@@ -1,0 +1,23 @@
+{
+  "case_id": "046",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "violated_project_constraint_or_convention",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "REVIEW_15",
+    "COMMENT_04",
+    "COMMENT_05",
+    "COMMENT_09"
+  ],
+  "reasoning_summary": "The implementation registers a body-level plugin that writes tracking cookies without integrating cookie-consent handling. Review raised the need for version-gated behavior, and maintainers later agreed that the consent objection was valid and that they would no longer follow this approach. The unit coverage checks cookie writes and controller preference, not the production-mode reproduction or GDPR/consent behavior.",
+  "proposed_other_pattern": null
+}

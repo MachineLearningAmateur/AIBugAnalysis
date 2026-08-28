@@ -1,0 +1,22 @@
+{
+  "case_id": "024",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "false_premise_about_existing_code",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "CODE_STATE",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "REVIEW_01",
+    "COMMENT_02",
+    "COMMENT_03"
+  ],
+  "reasoning_summary": "The PR replaced the existing shuffled parallel gateway selection with new sequential failover logic, but the maintainer said the added logic was unnecessary because the existing shuffle mechanism handled the concern and stated that the PR was not doing what it claimed. The unmerged PR was then superseded by another change.",
+  "proposed_other_pattern": null
+}

@@ -1,0 +1,20 @@
+{
+  "case_id": "069",
+  "outcome_classification": "NONTECHNICAL_REJECTION",
+  "outcome_confidence": "MEDIUM",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "MEDIUM",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "MEDIUM",
+  "test_issue_alignment": "NOT_APPLICABLE",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "COMMENT_01",
+    "COMMIT_01"
+  ],
+  "reasoning_summary": "The WIP never advanced beyond its initial-plan commit, and the maintainer's only direction was to try the agent again. With no implementation diff or technical feedback, the evidence most strongly indicates an unsuccessful agent session or workflow attempt rather than rejection of defective code.",
+  "proposed_other_pattern": null
+}

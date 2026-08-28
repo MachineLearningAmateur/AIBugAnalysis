@@ -1,0 +1,23 @@
+{
+  "case_id": "088",
+  "outcome_classification": "MERGED_NO_OBSERVED_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "CI_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "NO",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "COMMENT_04",
+    "COMMENT_05",
+    "REVIEW_02",
+    "COMMIT_03",
+    "PR_METADATA"
+  ],
+  "reasoning_summary": "The scoped-warning implementation and focused tests merged after full modified-line coverage, a successful Chromatic build, and approval. All recorded implementation commits are Cursor-authored, and no subsequent substantive human correction is present.",
+  "proposed_other_pattern": null
+}

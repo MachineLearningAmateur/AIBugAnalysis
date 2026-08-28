@@ -1,0 +1,20 @@
+{
+  "case_id": "019",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "vacuous_verification",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "REPAIR_PROCESS",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "NO",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "REVIEW_05",
+    "REVIEW_07",
+    "PR_DIFF"
+  ],
+  "reasoning_summary": "Maintainer review explained that the added test cannot exercise the modified HTTP/3 fallback path and that the practical fallback scenario has no response status code to forward. The test merely asserts a negotiation-error type and even swallows all server exceptions, so it does not validate the claimed status-code behavior despite the PR's strong testing claims.",
+  "proposed_other_pattern": null
+}

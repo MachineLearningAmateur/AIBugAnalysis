@@ -1,0 +1,22 @@
+{
+  "case_id": "036",
+  "outcome_classification": "TECHNICAL_FAILURE_EVIDENCE",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "misdiagnosed_root_cause",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "BOTH",
+  "verification_level": "REVIEW_EVIDENCE",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "NO",
+  "human_correction": "YES",
+  "evidence_overstated": "YES",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_01",
+    "COMMENT_02"
+  ],
+  "reasoning_summary": "The patch assumed .exe trimming prevented completion matching, but the maintainer clarified that completions already worked and only their detail property was missing. The committed test merely compares the completion list and does not assert detail/documentation, so it cannot verify the reported difference. Copilot described a later enhancement for detail matching, but that change is not present in the frozen final diff.",
+  "proposed_other_pattern": null
+}

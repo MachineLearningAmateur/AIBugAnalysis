@@ -1,0 +1,21 @@
+{
+  "case_id": "043",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_01",
+    "COMMENT_02"
+  ],
+  "reasoning_summary": "The PR was closed immediately with strongly negative but nonspecific comments about code quality and use of the coding agent. The packet has no test, review explanation, or corrected implementation identifying a concrete defect in removing the duplicate scrubber scaling. Rejection alone is insufficient to assign a technical failure pattern.",
+  "proposed_other_pattern": null
+}

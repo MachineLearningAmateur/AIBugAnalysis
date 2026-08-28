@@ -1,0 +1,24 @@
+{
+  "case_id": "092",
+  "outcome_classification": "MERGED_AFTER_HUMAN_CORRECTION",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "incomplete_change_propagation",
+  "pattern_confidence": "HIGH",
+  "failure_scope": "REPAIR_PROCESS",
+  "verification_level": "HUMAN_CORRECTION_VERIFIED",
+  "evidence_strength": "HIGH",
+  "test_issue_alignment": "YES",
+  "human_correction": "YES",
+  "evidence_overstated": "NO",
+  "supporting_evidence_ids": [
+    "ISSUE_01",
+    "COMMIT_01",
+    "COMMIT_02",
+    "COMMIT_03",
+    "COMMIT_04",
+    "REVIEW_01",
+    "PR_METADATA"
+  ],
+  "reasoning_summary": "The coding-agent contribution stopped at an initial plan; all substantive target-file changes were then authored by the maintainer across three commits. The human implementation was approved and merged, so completing the repair required full human propagation beyond the agent state.",
+  "proposed_other_pattern": null
+}

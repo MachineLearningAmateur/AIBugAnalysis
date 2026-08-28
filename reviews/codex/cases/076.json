@@ -1,0 +1,21 @@
+{
+  "case_id": "076",
+  "outcome_classification": "UNCLEAR",
+  "outcome_confidence": "HIGH",
+  "failure_pattern": "UNASSIGNED",
+  "pattern_confidence": "LOW",
+  "failure_scope": "UNKNOWN",
+  "verification_level": "UNCLEAR_VERIFICATION",
+  "evidence_strength": "LOW",
+  "test_issue_alignment": "UNCLEAR",
+  "human_correction": "NOT_APPLICABLE",
+  "evidence_overstated": "UNCLEAR",
+  "supporting_evidence_ids": [
+    "PR_METADATA",
+    "PR_DIFF",
+    "COMMENT_03",
+    "COMMENT_04"
+  ],
+  "reasoning_summary": "Preview and database deployments succeeded, but neither verifies Sentry event capture. With no issue snapshot, human technical review, focused execution, failing check, or closure reason, the packet cannot determine whether the iterative Sentry configuration was defective or simply closed for a nontechnical reason.",
+  "proposed_other_pattern": null
+}
