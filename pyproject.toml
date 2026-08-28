@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aidev-blind-review"
+version = "0.1.0"
+description = "Reproducibility tooling for independent blind review of a fixed 100-PR AIDev sample"
+requires-python = ">=3.11"
+dependencies = [
+  "jsonschema>=4.23,<5",
+  "pandas>=2.2,<3",
+  "pyarrow>=17,<24",
+]
+
+[tool.setuptools]
+py-modules = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
