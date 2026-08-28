@@ -1,0 +1,34 @@
+{
+  "case_count": 100,
+  "cases_with_any_disagreement": 71,
+  "fields": {
+    "outcome": {
+      "cohen_kappa": 0.7141137526331629,
+      "exact_agreement_rate": 0.81,
+      "exact_agreements": 81,
+      "field": "outcome_classification",
+      "kappa_applicable": true
+    },
+    "pattern": {
+      "cohen_kappa": 0.5531154239019408,
+      "exact_agreement_rate": 0.65,
+      "exact_agreements": 65,
+      "field": "failure_pattern",
+      "kappa_applicable": true
+    },
+    "scope": {
+      "cohen_kappa": 0.4897193456401021,
+      "exact_agreement_rate": 0.66,
+      "exact_agreements": 66,
+      "field": "failure_scope",
+      "kappa_applicable": true
+    },
+    "verification": {
+      "cohen_kappa": 0.45326043472462985,
+      "exact_agreement_rate": 0.59,
+      "exact_agreements": 59,
+      "field": "verification_level",
+      "kappa_applicable": true
+    }
+  }
+}
