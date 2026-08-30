@@ -132,7 +132,7 @@ def main() -> None:
     family_agree = int(both["pattern_family_agreement"].sum())
     metrics["pattern_family_both_assigned"] = {
         "mapping": "analysis/taxonomy/proposed_pattern_families.yaml",
-        "mapping_status": "PROPOSED_DRAFT_NOT_FROZEN",
+        "mapping_status": "FROZEN_TAXONOMY_V1",
         "n": int(len(both)),
         "exact_agreement": family_agree,
         "rate": float(both["pattern_family_agreement"].mean()),
@@ -151,7 +151,7 @@ def main() -> None:
 
     meta_path = DERIVED_DIR / "DERIVATION_METADATA.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8"))
-    meta["taxonomy_version"] = "proposed_pattern_families (draft, not frozen)"
+    meta["taxonomy_version"] = "aidev_failure_taxonomy_v1 (frozen 2026-08-29)"
     meta["sources"]["pattern_family_mapping_sha256"] = hashlib.sha256(
         MAPPING_PATH.read_bytes()
     ).hexdigest()

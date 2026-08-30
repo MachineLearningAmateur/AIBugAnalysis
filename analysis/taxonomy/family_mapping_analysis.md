@@ -1,9 +1,14 @@
 # Pattern-family mapping analysis
 
-Status: **PROPOSED — NOT FROZEN.** The mapping in
-`proposed_pattern_families.yaml` is a draft derived from the dual-review
-disagreement data. Do not treat it as taxonomy v1 until it has been reviewed
-and recorded in `frozen_failure_taxonomy_v1.md`.
+Status: **REVIEWED AND FROZEN AS TAXONOMY v1 (2026-08-29).** This document
+records how the proposal was derived and what the review decided. The
+canonical frozen record is `frozen_failure_taxonomy_v1.md`; the
+machine-readable mapping is `proposed_pattern_families.yaml`.
+
+Review decisions: the CONTRACT_VIOLATION merge was **dropped** (single
+observed pair); masked_symptom inside REPOSITORY_UNDERSTANDING was
+**accepted**; the code-state precedence rule was **adopted** for future
+reviews. Frozen mapping result: 36/49 (73.5%), Cohen's κ = 0.6575.
 
 ## Method
 
@@ -65,7 +70,8 @@ Two structures stand out:
 |---|---:|---:|---:|
 | Fine-grained labels (no mapping) | 31 (63.3%) | 0.5828 | — |
 | Handoff starting hypothesis | 33 (67.3%) | 0.5571 | 2 |
-| **Proposed mapping (this file)** | **37 (75.5%)** | **0.6766** | **6** |
+| Full proposal (with CONTRACT_VIOLATION) | 37 (75.5%) | 0.6766 | 6 |
+| **Frozen v1 (CONTRACT_VIOLATION dropped at review)** | **36 (73.5%)** | **0.6575** | **5** |
 
 The starting hypothesis (REPOSITORY_UNDERSTANDING without `masked_symptom`,
 CHANGE_CONSISTENCY with `incomplete_change_propagation`, REPAIR_VERIFICATION,
@@ -91,7 +97,7 @@ actual confusion pairs.
   between a factual false premise and an incorrect causal diagnosis. All are
   preserved in the retained fine-grained labels.
 
-### CONTRACT_VIOLATION = {broke_existing_contract_or_behavior, violated_project_constraint_or_convention}
+### CONTRACT_VIOLATION = {broke_existing_contract_or_behavior, violated_project_constraint_or_convention} — PROPOSED, THEN DROPPED AT REVIEW
 
 - **Disagreements resolved:** 1 of 18 (case 001).
 - **Empirical support:** one observed pair only. This merge is therefore the
@@ -104,6 +110,10 @@ actual confusion pairs.
   constraints.
 - **Interpretability lost:** whether the conflicted guarantee was a runtime
   behavior/contract or a project policy/convention.
+- **Review outcome (2026-08-29): DROPPED.** The single observed pair does
+  not meet the repeated-disagreement criterion. In frozen v1 the two labels
+  are separate single-member families (BROKEN_CONTRACT,
+  CONSTRAINT_VIOLATION), and case 001 remains a disagreement.
 
 ## Rejected merges
 
@@ -127,14 +137,15 @@ actual confusion pairs.
   vs. code-state distinction that `failure_scope` exists to carry, and would
   be a clear case of merging distinct categories to raise kappa.
 
-## Residual disagreements (12 cases)
+## Residual disagreements (13 cases under frozen v1)
 
-After the proposed mapping, 12 of 49 cases still disagree:
+After the frozen mapping, 13 of 49 cases still disagree:
 
 - **8 facet-priority cases** (016, 017, 018, 023, 048, 049, 050, 067): a
   verification-process label vs. a code-state label, as described above.
-- **4 diffuse one-off cases** (004, 022, 027, 028): singleton cross-family
-  pairs; no repeated structure justifies further merging.
+- **5 diffuse one-off cases** (001, 004, 022, 027, 028): singleton
+  cross-family pairs; no repeated structure justifies further merging
+  (001 rejoined this group when the CONTRACT_VIOLATION merge was dropped).
 
 **Recommendation for the frozen taxonomy (decision rule, not a merge):** for
 future reviews, add an explicit precedence rule — when the evidence supports
@@ -146,11 +157,12 @@ require re-classification), so the 8 facet cases remain disagreements in
 this calibration; they are listed in
 `analysis/dual_review/pattern_family_disagreements.csv`.
 
-## Open questions for review before freezing
+## Review decisions (2026-08-29)
 
-1. Accept or drop the CONTRACT_VIOLATION merge (single observed pair; flagged
-   as questionable).
-2. Accept the extension of REPOSITORY_UNDERSTANDING to include
-   `masked_symptom_instead_of_fixing` (departs from the starting hypothesis,
-   but carries the strongest empirical support in the data).
-3. Adopt the code-state-precedence decision rule for future reviews.
+1. CONTRACT_VIOLATION merge: **dropped** (single observed pair; failed the
+   repeated-disagreement criterion).
+2. REPOSITORY_UNDERSTANDING including `masked_symptom_instead_of_fixing`:
+   **accepted** (strongest empirical support in the data).
+3. Code-state-precedence decision rule for future reviews: **adopted**
+   (recorded in `frozen_failure_taxonomy_v1.md`; not applied retroactively
+   to the sealed reviews).

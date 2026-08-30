@@ -62,19 +62,20 @@ Structure of the 18 disagreements:
 - **5** diffuse one-off pairs (of which 1 is broke_contract ↔
   violated_constraint, merged below).
 
-## 4. Proposed broad pattern families
+## 4. Broad pattern families (frozen as taxonomy v1, 2026-08-29)
 
-`analysis/taxonomy/proposed_pattern_families.yaml` (**draft, not frozen**;
-rationale and per-merge accounting in
-`analysis/taxonomy/family_mapping_analysis.md`):
+`analysis/taxonomy/proposed_pattern_families.yaml`, frozen in
+`analysis/taxonomy/frozen_failure_taxonomy_v1.md` (rationale and per-merge
+accounting in `analysis/taxonomy/family_mapping_analysis.md`):
 
 - REPOSITORY_UNDERSTANDING = {false_premise_about_existing_code,
-  misdiagnosed_root_cause, masked_symptom_instead_of_fixing}
-- CONTRACT_VIOLATION = {broke_existing_contract_or_behavior,
-  violated_project_constraint_or_convention} *(weakest merge — one observed
-  pair; flagged for review)*
-- Single-member families: INCOMPLETE_PROPAGATION, VACUOUS_VERIFICATION,
+  misdiagnosed_root_cause, masked_symptom_instead_of_fixing} — the only
+  multi-member family.
+- Single-member families: BROKEN_CONTRACT, CONSTRAINT_VIOLATION,
+  INCOMPLETE_PROPAGATION, VACUOUS_VERIFICATION,
   UNVERIFIED_TRIAL_AND_ERROR, SOLUTION_SHAPE, BASELINE_STATE, OTHER.
+- The proposed CONTRACT_VIOLATION merge (one observed pair) was dropped at
+  review; a code-state precedence rule for future reviews was adopted.
 
 The handoff's starting hypothesis (REPAIR_VERIFICATION merge, standalone
 SYMPTOM_LEVEL_FIX, incomplete_change_propagation inside CHANGE_CONSISTENCY)
@@ -84,12 +85,13 @@ unverified_trial_and_error were never confused with each other (0 pairs).
 
 ## 5. Broad-family agreement (mapping applied to both original reviews)
 
-- Exact agreement: **37 / 49** (75.5%), Cohen's κ = **0.6766**
+- Exact agreement: **36 / 49** (73.5%), Cohen's κ = **0.6575**
   (fine-grained: 31/49 = 63.3%, κ = 0.5828).
-- Resolves 6 of 18 disagreements; matrix in `pattern_family_confusion.csv`.
-- Remaining 12 disagreeing cases
-  (`pattern_family_disagreements.csv`): 004, 016, 017, 018, 022, 023, 027,
-  028, 048, 049, 050, 067 — 8 facet-priority cases and 4 diffuse one-offs.
+- Resolves 5 of 18 disagreements; matrix in `pattern_family_confusion.csv`.
+- Remaining 13 disagreeing cases
+  (`pattern_family_disagreements.csv`): 001, 004, 016, 017, 018, 022, 023,
+  027, 028, 048, 049, 050, 067 — 8 facet-priority cases and 5 diffuse
+  one-offs.
   Further merging to absorb these would cross the process/code-state boundary
   or chase singletons, and was rejected. A code-state-precedence decision
   rule is instead proposed for future reviews (see
@@ -113,15 +115,15 @@ unverified_trial_and_error were never confused with each other (0 pairs).
 | Consensus technical-defect | technical_defect_consensus == BOTH_YES | **51** |
 | Disputed technical-defect | consensus == DISPUTED (sensitivity only) | 15 |
 | Consensus code-state | BOTH_YES and both scopes ∈ {CODE_STATE, BOTH} | **48** |
-| Proposed strict RQ1 primary | code-state set ∩ both patterns assigned ∩ family agreement | **36** |
+| Strict RQ1 primary (frozen v1) | code-state set ∩ both patterns assigned ∩ family agreement | **35** |
 
 Code-state rule: CODE_STATE vs BOTH counts as compatible; a REPAIR_PROCESS or
 UNKNOWN scope on either side excludes the case (excluded: 018, 019, 092).
-The strict RQ1 count (36) is a **proposal**; the dataset
-`aidev_rq1_primary_cases.parquet` will be generated only after the taxonomy
-is reviewed and frozen. Proposed strict-set family distribution:
-REPOSITORY_UNDERSTANDING 16, CONTRACT_VIOLATION 8, INCOMPLETE_PROPAGATION 5,
-UNVERIFIED_TRIAL_AND_ERROR 3, BASELINE_STATE 2, SOLUTION_SHAPE 2.
+`data/derived/aidev_rq1_primary_cases.parquet` was generated under frozen
+taxonomy v1 with 35 cases. Family distribution:
+REPOSITORY_UNDERSTANDING 16, INCOMPLETE_PROPAGATION 5, CONSTRAINT_VIOLATION
+5, UNVERIFIED_TRIAL_AND_ERROR 3, BASELINE_STATE 2, BROKEN_CONTRACT 2,
+SOLUTION_SHAPE 2.
 
 ## 8. Fields excluded for calibration reasons
 

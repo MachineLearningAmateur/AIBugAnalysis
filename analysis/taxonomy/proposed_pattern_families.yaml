@@ -1,16 +1,22 @@
-# Proposed broad pattern families for the AIDev failure taxonomy.
+# Broad pattern families for the AIDev failure taxonomy.
 #
-# STATUS: DRAFT / PROPOSED — NOT FROZEN.
-# This mapping is a proposal derived from the dual-review disagreement data
-# (see analysis/taxonomy/family_mapping_analysis.md). It must not be treated
-# as taxonomy v1 until it is reviewed, approved, and recorded in
-# analysis/taxonomy/frozen_failure_taxonomy_v1.md.
+# STATUS: APPROVED AND FROZEN AS TAXONOMY v1 (2026-08-29).
+# Canonical documentation: analysis/taxonomy/frozen_failure_taxonomy_v1.md.
+# Derivation and per-merge accounting: family_mapping_analysis.md.
 #
-# Design rule (from the calibration protocol): a merge requires BOTH
-# repeated empirical disagreement between the fine-grained labels AND a
-# conceptual justification. Labels without such evidence remain their own
-# single-member family. Fine-grained labels are preserved alongside families
-# in every derived dataset.
+# Review decisions applied (2026-08-29):
+# - The proposed CONTRACT_VIOLATION merge (broke_existing_contract_or_behavior
+#   + violated_project_constraint_or_convention) was DROPPED: it rested on a
+#   single observed disagreement pair and failed the repeated-disagreement
+#   criterion. Each label is its own single-member family.
+# - masked_symptom_instead_of_fixing inside REPOSITORY_UNDERSTANDING was
+#   ACCEPTED (strongest empirical support in the disagreement data).
+# - The code-state precedence decision rule was ADOPTED for future reviews
+#   (see frozen_failure_taxonomy_v1.md); it does not alter the sealed reviews.
+#
+# Design rule: a merge requires BOTH repeated empirical disagreement between
+# the fine-grained labels AND a conceptual justification. Fine-grained labels
+# are preserved alongside families in every derived dataset.
 #
 # UNASSIGNED is intentionally absent: it is not a technical pattern and maps
 # to no family. Cases without a technical pattern stay outside the pattern
@@ -21,8 +27,10 @@ REPOSITORY_UNDERSTANDING:
   - misdiagnosed_root_cause
   - masked_symptom_instead_of_fixing
 
-CONTRACT_VIOLATION:
+BROKEN_CONTRACT:
   - broke_existing_contract_or_behavior
+
+CONSTRAINT_VIOLATION:
   - violated_project_constraint_or_convention
 
 INCOMPLETE_PROPAGATION:

@@ -25,16 +25,18 @@ label (vacuous_verification, unverified_trial_and_error) against a
 code-state label — a facet-priority conflict rather than label adjacency.
 See `analysis/taxonomy/family_mapping_analysis.md` for the full structure.
 
-## Broad pattern families (proposed mapping, not frozen)
+## Broad pattern families (frozen taxonomy v1, 2026-08-29)
 
-Applying `analysis/taxonomy/proposed_pattern_families.yaml`
+Applying `analysis/taxonomy/proposed_pattern_families.yaml` (frozen as
+taxonomy v1; see `analysis/taxonomy/frozen_failure_taxonomy_v1.md`)
 deterministically to both reviewers' original labels:
 
-- Exact agreement: 37 / 49 (75.5%), Cohen's κ = 0.6766.
-- Resolves 6 of the 18 fine-grained disagreements.
+- Exact agreement: 36 / 49 (73.5%), Cohen's κ = 0.6575.
+- Resolves 5 of the 18 fine-grained disagreements (the proposed
+  CONTRACT_VIOLATION merge was dropped at review).
 - Confusion matrix: `pattern_family_confusion.csv`.
-- Remaining 12 disagreements: `pattern_family_disagreements.csv`
-  (cases 004, 016, 017, 018, 022, 023, 027, 028, 048, 049, 050, 067).
+- Remaining 13 disagreements: `pattern_family_disagreements.csv`
+  (cases 001, 004, 016, 017, 018, 022, 023, 027, 028, 048, 049, 050, 067).
 
 Fine-grained labels are preserved in every derived dataset alongside the
 family columns (`codex_pattern` / `claude_pattern` next to
