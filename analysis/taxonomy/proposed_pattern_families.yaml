@@ -1,0 +1,44 @@
+# Proposed broad pattern families for the AIDev failure taxonomy.
+#
+# STATUS: DRAFT / PROPOSED — NOT FROZEN.
+# This mapping is a proposal derived from the dual-review disagreement data
+# (see analysis/taxonomy/family_mapping_analysis.md). It must not be treated
+# as taxonomy v1 until it is reviewed, approved, and recorded in
+# analysis/taxonomy/frozen_failure_taxonomy_v1.md.
+#
+# Design rule (from the calibration protocol): a merge requires BOTH
+# repeated empirical disagreement between the fine-grained labels AND a
+# conceptual justification. Labels without such evidence remain their own
+# single-member family. Fine-grained labels are preserved alongside families
+# in every derived dataset.
+#
+# UNASSIGNED is intentionally absent: it is not a technical pattern and maps
+# to no family. Cases without a technical pattern stay outside the pattern
+# analysis.
+
+REPOSITORY_UNDERSTANDING:
+  - false_premise_about_existing_code
+  - misdiagnosed_root_cause
+  - masked_symptom_instead_of_fixing
+
+CONTRACT_VIOLATION:
+  - broke_existing_contract_or_behavior
+  - violated_project_constraint_or_convention
+
+INCOMPLETE_PROPAGATION:
+  - incomplete_change_propagation
+
+VACUOUS_VERIFICATION:
+  - vacuous_verification
+
+UNVERIFIED_TRIAL_AND_ERROR:
+  - unverified_trial_and_error
+
+SOLUTION_SHAPE:
+  - disproportionate_or_duplicative_solution
+
+BASELINE_STATE:
+  - wrong_baseline_or_branch
+
+OTHER:
+  - OTHER_TECHNICAL_PATTERN
